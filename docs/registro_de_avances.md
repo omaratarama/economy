@@ -15,11 +15,11 @@ Documento complementario del README maestro. **Forma parte de las reglas del pro
 
 | Estado | Cantidad de temas |
 |---|---:|
-| Pendiente | 64 |
+| Pendiente | 63 |
 | En investigación | 0 |
 | En elaboración | 0 |
 | En revisión | 0 |
-| Completado | 1 |
+| Completado | 2 |
 | Requiere corrección | 0 |
 | **Total** | **65** |
 
@@ -31,7 +31,7 @@ Fecha de registro inicial: 2026-11-30 (configuración de la infraestructura del 
 | Grado | N.º | Tema | Estado | Archivo HTML | Última actualización | Observaciones |
 |---|---:|---|---|---|---|---|
 | 1.º de secundaria | 01 | Introducción a la Economía | Completado | 1RO_SECUNDARIA/01_INTRODUCCION_A_LA_ECONOMIA/index.html | 2026-11-30 | Superó el control de calidad (académico, pedagógico, evaluativo y técnico). Cuestionario de 44 preguntas; prácticas A/B/C con 20 preguntas y 20.0 puntos cada una verificadas por script; claves OM equilibradas; 2 gráficos SVG con interpretación; bibliografía verificada (Mankiw 2020; Parkin 2018; Samuelson y Nordhaus 2010; Smith 1776). |
-| 1.º de secundaria | 02 | Necesidades humanas y deseos | Pendiente | index.html (por crear) | 2026-11-30 | — |
+| 1.º de secundaria | 02 | Necesidades humanas y deseos | Completado | 1RO_SECUNDARIA/02_NECESIDADES_HUMANAS_Y_DESEOS/index.html | 2026-11-30 | Superó el control de calidad (académico, pedagógico, evaluativo y técnico). Cuestionario de 44 preguntas; prácticas A/B/C con 20 preguntas y 20.0 puntos cada una verificadas por script; claves OM equilibradas (3/4/4/3 en cuestionario; 2/2/2/2 en cada práctica); 2 gráficos SVG con interpretación (pirámide de Maslow y cadena económica); bibliografía verificada (Maslow 1943; Mankiw 2020; Parkin 2018; Samuelson y Nordhaus 2010). Retoma y profundiza los conceptos de necesidad y deseo del Tema 01 sin repetirlo. |
 | 1.º de secundaria | 03 | Bienes y servicios | Pendiente | index.html (por crear) | 2026-11-30 | — |
 | 1.º de secundaria | 04 | Escasez y costo de oportunidad | Pendiente | index.html (por crear) | 2026-11-30 | — |
 | 1.º de secundaria | 05 | Factores de producción | Pendiente | index.html (por crear) | 2026-11-30 | — |

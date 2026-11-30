@@ -15,7 +15,7 @@ Cada tema dispone de una carpeta propia. Todo el material del tema (separata te�
 | N.º | Tema | Carpeta | Archivo del tema |
 |---:|---|---|---|
 | 01 | Introducción a la Economía | `01_INTRODUCCION_A_LA_ECONOMIA` | index.html (creado y verificado) |
-| 02 | Necesidades humanas y deseos | `02_NECESIDADES_HUMANAS_Y_DESEOS` | index.html (por crear) |
+| 02 | Necesidades humanas y deseos | `02_NECESIDADES_HUMANAS_Y_DESEOS` | index.html (creado y verificado) |
 | 03 | Bienes y servicios | `03_BIENES_Y_SERVICIOS` | index.html (por crear) |
 | 04 | Escasez y costo de oportunidad | `04_ESCASEZ_Y_COSTO_DE_OPORTUNIDAD` | index.html (por crear) |
 | 05 | Factores de producción | `05_FACTORES_DE_PRODUCCION` | index.html (por crear) |

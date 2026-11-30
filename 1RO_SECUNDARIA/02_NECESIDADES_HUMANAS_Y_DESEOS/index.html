@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 02: Necesidades Humanas y Deseos</title>
+<!--
+  ================================================================================
+  TEMA 02 — NECESIDADES HUMANAS Y DESEOS (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Material integral único: PARTE I (separata), PARTE II (cuestionario de estudio),
+  PARTES III-V (prácticas calificadas A/B/C) y MATERIAL EXCLUSIVO DEL DOCENTE.
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md, a partir de docs/plantilla_index.html.
+  ================================================================================
+-->
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+
+  <header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Material integral del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 02: Necesidades Humanas y Deseos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+
+  <!-- ==================================================================
+       PARTE I. SEPARATA TEÓRICA
+       ================================================================== -->
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">PARTE I. SEPARATA TEÓRICA</h2>
+
+    <h3>1. Introducción</h3>
+    <p>En el Tema 01 aprendiste que la economía es la ciencia social que estudia cómo se administran recursos limitados para satisfacer necesidades ilimitadas. Pero, ¿qué es exactamente una necesidad? ¿En qué se diferencia de un deseo? ¿Por qué unas necesidades son más urgentes que otras? ¿Y por qué parece que nunca terminamos de querer cosas nuevas? Estas preguntas son el punto de partida de toda la ciencia económica: antes de producir, vender o gastar, las personas sienten carencias y deseos, y a partir de ellos organizan su vida.</p>
+    <p>En este tema estudiararemos las necesidades humanas y los deseos con la precisión de una disciplina académica: definiremos ambos conceptos, describiremos sus características, aprenderemos a clasificarlos según su origen, su importancia y el número de personas que los comparten, conoceremos la famosa jerarquía de necesidades de Abraham Maslow y analizaremos el papel que juega la publicidad en la creación de deseos. Todo ello con ejemplos de la vida diaria de un estudiante peruano y de la región Piura.</p>
+    <p>Dominar este tema no es un simple ejercicio de vocabulario. Distinguir con claridad entre una necesidad y un deseo es la primera habilidad para administrar un presupuesto familiar, decidir bien una asignación semanal, leer críticamente un anuncio publicitario y entender por qué el Estado debe decidir a qué destina sus recursos. Es, en pocas palabras, la base del consumo responsable que estudiaremos con profundidad en el Tema 12.</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li><strong>Definir</strong> con precisión qué es una necesidad humana y qué es un deseo, y explicar la relación entre ambos conceptos.</li>
+      <li><strong>Describir</strong> las características esenciales de las necesidades: son ilimitadas, se renuevan, varían entre personas y culturas y pueden jerarquizarse.</li>
+      <li><strong>Clasificar</strong> las necesidades según su origen (naturales y sociales), su importancia (primarias, secundarias y terciarias) y quién las satisface (individuales y colectivas).</li>
+      <li><strong>Explicar</strong> la jerarquía de necesidades de Maslow y ubicar situaciones concretas del Perú en sus cinco niveles.</li>
+      <li><strong>Aplicar</strong> la escala de urgencia para priorizar necesidades frente a recursos limitados y distinguir críticamente los deseos que la publicidad induce en la vida cotidiana de Piura y del Perú.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+    <p>La actividad económica, como viste en el Tema 01, comienza siempre con una carencia que alguien siente y quiere resolver. En esta sección desarrollaremos, paso a paso, los conceptos que permiten analizar ese punto de partida con rigor.</p>
+
+    <h4>3.1 Las necesidades humanas: definición y origen</h4>
+    <p>Una <strong>necesidad</strong> es la <em>sensación de carencia</em> de algo, unida al <em>impulso de satisfacerla</em>. La definición contiene dos elementos que no deben separarse: primero, la persona percibe que le falta algo (no tiene alimento, no tiene abrigo, no tiene conocimiento); segundo, esa percepción la impulsa a actuar para superar la falta (busca comida, se pone una chomba, va al colegio). Una carencia que no genera ningún impulso de actuar no funciona económicamente como necesidad: la persona simplemente la ignora.</p>
+    <p>Las necesidades son el motor de toda la actividad económica. Porque las personas sienten hambre, alguien siembra, alguien transporta y alguien vende. Porque las familias sienten la necesidad de educar a sus hijos, existen colegios, profesores y libros. Porque las ciudades sienten la necesidad de agua potable y luz eléctrica, existen empresas de servicios y reglas públicas. Sin necesidades no habría producción, ni comercio, ni trabajo: la economía entera es, en última instancia, la respuesta organizada de la sociedad a sus propias carencias.</p>
+    <p>Conviene precisar la relación con el concepto de escasez estudiado en el Tema 01. La escasez no es una necesidad: es la <strong>condición</strong> en la que los recursos disponibles no alcanzan para todas las necesidades y deseos. Las necesidades son las carencias que sentimos; la escasez es la limitación de los medios con que intentamos atenderlas. Ambos conceptos se conectan así: necesidades ilimitadas frente a recursos limitados crean el problema económico central, que obliga a elegir.</p>
+    <div class="caja">
+      <span class="rotulo">Definición</span>
+      <p><strong>Necesidad:</strong> sensación de carencia de algo (física, psicológica o social), acompañada del impulso de satisfacerla. Es el punto de partida de toda actividad económica, pues motiva la producción, el intercambio y el consumo de bienes y servicios.</p>
+    </div>
+    <div class="caja ejemplo">
+      <span class="rotulo">Ejemplo piurano</span>
+      <p>A mediodía, un estudiante del centro de Piura siente hambre y calor después de las clases. La carencia de alimento es una necesidad; también lo es reponer el agua perdida con el calor de la región. Su impulso lo lleva a la bodega o a la carretilla de tamales a resolverlas: esa decisión, repetida por miles de personas cada día, sostiene los negocios de comida del mercado, de las picanterías y de los comerciantes ambulantes de la ciudad.</p>
+    </div>
+
+    <h4>3.2 Características de las necesidades</h4>
+    <p>Las necesidades humanas comparten un conjunto de características que los economistas y los psicólogos han descrito con precisión. Conocerlas evita errores comunes, como creer que las necesidades son siempre las mismas o que afectan a todas las personas por igual.</p>
+    <ul>
+      <li><strong>Son ilimitadas en número.</strong> A medida que unas se satisfacen, aparecen otras. Quien hoy consigue el cuaderno que necesitaba, mañana necesitará el libro del curso, el servicio de internet o el material de un taller. La lista de necesidades de una persona nunca queda cerrada.</li>
+      <li><strong>Se renuevan constantemente.</strong> La satisfacción es casi siempre temporal: después de almorzar, el hambre vuelve al día siguiente; después de dormir, reaparece el cansancio. Las necesidades no se eliminan de forma definitiva; se renuevan.</li>
+      <li><strong>Varían según la persona, la cultura y la época.</strong> Un adolescente de Piura siente con fuerza la necesidad de hidratarse por el clima cálido de la costa norte; un estudiante de la sierra prioriza el abrigo. Un campesino de hace cien años no sentía la necesidad de saber usar una computadora; hoy sí, porque la vida social y laboral cambió.</li>
+      <li><strong>Se intensifican si no se atienden.</strong> Una carencia ignorada crece: la sed suave se convierte en sed intensa, la deuda escolar pendiente se acumula, la casa sin reparar se deteriora. Atender una necesidad a tiempo suele ser más barato y más eficaz que atenderla tarde.</li>
+      <li><strong>Pueden jerarquizarse.</strong> No todas las necesidades tienen la misma urgencia ni la misma importancia. Por eso las personas, las familias y los Estados ordenan sus necesidades en escalas de prioridad, como estudiaremos en las secciones 3.5, 3.6 y 3.8.</li>
+      <li><strong>Requieren satisfactores.</strong> Toda necesidad se atiende con algo: un bien (un pan, un cuaderno), un servicio (una consulta médica, una clase) o una actividad (descansar, jugar). Estos medios se llaman satisfactores y los estudiaremos en la sección 3.10.</li>
+    </ul>
+
+    <h4>3.3 Necesidad y deseo: la distinción fundamental</h4>
+    <p>La confusión entre necesidad y deseo es el error más frecuente en este tema, y también el más costoso en la vida práctica, porque lleva a gastar recursos limitados en lo superfluo antes que en lo esencial. La distinción es la siguiente: la <strong>necesidad</strong> es la carencia de fondo, esencial para el bienestar o la supervivencia; el <strong>deseo</strong> es la forma concreta, personal y cultural que adopta la voluntad de satisfacer esa necesidad. La necesidad es universal en su base; el deseo es particular, cambiante y, casi siempre, ilimitado.</p>
+    <table class="datos">
+      <caption>Tabla 1. Comparación entre necesidad y deseo</caption>
+      <tr><th style="width:22%;">Criterio</th><th>Necesidad</th><th>Deseo</th></tr>
+      <tr><td>Definición</td><td>Carencia de algo esencial, unida al impulso de satisfacerla.</td><td>Forma concreta y personal en que una persona quiere satisfacer una necesidad.</td></tr>
+      <tr><td>Ejemplo base</td><td>Alimentarse.</td><td>Comer pollo a la brasa en el cumpleaños; pedir delivery de tamales.</td></tr>
+      <tr><td>Carácter</td><td>Universal en su base: toda persona necesita alimentarse.</td><td>Particular y cultural: varía según el gusto, la moda y la familia.</td></tr>
+      <tr><td>Cantidad</td><td>Limited y renovable: reaparece con el tiempo.</td><td>Ilimitado: siempre puede aparecer uno nuevo.</td></tr>
+      <tr><td>Rol económico</td><td>Motiva la producción y el consumo de lo esencial.</td><td>Orienta la elección entre satisfactores y muchas veces los complica.</td></tr>
+    </table>
+    <p>La relación entre ambos conceptos funciona en dos direcciones. Por un lado, <strong>una sola necesidad puede satisfacerse con muchos deseos distintos</strong>: la necesidad de hidratarse se puede atender con agua simple, con chicha de jora o con una gaseosa; la necesidad de vestirse, con una camiseta sencilla o con una chomba de marca. Por otro lado, <strong>un mismo deseo puede servir a necesidades distintas</strong>: el celular satisface la necesidad de comunicarse y de aprender, pero también la de pertenecer al grupo y ser aceptado.</p>
+    <div class="caja ejemplo">
+      <span class="rotulo">Ejemplo de análisis</span>
+      <p>Un estudiante dice: "Necesito el celular de última generación para el colegio". Analicemos: la necesidad de fondo es comunicarse con su familia y acceder a información de estudio; esa necesidad es real. Pero el celular de última generación es una forma <em>deseada</em> de satisfacerla, no la única: un equipo más simple y más barato también la cubre. Lo correcto, entonces, es decir: "Necesito comunicarme y estudiar; <em>deseo</em> el celular de última generación". La diferencia de palabras refleja una diferencia económica importante: cuántos recursos se usan para lograr el mismo objetivo.</p>
+    </div>
+    <p>Una regla práctica para no confundirlos: si hay <strong>otra forma más simple y más barata</strong> de resolver la carencia, lo que se busca es probablemente un deseo; si la carencia amenaza el bienestar o la vida y el impulso de resolverla no admite espera, estamos ante una necesidad.</p>
+
+    <h4>3.4 Clasificación según su origen: necesidades naturales y sociales</h4>
+    <p>Según de dónde nacen, las necesidades se dividen en dos grandes grupos. Las <strong>necesidades naturales</strong> (también llamadas físicas o fisiológicas) brotan de la propia naturaleza del ser humano, de su organismo: alimentarse, dormir, beber agua, abrigarse, proteger la salud, mantener la higiene. No dependen de la sociedad en que la persona viva: nacen con ella y se presentan en todas las épocas y en todos los lugares del mundo.</p>
+    <p>Las <strong>necesidades sociales</strong> (o culturales) nacen de la vida en comunidad: educarse, trabajar, convivir, divertirse, ser aceptado por el grupo, ser reconocido. Estas necesidades no vienen dadas por el organismo, sino por la cultura: cambian de una sociedad a otra y evolucionan con el tiempo. Hace un siglo nadie sentía la necesidad de saber usar un celular o una computadora; hoy, en cambio, esa habilidad se percibe como indispensable para estudiar y trabajar. Del mismo modo, las formas de divertirse y de celebrar varían enormemente: las ferias patronales de Catacaos o el jubileo de la ciudad de Piura satisfacen necesidades sociales de convivencia y identidad que adoptan formas propias de cada lugar.</p>
+    <p>La frontera entre ambos grupos admite discusión y ese debate es valioso: jugar, por ejemplo, tiene una base natural (el cuerpo y la mente necesitan movimiento y descanso) pero la forma en que jugamos es cultural (fútbol, vóley, videojuegos). Lo esencial para el análisis económico es identificar el origen de la carencia en cada caso, porque las necesidades naturales son la prioridad mínima de toda familia, mientras que las sociales se atienden según los recursos disponibles y el momento de la vida.</p>
+    <div class="caja">
+      <span class="rotulo">Precisión conceptual</span>
+      <p>Ambas clasificaciones conviven en la realidad: una necesidad social (divertirse con amigos) se apoya en una base natural (el descanso y el afecto). El estudioso debe distinguir de dónde nace la carencia, no negar uno de los dos orígenes.</p>
+    </div>
+
+    <h4>3.5 Clasificación según su importancia: primarias, secundarias y terciarias</h4>
+    <p>Según su importancia para la vida y el bienestar, la clasificación tradicional distingue tres niveles. Las <strong>necesidades primarias</strong> son aquellas cuya satisfacción sostiene la vida misma: alimentarse, beber agua, contar con una vivienda básica, cuidar la salud. Si no se atienden, la persona enferma o su vida corre peligro; por eso ocupan el primer lugar en cualquier escala de prioridad.</p>
+    <p>Las <strong>necesidades secundarias</strong> elevan el bienestar y hacen posible una vida plena en sociedad: la educación, el transporte, la recreación, un vestuario adecuado a cada ocasión, la mejora de la vivienda. No dependen de ellas la supervivencia inmediata, pero sí la calidad de vida y el desarrollo personal. Las <strong>necesidades terciarias</strong>, finalmente, se relacionan con el estatus y el lujo: joyas, autos deportivos, marcas exclusivas, productos de colección. Su satisfacción puede ser fuente de placer, pero cuando los recursos no alcanzan, deben ceder el paso a las primarias y secundarias.</p>
+    <table class="datos">
+      <caption>Tabla 2. Clasificación de las necesidades según su importancia</caption>
+      <tr><th style="width:18%;">Clase</th><th>Definición</th><th>Ejemplos</th></tr>
+      <tr><td><strong>Primarias</strong></td><td>Sostienen la vida y la salud; son la prioridad mínima de toda persona y familia.</td><td>Alimentos, agua potable, vivienda básica, medicinas.</td></tr>
+      <tr><td><strong>Secundarias</strong></td><td>Mejoran el bienestar y hacen posible el desarrollo en sociedad.</td><td>Estudiar, transporte, recreación, vestuario adecuado.</td></tr>
+      <tr><td><strong>Terciarias</strong></td><td>Relacionadas con el estatus y el lujo; se atienden si sobran recursos.</td><td>Joyería, autos deportivos, marcas exclusivas.</td></tr>
+    </table>
+    <div class="caja">
+      <span class="rotulo">Advertencia conceptual</span>
+      <p>La clasificación es una herramienta para priorizar, no una etiqueta que desprecie. La frontera entre niveles depende del contexto: el transporte puede ser primario para un estudiante que vive lejos del colegio y solo secundario para quien camina diez minutos. Clasificar exige justificar, no memorizar.</p>
+    </div>
+
+    <h4>3.6 La jerarquía de las necesidades según Maslow</h4>
+    <p>El psicólogo estadounidense <strong>Abraham Maslow</strong> propuso en 1943 una de las teorías más conocidas sobre la motivación humana: las necesidades se organizan en <strong>cinco niveles ascendentes</strong>, dispuestos como una pirámide. Las personas, según Maslow, sienten con mayor fuerza las necesidades de los niveles inferiores y, solo cuando estos se atienden de manera razonable, las del nivel siguiente aparecen con todo su peso. La teoría se representa con una pirámide porque cada nivel se apoya en el anterior.</p>
+    <figure class="grafico">
+      <svg viewBox="0 0 560 420" width="100%" role="img" aria-label="Pirámide de Maslow con cinco niveles">
+        <text x="280" y="24" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#1f3a5f">Jerarquía de necesidades de Maslow (1943)</text>
+        <polygon points="280,48 340,108 220,108" fill="#5b3d86" stroke="#ffffff" stroke-width="2"/>
+        <text x="280" y="92" text-anchor="middle" font-family="Arial" font-size="11" fill="#ffffff">5. Autorrealización</text>
+        <polygon points="212,116 348,116 378,176 182,176" fill="#7a4fa0" stroke="#ffffff" stroke-width="2"/>
+        <text x="280" y="150" text-anchor="middle" font-family="Arial" font-size="11" fill="#ffffff">4. Reconocimiento y estima</text>
+        <polygon points="174,184 386,184 416,244 144,244" fill="#3c6e3c" stroke="#ffffff" stroke-width="2"/>
+        <text x="280" y="218" text-anchor="middle" font-family="Arial" font-size="11" fill="#ffffff">3. Sociales: pertenencia y afecto</text>
+        <polygon points="136,252 424,252 454,312 106,312" fill="#2d6c8f" stroke="#ffffff" stroke-width="2"/>
+        <text x="280" y="286" text-anchor="middle" font-family="Arial" font-size="11" fill="#ffffff">2. Seguridad y protección</text>
+        <polygon points="98,320 462,320 492,380 68,380" fill="#1f3a5f" stroke="#ffffff" stroke-width="2"/>
+        <text x="280" y="354" text-anchor="middle" font-family="Arial" font-size="11" fill="#ffffff">1. Necesidades fisiológicas</text>
+        <text x="283" y="370" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">comer, beber, dormir, salud</text>
+        <text x="8" y="130" font-family="Arial" font-size="11" fill="#20242c">Menor</text>
+        <text x="8" y="146" font-family="Arial" font-size="11" fill="#20242c">urgencia</text>
+        <text x="8" y="368" font-family="Arial" font-size="11" fill="#20242c">Mayor</text>
+        <text x="8" y="384" font-family="Arial" font-size="11" fill="#20242c">urgencia</text>
+        <line x1="48" y1="128" x2="48" y2="372" stroke="#8b97a8" stroke-width="2"/>
+        <polygon points="48,120 44,132 52,132" fill="#8b97a8"/>
+        <polygon points="48,380 44,368 52,368" fill="#8b97a8"/>
+      </svg>
+      <figcaption><strong>Gráfico 1. Pirámide de la jerarquía de necesidades de Maslow.</strong> Elaboración propia con base en Maslow (1943). <em>Interpretación económica:</em> los niveles inferiores agrupan las necesidades cuya satisfacción no admite demora (comer, estar protegido); solo cuando una familia logra cubrirlos con regularidad, el dinero y el tiempo pueden orientarse a los niveles superiores, como la educación o los proyectos personales. Por eso los programas sociales peruanos, como los desayunos y almuerzos escolares de Qali Warma, apuntan primero a la base de la pirámide: un estudiante con hambre difícilmente aprende bien.</figcaption>
+    </figure>
+    <p>Los cinco niveles, con ejemplos peruanos, son los siguientes:</p>
+    <ul>
+      <li><strong>Nivel 1 — Necesidades fisiológicas:</strong> comer, beber agua, dormir, protegerse del calor o del frío. Ejemplo: el desayuno antes de clases, la hidratación constante en el clima cálido de Piura.</li>
+      <li><strong>Nivel 2 — Necesidades de seguridad:</strong> un techo firme, la salud, un empleo estable, la protección frente a la delincuencia y los desastres. Ejemplo: la familia que repara su techo antes de la lluvia o que guarda algo de dinero para emergencias médicas.</li>
+      <li><strong>Nivel 3 — Necesidades sociales (pertenencia y afecto):</strong> la familia, las amistades, el grupo del aula, el equipo deportivo. Ejemplo: integrarse al grupo de danzas del colegio o al equipo de fulbito del barrio.</li>
+      <li><strong>Nivel 4 — Necesidades de reconocimiento (estima):</strong> ser valorado, recibir respeto por el esfuerzo, obtener logros visibles. Ejemplo: la medalla por las buenas notas o el reconocimiento del colegio a un proyecto científico.</li>
+      <li><strong>Nivel 5 — Autorrealización:</strong> desarrollar al máximo las propias capacidades y lograr metas personales significativas. Ejemplo: aprender un instrumento, terminar la carrera que uno sueña, escribir un libro.</li>
+    </ul>
+    <div class="caja">
+      <span class="rotulo">Limitaciones del modelo</span>
+      <p>Maslow mismo reconoció excepciones: hay artistas que sacrifican la comida por su obra o madres que postergan sus necesidades por sus hijos, sin que el orden piramidal se cumpla con rigor. El modelo es una <em>herramienta para comprender la motivación</em>, no una ley natural exacta; en el análisis económico sirve para explicar por qué los programas y los presupuestos atienden primero las carencias de la base.</p>
+    </div>
+
+    <h4>3.7 Necesidades individuales y colectivas</h4>
+    <p>Según el número de personas que las comparten, las necesidades se dividen en <strong>individuales</strong> y <strong>colectivas</strong>. Las individuales son las que satisface cada persona por separado: comer su almuerzo, descansar a su hora, estudiar su tarea, cuidar su salud. Las colectivas son las que se satisfacen al mismo tiempo para un grupo de personas: el agua potable que llega al distrito, el alumbrado público, la seguridad ciudadana, el transporte urbano, los parques, las pistas y veredas.</p>
+    <p>Las colectivas presentan una particularidad económica importante: su satisfacción <strong>no se puede dividir</strong>. Cuando el distrito de Castilla tiene luz en sus calles, todo el vecino la disfruta a la vez; no existe un "alumbrado privado para cada casa de la cuadra" que los vecinos puedan comprar por separado de manera eficiente. Por eso, como viste en el Tema 01, el Estado cumple un papel central en su provisión, financiada con los impuestos: los gobiernos locales de Piura construyen pistas, contratan serenazgo, mantienen parques y hospitales, porque ninguna empresa privada encontraría rentable ofrecer esos servicios casa por casa.</p>
+    <p>La calidad de las necesidades colectivas afecta directamente el bolsillo de las familias. Donde falta el agua potable, cada familia paga más por comprar bidones; donde falta la seguridad, algunas contratan vigilancia privada; donde el transporte público es deficiente, los estudiantes pierden horas de estudio en trayectos largos. Las carencias colectivas se convierten en gastos individuales, y por eso el tema no es solo "cosa del gobierno": afecta la economía de cada hogar.</p>
+    <div class="caja ejemplo">
+      <span class="rotulo">Ejemplo comparativo</span>
+      <p>La necesidad de estudiar de un adolescente es <em>individual</em> (su matrícula, sus cuadernos). La necesidad de que exista un colegio en el barrio es <em>colectiva</em> (edificio, docentes, mobiliario para todos). El Estado atiende la colectiva construyendo colegios; la familia atiende la individual comprando el uniforme y los útiles de su hijo. Ambas necesidades son reales y complementarias: una no reemplaza a la otra.</p>
+    </div>
+
+    <h4>3.8 Saciedad, renovación y priorización de las necesidades</h4>
+    <p>Cuando una necesidad se atiende de forma suficiente, se produce la <strong>saciedad</strong>: la satisfacción temporal de la carencia. Después de almorzar, el hambre desaparece por unas horas; tras dormir bien, el cansancio se retira. Pero la saciedad nunca es definitiva: la necesidad reaparece al poco tiempo o el organismo y la vida social generan otras nuevas. Esta renovación constante explica un rasgo central de la economía: <strong>la producción, la venta y el consumo nunca terminan</strong>. Cada día se vuelve a sembrar, a cocinar, a transportar, a vender, porque cada día las necesidades vuelven a presentarse.</p>
+    <p>La renovación convive con otra realidad: los recursos con que se atienden las necesidades son limitados, como estudiaste en el Tema 01. Por eso las personas, las familias y los Estados practican la <strong>priorización</strong>: ordenan sus necesidades en una escala de urgencia e importancia y atienden primero las que no admiten demora. La urgencia mide el costo de esperar (una medicina urgente no espera el fin de mes); la importancia mide el efecto sobre el bienestar y la vida (la alimentación diaria pesa más que un accesorio de moda).</p>
+    <table class="datos">
+      <caption>Tabla 3. Priorización del gasto de una familia piurana en una semana (datos hipotéticos de estudio)</caption>
+      <tr><th style="width:30%;">Gasto</th><th style="width:34%;">Necesidad que atiende</th><th style="width:22%;">Clase</th><th>Prioridad</th></tr>
+      <tr><td>Canasta de alimentos (S/90)</td><td>Alimentación de la familia</td><td>Primaria / fisiológica</td><td>1.ª — no admite espera</td></tr>
+      <tr><td>Medicina para la abuela (S/25)</td><td>Salud de un miembro del hogar</td><td>Primaria / seguridad</td><td>2.ª — urgente</td></tr>
+      <tr><td>Pasajes al colegio y al trabajo (S/20)</td><td>Educación y empleo</td><td>Secundaria</td><td>3.ª — indispensable para la semana</td></tr>
+      <tr><td>Gas en balón (S/35)</td><td>Cocinar los alimentos</td><td>Primaria / fisiológica</td><td>1.ª — sostiene la alimentación</td></tr>
+      <tr><td>Helado de domingo (S/10)</td><td>Recreación y convivencia</td><td>Secundaria / deseo</td><td>4.ª — solo si sobra</td></tr>
+    </table>
+    <p>La tabla muestra el razonamiento típico de un presupuesto: primero las necesidades primarias, después las secundarias y, solo si queda algo, los deseos. Observa además la conexión con el Tema 01: cuando la familia decide gastar en la medicina de la abuela y posterga el helado, está asumiendo un <strong>costo de oportunidad</strong> (la recreación que abandona temporalmente) y está resolviendo una disyuntiva. La priorización es, en el fondo, la vida cotidiana de los conceptos económicos básicos.</p>
+    <div class="caja formula">
+      <span class="rotulo">Regla de priorización</span>
+      <p><strong>1.º</strong> las necesidades primarias urgentes (alimentación, salud, agua); <strong>2.º</strong> las primarias no urgentes y las secundarias que sostienen la semana (educación, transporte); <strong>3.º</strong> los deseos y la recreación, solo con los recursos que sobran. Esta regla orienta tanto el presupuesto de una familia como el de un colegio o una municipalidad.</p>
+    </div>
+
+    <h4>3.9 Los deseos, la publicidad y el consumo consciente</h4>
+    <p>Los deseos, a diferencia de las necesidades, no nacen solos en el organismo: se aprenden, se contagian y se multiplican. Los dos grandes multiplicadores de deseos en la sociedad actual son la <strong>publicidad</strong> y la <strong>presión social de la moda</strong>. La publicidad ocupa espacios cada vez más presentes en la vida de los adolescentes —televisión, radio, redes sociales, videos— y su técnica central es conectar un producto con emociones valoradas: la amistad, el éxito, la belleza, la pertenencia al grupo. El mensaje implícito es constante: "no te falta un producto, te falta felicidad". Con ello, un deseo se presenta disfrazado de necesidad.</p>
+    <p>La presión del grupo funciona de manera parecida. Cuando varios compañeros estrenan un modelo nuevo de zapatillas o de videojuego, quien no lo tiene siente que "le falta" algo, aunque su par de zapatillas actual cumpla perfectamente su función. Esa sensación no nace de una carencia real de fondo, sino de la comparación social; pero produce el mismo impulso de compra. El análisis económico permite detectar el engaño: si el objeto no atiende una carencia esencial y existe una alternativa más simple que cumple la misma función, lo que la publicidad y la moda venden es un deseo, no una necesidad.</p>
+    <div class="caja ejemplo">
+      <span class="rotulo">Análisis de un anuncio</span>
+      <p>Un anuncio muestra a un adolescente aislado y triste que se convierte en el centro de la clase al estrenar un celular de última generación. El producto se presenta como la solución de una carencia de fondo (la soledad). El análisis económico desarma el mensaje: la carencia real es la necesidad social de pertenecer y ser aceptado (nivel 3 de Maslow), y esa necesidad no se compra; se construye con convivencia. El celular puede <em>ayudar</em> a comunicarse, pero un equipo sencillo cumple esa función. El anuncio transforma un deseo (el modelo de lujo) en la supuesta solución de una necesidad.</p>
+    </div>
+    <p>Frente a ello, el <strong>consumo consciente</strong> propone cuatro preguntas antes de cualquier compra: ¿estoy atendiendo una necesidad o un deseo? ¿Puedo pagarlo sin dejar de cubrir algo importante de mi escala de prioridades? ¿Existe un satisfactor más simple y más barato que cumpla la misma función? ¿Lo usaré realmente o solo me atrae porque está de moda? Estas preguntas no prohíben los deseos: los ordenan. Darse un gusto con los recursos que sobran es legítimo; abandonar lo esencial por un gusto es un error económico que el consumo consciente evita. El Tema 12 de este curso (Consumo responsable) desarrollará este enfoque con mayor profundidad.</p>
+
+    <h4>3.10 De las necesidades a la actividad económica: los satisfactores</h4>
+    <p>Todo medio capaz de atender una necesidad se llama <strong>satisfactor</strong>. Los satisfactores pueden ser <strong>bienes</strong> (objetos materiales: un pan, un cuaderno, un balón), <strong>servicios</strong> (actividades que se consumen al prestarse: una consulta médica, una clase, el transporte) o <strong>actividades</strong> (descansar, jugar, convivir). El concepto será el eje del Tema 03 (Bienes y servicios); aquí lo introducimos para cerrar la cadena que une las necesidades con la economía.</p>
+    <p>Esa cadena es el corazón de este tema. Todo proceso económico comienza con una <strong>necesidad</strong> que alguien siente; la necesidad se vuelve <strong>deseo</strong> cuando la persona elige una forma concreta de resolverla; el deseo genera <strong>demanda</strong> del satisfactor correspondiente; la demanda motiva la <strong>producción</strong> y el <strong>trabajo</strong> de las empresas y del Estado; quienes producen reciben <strong>ingresos</strong> que a su vez satisfacen sus propias necesidades, y el ciclo vuelve a empezar. Por eso decimos que las necesidades son el motor de la economía: sin ellas no habría motivos para producir, vender, trabajar ni comerciar.</p>
+    <figure class="grafico">
+      <svg viewBox="0 0 560 300" width="100%" role="img" aria-label="Cadena económica: necesidad, deseo, satisfactor y bienestar">
+        <text x="280" y="24" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#1f3a5f">La cadena económica de las necesidades</text>
+        <rect x="16" y="60" width="118" height="88" rx="8" fill="#1f3a5f"/>
+        <text x="75" y="92" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#ffffff">Necesidad</text>
+        <text x="75" y="110" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">carencia sentida</text>
+        <text x="75" y="126" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">ej.: hambre</text>
+        <rect x="156" y="60" width="118" height="88" rx="8" fill="#2d6c8f"/>
+        <text x="215" y="92" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#ffffff">Deseo</text>
+        <text x="215" y="110" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">forma elegida</text>
+        <text x="215" y="126" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">ej.: pan con queso</text>
+        <rect x="296" y="60" width="118" height="88" rx="8" fill="#3c6e3c"/>
+        <text x="355" y="92" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#ffffff">Satisfactor</text>
+        <text x="355" y="110" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">bien o servicio</text>
+        <text x="355" y="126" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">ej.: el desayuno servido</text>
+        <rect x="436" y="60" width="118" height="88" rx="8" fill="#5b3d86"/>
+        <text x="495" y="92" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#ffffff">Bienestar</text>
+        <text x="495" y="110" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">saciedad temporal</text>
+        <text x="495" y="126" text-anchor="middle" font-family="Arial" font-size="10" fill="#ffffff">y nueva energía</text>
+        <line x1="134" y1="104" x2="152" y2="104" stroke="#8b97a8" stroke-width="3"/>
+        <polygon points="156,104 148,100 148,108" fill="#8b97a8"/>
+        <line x1="274" y1="104" x2="292" y2="104" stroke="#8b97a8" stroke-width="3"/>
+        <polygon points="296,104 288,100 288,108" fill="#8b97a8"/>
+        <line x1="414" y1="104" x2="432" y2="104" stroke="#8b97a8" stroke-width="3"/>
+        <polygon points="436,104 428,100 428,108" fill="#8b97a8"/>
+        <path d="M 495 152 L 495 216 L 75 216 L 75 156" fill="none" stroke="#8b97a8" stroke-width="3" stroke-dasharray="7,5"/>
+        <polygon points="75,152 71,160 79,160" fill="#8b97a8"/>
+        <text x="280" y="236" text-anchor="middle" font-family="Arial" font-size="11" fill="#39414e">El ciclo se renueva: la saciedad es temporal y las necesidades reaparecen,</text>
+        <text x="280" y="252" text-anchor="middle" font-family="Arial" font-size="11" fill="#39414e">motivando nueva producción, trabajo e intercambio.</text>
+        <text x="280" y="282" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#20242c">Las necesidades son el motor de toda la actividad económica.</text>
+      </svg>
+      <figcaption><strong>Gráfico 2. La cadena económica de las necesidades.</strong> Elaboración propia. <em>Interpretación económica:</em> cada etapa de la cadena involucra a los agentes económicos del Tema 01. La familia siente la necesidad y formula el deseo; la bodega y la panadería producen y venden el satisfactor (bien o servicio); el dinero que la familia paga se convierte en el ingreso del comerciante, quien con él atenderá sus propias necesidades. La saciedad es temporal, de modo que el ciclo se reinicia cada día: eso explica por qué los mercados funcionan todos los días y por qué las necesidades ilimitadas frente a recursos limitados mantienen viva la escasez.</figcaption>
+    </figure>
+
+    <h4>3.11 Ejercicios resueltos</h4>
+    <div class="ejercicio">
+      <span class="rotulo">Ejercicio resuelto 1 — ¿Necesidad o deseo?</span>
+      <p><strong>Enunciado:</strong> clasifica cada situación como necesidad o deseo y justifica: (a) beber agua después de jugar fulbito bajo el sol de Piura; (b) estrenar las zapatillas de moda aunque las actuales están en buen estado; (c) comprar las medicinas que la abuela deja de tomar; (d) querer el último modelo de consola de videojuegos "porque salió a la venta".</p>
+      <ol class="procedimiento">
+        <li><strong>Recordar la regla:</strong> es necesidad si existe una carencia de fondo esencial para el bienestar o la vida; es deseo si es solo una forma concreta (o una forma más costosa de lo necesario) de satisfacer algo.</li>
+        <li><strong>Caso (a):</strong> el cuerpo perdió líquido y la carencia amenaza la salud de inmediato: es una <strong>necesidad</strong> (fisiológica, primaria).</li>
+        <li><strong>Caso (b):</strong> la carencia de fondo (protegerse y vestirse) ya está cubierta con el par actual; las zapatillas de moda son una forma más costosa: es un <strong>deseo</strong> (inducido, además, por la moda).</li>
+        <li><strong>Caso (c):</strong> la salud de la abuela depende de la medicina; sin ella el bienestar y la vida se comprometen: es una <strong>necesidad</strong> (primaria, nivel de seguridad de Maslow).</li>
+        <li><strong>Caso (d):</strong> divertirse es una necesidad social legítima, pero se satisface con juegos ya disponibles; el "último modelo" es la forma más costosa: en su versión "última" es un <strong>deseo</strong>.</li>
+        <li><strong>Interpretación:</strong> la clave del análisis no está en el objeto, sino en la carencia que se busca resolver y en la existencia de alternativas más simples. Un mismo objeto puede ser necesidad para una persona y deseo para otra.</li>
+      </ol>
+    </div>
+    <div class="ejercicio">
+      <span class="rotulo">Ejercicio resuelto 2 — Nivel de Maslow</span>
+      <p><strong>Enunciado:</strong> ubica cada situación en el nivel de Maslow correspondiente: (a) una familia repara su techo antes de las lluvias; (b) un estudiante se inscribe en el grupo de danzas del colegio para tener amigos; (c) un deportista entrena para ganar el campeonato distrital y ser reconocido; (d) una joven termina con esfuerzo la carrera que siempre soñó.</p>
+      <ol class="procedimiento">
+        <li><strong>Recordar el modelo:</strong> nivel 1 fisiológicas, nivel 2 seguridad, nivel 3 pertenencia y afecto, nivel 4 reconocimiento, nivel 5 autorrealización.</li>
+        <li><strong>Caso (a):</strong> el techo firme protege la vida y la salud de la familia: <strong>nivel 2, seguridad</strong>.</li>
+        <li><strong>Caso (b):</strong> el objetivo central es la integración al grupo y el afecto: <strong>nivel 3, sociales</strong>.</li>
+        <li><strong>Caso (c):</strong> se busca el logro visible y el respeto de los demás: <strong>nivel 4, reconocimiento</strong>.</li>
+        <li><strong>Caso (d):</strong> se persigue la meta personal que desarrolla al máximo las capacidades propias: <strong>nivel 5, autorrealización</strong>.</li>
+        <li><strong>Interpretación:</strong> el mismo dinero puede atender niveles distintos según la situación de cada familia: la que aún no cubre la base destinará sus recursos a ella; la que la cubre, puede orientarlos a niveles superiores.</li>
+      </ol>
+    </div>
+    <div class="ejercicio">
+      <span class="rotulo">Ejercicio resuelto 3 — Priorizar una asignación semanal</span>
+      <p><strong>Enunciado:</strong> un estudiante de Piura recibe S/15 de asignación semanal. Pendientes: copias del cuaderno de matemática (S/8), un helado con amigos (S/6) y el deseo de ahorrar para un audífono (S/15 en total). ¿Cómo debería priorizar su gasto? ¿Cuál sería su costo de oportunidad si elige el helado antes que las copias?</p>
+      <ol class="procedimiento">
+        <li><strong>Identificar el recurso y la escasez:</strong> el recurso es único (S/15) e insuficiente para todo (S/8 + S/6 + S/15 = S/29): escasez obliga a elegir (Tema 01).</li>
+        <li><strong>Aplicar la escala de urgencia:</strong> las copias sostienen el estudio (necesidad secundaria indispensable esta semana); el helado es recreación (deseo); el ahorro del audífono es un proyecto de deseo a mediano plazo.</li>
+        <li><strong>Decidir razonadamente:</strong> pagar las copias (S/8) y guardar el resto (S/7) para el ahorro del audífono o el helado de la semana siguiente, según su escala personal.</li>
+        <li><strong>Calcular el costo de oportunidad:</strong> si elige el helado antes que las copias, su costo de oportunidad es la mejor alternativa abandonada (las copias del cuaderno de matemática, mientras esté pendiente el estudio).</li>
+        <li><strong>Interpretación:</strong> priorizar no significa renunciar para siempre al helado ni al audífono: significa ordenar el momento en que se atiende cada cosa con recursos limitados.</li>
+      </ol>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ol>
+      <li>Una necesidad es una sensación de carencia unida al impulso de satisfacerla; es el punto de partida de toda la actividad económica, pues motiva la producción, el trabajo y el intercambio.</li>
+      <li>Las necesidades son ilimitadas en número, se renuevan tras la saciedad, varían según la persona, la cultura y la época, se intensifican si no se atienden y pueden jerarquizarse.</li>
+      <li>El deseo es la forma concreta, personal y cultural de satisfacer una necesidad: es particular, cambiante e ilimitado; la regla práctica para distinguirlos es preguntarse si existe una alternativa más simple y barata.</li>
+      <li>Según su origen, las necesidades son naturales (del organismo: comer, dormir) o sociales (de la vida en comunidad: educarse, convivir, ser reconocido).</li>
+      <li>Según su importancia, son primarias (sostienen la vida), secundarias (mejoran el bienestar) y terciarias (estatus y lujo); según el número de personas que las comparten, son individuales o colectivas, y las colectivas corresponden en gran parte al Estado.</li>
+      <li>La pirámide de Maslow (1943) ordena la motivación en cinco niveles: fisiológicas, seguridad, pertenencia, reconocimiento y autorrealización; es una herramienta interpretativa con excepciones, no una ley exacta.</li>
+      <li>Frente a recursos limitados, la escala de urgencia y la priorización (primero lo esencial) aplican en la vida real los conceptos de escasez, disyuntiva y costo de oportunidad del Tema 01, y son la base del consumo consciente frente a la publicidad.</li>
+    </ol>
+
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+      <tr><th style="width:30%;">Término</th><th>Definición</th></tr>
+      <tr><td>Necesidad</td><td>Sensación de carencia de algo, unida al impulso de satisfacerla; motiva toda la actividad económica.</td></tr>
+      <tr><td>Deseo</td><td>Forma concreta, personal y cultural en que una persona quiere satisfacer una necesidad; es particular, cambiante e ilimitado.</td></tr>
+      <tr><td>Carencia</td><td>Falta de algo que el organismo, la mente o la vida social requieren para el bienestar.</td></tr>
+      <tr><td>Saciedad</td><td>Satisfacción temporal de una necesidad; la carencia reaparece después de un tiempo.</td></tr>
+      <tr><td>Necesidades naturales (fisiológicas)</td><td>Nacen de la naturaleza del ser humano: alimentarse, beber, dormir, abrigarse, cuidar la salud.</td></tr>
+      <tr><td>Necesidades sociales (culturales)</td><td>Nacen de la vida en comunidad: educarse, trabajar, convivir, divertirse, ser reconocido.</td></tr>
+      <tr><td>Necesidades primarias</td><td>Su satisfacción sostiene la vida y la salud: alimentos, agua, vivienda básica, medicinas.</td></tr>
+      <tr><td>Necesidades secundarias</td><td>Mejoran el bienestar y el desarrollo en sociedad: educación, transporte, recreación.</td></tr>
+      <tr><td>Necesidades terciarias</td><td>Relacionadas con el estatus y el lujo; se atienden solo si sobran recursos.</td></tr>
+      <tr><td>Necesidades individuales</td><td>Las satisface cada persona por separado (su comida, su estudio, su descanso).</td></tr>
+      <tr><td>Necesidades colectivas</td><td>Se satisfacen al mismo tiempo para un grupo: agua potable, alumbrado, seguridad, transporte público.</td></tr>
+      <tr><td>Jerarquía de Maslow</td><td>Modelo de 1943 que ordena las necesidades en cinco niveles ascendentes: fisiológicas, seguridad, pertenencia, reconocimiento y autorrealización.</td></tr>
+      <tr><td>Autorrealización</td><td>Nivel superior de Maslow: desarrollar al máximo las propias capacidades y lograr metas personales significativas.</td></tr>
+      <tr><td>Satisfactor</td><td>Todo bien, servicio o actividad capaz de atender una necesidad.</td></tr>
+      <tr><td>Urgencia</td><td>Costo de esperar para satisfacer una necesidad; define qué no admite demora.</td></tr>
+      <tr><td>Priorización</td><td>Ordenar las necesidades en una escala (urgencia e importancia) para atenderlas con recursos limitados.</td></tr>
+      <tr><td>Publicidad</td><td>Comunicación comercial que informa sobre productos y, con frecuencia, multiplica deseos presentándolos como necesidades.</td></tr>
+      <tr><td>Consumo consciente</td><td>Práctica de preguntarse, antes de comprar, si se atiende una necesidad o un deseo y si existe un satisfactor más simple.</td></tr>
+    </table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning.</li>
+      <li>Maslow, A. H. (1943). A theory of human motivation. <em>Psychological Review, 50</em>(4), 370–396.</li>
+      <li>Ministerio de Desarrollo e Inclusión Social del Perú. <em>Programa Nacional de Alimentación Escolar Qali Warma</em>. Recuperado de www.gob.pe/qaliwarma</li>
+      <li>Parkin, M. (2018). <em>Economía</em>. Pearson Educación.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill Interamericana.</li>
+    </ul>
+    <p>La jerarquía de Maslow se presenta como modelo clásico de la psicología, con las limitaciones señaladas en la sección 3.6 y reconocidas por el propio autor. Los ejemplos numéricos de esta separata (Tabla 3 y ejercicios) son ilustrativos y están marcados como hipotéticos; no corresponden a estadísticas oficiales. La información sobre Qali Warma es de carácter general y verificable en el portal institucional citado.</p>
+  </section>
+
+  <!-- ==================================================================
+       PARTE II. CUESTIONARIO DE ESTUDIO (44 preguntas)
+       ================================================================== -->
+  <section class="parte" id="parte2">
+    <h2 class="parte-titulo">PARTE II. CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la sección del material docente.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B, C), aplicación (bloques C, D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Una necesidad humana es:</p>
+      <ul class="alternativas">
+        <li>A) cualquier objeto que se compra en el mercado.</li>
+        <li>B) la sensación de carencia de algo, unida al impulso de satisfacerla.</li>
+        <li>C) el dinero que se guarda para el futuro.</li>
+        <li>D) la lista de precios de una bodega del barrio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> Un deseo se diferencia de una necesidad porque:</p>
+      <ul class="alternativas">
+        <li>A) es esencial para la supervivencia de la persona.</li>
+        <li>B) es idéntico en todas las culturas y épocas.</li>
+        <li>C) no puede cambiarse por ningún otro objeto.</li>
+        <li>D) es la forma concreta y personal de satisfacer una necesidad.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> ¿Cuál de las siguientes es una necesidad natural o fisiológica?</p>
+      <ul class="alternativas">
+        <li>A) Dormir las horas suficientes cada noche.</li>
+        <li>B) Asistir a una feria patronal del distrito.</li>
+        <li>C) Tener la última consola de videojuegos.</li>
+        <li>D) Ser reconocido por un proyecto escolar.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> Son necesidades primarias las que:</p>
+      <ul class="alternativas">
+        <li>A) solo sirven para presumir frente a los demás.</li>
+        <li>B) aparecen cuando la persona ya es adulta.</li>
+        <li>C) sostienen la vida, como alimentarse y cuidar la salud.</li>
+        <li>D) se satisfacen únicamente con productos importados.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> La saciedad es:</p>
+      <ul class="alternativas">
+        <li>A) la carencia que se intensifica con el tiempo.</li>
+        <li>B) la satisfacción temporal de una necesidad, que luego reaparece.</li>
+        <li>C) la imposibilidad de satisfacer cualquier deseo.</li>
+        <li>D) el impulso que empuja a la persona a comprar.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> ¿Cuál de las siguientes es una necesidad colectiva?</p>
+      <ul class="alternativas">
+        <li>A) El alumbrado público de la avenida principal.</li>
+        <li>B) El almuerzo de un trabajador en su hora de descanso.</li>
+        <li>C) El descanso de un estudiante después del colegio.</li>
+        <li>D) Los cuadernos personales de un alumno.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> En la pirámide de Maslow, el nivel más alto corresponde a:</p>
+      <ul class="alternativas">
+        <li>A) las necesidades de seguridad y protección.</li>
+        <li>B) las necesidades fisiológicas básicas.</li>
+        <li>C) las necesidades de pertenencia y afecto.</li>
+        <li>D) la autorrealización, es decir, lograr las metas personales.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> La publicidad influye en las decisiones de consumo porque:</p>
+      <ul class="alternativas">
+        <li>A) prohíbe a las personas comprar lo que necesitan.</li>
+        <li>B) fija los impuestos de los productos importados.</li>
+        <li>C) multiplica deseos presentándolos como si fueran necesidades.</li>
+        <li>D) administra el presupuesto de las familias peruanas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> ¿Cuál de las siguientes corresponde a una necesidad terciaria?</p>
+      <ul class="alternativas">
+        <li>A) El agua potable diaria de la familia.</li>
+        <li>B) Las joyas exclusivas de una colección de lujo.</li>
+        <li>C) Las clases de refuerzo escolar.</li>
+        <li>D) Las medicinas de una persona enferma.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> Las necesidades sociales o culturales nacen:</p>
+      <ul class="alternativas">
+        <li>A) exclusivamente del organismo humano.</li>
+        <li>B) solo durante los periodos de vacaciones escolares.</li>
+        <li>C) de la vida en comunidad, y varían según la cultura y la época.</li>
+        <li>D) únicamente cuando el Estado las declara obligatorias.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> Priorizar necesidades significa:</p>
+      <ul class="alternativas">
+        <li>A) ordenarlas por urgencia e importancia para atenderlas con recursos limitados.</li>
+        <li>B) abandonar definitivamente la educación y la recreación.</li>
+        <li>C) gastar primero en los productos de moda.</li>
+        <li>D) pedir préstamos para satisfacer todos los deseos a la vez.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> Un satisfactor es:</p>
+      <ul class="alternativas">
+        <li>A) el impuesto que financia las obras del distrito.</li>
+        <li>B) la carencia que motiva la producción de bienes.</li>
+        <li>C) la publicidad que anuncia un producto nuevo.</li>
+        <li>D) todo bien, servicio o actividad capaz de atender una necesidad.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> Si una familia gasta primero en lujos y deja sin atender la alimentación de sus hijos:</p>
+      <ul class="alternativas">
+        <li>A) aplica correctamente la escala de urgencia.</li>
+        <li>B) invierte el orden de prioridades y compromete el bienestar del hogar.</li>
+        <li>C) demuestra que los deseos son siempre más importantes que las necesidades.</li>
+        <li>D) resuelve su escasez de manera permanente.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> El desayuno escolar que entrega el programa Qali Warma cubre principalmente:</p>
+      <ul class="alternativas">
+        <li>A) las necesidades de reconocimiento de los estudiantes.</li>
+        <li>B) los deseos de recreación de la comunidad educativa.</li>
+        <li>C) las necesidades fisiológicas de la base de la pirámide de Maslow.</li>
+        <li>D) las necesidades terciarias de las familias de menor renta.</li>
+      </ul>
+    </div>
+
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>Las necesidades son ilimitadas en número y se renuevan constantemente.</td><td></td><td></td></tr>
+      <tr><td>2</td><td>El deseo es universal e idéntico en todas las culturas del mundo.</td><td></td><td></td></tr>
+      <tr><td>3</td><td>Comer y dormir son necesidades sociales o culturales.</td><td></td><td></td></tr>
+      <tr><td>4</td><td>Las necesidades colectivas se satisfacen al mismo tiempo para un grupo de personas.</td><td></td><td></td></tr>
+      <tr><td>5</td><td>En la pirámide de Maslow, las necesidades de seguridad se encuentran en la cima.</td><td></td><td></td></tr>
+      <tr><td>6</td><td>Un mismo deseo puede satisfacer necesidades distintas según la persona.</td><td></td><td></td></tr>
+      <tr><td>7</td><td>La publicidad se limita a informar y nunca busca crear deseos nuevos.</td><td></td><td></td></tr>
+      <tr><td>8</td><td>Si los recursos no alcanzan, las necesidades primarias deben atenderse antes que las terciarias.</td><td></td><td></td></tr>
+    </table>
+
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término o valor correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Una necesidad es la <span class="linea-respuesta">&nbsp;</span> de algo, unida al impulso de satisfacerla.</p>
+      <p><strong>2.</strong> El <span class="linea-respuesta">&nbsp;</span> es la forma concreta, personal y cultural de satisfacer una necesidad.</p>
+      <p><strong>3.</strong> Las necesidades <span class="linea-respuesta">&nbsp;</span> nacen del organismo humano; las <span class="linea-respuesta">&nbsp;</span>, de la vida en comunidad.</p>
+      <p><strong>4.</strong> Según su importancia, las necesidades cuya satisfacción sostiene la vida se llaman <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>5.</strong> En la pirámide de Maslow, pertenecer a un grupo y contar con amigos corresponde al nivel de <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>6.</strong> Todo bien, servicio o actividad capaz de atender una necesidad se llama <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Necesidad natural ( )</td><td>A. El sueño de ocho horas diarias.</td></tr>
+      <tr><td>2. Necesidad social ( )</td><td>B. La educación y la convivencia con los amigos.</td></tr>
+      <tr><td>3. Deseo ( )</td><td>C. La moto deportiva de última generación.</td></tr>
+      <tr><td>4. Necesidad colectiva ( )</td><td>D. El alumbrado público del distrito.</td></tr>
+      <tr><td>5. Satisfactor ( )</td><td>E. El pan y el queso del desayuno.</td></tr>
+      <tr><td>6. Autorrealización ( )</td><td>F. Completar la carrera que uno sueña estudiar.</td></tr>
+    </table>
+
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos hipotéticos.)</p>
+    <table class="datos">
+      <caption>Tabla 4. Gastos de la semana de un estudiante con asignación de S/30 (datos hipotéticos)</caption>
+      <tr><th style="width:38%;">Gasto realizado</th><th>Descripción</th><th style="width:16%;">Monto</th></tr>
+      <tr><td>Medicinas para la abuela</td><td>Jarabe y pastillas recetadas por el centro de salud</td><td>S/12</td></tr>
+      <tr><td>Copias del cuaderno de matemática</td><td>Material pendiente para estudiar la unidad</td><td>S/5</td></tr>
+      <tr><td>Helado con los amigos</td><td>Celebración por el fin de la evaluación</td><td>S/9</td></tr>
+      <tr><td>Láminas decorativas para el cuarto</td><td>Posters de música que están de moda</td><td>S/8</td></tr>
+      <tr class="total"><td>Total gastado</td><td>—</td><td>S/34</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Clasifica cada uno de los cuatro gastos como necesidad (indica si es primaria o secundaria) o como deseo. Justifica brevemente cada clasificación.</p>
+      <p><strong>2.</strong> El estudiante tenía S/30 y gastó S/34: ¿qué problema económico se evidencia y qué conceptos del Tema 01 lo explican?</p>
+      <p><strong>3.</strong> Si el estudiante hubiera aplicado primero la escala de urgencia, ¿qué gasto habría conservado y cuál habría postergado? Redacta su presupuesto ordenado.</p>
+      <p><strong>4.</strong> ¿Qué nivel de Maslow cubre el gasto en medicinas y qué nivel persigue el gasto en láminas decorativas? ¿Qué sugiere esta comparación sobre el orden de los gastos?</p>
+    </div>
+
+    <h3>Bloque F. Ejercicios numéricos, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica el problema económico, las alternativas y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> (Numérico) Con S/20 de asignación semanal, un estudiante evalúa: copias de dos cursos pendientes (S/12), un refrigerio extra (S/5) y un videojuego para la consola (S/15). ¿Qué combinaciones puede pagar con sus S/20? Si decide comprar el videojuego, ¿qué abandona y qué concepto de la economía aplica a esa renuncia?</p>
+      <p><strong>2.</strong> (Clasificar) Clasifica cada situación según su origen (natural o social) y su importancia (primaria, secundaria o terciaria): (a) la medicina diaria de un paciente; (b) las clases de un taller de música; (c) un reloj de colección de oro.</p>
+      <p><strong>3.</strong> (Caso) Una familia de Chulucanas recibió un ingreso extra por la venta de su cosecha de limón (S/150) y evalúa tres destinos: reparar el techo dañado de su casa, participar con un plato en la fiesta patronal del pueblo y comprar una bicicleta nueva para el hijo mayor. Identifica la necesidad que cubre cada opción, ubícala en la pirámide de Maslow y redacta una conclusión razonada sobre el orden en que debería decidir la familia.</p>
+      <p><strong>4.</strong> (Diferenciar) Diferencia necesidad y deseo con un ejemplo propio de tu vida o de tu localidad que no aparezca en la separata.</p>
+      <p><strong>5.</strong> (Razonar) ¿Por qué la publicidad convierte deseos en "necesidades"? ¿Quién gana con esa confusión y quién pierde? Explica el argumento con un ejemplo.</p>
+      <p><strong>6.</strong> (Concluir) Redacta una conclusión de tres a cuatro líneas sobre cómo distinguir necesidades de deseos ayuda a usar mejor los recursos limitados, e incluye un ejemplo propio de tu localidad.</p>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       PARTE III. PRÁCTICA CALIFICADA A (20 preguntas, 20 puntos)
+       ================================================================== -->
+  <section class="parte" id="parte3">
+    <h2 class="parte-titulo">PARTE III. PRÁCTICA CALIFICADA A</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> Una necesidad humana es:</p>
+      <ul class="alternativas">
+        <li>A) el ahorro que una familia guarda cada mes.</li>
+        <li>B) el catálogo de productos de una tienda comercial.</li>
+        <li>C) la sensación de carencia de algo, unida al impulso de satisfacerla.</li>
+        <li>D) el registro de los gastos personales del mes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El deseo es:</p>
+      <ul class="alternativas">
+        <li>A) la forma concreta y personal en que alguien quiere satisfacer una necesidad.</li>
+        <li>B) la carencia esencial que amenaza la supervivencia.</li>
+        <li>C) la satisfacción permanente de todas las carencias.</li>
+        <li>D) la urgencia que impone el Estado en su presupuesto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes es una necesidad natural o fisiológica?</p>
+      <ul class="alternativas">
+        <li>A) Asistir a un concierto de música criolla.</li>
+        <li>B) Dormir las horas necesarias cada noche.</li>
+        <li>C) Coleccionar monedas antiguas.</li>
+        <li>D) Integrarse al club de danzas del colegio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> Las necesidades primarias son aquellas que:</p>
+      <ul class="alternativas">
+        <li>A) elevan el estatus social de la persona.</li>
+        <li>B) solo se satisfacen con productos importados.</li>
+        <li>C) aparecen únicamente durante las vacaciones.</li>
+        <li>D) sostienen la vida, como alimentarse y cuidar la salud.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> La saciedad consiste en:</p>
+      <ul class="alternativas">
+        <li>A) el crecimiento indefinido de una carencia.</li>
+        <li>B) la prohibición de satisfacer un deseo.</li>
+        <li>C) la satisfacción temporal de una necesidad, que luego reaparece.</li>
+        <li>D) la compra impulsiva motivada por la moda.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes es una necesidad colectiva?</p>
+      <ul class="alternativas">
+        <li>A) El agua potable de la red pública del distrito.</li>
+        <li>B) El almuerzo personal de un trabajador.</li>
+        <li>C) Los cuadernos de un estudiante.</li>
+        <li>D) El descanso de una persona después de su jornada.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> En la pirámide de Maslow, la cima corresponde a:</p>
+      <ul class="alternativas">
+        <li>A) las necesidades de seguridad del hogar.</li>
+        <li>B) las necesidades fisiológicas diarias.</li>
+        <li>C) las necesidades de pertenencia al grupo.</li>
+        <li>D) la autorrealización: desarrollar las propias capacidades.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La publicidad multiplica los deseos porque:</p>
+      <ul class="alternativas">
+        <li>A) administra los presupuestos de las familias.</li>
+        <li>B) asocia los productos con emociones deseables y los presenta como soluciones de carencias.</li>
+        <li>C) regula los precios de los mercados locales.</li>
+        <li>D) garantiza la calidad de todos los bienes vendidos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "El deseo es idéntico para todas las personas de una misma cultura." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "Las necesidades colectivas, como el alumbrado público, se satisfacen a la vez para todas las personas del grupo." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Todo satisfactor debe comprarse con dinero." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Cuando los recursos no alcanzan, las necesidades primarias se atienden antes que los deseos." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: beber agua es una necesidad <span class="linea-respuesta">&nbsp;</span>, mientras que estrenar la consola "última" expresa un <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: la <span class="linea-respuesta">&nbsp;</span> es la satisfacción temporal de una necesidad; y en la pirámide de Maslow, lograr la meta soñada corresponde a la <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Necesidad fisiológica ( )</td><td>A. La hidratación después del fulbito.</td></tr>
+        <tr><td>2. Necesidad de seguridad ( )</td><td>B. La medicina de emergencia del centro de salud.</td></tr>
+        <tr><td>3. Necesidad social ( )</td><td>C. El grupo de danzas del colegio.</td></tr>
+        <tr><td>4. Deseo ( )</td><td>D. Las zapatillas que están de moda.</td></tr>
+        <tr><td>5. Satisfactor ( )</td><td>E. El pan y el queso del desayuno.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th style="width:34%;">Alternativa (S/14 disponibles)</th><th>Qué atiende</th><th>Lo que se deja de lado</th></tr>
+        <tr><td>Comprar el almuerzo extra</td><td>La energía y la salud del cuerpo</td><td>El ticket del partido y el ahorro</td></tr>
+        <tr><td>Comprar el ticket del partido</td><td>La recreación y la diversión</td><td>El almuerzo y el ahorro</td></tr>
+        <tr><td>Ahorrar los S/14</td><td>Un uso futuro del dinero</td><td>El almuerzo y el partido</td></tr>
+      </table>
+      <p>(a) Clasifica las tres alternativas indicando cuál atiende una necesidad primaria, cuál un deseo y cuál un proyecto de ahorro. (0.5) (b) ¿Cuál es el costo de oportunidad de comprar el ticket del partido? (0.5) (c) ¿Qué condición económica explica que no se pueda lograr todo a la vez? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Kevin recibe S/15 de asignación semanal. Sus pendientes son: copias del cuaderno de matemática (S/8), un helado con sus amigos (S/6) y el ahorro para unos audífonos (S/15 en total). (a) Identifica cuál de las tres opciones atiende una necesidad y cuáles expresan deseos, y justifica. (1) (b) Aplica la escala de urgencia y redacta un presupuesto razonado para la semana. (1) (c) Si Kevin compra solo el helado, ¿cuál es su costo de oportunidad? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Una familia de Sullana recibió S/120 extra por la venta de su cosecha de mangos y evalúa cuatro destinos: medicinas para la abuela (S/40), reparar el tanque de agua de la casa (S/60), una consola de videojuegos para el hijo (S/120) y un almuerzo familiar de celebración (S/30). (a) Clasifica cada opción indicando si atiende una necesidad (y de qué clase y nivel de Maslow) o un deseo. (1) (b) Ordena los destinos según la escala de urgencia, considerando los S/120 disponibles, y justifica el orden. (1) (c) Redacta una conclusión razonada sobre la decisión. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> Diferencia una necesidad primaria de una terciaria y escribe un ejemplo propio de cada una (que no aparezca en la separata).</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, por qué las necesidades son ilimitadas aunque exista la saciedad, con un ejemplo.</p>
+    </div>
+
+    <table class="datos" id="pond-A">
+      <caption>Tabla de ponderación — Práctica A (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (diferenciar conceptos)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <!-- ==================================================================
+       PARTE IV. PRÁCTICA CALIFICADA B (20 preguntas, 20 puntos)
+       ================================================================== -->
+  <section class="parte" id="parte4">
+    <h2 class="parte-titulo">PARTE IV. PRÁCTICA CALIFICADA B</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> Alimentarse y beber agua son necesidades:</p>
+      <ul class="alternativas">
+        <li>A) terciarias, porque dependen del nivel de ingreso.</li>
+        <li>B) artificiales, creadas por la publicidad.</li>
+        <li>C) de lujo, propias de las grandes ciudades.</li>
+        <li>D) naturales o fisiológicas, propias del organismo humano.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El deseo se distingue de la necesidad porque:</p>
+      <ul class="alternativas">
+        <li>A) siempre amenaza la supervivencia de la persona.</li>
+        <li>B) es una forma particular de satisfacerla y varía entre personas y culturas.</li>
+        <li>C) es idéntico para todos los habitantes de una ciudad.</li>
+        <li>D) no puede cambiar ni multiplicarse con el tiempo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes es una necesidad secundaria?</p>
+      <ul class="alternativas">
+        <li>A) Las medicinas de una persona hospitalizada.</li>
+        <li>B) El agua potable diaria de la familia.</li>
+        <li>C) Las clases de refuerzo escolar.</li>
+        <li>D) Las joyas de una colección exclusiva.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> La saciedad es:</p>
+      <ul class="alternativas">
+        <li>A) la satisfacción temporal de una necesidad, que se renueva con el tiempo.</li>
+        <li>B) el impulso que motiva la compra de un producto de moda.</li>
+        <li>C) la carencia que se intensifica cuando no se atiende.</li>
+        <li>D) la clasificación de las necesidades según su importancia.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes es una necesidad colectiva?</p>
+      <ul class="alternativas">
+        <li>A) El almuerzo de cada estudiante.</li>
+        <li>B) El transporte urbano de la ciudad para todos los pasajeros.</li>
+        <li>C) El descanso de un bebé a media tarde.</li>
+        <li>D) El uniforme personal de un alumno.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> En la pirámide de Maslow, integrarse al grupo de amigos del aula corresponde al nivel:</p>
+      <ul class="alternativas">
+        <li>A) fisiológico, la base de la pirámide.</li>
+        <li>B) de seguridad y protección.</li>
+        <li>C) de autorrealización personal.</li>
+        <li>D) social, de pertenencia y afecto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> La priorización de las necesidades consiste en:</p>
+      <ul class="alternativas">
+        <li>A) satisfacer primero los productos de moda.</li>
+        <li>B) comprar todo al mismo tiempo con préstamos.</li>
+        <li>C) ordenar las necesidades por urgencia e importancia para atenderlas con recursos limitados.</li>
+        <li>D) eliminar definitivamente las carencias del hogar.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> El consumo consciente implica:</p>
+      <ul class="alternativas">
+        <li>A) preguntarse antes de comprar si se atiende una necesidad o un deseo, y si existe una alternativa más simple.</li>
+        <li>B) prohibir todos los gastos de recreación familiar.</li>
+        <li>C) comprar únicamente productos importados.</li>
+        <li>D) gastar la asignación completa en el primer día de la semana.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "Las necesidades naturales cambian de un país a otro al ritmo de las modas." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "Una misma necesidad puede satisfacerse con deseos distintos según la persona." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Las necesidades terciarias son las primeras que se atienden en un presupuesto familiar." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "El Estado participa en la satisfacción de necesidades colectivas como la seguridad y el alumbrado público." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: el alumbrado público atiende una necesidad <span class="linea-respuesta">&nbsp;</span>, mientras que un anillo de colección atiende una necesidad <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: contar con un techo firme y un empleo estable corresponde, según Maslow, al nivel de <span class="linea-respuesta">&nbsp;</span>; y la forma elegida para satisfacer una necesidad se llama <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Necesidad primaria ( )</td><td>A. La canasta de alimentos de la familia.</td></tr>
+        <tr><td>2. Necesidad colectiva ( )</td><td>B. La pista asfaltada del distrito.</td></tr>
+        <tr><td>3. Deseo inducido ( )</td><td>C. El celular de última generación por moda.</td></tr>
+        <tr><td>4. Saciedad ( )</td><td>D. El descanso de la siesta después del almuerzo.</td></tr>
+        <tr><td>5. Autorrealización ( )</td><td>E. Terminar los estudios que uno se propone.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th style="width:34%;">Alternativa (S/20 disponibles)</th><th>Qué atiende</th><th>Lo que se deja de lado</th></tr>
+        <tr><td>Comprar la medicina de la abuela</td><td>La salud de un miembro del hogar</td><td>La piñata del cumpleaños y el ahorro</td></tr>
+        <tr><td>Organizar la piñata del cumpleaños</td><td>La recreación y la convivencia</td><td>La medicina y el ahorro</td></tr>
+        <tr><td>Ahorrar los S/20</td><td>La salida educativa de la próxima semana</td><td>La medicina y la piñata</td></tr>
+      </table>
+      <p>(a) Clasifica las tres alternativas indicando cuál atiende una necesidad primaria, cuál una necesidad social y cuál un proyecto de ahorro. (0.5) (b) ¿Cuál es el costo de oportunidad de organizar la piñata? (0.5) (c) ¿Qué nivel de Maslow cubre la medicina y qué nivel la piñata? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Rosa recibe S/18 de asignación semanal. Sus pendientes son: los útiles del curso de ciencias (S/10), un refrigerio extra (S/6) y la entrada a una película que está de moda (S/12). (a) Identifica cuál de las tres opciones atiende una necesidad y cuáles expresan deseos, y justifica. (1) (b) Aplica la escala de urgencia y redacta un presupuesto razonado para la semana. (1) (c) Si Rosa compra solo la entrada a la película, ¿cuál es su costo de oportunidad? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Una familia de Tambogrande recibió S/90 extra por la venta de su cosecha de mango y evalúa cuatro destinos: la cuota de educación del hijo (S/50), un televisor de pantalla grande (S/90), el aporte a la fiesta del santo patrón (S/20) y un botiquín básico para el hogar (S/25). (a) Clasifica cada opción indicando si atiende una necesidad (y de qué clase y nivel de Maslow) o un deseo. (1) (b) Ordena los destinos según la escala de urgencia, considerando los S/90 disponibles, y justifica el orden. (1) (c) Redacta una conclusión razonada sobre la decisión. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> Diferencia una necesidad individual de una colectiva y escribe un ejemplo propio de cada una (que no aparezca en la separata).</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, por qué un adolescente que "ya tiene todo" sigue sintiendo nuevas necesidades, usando la pirámide de Maslow y un ejemplo.</p>
+    </div>
+
+    <table class="datos" id="pond-B">
+      <caption>Tabla de ponderación — Práctica B (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (diferenciar conceptos)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <!-- ==================================================================
+       PARTE V. PRÁCTICA CALIFICADA C (20 preguntas, 20 puntos)
+       ================================================================== -->
+  <section class="parte" id="parte5">
+    <h2 class="parte-titulo">PARTE V. PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El punto de partida de toda la actividad económica es:</p>
+      <ul class="alternativas">
+        <li>A) la lista de precios que fija el mercado.</li>
+        <li>B) el dinero que circula en las ciudades.</li>
+        <li>C) las necesidades que las personas sienten y quieren resolver.</li>
+        <li>D) la publicidad que anuncian las grandes empresas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> La sensación de carencia de algo, unida al impulso de satisfacerla, se denomina:</p>
+      <ul class="alternativas">
+        <li>A) necesidad.</li>
+        <li>B) publicidad.</li>
+        <li>C) presupuesto.</li>
+        <li>D) comercio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes es un ejemplo de necesidad social o cultural?</p>
+      <ul class="alternativas">
+        <li>A) Hidratarse en un día de calor intenso.</li>
+        <li>B) Desayunar antes de ir al colegio.</li>
+        <li>C) Dormir después de la jornada.</li>
+        <li>D) Convivir y compartir en la feria artesanal de Catacaos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> Las necesidades colectivas se caracterizan porque:</p>
+      <ul class="alternativas">
+        <li>A) las satisface una sola persona a la vez.</li>
+        <li>B) se satisfacen al mismo tiempo para un grupo, como el agua potable o el alumbrado.</li>
+        <li>C) dependen únicamente del gusto de cada adolescente.</li>
+        <li>D) nunca requieren recursos del presupuesto público.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> En la pirámide de Maslow, la protección frente a la delincuencia y los accidentes corresponde al nivel:</p>
+      <ul class="alternativas">
+        <li>A) de seguridad y protección.</li>
+        <li>B) fisiológico.</li>
+        <li>C) de reconocimiento.</li>
+        <li>D) de autorrealización.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Si una familia compra primero las medicinas necesarias y posterga el televisor, está aplicando:</p>
+      <ul class="alternativas">
+        <li>A) la publicidad del mercado.</li>
+        <li>B) la saciedad de sus deseos.</li>
+        <li>C) el impulso de la moda.</li>
+        <li>D) la escala de urgencia y la priorización de sus necesidades.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> El desayuno escolar del programa Qali Warma atiende principalmente:</p>
+      <ul class="alternativas">
+        <li>A) las necesidades de reconocimiento del colegio.</li>
+        <li>B) las necesidades fisiológicas de los estudiantes.</li>
+        <li>C) los deseos de recreación de la familia.</li>
+        <li>D) las necesidades terciarias de la comunidad.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La función principal de la publicidad, desde el análisis económico, es:</p>
+      <ul class="alternativas">
+        <li>A) administrar el presupuesto de los hogares.</li>
+        <li>B) clasificar las necesidades primarias del país.</li>
+        <li>C) multiplicar deseos asociando los productos con emociones valoradas.</li>
+        <li>D) distribuir el agua potable entre los distritos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "Las necesidades primarias se refieren al estatus y al lujo." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "La saciedad es definitiva: una necesidad satisfecha nunca reaparece." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Un satisfactor puede ser un bien, un servicio o una actividad." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "La presión social de la moda puede inducir deseos que aparentan ser necesidades." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: la <span class="linea-respuesta">&nbsp;</span> multiplica deseos presentándolos como necesidades, y el conjunto de bienes, servicios y actividades que atienden necesidades se llaman <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: las necesidades <span class="linea-respuesta">&nbsp;</span> nacen del organismo humano, y el ordenar el gasto según urgencia e importancia se llama <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Necesidad fisiológica ( )</td><td>A. El desayuno escolar de Qali Warma.</td></tr>
+        <tr><td>2. Necesidad de reconocimiento ( )</td><td>B. La medalla del concurso de ciencias.</td></tr>
+        <tr><td>3. Necesidad colectiva ( )</td><td>C. El parque remodelado del barrio.</td></tr>
+        <tr><td>4. Deseo ( )</td><td>D. El videojuego recién lanzado al mercado.</td></tr>
+        <tr><td>5. Autorrealización ( )</td><td>E. Aprender a tocar la guitarra que uno sueña.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th style="width:34%;">Alternativa (S/16 disponibles)</th><th>Qué atiende</th><th>Lo que se deja de lado</th></tr>
+        <tr><td>Comprar el refrigerio completo</td><td>La energía para el entrenamiento</td><td>La entrada al partido y el ahorro</td></tr>
+        <tr><td>Comprar la entrada al partido</td><td>La recreación y el apoyo al equipo</td><td>El refrigerio y el ahorro</td></tr>
+        <tr><td>Ahorrar los S/16</td><td>El material escolar de la próxima semana</td><td>El refrigerio y el partido</td></tr>
+      </table>
+      <p>(a) Clasifica las tres alternativas indicando cuál atiende una necesidad fisiológica, cuál un deseo y cuál un proyecto de ahorro. (0.5) (b) ¿Cuál es el costo de oportunidad de comprar el refrigerio? (0.5) (c) ¿Qué nivel de Maslow atiende la entrada al partido y por qué una familia con recursos muy limitados elegiría primero el refrigerio? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Diego recibe S/16 de asignación semanal. Sus pendientes son: el cuaderno de razonamiento del curso (S/9), la comida después del entrenamiento (S/5) y el pin oficial de su equipo favorito (S/14). (a) Identifica cuál de las tres opciones atiende una necesidad y cuáles expresan deseos, y justifica. (1) (b) Aplica la escala de urgencia y redacta un presupuesto razonado para la semana. (1) (c) Si Diego compra solo el pin, ¿cuál es su costo de oportunidad? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Una familia de pescadores de Paita recibió S/100 extra por una buena venta del día y evalúa cuatro destinos: los análisis médicos del padre (S/45), los uniformes escolares de los dos hijos (S/60), un televisor usado (S/45) y un paseo familiar a Colán (S/40). (a) Clasifica cada opción indicando si atiende una necesidad (y de qué clase y nivel de Maslow) o un deseo. (1) (b) Ordena los destinos según la escala de urgencia, considerando los S/100 disponibles, y justifica el orden. (1) (c) Redacta una conclusión razonada sobre la decisión. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> Diferencia la saciedad de la priorización y escribe un ejemplo propio de cada una (que no aparezca en la separata).</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, cómo la cadena necesidad, deseo y satisfactor motiva el trabajo de la bodega del barrio, con un ejemplo.</p>
+    </div>
+
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (diferenciar conceptos)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <!-- ==================================================================
+       MATERIAL EXCLUSIVO DEL DOCENTE
+       ================================================================== -->
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario del cuestionario de estudio y de las tres prácticas calificadas, con explicaciones que permiten comprobar por qué cada respuesta es correcta. En preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>A. Solucionario del cuestionario de estudio (Parte II)</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>B</td><td>Es la definición estudiada en la sección 3.1. A confunde necesidad con objeto, C con ahorro y D con información comercial.</td></tr>
+      <tr><td>A-2</td><td>D</td><td>El deseo es la forma concreta y personal de satisfacer una necesidad; por eso varía entre culturas (sección 3.3). A describe a la necesidad; B es falso: el deseo justamente cambia; C es imposible: todo deseo admite sustitutos.</td></tr>
+      <tr><td>A-3</td><td>A</td><td>Dormir nace del organismo: necesidad natural. B y D son sociales; C es un deseo de consumo.</td></tr>
+      <tr><td>A-4</td><td>C</td><td>Las primarias sostienen la vida (sección 3.5). A describe el estatus (terciarias); B y D son condiciones falsas.</td></tr>
+      <tr><td>A-5</td><td>B</td><td>La saciedad es la satisfacción temporal cuya carencia reaparece (sección 3.8). A describe la intensificación de la carencia; C y D son incorrectas.</td></tr>
+      <tr><td>A-6</td><td>A</td><td>El alumbrado público se disfruta a la vez por todo el distrito: colectiva. B, C y D son necesidades individuales de una persona.</td></tr>
+      <tr><td>A-7</td><td>D</td><td>La cima de la pirámide es la autorrealización (sección 3.6). A y B son niveles inferiores; C es el nivel 3.</td></tr>
+      <tr><td>A-8</td><td>C</td><td>La publicidad asocia productos con emociones valoradas y presenta deseos como necesidades (sección 3.9). A, B y D atribuyen a la publicidad funciones que no tiene.</td></tr>
+      <tr><td>A-9</td><td>B</td><td>Las joyas de colección son el ejemplo típico de necesidad terciaria (estatus). A, C y D atienden la salud o el desarrollo: primarias o secundarias.</td></tr>
+      <tr><td>A-10</td><td>C</td><td>Las necesidades sociales nacen de la convivencia y cambian con la cultura y la época (sección 3.4). A las asigna al organismo; B y D son restricciones arbitrarias.</td></tr>
+      <tr><td>A-11</td><td>A</td><td>Priorizar es ordenar por urgencia e importancia frente a recursos limitados (sección 3.8). B elimina legítimas necesidades; C invierte la escala; D agrava el problema con deudas.</td></tr>
+      <tr><td>A-12</td><td>D</td><td>Esa es la definición de satisfactor (sección 3.10). A es un impuesto; B es una carencia; C es comunicación comercial.</td></tr>
+      <tr><td>A-13</td><td>B</td><td>Gastar primero en lujos invierte la escala de urgencia y deja desatendidas necesidades primarias. A y D son falsos; C contradice la clasificación por importancia.</td></tr>
+      <tr><td>A-14</td><td>C</td><td>El desayuno cubre la alimentación: base fisiológica de la pirámide. A y B corresponden a niveles superiores; D confunde clases de necesidades.</td></tr>
+      <tr><td>B-1</td><td>V</td><td>Es la primera característica de las necesidades: se satisfacen unas y aparecen otras; la saciedad se renueva.</td></tr>
+      <tr><td>B-2</td><td>F</td><td>El deseo es particular y cultural: cambia entre personas y sociedades. Corrección: la necesidad de fondo es la universal; el deseo, no.</td></tr>
+      <tr><td>B-3</td><td>F</td><td>Comer y dormir nacen del organismo. Corrección: son necesidades naturales o fisiológicas; las sociales son, por ejemplo, educarse y convivir.</td></tr>
+      <tr><td>B-4</td><td>V</td><td>Esa es la definición de necesidad colectiva: no se puede dividir y se disfruta en grupo.</td></tr>
+      <tr><td>B-5</td><td>F</td><td>La seguridad es el nivel 2, cerca de la base. Corrección: en la cima está la autorrealización.</td></tr>
+      <tr><td>B-6</td><td>V</td><td>Un mismo deseo (el celular) puede atender a la comunicación y a la pertenencia, según la persona: relación bidireccional de la sección 3.3.</td></tr>
+      <tr><td>B-7</td><td>F</td><td>La publicidad informa, pero también asocia productos con emociones para crear y multiplicar deseos. Corrección: busca convertir deseos en aparentes necesidades.</td></tr>
+      <tr><td>B-8</td><td>V</td><td>Es la regla de priorización: primero lo que sostiene la vida y la salud, después el resto.</td></tr>
+      <tr><td>C-1</td><td>sensación de carencia</td><td>Se acepta "carencia" o "falta". Ambas palabras capturan el primer elemento de la definición.</td></tr>
+      <tr><td>C-2</td><td>deseo</td><td>La forma concreta, personal y cultural de satisfacer una necesidad.</td></tr>
+      <tr><td>C-3</td><td>naturales (fisiológicas); sociales (culturales)</td><td>En ese orden, conforme a la clasificación por origen de la sección 3.4.</td></tr>
+      <tr><td>C-4</td><td>primarias</td><td>Sostienen la vida y la salud; ocupan el primer lugar de la escala.</td></tr>
+      <tr><td>C-5</td><td>necesidades sociales (de pertenencia y afecto)</td><td>Es el nivel 3 de la pirámide de Maslow.</td></tr>
+      <tr><td>C-6</td><td>satisfactor</td><td>Todo bien, servicio o actividad capaz de atender una necesidad.</td></tr>
+      <tr><td>D</td><td>1-A; 2-B; 3-C; 4-D; 5-E; 6-F</td><td>Clave completa: natural (A), social (B), deseo (C), colectiva (D), satisfactor (E), autorrealización (F). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>E-1</td><td>Clasificación razonada</td><td>Medicinas: necesidad primaria (salud). Copias: necesidad secundaria (educación indispensable esta semana). Helado: deseo de recreación (necesidad social satisfecha de forma costosa). Láminas: deseo inducido por la moda (decoración, no esencial). Se admite el helado como "gasto de recreación con base social" si se justifica.</td></tr>
+      <tr><td>E-2</td><td>Respuesta esperada</td><td>El problema es la escasez: sus S/30 son únicos e insuficientes para los S/34 gastados. Lo explican la escasez (recursos limitados), la disyuntiva (elegir implica renunciar) y el costo de oportunidad (lo abandonado al decidir), del Tema 01.</td></tr>
+      <tr><td>E-3</td><td>Presupuesto esperado</td><td>Primero medicinas (S/12) y copias (S/5), que atienden necesidades; quedan S/13 para el helado (S/9) o las láminas (S/8), pero no ambas, o para ahorrar. El orden razonado conserva S/1 o más y evita el déficit.</td></tr>
+      <tr><td>E-4</td><td>Nivel 2 (seguridad) y nivel 4 (reconocimiento/estima) o deseo de estatus</td><td>La medicina protege la salud: seguridad; las láminas de moda buscan agradar y pertenecer o lucir: niveles superiores aplicados a un deseo. La comparación sugiere atender primero la base de la pirámide antes que los deseos de estatus.</td></tr>
+      <tr><td>F-1</td><td>Combinaciones posibles; renuncia; costo de oportunidad</td><td>Con S/20 puede pagar: copias + refrigerio (S/17), refrigerio + videojuego (S/20 exacto), solo copias (S/12), solo refrigerio (S/5) o solo videojuego (S/15). Si compra el videojuego, abandona las copias y el refrigerio; su costo de oportunidad es la mejor alternativa abandonada (las copias, mientras estén pendientes) y aplica las disyuntivas del Tema 01.</td></tr>
+      <tr><td>F-2</td><td>(a) natural y primaria; (b) social y secundaria; (c) deseo vinculado a una necesidad terciaria</td><td>(a) la medicina sostiene la salud: origen natural, importancia primaria. (b) el taller musical desarrolla capacidades en sociedad: origen social, importancia secundaria. (c) el reloj de colección es estatus: terciaria (deseo de lujo).</td></tr>
+      <tr><td>F-3</td><td>Respuesta esperada</td><td>Techo: necesidad de seguridad (nivel 2) y primaria en contexto de vivienda. Fiesta patronal: necesidad social de convivencia e identidad (nivel 3). Bicicleta: deseo de consumo (con posible uso de transporte según justificación). Conclusión orientativa: atender primero el techo (protege la vida y el patrimonio), evaluar el aporte a la fiesta por su valor social y cultural con lo que sobra, y postergar la bicicleta; se admite otro orden bien justificado por la escala de urgencia.</td></tr>
+      <tr><td>F-4</td><td>Ejemplos propios</td><td>Necesidad: carencia esencial (por ejemplo, el agua del día o una consulta médica). Deseo: forma concreta, costosa o de moda (por ejemplo, el modelo nuevo de zapatillas). No deben repetir los ejemplos de la separata.</td></tr>
+      <tr><td>F-5</td><td>Respuesta orientativa</td><td>La publicidad gana si convierte el deseo en "necesidad": el consumidor compra lo que no planeaba. Pierde la familia, que desvía recursos de su escala de prioridades. Ejemplo: el anuncio que muestra felicidad al estrenar celular induce a cambiar un equipo funcional; el beneficio es de la empresa, el costo del hogar.</td></tr>
+      <tr><td>F-6</td><td>Respuesta orientativa</td><td>La conclusión debe mencionar: distinguir evita gastar en superfluos antes que en esenciales, ordena la escala de urgencia y protege el presupuesto. Rúbrica: concepto correcto (1/3), aplicación (1/3), redacción y ejemplo (1/3).</td></tr>
+    </table>
+
+    <h3>B. Solucionario de la Práctica A (Parte III)</h3>
+    <table class="datos" id="sol-A">
+      <caption>Solucionario de la Práctica A — 20 preguntas</caption>
+      <tr><th style="width:12%;">Pregunta</th><th style="width:30%;">Clave / respuesta</th><th>Explicación y procedimiento</th></tr>
+      <tr><td>1</td><td>C</td><td>Definición de necesidad de la sección 3.1. A, B y D describen objetos, información o registros, no carencias.</td></tr>
+      <tr><td>2</td><td>A</td><td>El deseo es la forma concreta y personal de satisfacer una necesidad; por eso varía entre personas (sección 3.3).</td></tr>
+      <tr><td>3</td><td>B</td><td>Dormir nace del organismo: necesidad natural. A y D son sociales; C es un deseo de coleccionismo.</td></tr>
+      <tr><td>4</td><td>D</td><td>Las primarias sostienen la vida y la salud. A corresponde a las terciarias; B y C son condiciones falsas.</td></tr>
+      <tr><td>5</td><td>C</td><td>La saciedad es la satisfacción temporal; la carencia reaparece después (sección 3.8). A describe la intensificación; B y D son incorrectas.</td></tr>
+      <tr><td>6</td><td>A</td><td>La red de agua potable se disfruta a la vez por todo el distrito: colectiva. B, C y D son individuales.</td></tr>
+      <tr><td>7</td><td>D</td><td>La cima de Maslow es la autorrealización. A y B son niveles inferiores; C es el nivel 3.</td></tr>
+      <tr><td>8</td><td>B</td><td>La publicidad asocia productos con emociones y presenta deseos como soluciones de carencias. A, C y D le atribuyen funciones ajenas.</td></tr>
+      <tr><td>9</td><td>F</td><td>El deseo es particular: cambia entre personas, familias y grupos dentro de la misma cultura. Corrección: lo universal es la necesidad de fondo; el deseo, no.</td></tr>
+      <tr><td>10</td><td>V</td><td>Esa es la esencia de la necesidad colectiva: no se divide y se disfruta en grupo (alumbrado, agua, seguridad).</td></tr>
+      <tr><td>11</td><td>F</td><td>Hay satisfactores sin costo monetario: descansar, jugar en un parque público, la compañía de la familia. Corrección: algunos satisfactores se compran; otros no.</td></tr>
+      <tr><td>12</td><td>V</td><td>Es la regla de priorización de la sección 3.8: primero lo que sostiene la vida y la salud.</td></tr>
+      <tr><td>13</td><td>primaria (o fisiológica); deseo</td><td>Beber agua sostiene la vida: primaria. La consola "última" es una forma costosa de divertirse: deseo.</td></tr>
+      <tr><td>14</td><td>saciedad; autorrealización</td><td>En ese orden: la satisfacción temporal y el nivel 5 de la pirámide.</td></tr>
+      <tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Fisiológica (A), seguridad (B), social (C), deseo (D), satisfactor (E). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) almuerzo: necesidad primaria; ticket: deseo; ahorro: proyecto; (b) el almuerzo extra; (c) la escasez</td><td>(a) El almuerzo atiende la salud (fisiológica); el ticket es recreación (deseo con base social); ahorrar es un proyecto de uso futuro. (b) Al elegir el ticket abandona el almuerzo y el ahorro; el costo de oportunidad es la mejor abandonada (el almuerzo, por su papel en la salud; se admite el ahorro con justificación). (c) Los S/14 son únicos e insuficientes para las tres alternativas: la escasez obliga a elegir (Tema 01).</td></tr>
+      <tr><td>17</td><td>Respuesta esperada</td><td>(a) Las copias atienden una necesidad secundaria (el estudio de la semana); el helado y los audífonos expresan deseos (recreación y consumo planeado). (b) Presupuesto razonado: pagar las copias (S/8) y guardar el resto (S/7) para el ahorro del audífono o el helado de la semana siguiente, según su escala personal; se admite helado solo si se justifica que no hay pendiente académico. (c) Si compra solo el helado, su costo de oportunidad son las copias del cuaderno, mientras estén pendientes: es la mejor alternativa abandonada.</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Medicinas: necesidad primaria de salud (nivel 2 de Maslow); tanque de agua: necesidad primaria de vivienda y seguridad (niveles 1 y 2); consola: deseo de recreación; almuerzo de celebración: deseo con base social (recreación, nivel 3). (b) Orden: medicinas (S/40) y tanque (S/60) suman exactamente los S/100 disponibles y atienden la base de la pirámide; la consola y la celebración quedan postergadas hasta nuevos ingresos. (c) Conclusión orientativa: la familia protegió primero la salud y el agua; los deseos se atienden con los recursos que sobran. Se admite otra conclusión coherente con la escala de urgencia.</td></tr>
+      <tr><td>19</td><td>Ejemplos propios</td><td>Primaria: sostiene la vida (ejemplo orientativo: la canasta de alimentos). Terciaria: estatus y lujo (ejemplo orientativo: un reloj de oro). Los ejemplos del estudiante deben respetar la clasificación.</td></tr>
+      <tr><td>20</td><td>Respuesta orientativa</td><td>Porque la saciedad es temporal: el hambre vuelve mañana, el cansancio reaparece y la vida social crea nuevas carencias (tecnología, estudios, pertenencia). Ejemplo: quien compra el cuaderno que faltaba pronto siente la necesidad del libro del curso.</td></tr>
+    </table>
+    <p><strong>Rúbrica Práctica A (preguntas con desarrollo):</strong></p>
+    <table class="datos">
+      <tr><th style="width:16%;">Pregunta</th><th>Criterios de evaluación</th><th style="width:18%;">Puntaje</th></tr>
+      <tr><td>17</td><td>(a) clasificación correcta y justificada (1); (b) presupuesto razonado con la escala de urgencia (1); (c) costo de oportunidad correcto como mejor alternativa abandonada (1)</td><td>3</td></tr>
+      <tr><td>18</td><td>(a) clasificación con clase y nivel de Maslow (1); (b) orden correcto y justificado (1); (c) conclusión coherente y razonada (1)</td><td>3</td></tr>
+      <tr><td>19</td><td>Diferencia correcta (0.5); ejemplos propios válidos para cada clase (0.5)</td><td>1</td></tr>
+      <tr><td>20</td><td>Argumento correcto (saciedad temporal y renovación) y ejemplo coherente (0.5 + 0.5)</td><td>1</td></tr>
+    </table>
+
+    <h3>C. Solucionario de la Práctica B (Parte IV)</h3>
+    <table class="datos" id="sol-B">
+      <caption>Solucionario de la Práctica B — 20 preguntas</caption>
+      <tr><th style="width:12%;">Pregunta</th><th style="width:30%;">Clave / respuesta</th><th>Explicación y procedimiento</th></tr>
+      <tr><td>1</td><td>D</td><td>Alimentarse y beber agua nacen del organismo: naturales o fisiológicas. A y C confunden la clasificación por importancia; B describe deseos inducidos.</td></tr>
+      <tr><td>2</td><td>B</td><td>El deseo es particular y variable entre personas y culturas (sección 3.3). A describe a la necesidad; C y D son falsos.</td></tr>
+      <tr><td>3</td><td>C</td><td>Las clases de refuerzo mejoran el desarrollo: secundaria. A y B son primarias (salud y agua); D es terciaria (lujo).</td></tr>
+      <tr><td>4</td><td>A</td><td>La saciedad es temporal y se renueva. B describe la publicidad; C la intensificación de la carencia; D la priorización.</td></tr>
+      <tr><td>5</td><td>B</td><td>El transporte urbano atiende a todos los pasajeros a la vez: colectiva. A, C y D son individuales.</td></tr>
+      <tr><td>6</td><td>D</td><td>El nivel 3 de Maslow es la pertenencia y el afecto. A es el nivel 1; B el nivel 2; C el nivel 5.</td></tr>
+      <tr><td>7</td><td>C</td><td>Priorizar es ordenar por urgencia e importancia frente a recursos limitados. A y B son errores comunes; D es imposible.</td></tr>
+      <tr><td>8</td><td>A</td><td>El consumo consciente pregunta si se atiende una necesidad o un deseo y compara alternativas (sección 3.9). B y C son conductas extremas; D es un error de administración.</td></tr>
+      <tr><td>9</td><td>F</td><td>Las naturales son idénticas en todos los países (hambre, sueño); lo que cambia son las formas de satisfacerlas. Corrección: cambian las necesidades sociales, no las naturales.</td></tr>
+      <tr><td>10</td><td>V</td><td>Relación bidireccional de la sección 3.3: la hidratación puede ser agua, chicha o gaseosa, según la persona.</td></tr>
+      <tr><td>11</td><td>F</td><td>Las terciarias se atienden al final, con los recursos que sobran. Corrección: primero las primarias, después las secundarias.</td></tr>
+      <tr><td>12</td><td>V</td><td>El Estado provee colectivas con el presupuesto público financiado por impuestos (enlace con el Tema 01).</td></tr>
+      <tr><td>13</td><td>colectiva; terciaria</td><td>El alumbrado es colectiva; el anillo de colección es de estatus: terciaria.</td></tr>
+      <tr><td>14</td><td>seguridad; deseo</td><td>En ese orden: nivel 2 de Maslow y la forma concreta de satisfacer una necesidad.</td></tr>
+      <tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Primaria (A), colectiva (B), deseo inducido (C), saciedad (D), autorrealización (E). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) medicina: necesidad primaria; piñata: necesidad social de recreación; ahorro: proyecto; (b) la medicina; (c) medicina: nivel 2; piñata: nivel 3</td><td>(a) La medicina atiende la salud; la piñata atiende convivencia y recreación (deseo con base social legítima); el ahorro es un proyecto para la salida educativa. (b) Al organizar la piñata abandona la medicina y el ahorro; el costo de oportunidad es la mejor abandonada (la medicina, por la salud de la abuela). (c) La medicina protege la vida y el hogar: seguridad (nivel 2); la piñata busca la pertenencia y la alegría compartida: nivel 3.</td></tr>
+      <tr><td>17</td><td>Respuesta esperada</td><td>(a) Los útiles atienden una necesidad secundaria (el curso de ciencias); el refrigerio extra y la película expresan deseos (complemento y entretenimiento). (b) Presupuesto razonado: pagar los útiles (S/10) y con los S/8 restantes decidir entre el refrigerio (S/6, ahorrando S/2) o el ahorro completo; la película (S/12) no cabe esta semana y se posterga. (c) Si compra solo la película, su costo de oportunidad son los útiles del curso, mientras estén pendientes.</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Cuota de educación: necesidad secundaria (impulsa los niveles superiores de Maslow); televisor: deseo; aporte a la fiesta patronal: necesidad social y cultural (nivel 3); botiquín: necesidad primaria de salud (nivel 2). (b) Orden: botiquín (S/25) + cuota (S/50) = S/75, quedan S/15; el aporte (S/20) y el televisor no caben esta semana y se postergan. (c) Conclusión orientativa: la familia protegió la salud y la educación antes que el entretenimiento y la ostentación; se admite otra conclusión coherente con la escala de urgencia.</td></tr>
+      <tr><td>19</td><td>Ejemplos propios</td><td>Individual: la satisface una persona (ejemplo orientativo: los lentes de un estudiante). Colectiva: el grupo entero (ejemplo orientativo: la rampa de acceso del colegio). Los ejemplos deben respetar la distinción.</td></tr>
+      <tr><td>20</td><td>Respuesta orientativa</td><td>Porque al cubrirse un nivel aparecen con fuerza los superiores: quien tiene comida y techo busca amigos, reconocimiento y metas propias (pirámide ascendente). Ejemplo: el adolescente con todos sus materiales siente ahora la necesidad de pertenecer al equipo y de lograr su primera medalla.</td></tr>
+    </table>
+    <p><strong>Rúbrica Práctica B (preguntas con desarrollo):</strong></p>
+    <table class="datos">
+      <tr><th style="width:16%;">Pregunta</th><th>Criterios de evaluación</th><th style="width:18%;">Puntaje</th></tr>
+      <tr><td>17</td><td>(a) clasificación correcta y justificada (1); (b) presupuesto razonado con la escala de urgencia (1); (c) costo de oportunidad correcto (1)</td><td>3</td></tr>
+      <tr><td>18</td><td>(a) clasificación con clase y nivel de Maslow (1); (b) orden correcto y justificado (1); (c) conclusión coherente (1)</td><td>3</td></tr>
+      <tr><td>19</td><td>Diferencia correcta (0.5); ejemplos propios válidos (0.5)</td><td>1</td></tr>
+      <tr><td>20</td><td>Explica el ascenso de niveles de Maslow con ejemplo (0.5 + 0.5)</td><td>1</td></tr>
+    </table>
+
+    <h3>D. Solucionario de la Práctica C (Parte V)</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario de la Práctica C — 20 preguntas</caption>
+      <tr><th style="width:12%;">Pregunta</th><th style="width:30%;">Clave / respuesta</th><th>Explicación y procedimiento</th></tr>
+      <tr><td>1</td><td>C</td><td>Las necesidades son el motor de la actividad económica (sección 3.10). A, B y D son medios o consecuencias, no el punto de partida.</td></tr>
+      <tr><td>2</td><td>A</td><td>Esa es la definición de necesidad. B es comunicación comercial; C es planificación; D es intercambio.</td></tr>
+      <tr><td>3</td><td>D</td><td>Convivir en la feria atiende carencias de la vida en comunidad: social. A, B y C son fisiológicas.</td></tr>
+      <tr><td>4</td><td>B</td><td>Las colectivas no se dividen: se disfrutan en grupo (agua, alumbrado). A describe individuales; C y D son falsas.</td></tr>
+      <tr><td>5</td><td>A</td><td>La protección frente a riesgos es el nivel 2 (seguridad). B es el nivel 1; C y D son superiores.</td></tr>
+      <tr><td>6</td><td>D</td><td>Comprar medicinas antes que el televisor es la escala de urgencia aplicada al presupuesto (sección 3.8). A y C son distractores; B es la satisfacción temporal.</td></tr>
+      <tr><td>7</td><td>B</td><td>El desayuno cubre la base fisiológica de la pirámide. A y D corresponden a otros niveles o clases; C es recreación.</td></tr>
+      <tr><td>8</td><td>C</td><td>La publicidad multiplica deseos asociando productos con emociones valoradas (sección 3.9). A, B y D son funciones que no le corresponden.</td></tr>
+      <tr><td>9</td><td>F</td><td>Las primarias sostienen la vida (alimentos, salud); el estatus y el lujo son terciarias. Corrección: intercambiar las definiciones.</td></tr>
+      <tr><td>10</td><td>F</td><td>La saciedad es temporal: el hambre y el sueño reaparecen cada día. Corrección: la satisfacción dura un tiempo y la carencia se renueva.</td></tr>
+      <tr><td>11</td><td>V</td><td>Los satisfactores incluyen bienes (pan), servicios (consulta) y actividades (descansar, jugar).</td></tr>
+      <tr><td>12</td><td>V</td><td>La moda y la comparación social hacen sentir "falta" lo que es solo deseo; el análisis económico lo desarma.</td></tr>
+      <tr><td>13</td><td>publicidad; satisfactores</td><td>En ese orden, conforme a las secciones 3.9 y 3.10.</td></tr>
+      <tr><td>14</td><td>naturales (fisiológicas); priorización</td><td>En ese orden: origen del organismo y ordenamiento del gasto por urgencia.</td></tr>
+      <tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Fisiológica (A), reconocimiento (B), colectiva (C), deseo (D), autorrealización (E). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) refrigerio: necesidad fisiológica; partido: deseo; ahorro: proyecto; (b) la entrada al partido; (c) nivel 3; la familia prioriza el refrigerio por la base de la pirámide</td><td>(a) El refrigerio atiende la energía del cuerpo; el partido es recreación (deseo con base social); el ahorro prepara el material escolar. (b) Al elegir el refrigerio abandona el partido y el ahorro; el costo de oportunidad es la mejor abandonada (se admite el partido o el ahorro con justificación coherente). (c) El partido atiende la pertenencia y la convivencia (nivel 3); una familia con recursos muy limitados prioriza el refrigerio porque la alimentación es el nivel 1: sin la base, los niveles superiores se debilitan.</td></tr>
+      <tr><td>17</td><td>Respuesta esperada</td><td>(a) La comida tras el entrenamiento atiende una necesidad fisiológica; el cuaderno de razonamiento, una necesidad secundaria; el pin es un deseo de identificación con el equipo. (b) Presupuesto razonado: comida (S/5) + cuaderno (S/9) = S/14; sobran S/2 y el pin (S/14) queda postergado hasta reunir el resto. (c) Si compra solo el pin, su costo de oportunidad es la mejor alternativa abandonada (el cuaderno del curso, mientras esté pendiente).</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Análisis médicos: necesidad primaria de salud (nivel 2); uniformes: necesidad secundaria de educación (impulsa los niveles superiores); televisor usado: deseo; paseo a Colán: deseo con base social (recreación, nivel 3). (b) Orden: análisis (S/40) + uniformes (S/55) = S/95, quedan S/5; televisor y paseo se postergan hasta nuevos ingresos. (c) Conclusión orientativa: la familia protegió la salud del padre y la escolaridad de los hijos antes que el entretenimiento; se admite otra conclusión coherente con la escala de urgencia.</td></tr>
+      <tr><td>19</td><td>Ejemplos propios</td><td>Saciedad: satisfacción temporal (ejemplo orientativo: el almuerzo que sacia unas horas). Priorización: orden por urgencia (ejemplo orientativo: pagar el pasaje antes que el helado). Los ejemplos deben respetar la distinción.</td></tr>
+      <tr><td>20</td><td>Respuesta orientativa</td><td>La bodega existe porque los vecinos sienten necesidades diarias (alimentarse) y las convierten en deseos concretos (pan, arroz, leche); al comprar, sus pagos se vuelven ingresos del bodeguero, que atiende sus propias necesidades. Ejemplo: el desayuno comprado cada mañana sostiene el negocio y el ciclo de la sección 3.10.</td></tr>
+    </table>
+    <p><strong>Rúbrica Práctica C (preguntas con desarrollo):</strong></p>
+    <table class="datos">
+      <tr><th style="width:16%;">Pregunta</th><th>Criterios de evaluación</th><th style="width:18%;">Puntaje</th></tr>
+      <tr><td>17</td><td>(a) clasificación correcta y justificada (1); (b) presupuesto razonado con la escala de urgencia (1); (c) costo de oportunidad correcto (1)</td><td>3</td></tr>
+      <tr><td>18</td><td>(a) clasificación con clase y nivel de Maslow (1); (b) orden correcto y justificado (1); (c) conclusión coherente (1)</td><td>3</td></tr>
+      <tr><td>19</td><td>Diferencia correcta (0.5); ejemplos propios válidos (0.5)</td><td>1</td></tr>
+      <tr><td>20</td><td>Aplica la cadena necesidad-deseo-satisfactor con ejemplo coherente (0.5 + 0.5)</td><td>1</td></tr>
+    </table>
+
+    <h3>E. Registro de distribución de claves (control de patrones)</h3>
+    <p>Distribución de las respuestas correctas de opción múltiple, revisada antes de la entrega. No existen secuencias repetitivas identificables y ninguna versión favorece una letra.</p>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>3</td><td>4</td><td>4</td><td>3</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>F. Observaciones para el docente</h3>
+    <p>Las tres prácticas evalúan los mismos aprendizajes (definición de necesidad y deseo, características de las necesidades, clasificación por origen e importancia, necesidades individuales y colectivas, jerarquía de Maslow, saciedad, priorización con escala de urgencia, publicidad y consumo consciente, satisfactores y cadena económica) con estructura y ponderación idénticas: 8 preguntas de opción múltiple (4 puntos), 4 de verdadero o falso con justificación (2), 2 de completar (2), 1 de relacionar (2), 1 de interpretación (2), 1 ejercicio aplicado (3), 1 caso (3) y 2 de razonamiento (2). En las preguntas de justificación se admite cualquier explicación equivalente y correcta. Las situaciones numéricas son hipotéticas y sirven para razonar con la escala de urgencia y el costo de oportunidad; no requieren datos oficiales. Se sugiere aplicar el cuestionario de estudio antes de la práctica elegida y revisar con los estudiantes los errores frecuentes: confundir necesidad con deseo (o con satisfactor), clasificar sin justificar, olvidar que Maslow es un modelo con excepciones y creer que toda la publicidad es pura información.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 02 de 1.º de secundaria: Necesidades Humanas y Deseos.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+
+</div>
+</body>
+</html>
