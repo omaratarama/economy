@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 01: Introducción a la Economía — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 01 — Introducción a la Economía (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 01: Introducción a la Economía</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 01: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Qué dejarías de comprar para conseguir un celular nuevo?"<br>☐ Anotar dos o tres respuestas y resaltar qué renunció cada uno.<br>☐ Anunciar el tema: hoy aprenderemos a nombrar lo que hacemos todos los días: elegir.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Título: ¿Qué es la economía?<br>☐ Raíces griegas: <em>oikos</em> (casa) + <em>nomos</em> (norma, regla).<br>☐ Definición: ciencia social que estudia cómo se administran recursos limitados para satisfacer necesidades ilimitadas.<br>☐ Ejemplo cotidiano: la cola del recreo o el menú de la tipe.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 2<br>(12 min)</td>
+        <td>☐ Dibujar el esquema del problema económico (Figura 2).<br>☐ Escasez: recursos limitados frente a necesidades ilimitadas; escasez no es pobreza.<br>☐ De la escasez a la elección y al costo de oportunidad (la mejor alternativa abandonada).</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 3<br>(13 min)</td>
+        <td>☐ Copiar la tabla corta micro vs macro (Tabla 2) con un ejemplo de Piura en cada caso.<br>☐ Positiva vs normativa: truco de pizarra, si el enunciado dice "debería", es normativa.<br>☐ Agentes económicos: familias, empresas y Estado (dibujo de tres círculos conectados).</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 4<br>(10 min)</td>
+        <td>☐ Las tres preguntas fundamentales: ¿qué producir?, ¿cómo producir?, ¿para quién producir?<br>☐ Dos principios de Mankiw: toda elección implica disyuntivas; el costo real es lo que se deja de tener.<br>☐ Mención rápida de incentivos: precios, premios, descuentos.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual completo (Figura 1) en voz alta con la sección.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer separata.html (apartados 3.1 a 3.5) y resolver el bloque A del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+    <figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: del problema económico a las decisiones.</strong> La escasez da origen al objeto de estudio de la economía; esta se organiza en ramas y agentes, y termina en decisiones que implican disyuntivas y costo de oportunidad. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="380" viewBox="0 0 780 380" role="img" aria-label="Mapa conceptual del Tema 01">
+        <defs>
+          <marker id="flecha" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="280" y="12" width="220" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="32" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">ESCASEZ</text>
+        <text x="390" y="50" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">recursos limitados frente a</text>
+        <text x="390" y="62" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">necesidades ilimitadas</text>
+        <line x1="390" y1="64" x2="390" y2="92" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#flecha)"/>
+        <rect x="280" y="94" width="220" height="44" rx="8" fill="#1f3a5f" stroke="#1f3a5f"/>
+        <text x="390" y="113" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#ffffff">ECONOMÍA</text>
+        <text x="390" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#ffffff">estudia cómo administrar recursos escasos</text>
+        <line x1="390" y1="138" x2="150" y2="188" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#flecha)"/>
+        <line x1="390" y1="138" x2="390" y2="188" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#flecha)"/>
+        <line x1="390" y1="138" x2="630" y2="188" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#flecha)"/>
+        <rect x="30" y="190" width="240" height="58" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="150" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">MICROECONOMÍA</text>
+        <text x="150" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">familias, empresas y</text>
+        <text x="150" y="241" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">mercados específicos</text>
+        <rect x="270" y="190" width="240" height="58" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">MACROECONOMÍA</text>
+        <text x="390" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">PBI, inflación y desempleo</text>
+        <text x="390" y="241" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">del conjunto del país</text>
+        <rect x="510" y="190" width="240" height="58" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="630" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">AGENTES ECONÓMICOS</text>
+        <text x="630" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">familias, empresas y Estado</text>
+        <text x="630" y="241" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">toman decisiones económicas</text>
+        <line x1="150" y1="248" x2="205" y2="298" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#flecha)"/>
+        <line x1="630" y1="248" x2="575" y2="298" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#flecha)"/>
+        <rect x="40" y="300" width="330" height="58" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="205" y="320" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">DECISIONES CON DISYUNTIVAS</text>
+        <text x="205" y="338" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">elegir implica renunciar; el costo real es</text>
+        <text x="205" y="351" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">la mejor alternativa abandonada</text>
+        <rect x="410" y="300" width="330" height="58" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="575" y="320" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">TRES PREGUNTAS FUNDAMENTALES</text>
+        <text x="575" y="338" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">¿qué producir?, ¿cómo producir?</text>
+        <text x="575" y="351" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">¿para quién producir?</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar las cajas con tiza y completar el interior mientras la sección participa. La palabra clave que debe quedar subrayada al final es <strong>escasez</strong>: todo lo demás se explica a partir de ella.</p>
+
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+    <figure class="grafico">
+      <figcaption><strong>Figura 2. El problema económico en cuatro pasos.</strong> Esquema para dibujar paso a paso en la pizarra: (1) dos fuerzas opuestas, necesidades ilimitadas y recursos limitados; (2) su choque produce la escasez; (3) la escasez obliga a elegir; (4) toda elección genera un costo de oportunidad. Interpretación: si desapareciera la escasez, desaparecerían la elección y el costo de oportunidad, y con ellos el objeto mismo de la economía.</figcaption>
+      <svg width="780" height="300" viewBox="0 0 780 300" role="img" aria-label="Esquema del problema económico">
+        <defs>
+          <marker id="flecha2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="40" y="26" width="300" height="54" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="190" y="48" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">NECESIDADES Y DESEOS</text>
+        <text x="190" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">tienden a ser ilimitados</text>
+        <rect x="440" y="26" width="300" height="54" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="590" y="48" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">RECURSOS</text>
+        <text x="590" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">tiempo, dinero, tierra, trabajo: limitados</text>
+        <line x1="340" y1="53" x2="440" y2="53" stroke="#1f3a5f" stroke-width="1.4" stroke-dasharray="6 4"/>
+        <text x="390" y="45" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#1f3a5f">choque</text>
+        <line x1="390" y1="80" x2="390" y2="112" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#flecha2)"/>
+        <rect x="240" y="114" width="300" height="46" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="390" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#7a1e1e">ESCASEZ</text>
+        <text x="390" y="151" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">los recursos no alcanzan para todo</text>
+        <line x1="390" y1="160" x2="390" y2="192" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#flecha2)"/>
+        <rect x="240" y="194" width="300" height="42" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">ELECCIÓN (disyuntiva)</text>
+        <line x1="540" y1="215" x2="600" y2="252" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#flecha2)"/>
+        <rect x="600" y="254" width="170" height="42" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="685" y="271" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">COSTO DE</text>
+        <text x="685" y="286" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">OPORTUNIDAD</text>
+        <text x="240" y="276" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#39414e">Paso 3: al elegir una opción, se renuncia a otras.</text>
+        <text x="240" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#39414e">Paso 4: la renuncia mayor se llama costo de oportunidad.</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: primero las dos cajas superiores y la línea punteada del "choque"; después la caja roja de escasez (se resalta en color distinto porque es la idea central del año); finalmente la cadena elección y costo de oportunidad. En cada paso, preguntar a la sección un ejemplo propio antes de escribir.</p>
+
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Microeconomía y macroeconomía (versión corta para pizarra)</caption>
+      <tr><th style="width:22%;">Rama</th><th>¿Qué estudia?</th><th>Ejemplo para la clase</th></tr>
+      <tr><td>Microeconomía</td><td>Decisiones de familias y empresas; mercados específicos.</td><td>El precio de las limas en el mercado de Piura.</td></tr>
+      <tr><td>Macroeconomía</td><td>Agregados del país: PBI, inflación, desempleo.</td><td>La inflación que sube el precio de todo, no solo del pan.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Economía positiva y economía normativa (versión corta para pizarra)</caption>
+      <tr><th style="width:22%;">Enfoque</th><th>Pregunta que responde</th><th>Pista para reconocerlo</th></tr>
+      <tr><td>Positiva</td><td>¿Cómo es la realidad?</td><td>Se puede verificar con datos. Ejemplo: "el arroz subió S/0.50".</td></tr>
+      <tr><td>Normativa</td><td>¿Cómo debería ser?</td><td>Contiene opinión. Palabras clave: "debería", "lo mejor es".</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Bien y servicio (versión corta para pizarra)</caption>
+      <tr><th style="width:22%;">Concepto</th><th>Característica clave</th><th>Ejemplo para la clase</th></tr>
+      <tr><td>Bien</td><td>Objeto material tangible; se almacena y se posee.</td><td>Un cuaderno, una chompa.</td></tr>
+      <tr><td>Servicio</td><td>Actividad intangible; se consume mientras se presta.</td><td>Una clase, un corte de pelo.</td></tr>
+    </table>
+
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Creer que la escasez es lo mismo que la pobreza. Corrección: la escasez afecta a todas las sociedades y a todos los agentes, porque los recursos son limitados en general; la pobreza es una condición específica de menores recursos.</li>
+      <li>☐ Sumar todas las renuncias para hallar el costo de oportunidad. Corrección: se compara solo con la <strong>mejor</strong> alternativa abandonada.</li>
+      <li>☐ Reducir la economía a "la ciencia del dinero". Corrección: el dinero es un medio; la economía estudia decisiones frente a la escasez.</li>
+      <li>☐ Confundir enunciado normativo con positivo. Corrección: buscar la palabra "debería" o el juicio de valor.</li>
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Si el dinero no fuera escaso, ¿seguiría existiendo la necesidad de elegir? ¿Qué otro recurso seguiría siendo limitado?</li>
+      <li>☐ ¿Por qué una familia con muchos ingresos también enfrenta disyuntivas?</li>
+      <li>☐ ¿El colegio ofrece bienes, servicios o ambos? Pedir tres ejemplos de cada uno.</li>
+      <li>☐ ¿Un mismo hecho económico puede describirse de forma positiva y valorarse de forma normativa?</li>
+    </ul>
+
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Definir la economía con sus propias palabras y mencionar el significado de <em>oikos</em> y <em>nomos</em>.</li>
+      <li>☐ Explicar por qué la escasez obliga a elegir, con un ejemplo propio.</li>
+      <li>☐ Distinguir microeconomía de macroeconomía y economía positiva de normativa, con un ejemplo de cada una.</li>
+      <li>☐ Identificar el costo de oportunidad en una situación cotidiana peruana o piurana.</li>
+      <li>☐ Nombrar los tres agentes económicos y las tres preguntas fundamentales de toda sociedad.</li>
+    </ul>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 01 de 1.º de secundaria: Introducción a la Economía. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

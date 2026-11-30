@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 03: Bienes y servicios — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 03 — Bienes y servicios (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 03: Bienes y servicios</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 03: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Qué compraron ayer: objetos o servicios? ¿Cuál de los dos pueden tocar?"<br>☐ Anotar cinco ejemplos de la sección en dos columnas: objetos / actividades.<br>☐ Anunciar el tema: esos dos grupos son bienes y servicios, los satisfactores de nuestras necesidades.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Recordar el Tema 02: necesidad = carencia que deseamos superar.<br>☐ Definir satisfactor y escribir la doble vía: satisfactor material = bien; satisfactor inmaterial = servicio.<br>☐ Características del servicio en cuatro palabras: intangible, inseparable, variable (heterogéneo), caduco.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 2<br>(12 min)</td>
+        <td>☐ Utilidad, valor de uso, valor de cambio y precio, con el ejemplo del pan.<br>☐ Dibujar la cadena económica (Figura 2): producción, distribución y consumo, con los tres agentes.<br>☐ Ejemplo piurano completo: del mango de Sullana al desayuno en Lima.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 3<br>(13 min)</td>
+        <td>☐ Clasificación por origen: bienes libres y económicos (aire frente a oxígeno medicinal).<br>☐ Clasificación por destino: consumo, capital e intermedios (pan, amasadora, harina) con el caso de la panadería.<br>☐ Clasificación por durabilidad: durables, no durables y perecibles (mango y cerámica de Chulucanas).</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 4<br>(10 min)</td>
+        <td>☐ Sustitutos y complementarios: arroz-fideo frente a cocina-gas; efecto de los precios en cada relación.<br>☐ Bienes públicos y privados: alumbrado frente a la mochila personal.<br>☐ Mini juego: la sección clasifica cinco objetos que traiga el docente al aula.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual completo (Figura 1) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer separata.html (apartados 3.1 a 3.8) y resolver el bloque A del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+    <figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: los satisfactores de las necesidades.</strong> Las necesidades (Tema 02) se atienden con satisfactores: bienes (materiales) y servicios (inmateriales). Los bienes económicos se clasifican por origen, destino, durabilidad, relación y acceso, y recorren la cadena económica. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="360" viewBox="0 0 780 360" role="img" aria-label="Mapa conceptual del Tema 03">
+        <defs>
+          <marker id="fT3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="270" y="12" width="240" height="46" rx="8" fill="#1f3a5f" stroke="#1f3a5f"/>
+        <text x="390" y="32" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#ffffff">NECESIDADES Y DESEOS</text>
+        <text x="390" y="48" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#ffffff">exigen satisfactores</text>
+        <line x1="390" y1="58" x2="390" y2="84" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#fT3)"/>
+        <rect x="290" y="86" width="200" height="44" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">SATISFACTORES</text>
+        <text x="390" y="121" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">atienen la necesidad</text>
+        <line x1="390" y1="130" x2="180" y2="172" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#fT3)"/>
+        <line x1="390" y1="130" x2="600" y2="172" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#fT3)"/>
+        <rect x="40" y="174" width="280" height="54" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="180" y="194" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">BIEN: objeto tangible</text>
+        <text x="180" y="212" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">se almacena; se posee; ej.: pan,</text>
+        <text x="180" y="226" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">cuaderno, bicicleta</text>
+        <rect x="460" y="174" width="280" height="54" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="600" y="194" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#5b3d86">SERVICIO: actividad intangible</text>
+        <text x="600" y="212" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">intangible, inseparable, variable,</text>
+        <text x="600" y="226" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">caduco; ej.: clase, consulta, viaje</text>
+        <line x1="180" y1="228" x2="180" y2="258" stroke="#1f3a5f" stroke-width="1.4" marker-end="url(#fT3)"/>
+        <line x1="600" y1="228" x2="600" y2="258" stroke="#1f3a5f" stroke-width="1.4" marker-end="url(#fT3)"/>
+        <rect x="40" y="260" width="280" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.4"/>
+        <text x="180" y="279" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">CLASIFICACIONES DEL BIEN</text>
+        <text x="180" y="296" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">libre/económico; consumo/capital/intermedio;</text>
+        <text x="180" y="309" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">durable/no durable; sustituto/complementario; público/privado</text>
+        <rect x="460" y="260" width="280" height="52" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.4"/>
+        <text x="600" y="279" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">CADENA ECONÓMICA</text>
+        <text x="600" y="296" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">producción, distribución y consumo;</text>
+        <text x="600" y="309" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">conecta familias, empresas y Estado</text>
+        <line x1="320" y1="286" x2="460" y2="286" stroke="#1f3a5f" stroke-width="1.3" stroke-dasharray="6 4"/>
+        <text x="390" y="338" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#39414e">Idea central: el conjunto de bienes y servicios finales producidos en un año mide el PBI del país.</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar de arriba hacia abajo y completar cada caja con ejemplos aportados por la sección. Dejar escrito el truco de las cuatro letras de los servicios: <strong>I-I-H-C</strong> (intangible, inseparable, heterogéneo, caduco).</p>
+
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+    <figure class="grafico">
+      <figcaption><strong>Figura 2. La cadena económica con agentes.</strong> Cómo dibujarla: (1) tres rectángulos en fila, de izquierda a derecha; (2) flechas horizontales entre ellos; (3) encima de cada caja, el agente que la realiza: empresas, Estado y autónomos en producción; comercios y transportistas en distribución; familias en consumo; (4) debajo, un ejemplo piurano completo (mango de Sullana). Interpretación económica: cada etapa añade trabajo y costo, y por eso el precio final supera al precio pagado al productor; la cadena une a los tres agentes del Tema 01.</figcaption>
+      <svg width="780" height="260" viewBox="0 0 780 260" role="img" aria-label="Cadena económica con agentes">
+        <defs>
+          <marker id="fT3b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="30" y="40" width="220" height="60" rx="8" fill="#1f3a5f" stroke="#1f3a5f"/>
+        <text x="140" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#ffffff">PRODUCCIÓN</text>
+        <text x="140" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#ffffff">se crea el bien o servicio</text>
+        <line x1="250" y1="70" x2="290" y2="70" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#fT3b)"/>
+        <rect x="290" y="40" width="220" height="60" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="400" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#1f3a5f">DISTRIBUCIÓN</text>
+        <text x="400" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">transporte, mercados, tiendas</text>
+        <line x1="510" y1="70" x2="550" y2="70" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#fT3b)"/>
+        <rect x="550" y="40" width="200" height="60" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="650" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#1f3a5f">CONSUMO</text>
+        <text x="650" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">la necesidad se satisface</text>
+        <text x="140" y="26" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#39414e">agentes: empresas, Estado, autónomos</text>
+        <text x="400" y="26" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#39414e">agentes: transportistas, mayoristas, bodegas</text>
+        <text x="650" y="26" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#39414e">agentes: familias (y el propio Estado)</text>
+        <rect x="30" y="140" width="720" height="66" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.5"/>
+        <text x="390" y="162" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">Ejemplo piurano: el mango de Sullana</text>
+        <text x="390" y="182" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">cosecha en el valle (producción) - camioneta y mercado mayorista (distribución) - desayuno en Lima (consumo)</text>
+        <text x="390" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">en cada etapa se añade trabajo y costo: el precio final supera al precio del productor</text>
+        <text x="390" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#39414e">El bien perecible exige cadena rápida y fría: por eso la logística es un servicio clave.</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: completar la cadena con la sección pregunta por pregunta ("¿quién crea el pan? ¿quién lo lleva a tu barrio? ¿quién lo come?"). Cerrar subrayando que la distribución también genera empleos y servicios.</p>
+
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Bien y servicio (versión corta para pizarra)</caption>
+      <tr><th style="width:24%;">Aspecto</th><th>Bien</th><th>Servicio</th></tr>
+      <tr><td>Naturaleza</td><td>Objeto tangible.</td><td>Actividad intangible.</td></tr>
+      <tr><td>Almacenable</td><td>Sí (con más o menos duración).</td><td>No: se consume al prestarse.</td></tr>
+      <tr><td>Ejemplo</td><td>Pan, cuaderno, moto.</td><td>Clase, consulta, viaje.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Bien libre y bien económico (versión corta para pizarra)</caption>
+      <tr><th style="width:24%;">Aspecto</th><th>Bien libre</th><th>Bien económico</th></tr>
+      <tr><td>Escasez</td><td>Abunda.</td><td>Es escaso frente a las necesidades.</td></tr>
+      <tr><td>Costo de obtenerlo</td><td>Ninguno.</td><td>Trabajo y recursos (por eso tiene precio).</td></tr>
+      <tr><td>Ejemplo</td><td>Aire, sol.</td><td>Pan, agua entubada, oxígeno medicinal.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Bienes según destino (versión corta para pizarra)</caption>
+      <tr><th style="width:26%;">Tipo</th><th>¿Qué hace?</th><th>Ejemplo</th></tr>
+      <tr><td>De consumo</td><td>Satisface directamente.</td><td>El pan del desayuno.</td></tr>
+      <tr><td>De capital</td><td>Produce otros bienes, muchos ciclos.</td><td>La amasadora.</td></tr>
+      <tr><td>Intermedio</td><td>Se transforma dentro del producto final.</td><td>La harina.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. Sustitutos y complementarios (versión corta para pizarra)</caption>
+      <tr><th style="width:26%;">Relación</th><th>¿Qué pasa si sube el precio?</th><th>Ejemplo</th></tr>
+      <tr><td>Sustitutos</td><td>Crecen las compras del otro.</td><td>Arroz y fideo; té y café.</td></tr>
+      <tr><td>Complementarios</td><td>Cae la compra de ambos.</td><td>Cocina y gas; impresora y tinta.</td></tr>
+    </table>
+
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir bien intermedio con bien de capital. Corrección: la harina desaparece dentro del pan (intermedio); la amasadora produce panes durante años (capital).</li>
+      <li>☐ Creer que todo lo que se paga es un bien. Corrección: la consulta y la clase se pagan y son servicios; lo que define al bien es su tangible.</li>
+      <li>☐ Creer que el bien libre "no vale nada". Corrección: no tiene precio porque abunda, no porque carezca de utilidad.</li>
+      <li>☐ Confundir sustitutos con complementarios. Corrección: sustitutos compiten (arroz-fideo); complementarios van juntos (cocina-gas).</li>
+      <li>☐ Clasificar sin fijar el uso. Corrección: la misma computadora es consumo en casa y capital en la empresa; el destino decide.</li>
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Si nadie pagara impuestos, ¿quién financiaría el alumbrado de tu calle? ¿Por qué el mercado solo no lo provee bien?</li>
+      <li>☐ ¿Por qué el mango es más barato en Sullana que en Lima, si es el mismo mango?</li>
+      <li>☐ ¿Un celular es bien durable o no durable? ¿Y su plan de datos es bien o servicio?</li>
+      <li>☐ Si el precio de la harina sube mucho, ¿qué ocurrirá con el pan y con la compra de amasadoras nuevas?</li>
+    </ul>
+
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Definir bien y servicio, y clasificar cinco ejemplos propios sin error.</li>
+      <li>☐ Explicar las cuatro características de los servicios con un ejemplo local.</li>
+      <li>☐ Clasificar bienes por origen, destino, durabilidad y relación, indicando el criterio usado.</li>
+      <li>☐ Recorrer la cadena económica de un bien piurano, nombrando los agentes de cada etapa.</li>
+      <li>☐ Distinguir bien público y bien privado, y explicar quién financia a cada uno.</li>
+    </ul>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 03 de 1.º de secundaria: Bienes y servicios. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

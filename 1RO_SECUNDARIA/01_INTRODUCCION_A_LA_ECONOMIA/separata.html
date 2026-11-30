@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 01: Introducción a la Economía — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 01 — Introducción a la Economía (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 01: Introducción a la Economía</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header><section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+
+    <h3>1. Introducción</h3>
+    <p>Todas las personas, todos los días, toman decisiones económicas, aunque no siempre se den cuenta. Cuando un estudiante decide si gasta su asignación semanal en cuadernos o en un helado, cuando una familia elige entre comprar una refrigeradora nueva o reparar la que tiene, o cuando el Estado define si destina sus recursos a construir carreteras o a comprar libros para las escuelas, está tomando decisiones económicas. La economía es la herramienta que nos permite entender por qué hay que elegir, cómo se eligen las mejores opciones y qué consecuencias tienen esas decisiones para las personas, las empresas y el país.</p>
+    <p>En este primer tema del curso conoceremos qué estudia la economía, de dónde viene su nombre, por qué es una ciencia social, cuáles son sus ramas principales y cuáles son las grandes ideas que los economistas utilizan para analizar el mundo. Estas bases servirán de fundamento para todos los temas que vienen después: las necesidades humanas y los deseos, los bienes y los servicios, la escasez y el costo de oportunidad, entre otros.</p>
+    <p>Estudiar economía desde la secundaria permite mirar el mundo con otros ojos: comprender los precios de los mercados, entender las noticias sobre el país, valorar el esfuerzo que hay detrás de cada producto que consumimos y, sobre todo, aprender a tomar mejores decisiones con nuestros recursos limitados.</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li><strong>Comprender</strong> qué estudia la economía, el significado de su nombre y el origen histórico de la disciplina.</li>
+      <li><strong>Explicar</strong> por qué la escasez obliga a las personas, a las empresas y al Estado a tomar decisiones.</li>
+      <li><strong>Diferenciar</strong> conceptos fundamentales: bien y servicio, microeconomía y macroeconomía, economía positiva y economía normativa.</li>
+      <li><strong>Identificar</strong> a los agentes económicos y las tres preguntas fundamentales que toda sociedad debe responder.</li>
+      <li><strong>Aplicar</strong> las ideas económicas básicas para analizar decisiones cotidianas del Perú y de la región Piura, y clasificar correctamente situaciones económicas.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+    <p>La economía suele asociarse al dinero, a las empresas o a las noticias de negocios. Sin embargo, su alcance es mucho más amplio: estudia las decisiones que toman todas las personas para vivir, producir, consumir y organizarse. En esta sección desarrollaremos, paso a paso, las ideas fundamentales de la disciplina.</p>
+
+    <h4>3.1 ¿Qué es la economía? Significado y definiciones</h4>
+    <p>La palabra <strong>economía</strong> proviene del griego antiguo: <em>oikos</em>, que significa "casa", y <em>nomos</em>, que significa "norma", "regla" o "ley". Por eso, en su origen, la palabra designaba la <strong>administración ordenada del hogar</strong>: cómo organizar los pocos recursos de una casa para atender las necesidades de todos sus miembros. Esta imagen es muy útil para entender la disciplina moderna, porque la economía sigue siendo, en esencia, el estudio de cómo se administran recursos limitados.</p>
+    <p>Diversos autores de referencia coinciden en una misma idea central. Para Gregory Mankiw, la economía es la ciencia que estudia <strong>cómo administra la sociedad sus recursos escasos</strong>. Para Paul Samuelson y William Nordhaus, la economía estudia <strong>cómo se utilizan los recursos limitados para producir diversos bienes y servicios y distribuirlos entre las personas, ahora o en el futuro</strong>. Michael Parkin enfatiza que la economía es la ciencia social que estudia <strong>las elecciones que las personas realizan frente a la escasez</strong> y las fuerzas que influyen en esas elecciones.</p>
+    <p>De estas definiciones se extraen tres ideas que conviene memorizar y comprender:</p>
+    <ul>
+      <li><strong>Hay recursos limitados</strong>: el dinero, el tiempo, la tierra, los materiales y el esfuerzo humano no son infinitos.</li>
+      <li><strong>Hay necesidades y deseos que se multiplican</strong>: los seres humanos siempre desean algo más, incluso cuando sus necesidades básicas están cubiertas.</li>
+      <li><strong>La economía estudia las decisiones</strong> que permiten administrar lo limitado para atender lo ilimitado: qué producir, cómo hacerlo y para quién.</li>
+    </ul>
+    <div class="caja">
+      <span class="rotulo">Definición</span>
+      <p><strong>Economía:</strong> ciencia social que estudia cómo las personas, las empresas y el Estado administran recursos limitados para satisfacer necesidades ilimitadas; para ello analiza las decisiones de producción, distribución y consumo de bienes y servicios.</p>
+    </div>
+
+    <h4>3.2 La escasez: el punto de partida de la economía</h4>
+    <p>Si los recursos fueran ilimitados, nadie tendría que elegir y la economía, tal como la conocemos, no sería necesaria. Pero la realidad es distinta: <strong>el tiempo del día es limitado, el dinero de una familia es limitado, la tierra de un valle agrícola es limitada y el presupuesto de un país también es limitado</strong>. A esta condición, que existe en toda sociedad sin importar su riqueza, la llamamos <strong>escasez</strong>: la situación en la que los recursos disponibles no alcanzan para satisfacer todas las necesidades y deseos.</p>
+    <p>Debes tener cuidado con una confusión frecuente: <strong>la escasez no es lo mismo que la pobreza</strong>. La pobreza es la carencia de los medios para cubrir necesidades básicas, y afecta a algunas personas de manera desigual. La escasez, en cambio, es una condición universal: afecta al estudiante que no alcanza a hacer todo lo que quiere en el día, a la empresa que no dispone de toda la materia prima que desecharía usar, y también a un país rico cuyo presupuesto nunca alcanza para todos los proyectos que le gustaría financiar. Por eso la escasez <strong>obliga a elegir</strong>, y elegir es el corazón de la economía.</p>
+    <div class="caja ejemplo">
+      <span class="rotulo">Ejemplo aplicado</span>
+      <p>Un estudiante tiene 7 días en la semana y 24 horas en cada día. Quiere dormir bien, asistir a clases, cumplir con sus tareas, practicar fulbito, ayudar en casa y descansar. Sus horas son limitadas, así que debe <strong>distribuir</strong> su tiempo: si destina tres horas más al fulbito, serán tres horas menos para las tareas. Aunque no haya dinero de por medio, ya está viviendo un problema económico: la administración de un recurso escaso, el tiempo.</p>
+    </div>
+    <p>Los conceptos de escasez, costo de oportunidad y necesidades humanas son tan importantes que este curso los desarrolla con profundidad en temas propios: el tema 02 estudia las necesidades y los deseos, el tema 03 los bienes y los servicios, y el tema 04 la escasez y el costo de oportunidad. Aquí los presentamos como fundamento del resto del material.</p>
+
+    <h4>3.3 Bienes y servicios: lo que la economía produce y distribuye</h4>
+    <p>Las decisiones económicas giran alrededor de dos grandes resultados: los bienes y los servicios. Un <strong>bien</strong> es un objeto material, tangible, que puede satisfacer una necesidad: un cuaderno, una pelota, un pan, una moto. Un <strong>servicio</strong> es una actividad intangible que se presta para satisfacer una necesidad y que se consume mientras se realiza: una clase, una consulta médica, un viaje en bus, el corte de pelo en una barbería.</p>
+    <p>La diferencia práctica es importante: el bien puede guardarse y usarse después (compras hoy el cuaderno y lo usas la próxima semana), mientras que el servicio no puede almacenarse (la clase de hoy, si no se recibe hoy, ya no puede consumirse mañana como esa misma clase). En el tema 03 volveremos sobre esta distinción con mayor detalle y clasificaciones adicionales.</p>
+
+    <h4>3.4 La economía como ciencia social</h4>
+    <p>La economía es una <strong>ciencia</strong> porque sigue un método: observa la realidad, plantea hipótesis o explicaciones, las contrasta con datos y formula conclusiones que pueden revisarse. Y es una <strong>ciencia social</strong> porque su objeto de estudio es el comportamiento humano y las relaciones que las personas establecen para producir, intercambiar y consumir. No trabaja en un laboratorio donde se controlan todas las condiciones: estudia a personas que cambian de opinión, que aprenden y que reaccionan entre sí. Por eso los economistas emplean con frecuencia el principio <strong>ceteris paribus</strong>, expresión latina que significa "manteniéndose constantes las demás condiciones": cuando analizan una relación (por ejemplo, cómo afecta el precio a la cantidad que compra un consumidor), suponen que el resto de factores no cambia, para poder aislar el efecto del que se estudia.</p>
+    <p>Dentro de la ciencia económica se distinguen dos enfoques complementarios. La <strong>economía positiva</strong> describe y explica la realidad tal como es: sus afirmaciones pueden verificarse con datos (por ejemplo, "el precio del arroz aumentó en el último mes"). La <strong>economía normativa</strong>, en cambio, expresa juicios de valor sobre lo que debería hacerse (por ejemplo, "el Estado debería subsidiar el arroz para proteger a las familias"). La economía positiva dice <em>lo que es</em>; la economía normativa dice <em>lo que debería ser</em>. Confundir ambas es uno de los errores más comunes al leer noticias económicas, porque detrás de muchas recomendaciones hay valoraciones personales o políticas, no solo hechos comprobables.</p>
+
+    <h4>3.5 Las dos grandes ramas: microeconomía y macroeconomía</h4>
+    <p>La economía moderna se divide en dos grandes ramas. La <strong>microeconomía</strong> estudia las decisiones de las unidades individuales: las familias (qué y cuánto consumir), las empresas (qué producir y a qué precio) y los mercados de productos específicos (por qué sube o baja el precio de las limas en un mercado local). El prefijo "micro" recuerda su escala pequeña. La <strong>macroeconomía</strong> estudia el conjunto de la economía de un país o de una región: variables como el Producto Bruto Interno (PBI, el valor de todo lo producido en el país), la inflación (el aumento generalizado de los precios), el desempleo o el tipo de cambio.</p>
+    <p>Las dos ramas están conectadas: la suma de millones de decisiones microeconómicas (familias que consumen, empresas que producen) genera los resultados macroeconómicos que luego se observan en el país. En el curso de secundaria, la microeconomía se desarrolla principalmente en 2.º y la macroeconomía en 4.º; aquí solo presentamos la división para que entiendas el mapa completo de la disciplina.</p>
+
+    <h4>3.6 Los agentes económicos</h4>
+    <p>En una economía participan, tomando decisiones, tres grandes <strong>agentes económicos</strong>. Las <strong>familias</strong> consumen bienes y servicios y ofrecen su trabajo; las <strong>empresas</strong> organizan la producción de bienes y servicios buscando generar valor; y el <strong>Estado</strong> establece las reglas, cobra impuestos y produce o financia servicios como la educación pública, la seguridad y las carreteras. Los tres agentes se relacionan constantemente: la familia compra el pan que produce la empresa; la empresa paga el trabajo de la familia; el Estado cobra impuestos a ambas para financiar la escuela pública. El tema 06 de este grado desarrolla los agentes económicos con profundidad; aquí los mencionamos porque aparecen en casi todas las situaciones económicas que analizaremos.</p>
+
+    <h4>3.7 Las tres preguntas fundamentales de toda sociedad</h4>
+    <p>Como los recursos no alcanzan para todo, toda sociedad, sin importar su sistema político o su riqueza, debe responder tres preguntas básicas. Primera: <strong>¿qué producir?</strong> ¿Más alimentos o más maquinaria? ¿Más viviendas o más hospitales? Segunda: <strong>¿cómo producir?</strong> ¿Con qué técnicas, con qué energía, con cuántas personas? Producir de una u otra forma cambia el costo y la calidad de lo obtenido. Tercera: <strong>¿para quién producir?</strong> ¿Cómo se reparte entre las personas todo lo producido: por quién paga más, por necesidad, por igualdad?</p>
+    <div class="caja ejemplo">
+      <span class="rotulo">Ejemplo aplicado</span>
+      <p>Una panadería del barrio dispone de harina y personal para hornear un solo lote grande por la mañana. Si usa su harina para pan francelés, no podrá usarla para empanadas: eso responde a la pregunta <strong>qué producir</strong>. Si decide contratar a un panadero más experimentado para mejorar la receta, está respondiendo <strong>cómo producir</strong>. Y si decide vender su pan principalmente en la feria escolar de bajo precio para llegar a más familias, en lugar de solo a las cafeterías del centro, está decidiendo <strong>para quién producir</strong>. Las tres preguntas están presentes incluso en el negocio más pequeño.</p>
+    </div>
+
+    <h4>3.8 Principios económicos fundamentales</h4>
+    <p>Los manuales de introducción a la economía, especialmente el de Gregory Mankiw, resumen la forma de pensar de la disciplina en una serie de principios. A continuación se presentan, adaptados al nivel del grado, los que más te servirán durante todo el curso:</p>
+    <ol>
+      <li><strong>Toda persona enfrenta disyuntivas.</strong> "Conseguir algo significa renunciar a otra cosa": dedicar la tarde al fulbito es renunciar a la tarde de estudio. Las disyuntivas (también llamadas "trade-offs") existen para familias, empresas y Estado.</li>
+      <li><strong>El costo real de algo es lo que se deja de tener para obtenerlo.</strong> A lo que se renuncia al elegir se le llama <strong>costo de oportunidad</strong>. El costo de una decisión no es solo el dinero gastado, sino también la mejor alternativa abandonada.</li>
+      <li><strong>Las personas responden a incentivos.</strong> Si el precio de un producto baja, muchos comprarán más; si el colegio premia la puntualidad, más estudiantes llegarán a tiempo. Los incentivos (premios, descuentos, castigos, impuestos) mueven las decisiones.</li>
+      <li><strong>El intercambio puede beneficiar a todos.</strong> Cuando una persona se especializa en lo que sabe hacer mejor y comercia con otras, ambas partes pueden salir ganando. Por eso existen los mercados y el comercio entre regiones y países.</li>
+      <li><strong>Los mercados suelen organizar bien la actividad económica, pero el Estado puede mejorar los resultados.</strong> Los precios que se forman en el mercado coordinan millones de decisiones; sin embargo, en algunos casos (contaminación, monopolios, servicios esenciales) la intervención del Estado ayuda a corregir problemas.</li>
+      <li><strong>La productividad determina el nivel de vida.</strong> Un país vive mejor cuando produce más y mejor con sus recursos; por eso la educación y la tecnología, que aumentan la productividad, son tan importantes.</li>
+      <li><strong>Cuando circula demasiado dinero, los precios suben.</strong> El aumento generalizado y sostenido de los precios se llama inflación y deteriora el poder de compra de las personas.</li>
+      <li><strong>Las decisiones tienen efectos de corto y de largo plazo.</strong> Gastar todo el dinero hoy puede dar una alegría inmediata, pero perjudicar el presupuesto del mes; lo mismo ocurre con las decisiones de un país.</li>
+    </ol>
+    <p>Estos principios no son recetas listas para aplicar: son <strong>formas de razonar</strong> que iremos usando con cada tema del curso. Volverás a encontrarlos, cada vez con más profundidad, durante los cinco años.</p>
+
+    <h4>3.9 Un breve recorrido histórico</h4>
+    <p>El interés por administrar bien los recursos es antiguo. En la Grecia clásica, autores como <strong>Xenofonte</strong> y <strong>Aristóteles</strong> escribieron sobre la administración del hogar y de la ciudad, usando términos derivados de <em>oikos</em> (casa) y <em>nomos</em> (norma): de ahí el nombre de la disciplina. Durante siglos, sin embargo, la economía se estudiaba dentro de la filosofía y de la política, sin ser una ciencia aparte.</p>
+    <p>La economía se consolida como disciplina independiente en 1776, cuando el escocés <strong>Adam Smith</strong> publica <em>Investigación sobre la naturaleza y causa de la riqueza de las naciones</em>. Smith planteó ideas revolucionarias para su época: que la riqueza de un país proviene principalmente del trabajo y de la producción, y que cuando cada persona busca su beneficio en un mercado libre, una especie de "mano invisible" coordina esas decisiones de modo que también se produce lo que la sociedad necesita. Desde entonces, la economía creció como campo académico: en los siglos XIX y XX surgieron nuevas escuelas (de David Ricardo a John Maynard Keynes y Milton Friedman), nuevas herramientas matemáticas y estadísticas, y las instituciones modernas que hoy elaboran los datos económicos del país, como el Instituto Nacional de Estadística e Informática (INEI) y el Banco Central de Reserva del Perú (BCRP). La historia del pensamiento económico se estudiará a fondo en quinto de secundaria.</p>
+
+    <h3>4. Clasificaciones y características</h3>
+    <p>Los conceptos presentados se organizan en los siguientes cuadros comparativos. Estúdialos con atención: distinguir conceptos vecinos es una de las habilidades que más se evalúa en economía.</p>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Microeconomía y macroeconomía</caption>
+      <tr><th style="width:22%;">Criterio</th><th>Microeconomía</th><th>Macroeconomía</th></tr>
+      <tr><td>¿Qué analiza?</td><td>Las decisiones de unidades individuales: una familia, una empresa, un mercado específico.</td><td>El conjunto de la economía de un país o región y sus variables agregadas.</td></tr>
+      <tr><td>¿Qué variables usa?</td><td>Precio de un producto, cantidad vendida, costo de producción de una empresa.</td><td>PBI, inflación, desempleo, tipo de cambio, reservas internacionales.</td></tr>
+      <tr><td>Ejemplos</td><td>La decisión de gasto semanal de una familia; el precio de las limas en un mercado de Piura.</td><td>El crecimiento del PBI del Perú; el aumento generalizado de los precios en el país.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Economía positiva y economía normativa</caption>
+      <tr><th style="width:22%;">Criterio</th><th>Economía positiva</th><th>Economía normativa</th></tr>
+      <tr><td>¿Qué hace?</td><td>Describe y explica la realidad económica tal como es.</td><td>Opina sobre cómo debería ser la economía; recomienda acciones.</td></tr>
+      <tr><td>¿Se puede comprobar?</td><td>Sí: sus afirmaciones se contrastan con datos y evidencia.</td><td>No de la misma manera: depende de juicios de valor sobre lo deseable.</td></tr>
+      <tr><td>Ejemplo</td><td>"El precio del arroz aumentó en el último mes."</td><td>"El Estado debería subsidiar el arroz para proteger a las familias."</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Bien y servicio</caption>
+      <tr><th style="width:22%;">Criterio</th><th>Bien</th><th>Servicio</th></tr>
+      <tr><td>Definición</td><td>Objeto material capaz de satisfacer una necesidad.</td><td>Actividad intangible que satisface una necesidad al prestarse.</td></tr>
+      <tr><td>¿Tangible?</td><td>Sí: se puede tocar, medir y almacenar.</td><td>No: se consume mientras se realiza.</td></tr>
+      <tr><td>¿Se puede guardar?</td><td>Sí, por lo general (el cuaderno puede usarse la próxima semana).</td><td>No, en general (la clase de hoy no se puede "guardar" para mañana).</td></tr>
+      <tr><td>Ejemplos</td><td>Un pan, una pelota, un cuaderno, una moto.</td><td>Una clase, una consulta médica, un viaje en bus, un corte de pelo.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Economía, administración y finanzas</caption>
+      <tr><th style="width:20%;">Criterio</th><th>Economía</th><th>Administración</th><th>Finanzas</th></tr>
+      <tr><td>¿Qué estudia?</td><td>Cómo la sociedad administra recursos escasos y cómo funcionan la producción, el intercambio y el consumo.</td><td>Cómo se planifica y organiza una organización concreta para lograr sus objetivos.</td><td>Cómo se obtienen y administran los fondos (dinero) de personas y organizaciones.</td></tr>
+      <tr><td>Pregunta típica</td><td>¿Por qué sube el precio de un producto en el mercado?</td><td>¿Cómo ordenar el trabajo del taller para producir mejor?</td><td>¿Cuánto ahorrar y en qué invertir el dinero disponible?</td></tr>
+      <tr><td>Ejemplo escolar</td><td>Analizar por qué escasean las limas en temporada de lluvias.</td><td>Organizar un evento del colegio con el personal disponible.</td><td>Planear el ahorro mensual para comprar una bicicleta.</td></tr>
+    </table>
+
+    <p><strong>Características de la economía como ciencia social:</strong> (1) estudia decisiones humanas en sociedad, no objetos naturales; (2) no puede experimentar con total control, como la física o la química, por lo que sus conclusiones suelen formularse "ceteris paribus"; (3) utiliza modelos: representaciones simplificadas de la realidad que ayudan a entender las relaciones entre variables; (4) combina el análisis positivo (los hechos) con el normativo (las valoraciones), y el buen estudiante debe distinguir cuándo está leyendo cada uno.</p>
+
+    <h3>5. Gráficos y esquemas</h3>
+
+    <figure class="grafico">
+      <svg viewBox="0 0 860 610" width="100%" role="img" aria-label="Esquema del proceso de decisión económica" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f3a5f"></path>
+          </marker>
+        </defs>
+        <text x="430" y="18" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="bold" fill="#1f3a5f">GRÁFICO 1. Proceso de decisión económica frente a la escasez</text>
+        <g font-family="Segoe UI, Arial">
+          <rect x="230" y="24" width="400" height="66" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"></rect>
+          <text x="430" y="52" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">1. Surgen necesidades o deseos</text>
+          <text x="430" y="74" text-anchor="middle" font-size="13" fill="#39414e">algo se desea alcanzar o consumir</text>
+          <line x1="430" y1="90" x2="430" y2="118" stroke="#1f3a5f" stroke-width="2" marker-end="url(#flecha)"></line>
+          <rect x="230" y="122" width="400" height="66" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"></rect>
+          <text x="430" y="150" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">2. Los recursos son limitados (escasez)</text>
+          <text x="430" y="172" text-anchor="middle" font-size="13" fill="#39414e">dinero, tiempo, materia prima, esfuerzo</text>
+          <line x1="430" y1="188" x2="430" y2="216" stroke="#1f3a5f" stroke-width="2" marker-end="url(#flecha)"></line>
+          <rect x="230" y="220" width="400" height="66" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"></rect>
+          <text x="430" y="248" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">3. Disyuntiva: comparar alternativas</text>
+          <text x="430" y="270" text-anchor="middle" font-size="13" fill="#39414e">no es posible tener todo al mismo tiempo</text>
+          <line x1="430" y1="286" x2="430" y2="314" stroke="#1f3a5f" stroke-width="2" marker-end="url(#flecha)"></line>
+          <rect x="230" y="318" width="400" height="66" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"></rect>
+          <text x="430" y="346" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">4. Decisión: se elige una opción</text>
+          <text x="430" y="368" text-anchor="middle" font-size="13" fill="#39414e">según prioridades e incentivos</text>
+          <line x1="430" y1="384" x2="430" y2="412" stroke="#1f3a5f" stroke-width="2" marker-end="url(#flecha)"></line>
+          <rect x="230" y="416" width="400" height="66" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="2"></rect>
+          <text x="430" y="444" text-anchor="middle" font-size="17" font-weight="bold" fill="#3c6e3c">5. Costo de oportunidad</text>
+          <text x="430" y="466" text-anchor="middle" font-size="13" fill="#39414e">se abandona la mejor alternativa que se dejó</text>
+          <line x1="430" y1="482" x2="430" y2="510" stroke="#1f3a5f" stroke-width="2" marker-end="url(#flecha)"></line>
+          <rect x="230" y="514" width="400" height="66" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"></rect>
+          <text x="430" y="542" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">6. Consecuencias y nuevas decisiones</text>
+          <text x="430" y="564" text-anchor="middle" font-size="13" fill="#39414e">se evalúa el resultado y se vuelve a elegir</text>
+          <line x1="630" y1="547" x2="800" y2="547" stroke="#1f3a5f" stroke-width="2" stroke-dasharray="6,4"></line>
+          <line x1="800" y1="547" x2="800" y2="57" stroke="#1f3a5f" stroke-width="2" stroke-dasharray="6,4"></line>
+          <line x1="800" y1="57" x2="636" y2="57" stroke="#1f3a5f" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#flecha)"></line>
+          <text x="815" y="305" text-anchor="middle" font-size="13" fill="#4a5361" transform="rotate(90 815 305)">el ciclo se repite todos los días</text>
+        </g>
+      </svg>
+      <figcaption><strong>Gráfico 1. Proceso de decisión económica frente a la escasez.</strong> Elaboración propia. <em>Interpretación:</em> el esquema muestra que la decisión económica no es un acto aislado: parte de una necesidad, atraviesa la limitación de los recursos, obliga a comparar alternativas y termina en una elección que abandona otras opciones (costo de oportunidad). El ciclo se repite permanentemente en la vida de las personas, las empresas y el Estado.</figcaption>
+    </figure>
+
+    <figure class="grafico">
+      <svg viewBox="0 0 860 330" width="100%" role="img" aria-label="Las tres preguntas fundamentales de la economía" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="flecha2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f3a5f"></path>
+          </marker>
+        </defs>
+        <text x="430" y="20" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="bold" fill="#1f3a5f">GRÁFICO 2. Las tres preguntas fundamentales de toda sociedad</text>
+        <g font-family="Segoe UI, Arial">
+          <rect x="280" y="26" width="300" height="56" rx="8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="2"></rect>
+          <text x="430" y="60" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">Toda sociedad debe responder</text>
+          <line x1="430" y1="82" x2="180" y2="170" stroke="#1f3a5f" stroke-width="2" marker-end="url(#flecha2)"></line>
+          <line x1="430" y1="82" x2="430" y2="170" stroke="#1f3a5f" stroke-width="2" marker-end="url(#flecha2)"></line>
+          <line x1="430" y1="82" x2="680" y2="170" stroke="#1f3a5f" stroke-width="2" marker-end="url(#flecha2)"></line>
+          <rect x="60" y="174" width="240" height="92" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"></rect>
+          <text x="180" y="212" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f3a5f">¿Qué producir?</text>
+          <text x="180" y="238" text-anchor="middle" font-size="13" fill="#39414e">¿qué bienes y servicios,</text>
+          <text x="180" y="254" text-anchor="middle" font-size="13" fill="#39414e">en qué cantidades?</text>
+          <rect x="310" y="174" width="240" height="92" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"></rect>
+          <text x="430" y="212" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f3a5f">¿Cómo producir?</text>
+          <text x="430" y="238" text-anchor="middle" font-size="13" fill="#39414e">¿con qué recursos,</text>
+          <text x="430" y="254" text-anchor="middle" font-size="13" fill="#39414e">técnicas y personas?</text>
+          <rect x="560" y="174" width="240" height="92" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"></rect>
+          <text x="680" y="212" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f3a5f">¿Para quién producir?</text>
+          <text x="680" y="238" text-anchor="middle" font-size="13" fill="#39414e">¿cómo se reparte lo</text>
+          <text x="680" y="254" text-anchor="middle" font-size="13" fill="#39414e">producido en la sociedad?</text>
+        </g>
+      </svg>
+      <figcaption><strong>Gráfico 2. Las tres preguntas fundamentales.</strong> Elaboración propia. <em>Interpretación:</em> porque los recursos son escasos, cada sociedad debe decidir qué bienes y servicios crear, con qué métodos hacerlo y cómo distribuirlos entre sus miembros. Estas preguntas se responden de maneras distintas según la organización económica de cada país, y son el hilo conductor del estudio de los sistemas económicos que se abordará en grados superiores.</figcaption>
+    </figure>
+
+    <table class="datos">
+      <caption>Tabla 1. Ejemplo ilustrativo de decisión económica con S/10 (datos hipotéticos)</caption>
+      <tr><th style="width:34%;">Alternativa</th><th>Beneficio esperado</th><th>Lo que se deja de lado</th></tr>
+      <tr><td>Comprar 2 cuadernos</td><td>Material para las tareas de la semana</td><td>La carpeta de dibujo</td></tr>
+      <tr><td>Comprar 1 carpeta de dibujo</td><td>Material para el pasatiempo favorito</td><td>Los 2 cuadernos</td></tr>
+      <tr><td>Ahorrar los S/10</td><td>Dinero disponible para la semana siguiente</td><td>Los cuadernos y la carpeta</td></tr>
+    </table>
+    <p><em>Lectura de la tabla:</em> la estudiante solo tiene S/10, un recurso escaso. Cada fila es una alternativa posible; la tercera columna muestra lo que se renuncia al elegir cada una. Obsérvese que no existe una opción "sin costo": aun ahorrar implica renunciar a algo. La mejor alternativa abandonada al elegir será el <strong>costo de oportunidad</strong> de esa decisión.</p>
+
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>Las ideas de este tema se observan constantemente en la economía peruana. El <strong>presupuesto público</strong> es un ejemplo claro de disyuntiva: el Estado recauda recursos limitados (principalmente impuestos) y debe decidir cuánto destinar a educación, cuánto a salud, cuánto a carreteras o a programas sociales. Cada soles asignado a un sector es un soles que no va a otro; por eso el debate presupuestario, que dirige el Ministerio de Economía y Finanzas (MEF), es esencialmente una discusión sobre "qué producir" con los recursos de todos.</p>
+    <p>Las decisiones de <strong>qué producir</strong> también se ven en la estructura productiva del país: el Perú es reconocido como un exportador de minerales (cobre, oro) y de productos agrícolas de alto valor, como espárragos, arándanos, café y cacao. Sembrar un valle con arándanos para exportar, en lugar de con otro cultivo, es una decisión de producción con su correspondiente costo de oportunidad. Las instituciones económicas del país, por su parte, hacen posible razonar con datos: el INEI elabora las estadísticas nacionales, el BCRP publica información y análisis sobre la economía, y el MEF administra el presupuesto. Que existan datos confiables es lo que permite distinguir la economía positiva (lo que ocurre) de la normativa (lo que se recomienda).</p>
+    <p>Finalmente, la pregunta <strong>¿para quién producir?</strong> aparece en los programas sociales peruanos, como los de alimentación escolar, que buscan que los recursos lleguen a las poblaciones con mayores necesidades. Estudiar economía permite evaluar estas políticas con criterio propio, y no solo con opiniones.</p>
+
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura ofrece ejemplos muy ricos de todas las ideas del tema. En la <strong>producción agrícola</strong>, la región destaca por su mango y por el banano orgánico del valle del Chira; un productor que destina su parcela al banano orgánico para exportación está respondiendo "qué producir", sabiendo que la misma agua y la misma tierra no pueden usarse para otro cultivo a la vez. En la <strong>pesca</strong>, el puerto de Paita es uno de los principales del país, y las decisiones sobre qué especies capturar y con qué embarcaciones responden a las preguntas "qué" y "cómo producir". En <strong>Talara</strong>, la actividad petrolera y la refinería muestran cómo una región concentra recursos productivos en una industria específica. Y en el <strong>turismo</strong> de Máncora, familias y empresas deciden cómo organizar sus servicios de hospedaje y comida para los visitantes.</p>
+    <div class="caja ejemplo">
+      <span class="rotulo">Ejemplo aplicado</span>
+      <p>Un productor de mango de la región termina su cosecha y debe elegir: vender toda la fruta fresca en el mercado local, con pago inmediato pero menor precio, o reservar parte para una agroexportadora, que paga mejor pero exige cumplir estándares de calidad y demora el pago. Sus recursos (la cosecha y el tiempo) son escasos, sus alternativas son una disyuntiva y el costo de oportunidad de exportar es la venta local rápida que abandona. Este razonamiento es exactamente el del Gráfico 1: la economía está presente en la vida productiva de la región.</p>
+    </div>
+
+    <h3>8. Ejercicios resueltos</h3>
+
+    <div class="ejercicio">
+      <span class="rotulo">Ejercicio resuelto 1 — Disyuntiva y costo de oportunidad</span>
+      <p><strong>Enunciado:</strong> Ana tiene S/10 (véase la Tabla 1) y decide comprar los 2 cuadernos. ¿Qué gastó, qué dejó de lado y cuál es su costo de oportunidad?</p>
+      <ol class="procedimiento">
+        <li><strong>Identificar los datos:</strong> el recurso disponible es S/10; las alternativas son los cuadernos, la carpeta o el ahorro.</li>
+        <li><strong>Identificar la elección:</strong> Ana eligió los 2 cuadernos, por lo que gastó la totalidad de su recurso: S/10.</li>
+        <li><strong>Identificar la renuncia:</strong> al elegir los cuadernos, dejó de lado la carpeta de dibujo y el ahorro.</li>
+        <li><strong>Aplicar el concepto:</strong> el costo de oportunidad es la <em>mejor</em> alternativa abandonada, no todas. Si para Ana la carpeta de dibujo era la opción más valiosa entre las que perdió, ese es su costo de oportunidad.</li>
+        <li><strong>Resultado:</strong> gastó S/10; su costo de oportunidad es la mejor alternativa que abandonó (la carpeta, en este caso).</li>
+        <li><strong>Interpretación:</strong> la decisión de Ana ilustra los principios de disyuntivas y de costo de oportunidad: obtener lo deseado exigió renunciar a algo valioso.</li>
+      </ol>
+    </div>
+
+    <div class="ejercicio">
+      <span class="rotulo">Ejercicio resuelto 2 — Positivo o normativo</span>
+      <p><strong>Enunciado:</strong> clasifica estos enunciados en economía positiva o normativa: (a) "El precio del pan subió la semana pasada"; (b) "El gobierno debería congelar el precio del pan"; (c) "En mi distrito se abrieron tres bodegas este mes".</p>
+      <ol class="procedimiento">
+        <li><strong>Recordar la regla:</strong> la economía positiva describe hechos verificables; la normativa expresa juicios sobre lo que debería hacerse.</li>
+        <li><strong>Caso (a):</strong> afirma un hecho que se puede comprobar comparando precios: es <strong>positiva</strong>.</li>
+        <li><strong>Caso (b):</strong> usa el verbo "debería" y propone una acción: expresa un juicio de valor: es <strong>normativa</strong>.</li>
+        <li><strong>Caso (c):</strong> cuenta un hecho verificable (el número de bodegas nuevas): es <strong>positiva</strong>.</li>
+        <li><strong>Interpretación:</strong> detectar la diferencia evita confundir noticias (positivas) con recomendaciones (normativas), una habilidad esencial para leer la prensa económica.</li>
+      </ol>
+    </div>
+
+    <div class="ejercicio">
+      <span class="rotulo">Ejercicio resuelto 3 — ¿Micro o macro?</span>
+      <p><strong>Enunciado:</strong> indica si pertenecen a la microeconomía o a la macroeconomía: (a) la decisión de compra de una familia piurana; (b) el aumento generalizado de los precios en el país; (c) el precio de las limas en el mercado de una ciudad.</p>
+      <ol class="procedimiento">
+        <li><strong>Recordar la regla:</strong> micro = unidades individuales (familia, empresa, mercado específico); macro = conjunto del país.</li>
+        <li><strong>Caso (a):</strong> una sola familia decide: es <strong>microeconomía</strong>.</li>
+        <li><strong>Caso (b):</strong> habla de la economía peruana en conjunto ("aumento generalizado"): es <strong>macroeconomía</strong>.</li>
+        <li><strong>Caso (c):</strong> se refiere a un mercado específico (limas): es <strong>microeconomía</strong>.</li>
+        <li><strong>Interpretación:</strong> la escala del análisis es el criterio decisivo; ninguna de las tres situaciones es "falsa", simplemente pertenecen a ramas distintas de la misma ciencia.</li>
+      </ol>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ol>
+      <li>La economía es la ciencia social que estudia cómo las personas, las empresas y el Estado administran recursos limitados para satisfacer necesidades ilimitadas.</li>
+      <li>Su nombre viene del griego <em>oikos</em> (casa) y <em>nomos</em> (norma): administración ordenada del hogar; se consolidó como ciencia con Adam Smith en 1776.</li>
+      <li>La escasez es una condición universal (no es pobreza) y obliga a elegir; toda elección implica un costo de oportunidad: la mejor alternativa abandonada.</li>
+      <li>La economía positiva describe lo que es y se verifica con datos; la normativa opina sobre lo que debería ser y depende de juicios de valor.</li>
+      <li>La microeconomía estudia unidades individuales (familias, empresas, mercados); la macroeconomía estudia el conjunto nacional (PBI, inflación, desempleo).</li>
+      <li>Los agentes económicos son las familias, las empresas y el Estado, y toda sociedad debe responder ¿qué producir?, ¿cómo producir? y ¿para quién producir?</li>
+    </ol>
+
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+      <tr><th style="width:30%;">Término</th><th>Definición</th></tr>
+      <tr><td>Economía</td><td>Ciencia social que estudia cómo se administran recursos limitados para satisfacer necesidades ilimitadas.</td></tr>
+      <tr><td>Escasez</td><td>Condición en la que los recursos disponibles no alcanzan para todas las necesidades y deseos; afecta a toda sociedad.</td></tr>
+      <tr><td>Recurso</td><td>Medio disponible (dinero, tiempo, tierra, trabajo, materiales) para producir o satisfacer necesidades.</td></tr>
+      <tr><td>Necesidad</td><td>Sensación de carencia acompañada del deseo de satisfacerla (alimento, abrigo, conocimiento).</td></tr>
+      <tr><td>Bien</td><td>Objeto material, tangible, capaz de satisfacer una necesidad (un cuaderno, un pan).</td></tr>
+      <tr><td>Servicio</td><td>Actividad intangible que satisface una necesidad y se consume mientras se presta (una clase, una consulta).</td></tr>
+      <tr><td>Agente económico</td><td>Unidad que toma decisiones económicas: las familias, las empresas y el Estado.</td></tr>
+      <tr><td>Microeconomía</td><td>Rama que estudia las decisiones de familias, empresas y mercados específicos.</td></tr>
+      <tr><td>Macroeconomía</td><td>Rama que estudia el conjunto de la economía de un país: PBI, inflación, desempleo.</td></tr>
+      <tr><td>PBI (Producto Bruto Interno)</td><td>Valor de todos los bienes y servicios finales producidos en un país durante un periodo.</td></tr>
+      <tr><td>Inflación</td><td>Aumento generalizado y sostenido de los precios de una economía.</td></tr>
+      <tr><td>Economía positiva</td><td>Enfoque que describe y explica la realidad económica con afirmaciones verificables.</td></tr>
+      <tr><td>Economía normativa</td><td>Enfoque que expresa juicios de valor sobre lo que debería hacerse en la economía.</td></tr>
+      <tr><td>Disyuntiva</td><td>Situación de elección entre dos o más alternativas que se excluyen entre sí.</td></tr>
+      <tr><td>Costo de oportunidad</td><td>Valor de la mejor alternativa que se abandona al tomar una decisión.</td></tr>
+      <tr><td>Ceteris paribus</td><td>Expresión latina: "manteniéndose constantes las demás condiciones"; se usa para aislar el efecto de un factor.</td></tr>
+    </table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning.</li>
+      <li>Parkin, M. (2018). <em>Economía</em>. Pearson Educación.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill Interamericana.</li>
+      <li>Smith, A. (1776). <em>An inquiry into the nature and causes of the wealth of nations</em>. W. Strahan y T. Cadell.</li>
+    </ul>
+    <p>Los principios económicos de la sección 3.8 son una adaptación al nivel del grado del esquema de principios de Mankiw (2020). Los ejemplos numéricos de esta separata (Tabla 1 y ejercicios) son ilustrativos y están marcados como hipotéticos; no corresponden a estadísticas oficiales.</p>
+  </section>
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 01 de 1.º de secundaria: Introducción a la Economía. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

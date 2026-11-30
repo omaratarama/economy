@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 04: Escasez y costo de oportunidad — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 04 — Escasez y costo de oportunidad (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 04: Escasez y costo de oportunidad</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+
+    <h3>1. Introducción</h3>
+    <p>Llegamos al tema que explica por qué existe la economía. En el Tema 01 definimos esta ciencia; en el Tema 02 estudiamos las necesidades y los deseos; en el Tema 03 conocimos los bienes y servicios que las satisfacen. Ahora nos toca responder la pregunta central: ¿por qué no podemos tener todo lo que queremos? La respuesta es la <strong>escasez</strong>: los recursos son limitados y las necesidades son ilimitadas. De ese choque nace la necesidad de elegir, y de la elección nace el <strong>costo de oportunidad</strong>: lo que dejamos de tener al decidir.</p>
+    <p>Este tema no es abstracto: lo vives todos los días. Cuando repartes tu tarde entre estudiar y jugar, cuando tu familia decide entre comprar una refrigeradora o pagar el uniforme del colegio, o cuando el municipio elige entre asfaltar una avenida o mejorar un parque, están operando la escasez y el costo de oportunidad. Quien domina estos conceptos deja de ver las decisiones como simples gustos y empieza a analizarlas como lo hace un economista: comparando alternativas y midiendo renuncias.</p>
+    <p>En esta separata aprenderás qué es la escasez y por qué no es lo mismo que la pobreza, cómo se clasifican los recursos, qué son las disyuntivas, cómo se calcula el costo de oportunidad y cómo la frontera de posibilidades de producción ayuda a visualizar las decisiones. Al final, deberías poder aplicar estas herramientas a situaciones de tu propia vida, de tu familia, del Perú y de la región Piura.</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li><strong>Explicar</strong> la escasez como condición universal y diferenciarla de la pobreza y de la carencia puntual.</li>
+      <li><strong>Clasificar</strong> los recursos económicos en naturales, humanos y de capital, reconociendo que todos son limitados.</li>
+      <li><strong>Analizar</strong> disyuntivas en decisiones personales, familiares, empresariales y estatales, identificando alternativas y renuncias.</li>
+      <li><strong>Calcular</strong> el costo de oportunidad de una decisión y justificar por qué se compara con la mejor alternativa abandonada y no con todas.</li>
+      <li><strong>Construir e interpretar</strong> una frontera de posibilidades de producción simple, identificando puntos eficientes, ineficientes e inalcanzables.</li>
+      <li><strong>Aplicar</strong> estos conceptos a situaciones reales del Perú y de la región Piura, y formular conclusiones razonadas.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+
+    <h4>3.1 El punto de partida: necesidades ilimitadas y recursos limitados</h4>
+    <p>Recordemos las dos fuerzas que definimos en los temas anteriores. Por un lado, las <strong>necesidades y los deseos</strong>: ilimitados en número, concurrentes y renovables; apenas satisfechas una necesidad, aparece otra. Por otro lado, los <strong>recursos</strong>: todos los medios disponibles para producir y satisfacer, que son finitos. La economía llama recursos a tres grandes grupos. Los <strong>recursos naturales</strong> (tierra, agua, minerales, pesquería, clima) vienen de la naturaleza y son limitados en cantidad. Los <strong>recursos humanos</strong> (el trabajo, las habilidades, el tiempo de las personas) son limitados porque nadie tiene tiempo ni energía infinitos. Los <strong>recursos de capital</strong> (maquinaria, herramientas, edificios, equipos) son limitados porque producirlos exige tiempo, trabajo e inversión.</p>
+    <p>Hay un recurso que une a todos y que conviene destacar para tu vida de estudiante: el <strong>tiempo</strong>. El día tiene 24 horas para todos, sin excepción: el estudiante más dedicado y la persona más rica comparten el mismo límite. El tiempo es el ejemplo perfecto de recurso escaso: ni el dinero ni el poder pueden comprar más horas al día, y por eso toda persona, siempre, está "gastando" tiempo y renunciando a usos alternativos de cada hora.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Recurso:</strong> todo medio (natural, humano o de capital, incluido el tiempo) disponible para producir bienes y servicios o satisfacer necesidades. <strong>Todos los recursos son limitados.</strong></p>
+    </div>
+
+    <h4>3.2 La escasez: la condición que funda la economía</h4>
+    <p>La <strong>escasez</strong> es la condición en la que los recursos disponibles no alcanzan para satisfacer todas las necesidades y deseos de las personas y de la sociedad. Es importante entender su precisión. La escasez es <strong>relativa</strong>: no significa que exista muy poco de algo, sino que la cantidad disponible es menor que la que se necesitaría para todos los usos que la gente desea darle. Puede haber millones de litros de agua en una región y seguir siendo escasa si los deseos de uso (hogar, agricultura, industria) la superan. La escasez es también <strong>universal</strong>: afecta a todas las sociedades, ricas o pobres, a todas las familias y a todos los agentes, porque ningún conjunto de recursos alcanza para todo.</p>
+    <p>Por eso, la escasez <strong>no es sinónimo de pobreza</strong>. La pobreza es una condición social específica de quienes carecen de los ingresos o recursos mínimos para una vida digna; es grave y real, pero es un caso particular. La escasez, en cambio, es un hecho general: una familia con mucho dinero también es escasa de tiempo; un país rico también debe elegir entre gastar en defensa o en universidades. Si los recursos fueran ilimitados, nadie tendría que elegir, nada costaría y la economía, como ciencia de la elección, simplemente no sería necesaria.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Escasez:</strong> condición en la que los recursos, siendo limitados, no alcanzan para todas las necesidades y deseos. Es relativa (depende del uso deseado), universal (afecta a todos) y distinta de la pobreza.</p>
+    </div>
+
+    <h4>3.3 El problema económico universal: qué, cómo y para quién producir</h4>
+    <p>La escasez plantea a toda sociedad, sin excepción, el problema económico: decidir cómo usar recursos que no alcanzan para todo. Toda sociedad, sea una familia, un pueblo o un país, debe responder <strong>tres preguntas fundamentales</strong>, que presentamos en el Tema 01 y que ahora podemos comprender mejor. <strong>¿Qué producir?</strong>: qué bienes y servicios y en qué cantidades, porque producir uno es no producir otro (¿más alimento o más libros?, ¿más carreteras o más hospitales?). <strong>¿Cómo producir?</strong>: con qué combinación de recursos y técnicas, porque los recursos no solo son escasos sino también alternativos (¿con más máquinas y menos obreros o al revés?). <strong>¿Para quién producir?</strong>: cómo repartir lo producido entre las personas, porque no alcanza para que todos reciban todo lo que quieran.</p>
+    <p>Las sociedades organizan esas respuestas de tres maneras que se combinan en la vida real. Por la <strong>tradición</strong>: se produce como siempre se hizo (común en comunidades andinas, donde la minka y el ayni organizan el trabajo). Por el <strong>mercado</strong>: los precios y las decisiones de millones de compradores y vendedores coordinan la producción (predominante en el Perú moderno). Por la <strong>decisión del Estado</strong>: el presupuesto público y las políticas determinan grandes usos de los recursos (colegios, hospitales, carreteras). Estudiarás estas formas con profundidad en 2.º y 4.º de secundaria (sistemas económicos); por ahora basta entender que las tres existen porque la escasez obliga a responder las tres preguntas.</p>
+
+    <h4>3.4 La elección y las disyuntivas</h4>
+    <p>Frente a la escasez, la respuesta de cada agente es la <strong>elección</strong>. Elegir siempre implica <strong>disyuntivas</strong> (en inglés, <em>trade-offs</em>): elegir una alternativa es renunciar a otras que se excluyen entre sí. La tarde que dedica al fulbito no puede dedicarse al mismo tiempo a estudiar; el dinero que compra el uniforme no puede comprar el videojuego; el terreno que siembra mango no siembra pasto en la misma temporada. Las disyuntivas no son un mal del sistema: son la forma lógica que toma la escasez en las decisiones.</p>
+    <p>Elegir bien no significa elegir sin renunciar (eso es imposible), sino elegir <strong>comparando</strong>: identificar las alternativas reales, evaluar los beneficios y costos de cada una, y escoger la que mejor atiende la necesidad prioritaria. Los economistas enseñan a preguntar siempre tres cosas ante una decisión: ¿qué recursos uso?, ¿qué alternativas tengo?, ¿qué dejo de tener al escoger cada una? Estas preguntas son el corazón del razonamiento económico y las practicarás en los ejercicios de este tema.</p>
+
+    <h4>3.5 El costo de oportunidad: el costo real de elegir</h4>
+    <p>El concepto central del tema es el <strong>costo de oportunidad</strong>: el valor de la <strong>mejor alternativa que se abandona</strong> al tomar una decisión. Cuando eliges, no solo pagas el precio del producto elegido: además pierdes lo que habrías podido hacer con ese dinero, ese tiempo o ese recurso. Esa alternativa abandonada es el costo real de tu decisión, porque refleja lo que la elección realmente te "cuesta" en términos de lo que deja de obtenerse.</p>
+    <p>Atención a un error muy común: el costo de oportunidad <strong>no es la suma de todas las alternativas abandonadas</strong>, sino el valor de la <strong>mejor</strong> de ellas. Si con S/20 puedes comprar una novela, dos cuadernos o ahorrar, y eliges la novela, tu costo de oportunidad es la mejor alternativa abandonada (¿los cuadernos o el ahorro? depende de cuál valorabas más), no la suma de las dos. ¿Por qué solo la mejor? Porque si no hubieras comprado la novela, habrías hecho <strong>una sola cosa</strong> con ese dinero: la que más valorabas. Las demás alternativas siguen estando disponibles; solo desaparece la mejor de ellas.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Costo de oportunidad:</strong> valor de la mejor alternativa que se abandona al tomar una decisión. Se compara con la mejor, y no con todas, porque solo una de las alternativas habría sido elegida si la escogida hubiera quedado descartada.</p>
+    </div>
+    <div class="caja ejemplo">
+      <div class="rotulo">Ejemplo desarrollado</div>
+      <p>Un estudiante de Piura tiene la tarde libre y tres opciones: estudiar para el examen de matemática, ir al estadio a ver a su equipo o descansar en casa. Elige ir al estadio. Su costo de oportunidad no es "el estadio más estudiar más descansar" (nunca habría podido hacer las tres): es la alternativa más valiosa que abandonó. Si su examen es mañana y le preocupa aprobar, el costo de oportunidad de ir al estadio es el estudio perdido; si ya está preparado y venía agotado, quizá el costo de oportunidad sea el descanso. La comparación depende del contexto de cada persona.</p>
+    </div>
+
+    <h4>3.6 Costo monetario y costo de oportunidad</h4>
+    <p>Conviene distinguir dos tipos de costo. El <strong>costo monetario</strong> (o explícito) es el dinero que efectivamente pagas: los S/20 de la novela, el pasaje del bus. El <strong>costo de oportunidad</strong> (implícito) es el valor de lo que abandonas al gastar ese dinero o ese tiempo: lo que habrías comprado con los S/20, o el estudio que habrías hecho en esas horas. El costo real de una decisión combina ambos: pagas dinero <em>y</em> renuncias a alternativas.</p>
+    <p>Un caso donde esto brilla es el tiempo. Si una entrada al cine cuesta S/15 y la película dura dos horas, el costo total de ver la película es S/15 <em>más</em> las dos horas renunciadas a estudiar, trabajar o descansar. Dos amigos que ven la misma película pagan el mismo costo monetario, pero pueden tener costos de oportunidad muy distintos: para uno, esas dos horas eran un partido de fulbito; para el otro, eran la revisión final de su tarea. Por eso los economistas insisten: el costo real de una decisión no está solo en el recibo, sino en la alternativa que se abandona.</p>
+
+    <h4>3.7 La frontera de posibilidades de producción: ver la escasez en un gráfico</h4>
+    <p>La escasez y el costo de oportunidad se pueden dibujar. La <strong>frontera de posibilidades de producción (FPP)</strong> es un gráfico que muestra las combinaciones máximas de dos bienes (o dos resultados) que se pueden obtener usando todos los recursos disponibles de manera eficiente. Para mantenerlo cercano, usemos el caso de un estudiante que reparte sus horas de estudio nocturno entre <strong>matemática</strong> y <strong>comunicación</strong>. La tabla 1 muestra sus combinaciones posibles y su desempeño esperado (puntaje hipotético sobre 20 en cada curso).</p>
+    <table class="datos">
+      <caption>Tabla 1. Combinaciones de estudio de un estudiante y puntajes esperados (datos hipotéticos de estudio)</caption>
+      <tr><th style="width:16%;">Combinación</th><th>Horas dedicadas a matemática</th><th>Horas dedicadas a comunicación</th><th>Puntaje esperado en matemática</th><th>Puntaje esperado en comunicación</th></tr>
+      <tr><td>A</td><td>4</td><td>0</td><td>18</td><td>10</td></tr>
+      <tr><td>B</td><td>3</td><td>1</td><td>17</td><td>13</td></tr>
+      <tr><td>C</td><td>2</td><td>2</td><td>15</td><td>15</td></tr>
+      <tr><td>D</td><td>1</td><td>3</td><td>12</td><td>17</td></tr>
+      <tr><td>E</td><td>0</td><td>4</td><td>10</td><td>18</td></tr>
+    </table>
+    <p>El estudiante tiene 4 horas (recurso limitado): cada hora que dedica a un curso se la quita al otro. Si dibuja los puntajes de matemática en un eje y los de comunicación en el otro, y ubica los puntos A a E, obtiene su FPP: la línea que une las combinaciones eficientes, es decir, aquellas en las que usa todas sus horas y las aprovecha al máximo.</p>
+    <figure class="grafico">
+      <figcaption><strong>Figura 1. Frontera de posibilidades de producción del estudiante (datos hipotéticos).</strong> Los puntos A a E (sobre la curva) son combinaciones eficientes: usa las 4 horas y no puede mejorar un curso sin empeorar el otro. El punto F (dentro) es ineficiente: pierde horas o las usa mal (distracciones). El punto G (fuera) es inalcanzable con sus recursos actuales: exigiría más de 4 horas de estudio efectivo o mejores métodos. Interpretación: la curva hacia abajo muestra la disyuntiva (más matemática = menos comunicación), y su pendiente encierra el costo de oportunidad de cada hora.</figcaption>
+      <svg width="620" height="380" viewBox="0 0 620 380" role="img" aria-label="FPP del estudiante">
+        <defs>
+          <marker id="f4a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="330" x2="580" y2="330" stroke="#20242c" stroke-width="1.6" marker-end="url(#f4a)"/>
+        <line x1="70" y1="330" x2="70" y2="30" stroke="#20242c" stroke-width="1.6" marker-end="url(#f4a)"/>
+        <text x="300" y="368" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" fill="#20242c">Puntaje en matemática</text>
+        <text x="30" y="180" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" fill="#20242c" transform="rotate(-90 30 180)">Puntaje en comunicación</text>
+        <text x="588" y="348" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">18</text>
+        <text x="56" y="44" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">18</text>
+        <path d="M 120 78 C 180 130, 300 250, 440 300" fill="none" stroke="#1f3a5f" stroke-width="2.4"/>
+        <circle cx="120" cy="78" r="5" fill="#3c6e3c"/>
+        <circle cx="230" cy="180" r="5" fill="#3c6e3c"/>
+        <circle cx="340" cy="252" r="5" fill="#3c6e3c"/>
+        <circle cx="440" cy="300" r="5" fill="#3c6e3c"/>
+        <circle cx="300" cy="310" r="5" fill="#5b3d86"/>
+        <circle cx="470" cy="120" r="5" fill="#7a1e1e"/>
+        <text x="104" y="68" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">A</text>
+        <text x="214" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">B</text>
+        <text x="324" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">C</text>
+        <text x="452" y="294" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">D</text>
+        <text x="286" y="322" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">F</text>
+        <text x="484" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">G</text>
+        <text x="150" y="140" text-anchor="start" font-family="Segoe UI, Arial" font-size="12" fill="#1f3a5f" font-weight="bold">FPP: combinaciones eficientes</text>
+        <text x="150" y="356" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#5b3d86">F: dentro = ineficiente (desperdicia horas)</text>
+        <text x="360" y="150" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#7a1e1e">G: fuera = inalcanzable con 4 horas</text>
+        <text x="360" y="167" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#39414e">Cada punto sobre la curva ya usa todas las horas</text>
+      </svg>
+    </figure>
+    <p>De la FPP se leen tres lecciones. Primera, la <strong>eficiencia</strong>: los puntos sobre la curva (A-E) ya usan todos los recursos; no hay "gratis" posible, solo disyuntivas. Segunda, la <strong>ineficiencia</strong>: los puntos dentro (F) indican desperdicio: el estudiante estudia menos de lo que podría con sus mismas horas (distracciones, mal método); moverse hacia la curva mejora ambos cursos sin renunciar a nada, algo raro y valioso. Tercera, el <strong>costo de oportunidad creciente</strong>: cerca del punto E (todo a comunicación), una hora dedicada a matemática recupera muchos puntos de matemática al costo de pocos puntos de comunicación; cerca del punto A, ocurre al revés. Como los recursos no son igual de aptos para todos los usos, cuanto más te especializas en un uso, más caro resulta seguir avanzando: eso es el costo de oportunidad creciente, que estudiarás con más formalidad en grados superiores.</p>
+    <p>El mismo dibujo sirve para un país: entre más "mantequilla" de consumo y más "cañones" de defensa, entre cultivos agrícolas e industriales, entre gasto social e inversión. La FPP de un país crece cuando aumentan sus recursos (más trabajo, más capital) o su tecnología (produce más con lo mismo): ese crecimiento es el tema central de la macroeconomía que verás en 4.º de secundaria.</p>
+
+    <h4>3.8 Incentivos: lo que inclina las decisiones</h4>
+    <p>Las personas no eligen en el vacío: eligen respondiendo a <strong>incentivos</strong>, es decir, a los premios y castigos que acompañan cada alternativa. Un descuento inclina la compra; una nota que penaliza las faltas inclina la asistencia; una veda pesquera con multas inclina a los pescadores a respetar el cierre. Los incentivos no cambian la escasez (los recursos siguen siendo limitados), pero cambian la comparación entre alternativas, y con ella las decisiones. Reconocer los incentivos de una situación es la primera pregunta que un economista hace: ¿qué está premiando o castigando esta regla, este precio o esta norma? Los incentivos ya aparecieron como principio económico en el Tema 01 y los volverás a encontrar en cada tema del curso.</p>
+
+    <h3>4. Clasificaciones y características</h3>
+    <p>Los cuadros siguientes ordenan los conceptos del tema. Úsalos al repasar y para comprobar los ejercicios: en economía, la primera pregunta ante una decisión es siempre identificar el recurso escaso y las alternativas.</p>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Escasez y pobreza (distinguir con precisión)</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Escasez</th><th>Pobreza</th></tr>
+      <tr><td>¿Qué es?</td><td>Condición general: los recursos no alcanzan para todas las necesidades y deseos.</td><td>Condición social: carencia de ingresos o recursos mínimos para una vida digna.</td></tr>
+      <tr><td>¿A quién afecta?</td><td>A todas las sociedades, familias y agentes, sin excepción.</td><td>A determinados grupos de la población.</td></tr>
+      <tr><td>¿Desaparece con más dinero?</td><td>No: incluso los más ricos son escasos de tiempo y deben elegir.</td><td>Sí, en principio: mejores ingresos la reducen (política económica y desarrollo).</td></tr>
+      <tr><td>Ejemplo</td><td>Una familia adinerada decide entre dos actividades para su única tarde libre.</td><td>Un hogar sin ingresos suficientes para la canasta básica.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Clasificación de los recursos económicos</caption>
+      <tr><th style="width:22%;">Tipo</th><th>¿Qué incluye?</th><th>¿Por qué es escaso?</th><th>Ejemplos</th></tr>
+      <tr><td>Recursos naturales</td><td>Tierra, agua, minerales, pesquería, clima, bosques.</td><td>La naturaleza ofrece cantidades finitas y su explotación toma tiempo.</td><td>El suelo del valle piurano, el agua del río Chira, el cobre del sur andino.</td></tr>
+      <tr><td>Recursos humanos</td><td>Trabajo, habilidades, tiempo y energía de las personas.</td><td>Nadie tiene tiempo ni energía infinitos; la calificación toma años.</td><td>Las horas de estudio del estudiante, el trabajo del agricultor.</td></tr>
+      <tr><td>Recursos de capital</td><td>Maquinaria, herramientas, equipos, edificios, rutas.</td><td>Producirlos exige inversión, tiempo y recursos que compiten con otros usos.</td><td>El tractor del fundo, la amasadora, el local de la bodega.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Costo monetario y costo de oportunidad</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Costo monetario (explícito)</th><th>Costo de oportunidad (implícito)</th></tr>
+      <tr><td>¿Qué mide?</td><td>El dinero pagado por la decisión.</td><td>El valor de la mejor alternativa abandonada.</td></tr>
+      <tr><td>¿Cómo se observa?</td><td>Aparece en el recibo o el precio.</td><td>No aparece en ningún recibo: hay que razonarla.</td></tr>
+      <tr><td>¿Varía entre personas?</td><td>Es el mismo para todos en el mismo producto.</td><td>Puede diferir: cada persona valora distinto sus alternativas.</td></tr>
+      <tr><td>Ejemplo (cine)</td><td>S/15 de la entrada.</td><td>Las dos horas renunciadas a estudiar, trabajar o descansar.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Disyuntivas según el agente que decide</caption>
+      <tr><th style="width:20%;">Agente</th><th>Recurso escaso típico</th><th>Ejemplo de disyuntiva</th></tr>
+      <tr><td>Estudiante</td><td>Tiempo.</td><td>Estudiar para el examen o ir al estadio con la tarde libre.</td></tr>
+      <tr><td>Familia</td><td>Ingresos (presupuesto).</td><td>Comprar una refrigeradora o asegurar dos meses de canasta.</td></tr>
+      <tr><td>Empresa</td><td>Capital y dinero.</td><td>Comprar una nueva máquina o ampliar la publicidad.</td></tr>
+      <tr><td>Estado</td><td>Presupuesto público.</td><td>Destinar más recursos a hospitales o a carreteras.</td></tr>
+      <tr><td>Sociedad</td><td>Recursos naturales.</td><td>Usar el agua del río para la agricultura o asegurar el abastecimiento urbano.</td></tr>
+    </table>
+
+    <h3>5. Gráficos y esquemas</h3>
+    <p>El esquema siguiente resume la cadena lógica del tema: del choque entre deseos y recursos nace la escasez; la escasez obliga a elegir; toda elección genera una disyuntiva; y la disyuntiva tiene un costo real, el costo de oportunidad. Memoriza esta cadena: es la estructura de razonamiento que usarás en todos los temas del curso.</p>
+    <figure class="grafico">
+      <figcaption><strong>Figura 2. La cadena de la decisión económica.</strong> Esquema ilustrativo elaborado para la clase: cada caja es un eslabón obligatorio. Si falta la escasez, no hay elección (todo sería abundante); si hay elección, hay disyuntiva; y si hay disyuntiva, hay costo de oportunidad. Los incentivos no eliminan la escasez: inclinan la comparación entre alternativas.</figcaption>
+      <svg width="780" height="250" viewBox="0 0 780 250" role="img" aria-label="Cadena de la decisión económica">
+        <defs>
+          <marker id="f4b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="20" y="40" width="165" height="76" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="102" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">NECESIDADES</text>
+        <text x="102" y="83" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">ilimitadas,</text>
+        <text x="102" y="98" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">renovables</text>
+        <rect x="20" y="134" width="165" height="76" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="102" y="160" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">RECURSOS</text>
+        <text x="102" y="177" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">naturales, humanos,</text>
+        <text x="102" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">capital, tiempo: limitados</text>
+        <line x1="185" y1="78" x2="235" y2="105" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#f4b)"/>
+        <line x1="185" y1="172" x2="235" y2="140" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#f4b)"/>
+        <rect x="238" y="104" width="140" height="50" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="308" y="125" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#7a1e1e">ESCASEZ</text>
+        <text x="308" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">no alcanza para todo</text>
+        <line x1="378" y1="129" x2="428" y2="129" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#f4b)"/>
+        <rect x="430" y="104" width="140" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="500" y="125" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">ELECCIÓN</text>
+        <text x="500" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">seleccionar una opción</text>
+        <line x1="570" y1="129" x2="620" y2="129" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#f4b)"/>
+        <rect x="622" y="104" width="138" height="50" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="691" y="125" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">DISYUNTIVA</text>
+        <text x="691" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">se renuncia a alternativas</text>
+        <line x1="691" y1="154" x2="691" y2="184" stroke="#3c6e3c" stroke-width="1.5" marker-end="url(#f4b)"/>
+        <rect x="540" y="186" width="220" height="46" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="650" y="205" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">COSTO DE OPORTUNIDAD</text>
+        <text x="650" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">valor de la mejor alternativa abandonada</text>
+        <rect x="238" y="186" width="270" height="46" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.4"/>
+        <text x="373" y="205" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">INCENTIVOS</text>
+        <text x="373" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">inclinan la comparación entre alternativas</text>
+        <line x1="373" y1="186" x2="470" y2="158" stroke="#1f3a5f" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#f4b)"/>
+      </svg>
+    </figure>
+    <p>La Tabla 1 de la sección 3.7 y la Figura 1 son la versión gráfica del mismo razonamiento aplicado al tiempo de estudio. Practica redibujar la FPP de memoria: en las prácticas de este tema hay interpretaciones de tabla y de gráfico que exigen esa habilidad.</p>
+
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El país entero opera bajo escasez y disyuntivas. El <strong>presupuesto público</strong> es el ejemplo mayor: el Estado recauda recursos limitados (impuestos) y debe decidir cuánto destina a educación, salud, seguridad, infraestructura y otros rubros; cada soles adicional dedicado a carreteras es un soles que no va a hospitales. Estas decisiones se discuten cada año en el Congreso al aprobar el Presupuesto Público, y son costo de oportunidad en estado puro. En 3.º y 4.º de secundaria estudiarás el presupuesto y las políticas económicas con detalle.</p>
+    <p>Los <strong>recursos naturales</strong> peruanos también se administran frente a la escasez. Las vedas pesqueras (cierres temporales de la anchoveta y otras especies) son decisiones que renuncian a capturas presentes para conservar el recurso y las capturas futuras: un costo de oportunidad a cambio de sostenibilidad. En las cuencas de la costa, el agua se distribuye entre usos agrícolas, urbanos e industriales mediante autoridades de agua y horarios de riego: cuando el recurso no alcanza, alguien debe priorizar. Y la <strong>tierra agrícola</strong> del valle costero debe decidirse entre cultivos: sembrar mango en una parcela es no sembrar pasto u otro cultivo esa temporada.</p>
+    <p>También el <strong>tiempo</strong> de los peruanos es escaso y se administra con disyuntivas: la jornada que un joven destina a trabajar es la que no dedica a estudiar, y viceversa; muchas familias rurales y urbanas reparten el trabajo de sus miembros entre el campo, la tienda y el colegio. El desarrollo del país, visto así, es la historia de cómo se administran mejor recursos escasos: más educación (mejor recurso humano), más capital e infraestructura, mejor tecnología. Esa historia es la del crecimiento económico que estudiarás en grados superiores.</p>
+
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura es una región donde la escasez de agua se ve con claridad. En una costa desértica, el agua que baja del <strong>río Chira</strong> a través de canales y reservorios riega los valles agrícolas y abastece a las ciudades; las autoridades de riego distribuyen turnos y volúmenes porque el recurso no alcanza para todos los usos al mismo tiempo. Cada decisión de riego tiene su costo de oportunidad: el agua que riega más hectáreas de arroz es agua que no riega mango o pastos; el agua acumulada en temporada de lluvias es seguridad para la estación seca. Los periodos de déficit (el fenómeno de El Niño, los años secos) hacen visible que la gestión de la escasez es también gestión del riesgo.</p>
+    <p>La <strong>tierra</strong> piurana es otro recurso escaso: los valles agrícolas compiten con el crecimiento urbano de Piura, Castilla, Sullana y Talara; cada hectárea urbanizada ya no produce alimentos, y cada hectárea sembrada tiene un costo de oportunidad en expansión de vivienda. El <strong>presupuesto municipal</strong> opera igual: asfaltar una avenida es no repintar todas las aulas; iluminar un parque es no cambiar una franja de desagüe. Y en la vida diaria del estudiante piurano, la escasez de tiempo entre el colegio, las tareas, el trabajo familiar y el deporte obliga a priorizar todas las semanas: el costo de oportunidad de cada tarde elegida es la mejor tarde abandonada.</p>
+
+    <h3>8. Ejercicios resueltos</h3>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1. Calcular un costo de oportunidad</div>
+      <p>Marta tiene S/40 y evalúa tres opciones: un libro de ciencias (S/40), dos entradas al cine (S/40) o ahorrar para una calculadora (S/40). Marta valora más la calculadora, luego el libro y por último el cine. Si compra el libro, ¿cuál es su costo de oportunidad?</p>
+      <ol class="procedimiento">
+        <li>Identificar el recurso escaso: los S/40 (dinero limitado que se usa una sola vez).</li>
+        <li>Ordenar las alternativas abandonadas según la valoración propia de Marta: la mejor abandonada es la calculadora (ahorro).</li>
+        <li>El costo de oportunidad es el valor de la mejor alternativa abandonada: <strong>el ahorro para la calculadora</strong>. El cine no cuenta: era la peor alternativa y seguía disponible.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> comprar el libro le costó S/40 (costo monetario) y la calculadora que no empezó a ahorrar (costo de oportunidad).</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2. Leer la FPP con la Tabla 1</div>
+      <p>Usando la Tabla 1 de la sección 3.7, ¿cuál es el costo de oportunidad para el estudiante de pasar de la combinación C (2 y 2 horas; 15 y 15 puntos) a la combinación B (3 y 1 horas; 17 y 13 puntos)?</p>
+      <ol class="procedimiento">
+        <li>Identificar el cambio: el estudiante mueve una hora de comunicación a matemática.</li>
+        <li>Calcular las ganancias y pérdidas: matemática sube de 15 a 17 (+2 puntos); comunicación baja de 15 a 13 (−2 puntos).</li>
+        <li>El costo de oportunidad de esos 2 puntos de matemática son los 2 puntos de comunicación abandonados.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> entre C y B, cada punto de matemática cuesta aproximadamente un punto de comunicación: la pendiente de la curva encierra el costo de oportunidad.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3. Identificar escasez y disyuntiva en el presupuesto familiar</div>
+      <p>La familia Torres recibe S/600 quincenales (dato hipotético) y debe decidir entre reparar la moto (S/250, necesaria para el trabajo) o pagar un curso de computación del hijo mayor (S/250). Identifica el recurso escaso, la disyuntiva y el costo de oportunidad de cada opción.</p>
+      <ol class="procedimiento">
+        <li>Recurso escaso: los S/600 disponibles, que no alcanzan para ambos gastos (y aún deben cubrir la canasta).</li>
+        <li>Disyuntiva: reparar la moto o pagar el curso; elegir una impide elegir la otra en esta quincena.</li>
+        <li>Costo de oportunidad de reparar la moto: el curso de computación abandonado.</li>
+        <li>Costo de oportunidad de pagar el curso: la moto sin reparar, con el riesgo para el trabajo que eso implica.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> la familia comparará beneficios (ingreso asegurado frente a formación del hijo) y podría buscar alternativas (postergar, financiar, pedir apoyo) que atenúen, pero nunca eliminen, la disyuntiva.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4. La veda pesquera como gestión de la escasez</div>
+      <p>Cada año se decreta vedas temporales para la anchoveta, prohibiendo capturar durante ciertos periodos. Explica esta medida usando escasez, disyuntiva y costo de oportunidad.</p>
+      <ol class="procedimiento">
+        <li>Escasez: el recurso pesquero es limitado; si todos pescan sin límite, las poblaciones disminuyen y la pesca futura cae.</li>
+        <li>Disyuntiva: capturar hoy (beneficio inmediato) o conservar el recurso (beneficio futuro mayor y sostenido).</li>
+        <li>Costo de oportunidad de la veda: las capturas y ventas que se renuncian durante el cierre.</li>
+        <li>Costo de oportunidad de no vedar: el deterioro del recurso, con menos pesca en los años siguientes para todos.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> la veda es una elección social que acepta un costo presente para proteger un beneficio futuro: un costo de oportunidad deliberado y colectivo.</p>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>Las necesidades son ilimitadas y los recursos (naturales, humanos, de capital y el tiempo) son limitados: de ese choque nace la <strong>escasez</strong>.</li>
+      <li>La escasez es relativa y universal; <strong>no es sinónimo de pobreza</strong>: también afecta a los que más tienen.</li>
+      <li>Por la escasez, toda sociedad responde tres preguntas: ¿qué producir?, ¿cómo producir? y ¿para quién producir?</li>
+      <li>Elegir implica <strong>disyuntivas</strong>: toda alternativa escogida excluye a otras.</li>
+      <li>El <strong>costo de oportunidad</strong> es el valor de la <strong>mejor</strong> alternativa abandonada, no la suma de todas.</li>
+      <li>El costo real de una decisión incluye el <strong>costo monetario</strong> (lo que se paga) y el <strong>costo de oportunidad</strong> (lo que se renuncia).</li>
+      <li>La <strong>FPP</strong> muestra las combinaciones eficientes (sobre la curva), ineficientes (dentro) e inalcanzables (fuera) de un recurso escaso.</li>
+      <li>En la FPP, moverse entre puntos tiene un costo de oportunidad; avanzar más en un uso encarece seguir avanzando (costo de oportunidad creciente).</li>
+      <li>Los <strong>incentivos</strong> no cambian la escasez, pero inclinan la comparación entre alternativas y, con ello, las decisiones.</li>
+      <li>El presupuesto público, las vedas pesqueras, el riego y cada decisión familiar son ejemplos del mismo razonamiento: escasez, elección, renuncia.</li>
+    </ul>
+
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+      <tr><th style="width:26%;">Término</th><th>Definición</th></tr>
+      <tr><td>Escasez</td><td>Condición en la que los recursos limitados no alcanzan para todas las necesidades y deseos; es relativa y universal.</td></tr>
+      <tr><td>Recurso</td><td>Medio disponible para producir o satisfacer; incluye recursos naturales, humanos, de capital y el tiempo.</td></tr>
+      <tr><td>Recurso natural</td><td>Recurso que proviene de la naturaleza: tierra, agua, minerales, pesquería, bosques.</td></tr>
+      <tr><td>Recurso humano</td><td>Trabajo, habilidades, tiempo y energía de las personas.</td></tr>
+      <tr><td>Recurso de capital</td><td>Maquinaria, herramientas, equipos y construcciones usados para producir.</td></tr>
+      <tr><td>Pobreza</td><td>Condición social de carencia de ingresos o recursos mínimos para una vida digna; distinta de la escasez.</td></tr>
+      <tr><td>Problema económico</td><td>Decidir cómo usar recursos escasos: qué, cómo y para quién producir.</td></tr>
+      <tr><td>Elección</td><td>Selección de una alternativa frente a otras disponibles, motivada por la escasez.</td></tr>
+      <tr><td>Disyuntiva</td><td>Situación en la que elegir una alternativa implica renunciar a otras que se excluyen entre sí (trade-off).</td></tr>
+      <tr><td>Costo de oportunidad</td><td>Valor de la mejor alternativa que se abandona al tomar una decisión.</td></tr>
+      <tr><td>Costo monetario</td><td>Dinero efectivamente pagado por una decisión (costo explícito).</td></tr>
+      <tr><td>FPP</td><td>Frontera de posibilidades de producción: combinaciones máximas de dos resultados con recursos usados eficientemente.</td></tr>
+      <tr><td>Punto eficiente</td><td>Combinación sobre la FPP: usa todos los recursos; mejorar un resultado exige empeorar otro.</td></tr>
+      <tr><td>Punto ineficiente</td><td>Combinación dentro de la FPP: se desperdician recursos; se puede mejorar sin renunciar a nada.</td></tr>
+      <tr><td>Punto inalcanzable</td><td>Combinación fuera de la FPP: imposible con los recursos actuales.</td></tr>
+      <tr><td>Costo de oportunidad creciente</td><td>Tendencia de la FPP por la que avanzar más en un uso exige renuncias cada vez mayores del otro.</td></tr>
+      <tr><td>Incentivo</td><td>Premio o castigo que inclina la comparación entre alternativas y, con ello, las decisiones.</td></tr>
+      <tr><td>Veda</td><td>Cierre temporal de la captura de una especie para conservar el recurso; ejemplo de costo de oportunidad colectivo.</td></tr>
+    </table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <p>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning.</p>
+    <p>Parkin, M. (2018). <em>Economía</em>. Pearson Educación.</p>
+    <p>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill Interamericana.</p>
+    <p>Las definiciones de escasez, disyuntiva, costo de oportunidad y frontera de posibilidades de producción siguen la presentación estándar de los manuales citados, adaptadas al nivel del grado. Los ejemplos regionales (gestión del agua del río Chira, valles agrícolas, vedas pesqueras) corresponden a prácticas reconocidas de gestión de recursos en el Perú y la región Piura, tratados cualitativamente y con fines didácticos. Todos los datos numéricos de la separata y de los ejercicios son hipotéticos y están rotulados como tales.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 04 de 1.º de secundaria: Escasez y costo de oportunidad. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -60,7 +60,7 @@ Conforme al prompt maestro, si se identifican duplicidades, problemas de secuenc
 
 1. La separata de referencia «Estructuras de mercado» proporcionada por el propietario no está disponible en el entorno actual. Se aplican las características pedagógicas descritas en el prompt maestro (`docs/criterios_pedagogicos.md`, sección 8). Si el propietario la comparte, se incorporará y se actualizará esta nota.
 2. Los documentos oficiales de la institución educativa aún no han sido proporcionados. Se trabaja con el temario provisional y los estándares del prompt maestro. No se elabora un sílabo institucional formal.
-3. Los archivos `index.html` de los temas no existen todavía, conforme a la instrucción de no desarrollar separatas durante la configuración. Se crearán al desarrollar cada tema solicitado por el propietario.
+3. Los archivos HTML de cada tema (separata.html, cuestionario.html, practica_A/B/C.html y apuntes_pizarra.html) se crean al desarrollar cada tema solicitado por el propietario, conforme a la estructura de seis archivos autorizada el 2026-12-01.
 """
 
 
@@ -68,7 +68,7 @@ def main():
     secciones = []
     for dir_grado, grado_display, eje, temas in GRADOS:
         filas = "\n".join(
-            f"| {grado_display} | {num} | {titulo} | Pendiente | index.html (por crear) | {FECHA} | — |"
+            f"| {grado_display} | {num} | {titulo} | Pendiente | separata.html, cuestionario.html, practica_A/B/C.html y apuntes_pizarra.html (por crear) | {FECHA} | — |"
             for carpeta, num, titulo in temas
         )
         secciones.append(

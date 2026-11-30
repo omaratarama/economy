@@ -158,12 +158,17 @@ ECONOMIA_SECUNDARIA/
 │   ├── estandares_html.md
 │   ├── control_de_calidad.md
 │   ├── registro_de_avances.md
-│   └── plantilla_index.html       ← plantilla HTML integral estándar
+│   └── plantillas/                ← plantillas estándar (4 archivos)
 │
 ├── 1RO_SECUNDARIA/
 │   ├── TEMARIO.md
 │   ├── 01_INTRODUCCION_A_LA_ECONOMIA/
-│   │   └── index.html             ← se crea al desarrollar el tema
+│   │   ├── separata.html          ← se crean al desarrollar el tema
+│   │   ├── cuestionario.html
+│   │   ├── practica_A.html
+│   │   ├── practica_B.html
+│   │   ├── practica_C.html
+│   │   └── apuntes_pizarra.html
 │   ├── 02_NECESIDADES_HUMANAS_Y_DESEOS/
 │   └── ... (13 carpetas de temas)
 │
@@ -178,11 +183,11 @@ ECONOMIA_SECUNDARIA/
     └── referencias/               ← registro de fuentes oficiales y enlaces verificados
 ```
 
-### Regla fundamental
+### Regla fundamental (modificada el 2026-12-01 por instrucción del propietario)
 
-**Cada tema tiene un único archivo HTML integral.** No se crean archivos separados para la teoría, el cuestionario, la práctica A, la práctica B, la práctica C o los solucionarios. Todo el material del tema está dentro de su `index.html`. Los documentos Markdown organizan y dirigen el proyecto; no reemplazan a las separatas HTML.
+**Cada tema se organiza en seis archivos HTML dentro de su carpeta:** `separata.html` (separata teórica), `cuestionario.html` (cuestionario de estudio + su solucionario en la zona docente), `practica_A.html`, `practica_B.html` y `practica_C.html` (cada una con su solucionario) y `apuntes_pizarra.html` (material de apoyo docente: secuencia de clase con apuntes por checks, mapa conceptual, gráficos esenciales para la pizarra, tablas cortas o comparativas, errores frecuentes y lista de cotejo de cierre). Esta estructura reemplaza al único archivo `index.html` de la configuración inicial; no se conserva ningún `index.html`. Los documentos Markdown organizan y dirigen el proyecto; no reemplazan a las separatas HTML.
 
-Los archivos `index.html` de los temas se crean únicamente cuando el tema se desarrolla, partiendo de `docs/plantilla_index.html`. La existencia de una carpeta no significa que el tema esté terminado.
+Los seis archivos del tema se crean únicamente cuando el tema se desarrolla, partiendo de las plantillas de `docs/plantillas/`. La existencia de una carpeta no significa que el tema esté terminado.
 
 ## 5. Documentación complementaria (parte de las reglas del proyecto)
 
@@ -194,10 +199,10 @@ Los siguientes documentos desarrollan con detalle las instrucciones de este READ
 | `docs/metodologia_de_investigacion.md` | Proceso de investigación, fuentes prioritarias, reglas de verificación y citación. |
 | `docs/criterios_pedagogicos.md` | Adecuación al grado, claridad didáctica, recursos visuales y separata de referencia. |
 | `docs/estandares_de_evaluacion.md` | Cuestionarios, prácticas A/B/C, ponderación sobre 20, opción múltiple y solucionarios. |
-| `docs/estandares_html.md` | Estructura, diseño y requisitos técnicos del HTML integral de cada tema. |
+| `docs/estandares_html.md` | Estructura de seis archivos por tema, diseño y requisitos técnicos. |
 | `docs/control_de_calidad.md` | Listas de verificación académica, pedagógica, evaluativa y técnica. |
 | `docs/registro_de_avances.md` | Estado de los 65 temas y observaciones pendientes de autorización. |
-| `docs/plantilla_index.html` | Plantilla estándar del HTML integral (base de todos los temas). |
+| `docs/plantillas/` | Plantillas estándar de los seis archivos de cada tema (separata, cuestionario, práctica y apuntes de pizarra). |
 
 **Mantenimiento:** no se duplican innecesariamente las instrucciones. Cada regla se desarrolla en un solo documento y el resto remite a él. Toda modificación se conserva coherente con el resto de la documentación y se registra con fecha.
 
@@ -225,7 +230,7 @@ Resumen operativo (desarrollo completo en `docs/estandares_academicos.md` y `doc
 
 ## 8. Reglas para elaborar separatas
 
-La separata es la **PARTE I** del `index.html` del tema y debe contener, cuando correspondan al tema, los siguientes componentes:
+La separata es el archivo **`separata.html`** del tema y debe contener, cuando correspondan al tema, los siguientes componentes:
 
 1. Encabezado con curso, grado y tema.
 2. Introducción.
@@ -246,7 +251,7 @@ La estructura se adapta a cada tema. No todos los apartados son obligatorios par
 
 ## 9. Reglas para elaborar el cuestionario de estudio
 
-La **PARTE II** del `index.html` contiene el cuestionario de estudio:
+El archivo **`cuestionario.html`** contiene el cuestionario de estudio y, en su zona docente, el solucionario del cuestionario:
 
 - **Entre 30 y 50 preguntas.**
 - Finalidad: reforzar la separata y practicar diferentes formas de razonamiento. No se limita a preguntar definiciones.
@@ -257,11 +262,11 @@ La **PARTE II** del `index.html` contiene el cuestionario de estudio:
 
 ## 10. Reglas para elaborar las prácticas calificadas
 
-Las **PARTES III, IV y V** del `index.html` contienen las prácticas calificadas A, B y C:
+Los archivos **`practica_A.html`, `practica_B.html` y `practica_C.html`** contienen las prácticas calificadas A, B y C, cada una con su solucionario en la zona docente:
 
 - Cada práctica vale un máximo de **20 puntos** y tiene **aproximadamente 20 preguntas** (la cantidad puede variar cuando el contenido lo justifique).
 - No todas las preguntas son de opción múltiple. Se combinan formatos según los aprendizajes evaluados: opción múltiple, completar, relacionar, verdadero o falso, interpretación de gráficos, ejercicios numéricos, análisis de casos, resolución de problemas y razonamiento económico.
-- Las tres versiones están disponibles en el mismo HTML para que el docente elija cuál utilizar.
+- Las tres versiones están disponibles en archivos separados para que el docente elija cuál utilizar.
 - **No son copias con alternativas cambiadas de orden:** evalúan los mismos aprendizajes con dificultad equivalente, mediante preguntas, situaciones y ejercicios diferentes.
 
 **Equivalencia exigida entre versiones:** misma cantidad aproximada de preguntas, mismos aprendizajes evaluados, dificultad equivalente, distribución de puntajes comparable, proporción similar de preguntas conceptuales y aplicativas, preguntas y casos distintos. Ninguna versión puede ser notablemente más sencilla que otra.
@@ -283,29 +288,26 @@ Las **PARTES III, IV y V** del `index.html` contienen las prácticas calificadas
 
 ## 12. Reglas para elaborar los solucionarios
 
-El `index.html` incluye una sección claramente identificada: **MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE**. Contiene:
+Cada prueba incluye, en su propio archivo, una zona claramente identificada: **MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE**. El solucionario del cuestionario y el registro global de claves están en `cuestionario.html`; el solucionario de cada práctica, en su archivo. Cada zona docente contiene:
 
-1. Solucionario del cuestionario de estudio.
-2. Solucionario de la práctica A.
-3. Solucionario de la práctica B.
-4. Solucionario de la práctica C.
-5. Claves de las preguntas de opción múltiple.
-6. Respuestas esperadas de completar.
-7. Correspondencias de relacionar.
-8. Procedimientos de ejercicios numéricos.
-9. Explicaciones de las respuestas (suficientemente claras para comprobar por qué son correctas).
-10. Rúbricas de preguntas abiertas (con respuesta orientativa y elementos que debe contener una respuesta satisfactoria; se admiten respuestas equivalentes que mantengan el significado económico correcto).
-11. Tabla de ponderación de cada práctica.
+1. Solucionario de la prueba correspondiente (cuestionario o práctica A/B/C).
+2. Claves de las preguntas de opción múltiple.
+3. Respuestas esperadas de completar.
+4. Correspondencias de relacionar.
+5. Procedimientos de ejercicios numéricos.
+6. Explicaciones de las respuestas (suficientemente claras para comprobar por qué son correctas).
+7. Rúbricas de preguntas abiertas (con respuesta orientativa y elementos que debe contener una respuesta satisfactoria; se admiten respuestas equivalentes que mantengan el significado económico correcto).
+8. Tabla de ponderación de cada práctica.
 
 **No se presenta únicamente una lista de letras como solucionario.** Reglas detalladas en `docs/estandares_de_evaluacion.md`.
 
 ## 13. Estándares de diseño y estructura HTML
 
-- El HTML es un **formato documental** para lectura, edición, impresión y copia a Word. **No se construye una página web, plataforma educativa ni sistema de evaluación en línea:** sin usuarios, sin bases de datos, sin autenticación, sin funcionalidades innecesarias, sin dependencia de servicios externos, sin archivos separados por sección.
-- Cada `index.html` es un documento HTML completo y válido, con estructura semántica, CSS propio embebido, apertura local sin conexión, presentación ordenada y profesional, legible en pantalla y al imprimir, y que facilita la selección y copia de texto hacia Word.
+- El HTML es un **formato documental** para lectura, edición, impresión y copia a Word. **No se construye una página web, plataforma educativa ni sistema de evaluación en línea:** sin usuarios, sin bases de datos, sin autenticación, sin funcionalidades innecesarias, sin dependencia de servicios externos. La división del tema en seis archivos es una organización documental, no una aplicación web.
+- Cada archivo del tema es un documento HTML completo y válido, con estructura semántica, CSS propio embebido, apertura local sin conexión, presentación ordenada y profesional, legible en pantalla y al imprimir, y que facilita la selección y copia de texto hacia Word.
 - Diseño educativo profesional: encabezados jerarquizados, tipografía legible, espaciado adecuado, tablas organizadas, cuadros de conceptos importantes, diferenciación visual entre teoría, ejemplos y ejercicios, separación clara entre material del estudiante y del docente, y estilos de impresión apropiados.
 - El contenido académico tiene prioridad sobre la apariencia: sin decoraciones excesivas ni colores que dificulten la copia del texto.
-- Todos los temas parten de la plantilla estándar `docs/plantilla_index.html`. Reglas detalladas en `docs/estandares_html.md`.
+- Todos los temas parten de las plantillas estándar de `docs/plantillas/`. Reglas detalladas en `docs/estandares_html.md`.
 
 ## 14. Criterios de control de calidad
 
@@ -332,9 +334,9 @@ Al recibir la solicitud de un tema:
 8. Elaborar los solucionarios.
 9. Verificar las ponderaciones (suma exacta de 20 en cada práctica).
 10. Revisar las alternativas y la distribución de claves.
-11. Construir el HTML integral a partir de la plantilla.
-12. Realizar el control de calidad.
-13. Guardar el archivo en su carpeta correspondiente.
+11. Construir los seis archivos a partir de las plantillas de `docs/plantillas/`.
+12. Realizar el control de calidad y ejecutar `scripts/verificar_tema.py` sobre la carpeta del tema.
+13. Guardar los archivos en su carpeta correspondiente.
 14. Actualizar el registro de avances.
 
 No se avanza por iniciativa propia al siguiente tema. No se generan todos los temas de golpe. No se vuelve a preguntar por las instrucciones generales ya definidas.
@@ -358,11 +360,13 @@ Hasta recibir esos documentos, se trabaja con el temario provisional y los está
 
 ## 18. Estado actual, limitaciones y decisiones pendientes
 
-**Configuración completada (2026-11-30):** 76 carpetas (raíz, docs, recursos con 3 subcarpetas, 5 grados, 65 carpetas de temas), 16 archivos Markdown y 1 plantilla HTML. Los 65 temas figuran como **Pendiente** en `docs/registro_de_avances.md`.
+**Configuración completada (2026-11-30):** 76 carpetas (raíz, docs, recursos con 3 subcarpetas, 5 grados, 65 carpetas de temas), 16 archivos Markdown y 1 plantilla HTML. El estado actual de los 65 temas (4 Completados, 61 Pendientes) se mantiene en `docs/registro_de_avances.md`.
 
 **Limitaciones y decisiones pendientes:**
 
 1. **Separata de referencia «Estructuras de mercado»:** el archivo no está disponible en el entorno actual. Se aplican las características pedagógicas descritas en el prompt maestro. Si el propietario la comparte, se incorporará como referencia y se revisará la documentación pedagógica.
 2. **Documentos oficiales de la institución:** aún no proporcionados. Se trabaja con el temario provisional y los estándares del prompt maestro; no se elabora sílabo institucional formal.
 3. **Observaciones sobre el temario:** registradas en `docs/registro_de_avances.md` (sección final). No modifican nombres ni orden; requieren autorización del propietario.
-4. **Archivos `index.html`:** se crean al desarrollar cada tema solicitado por el propietario. El primer tema desarrollado (1.º-01, Introducción a la Economía) ya fue construido, superó el control de calidad y está registrado como Completado.
+4. **Archivos del tema:** se crean al desarrollar cada tema solicitado por el propietario, en la estructura de seis archivos. Temas desarrollados y completados: 1.º-01 (Introducción a la Economía), 1.º-02 (Necesidades humanas y deseos), 1.º-03 (Bienes y servicios) y 1.º-04 (Escasez y costo de oportunidad), todos superados el control de calidad y registrados como Completados.
+5. **Cambio de estructura autorizado (2026-12-01):** por instrucción del propietario, el material de cada tema se divide en seis archivos (separata.html, cuestionario.html, practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html) en lugar del único `index.html` integral. La documentación maestra (README, `docs/estandares_html.md`, plantillas y scripts) fue actualizada en consecuencia y los temas 1.º-01 y 1.º-02, originalmente integrales, fueron divididos al nuevo formato.
+6. **Repositorio:** el proyecto se sincroniza con el repositorio remoto `economy` (rama principal `main`), sin crear ramas adicionales; los commits se asocian a la cuenta del propietario.

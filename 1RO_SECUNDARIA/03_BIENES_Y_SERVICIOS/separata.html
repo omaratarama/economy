@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 03: Bienes y servicios — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 03 — Bienes y servicios (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 03: Bienes y servicios</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+
+    <h3>1. Introducción</h3>
+    <p>En el Tema 01 aprendimos qué estudia la economía y en el Tema 02 conocimos las necesidades humanas y los deseos. Ahora falta el eslabón que une ambos temas: los satisfactores, es decir, todo aquello que sirve para atender una necesidad o un deseo. Cuando tienes hambre (necesidad) y comes un pan (bien), o cuando necesitas cortarte el pelo (necesidad) y acudes a la barbería (servicio), estás usando satisfactores. La economía llama bienes a los satisfactores materiales y servicios a los satisfactores intangibles.</p>
+    <p>Este tema es clave para todo el curso: cada vez que estudies producción, mercados, precios o consumo, estarás hablando de bienes y servicios. De hecho, la actividad económica de un país se mide sumando el valor de todos los bienes y servicios finales que produce en un año (el Producto Bruto Interno, PBI, que ya presentamos en el Tema 01). Por eso, dominar la diferencia entre bien y servicio, y conocer sus clasificaciones, es una herramienta que usarás durante los cinco años del curso.</p>
+    <p>En esta separata aprenderás qué son los bienes y los servicios, qué características los distinguen, cómo se clasifican según su origen, su destino, su durabilidad y sus relaciones entre sí, y verás ejemplos abundantes de la vida peruana y piurana. Al final, deberías poder clasificar sin error cualquier producto que veas en tu casa, en el colegio o en el mercado.</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li><strong>Definir</strong> con precisión los conceptos de satisfactor, bien y servicio, y explicar la diferencia entre ambos.</li>
+      <li><strong>Explicar</strong> las características de los servicios (intangibilidad, inseparabilidad, heterogeneidad y caducidad) con ejemplos propios.</li>
+      <li><strong>Clasificar</strong> los bienes según su origen (libres o económicos), su destino (de consumo, de capital o intermedios), su durabilidad (durables, no durables y perecibles) y sus relaciones (sustitutos y complementarios).</li>
+      <li><strong>Distinguir</strong> bienes públicos y bienes privados, y reconocer ejemplos peruanos de cada uno.</li>
+      <li><strong>Identificar</strong> bienes y servicios en situaciones económicas reales de la vida cotidiana, del Perú y de la región Piura.</li>
+      <li><strong>Interpretar</strong> tablas y esquemas que muestran la producción, distribución y consumo de bienes y servicios.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+
+    <h4>3.1 De las necesidades a los satisfactores</h4>
+    <p>En el Tema 02 vimos que las necesidades son carencias que sentimos y deseamos superar, que son ilimitadas en número y que se renuevan constantemente. La pregunta natural es: ¿cómo las atendemos? La respuesta son los <strong>satisfactores</strong>: todos los medios capaces de atender una necesidad o un deseo. Un satisfactor puede ser un objeto físico (el pan que calma el hambre), una actividad (la clase que reduce tu ignorancia sobre un tema) o incluso una situación (el descanso que elimina la fatiga).</p>
+    <p>La economía agrupa los satisfactores en dos grandes categorías, según su naturaleza material. Los <strong>bienes</strong> son objetos: tienen cuerpo, ocupan espacio, se pueden tocar, guardar y comprar. Los <strong>servicios</strong> son actividades o esfuerzos: no tienen cuerpo físico, se realizan para alguien y se consumen en el momento en que se prestan. Esta distinción parece sencilla, pero tiene consecuencias económicas importantes que veremos en las próximas secciones.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Satisfactor:</strong> todo medio, material o inmaterial, capaz de atender una necesidad o un deseo humano. Los satisfactores materiales son los bienes; los satisfactores inmateriales son los servicios.</p>
+    </div>
+
+    <h4>3.2 ¿Qué es un bien?</h4>
+    <p>Un <strong>bien</strong> es todo objeto material, tangible, capaz de satisfacer, de manera directa o indirecta, una necesidad humana. Un cuaderno satisface la necesidad de escribir y estudiar; un pan satisface el hambre; una casa satisface la necesidad de abrigo y protección. La palabra "tangible" significa que el bien tiene existencia física: se puede tocar, medir, pesar y almacenar. Un bien se produce, luego se puede guardar durante cierto tiempo (con mayor o menor duración), transferirse de un dueño a otro mediante la compra-venta y consumirse después de haberlo comprado.</p>
+    <p>Fíjate en la expresión "de manera directa o indirecta". Un bien puede satisfacer una necesidad por sí mismo (el pan se come y calma el hambre: satisfacción directa) o puede servir para producir otros bienes (una amasadora no se come, pero sirve para producir panes: satisfacción indirecta). Esta observación, que parece un detalle, funda una de las clasificaciones más importantes del tema: bienes de consumo y bienes de capital, que estudiaremos en la sección 3.7.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Bien:</strong> objeto material y tangible que satisface una necesidad humana directa o indirectamente. Ejemplos: un pan, un cuaderno, una bicicleta, una casa, una máquina industrial.</p>
+    </div>
+
+    <h4>3.3 ¿Qué es un servicio?</h4>
+    <p>Un <strong>servicio</strong> es una actividad o un trabajo, intangible, que una persona o institución realiza para satisfacer una necesidad de otra, y que se consume mientras se presta. Cuando un médico atiende a un paciente, un profesor enseña a sus estudiantes, un chofer traslada pasajeros o un banco guarda el dinero de sus clientes, todos están prestando servicios. Nadie puede llevarse a casa "la consulta médica": la lleva a cabo y la aprovecha en el momento en que ocurre.</p>
+    <p>La teoría económica identifica <strong>cuatro características</strong> que distinguen a los servicios de los bienes. Primera, la <strong>intangibilidad</strong>: no tienen forma física; no se pueden tocar, pesar ni ver antes de recibirlos. Segunda, la <strong>inseparabilidad</strong>: su producción y su consumo ocurren al mismo tiempo y en el mismo lugar; la clase existe mientras el profesor enseña y el estudiante aprende. Tercera, la <strong>heterogeneidad o variabilidad</strong>: dos servicios "iguales" nunca son exactamente idénticos; una clase de hoy no será idéntica a la de mañana, ni dos cortes de pelo del mismo barbero serán idénticos entre sí, porque intervienen personas. Cuarta, la <strong>caducidad o perecibilidad</strong>: no se pueden almacenar; un asiento vacío de un bus de hoy es un servicio perdido para siempre, que no se puede "guardar" para venderlo mañana.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Servicio:</strong> actividad intangible que se presta para satisfacer una necesidad y se consume mientras se realiza. Sus cuatro características: intangibilidad, inseparabilidad, heterogeneidad y caducidad.</p>
+    </div>
+
+    <h4>3.4 Utilidad, valor y precio</h4>
+    <p>¿Por qué alguien está dispuesto a pagar por un bien o un servicio? Porque posee <strong>utilidad</strong>: la capacidad de satisfacer una necesidad. El pan tiene utilidad porque alimenta; la clase de matemática tiene utilidad porque enseña. Sin utilidad, nadie pediría un producto y no existiría su mercado. La utilidad no es una propiedad física del objeto, sino una relación entre el objeto y la persona: un zapatillo de tacón alto tiene utilidad para quien lo usa, pero ninguna para quien jamás lo vestiría.</p>
+    <p>De la utilidad se deriva el <strong>valor</strong>. Los economistas distinguen dos sentidos. El <strong>valor de uso</strong> es la capacidad de un bien para servir a una necesidad del propio dueño: el valor que tiene el pan para quien lo va a comer. El <strong>valor de cambio</strong> es la proporción en la que un bien puede cambiarse por otro: cuántos panes valen una libreta. En las economías modernas, el valor de cambio se expresa en dinero mediante el <strong>precio</strong>, que es la cantidad de dinero que se paga para adquirir un bien o un servicio. Un mismo bien puede tener un valor de uso alto para una persona (el abrigo para quien tiene frío) y un precio bajo en el mercado, o al revés: los diamantes tienen precio altísimo pero poca utilidad práctica cotidiana. Esta aparente paradoja, discutida desde Adam Smith, se resuelve estudiando la escasez: el precio refleja también cuánto cuesta obtener el bien y cuánta gente lo busca.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Utilidad:</strong> capacidad de un bien o servicio para satisfacer una necesidad. <strong>Valor de uso:</strong> utilidad directa para quien lo posee. <strong>Valor de cambio:</strong> proporción en la que se puede intercambiar por otros bienes, expresada normalmente como precio.</p>
+    </div>
+
+    <h4>3.5 La cadena económica: producción, distribución y consumo</h4>
+    <p>Todo bien o servicio recorre, en mayor o menor grado, tres etapas que conectan a los agentes económicos que conociste en el Tema 01. La <strong>producción</strong> es la creación del bien o del servicio: la cosecha del mango, la fabricación del cuaderno, la clase del profesor, la atención del médico. La producen las empresas, el Estado y los trabajadores autónomos, combinando recursos (tierra, trabajo, capital). La <strong>distribución</strong> es el proceso que lleva los bienes y servicios desde el productor hasta el consumidor: el transporte, el almacenamiento en bodegas y almacenes, la venta al por mayor y al por menor en mercados y tiendas. El <strong>consumo</strong> es el uso final del bien o servicio para satisfacer la necesidad: comer el pan, usar el cuaderno, aprovechar la clase.</p>
+    <p>Esta cadena explica, por ejemplo, por qué un mango cosechado en Sullana puede venderse en Lima días después: entre la cosecha (producción) y el desayuno del limeño (consumo) intervinieron camiones, intermediarios mayoristas, el mercado mayorista y la bodeguita de barrio (distribución). Cada etapa añade trabajo y, por lo general, también costo, que se refleja en el precio final. Cuando en el Tema 08 de este año estudies el intercambio y el comercio, volverás sobre esta cadena con más detalle.</p>
+
+    <h4>3.6 Bienes libres y bienes económicos</h4>
+    <p>Según su origen y la forma en que se obtienen, los bienes se dividen en dos grupos. Los <strong>bienes libres</strong> (o bienes gratuitos) son aquellos que existen en abundancia en la naturaleza y se obtienen sin trabajo ni pago: el aire que respiramos, la luz del sol, el viento. Son bienes porque satisfacen necesidades, pero son "libres" porque su obtención no exige renunciar a nada: hay suficiente para todos, y tomarlos no priva a nadie. Recuerda del Tema 01: si algo abunda sin límite, no hay que elegir ni pagar.</p>
+    <p>Los <strong>bienes económicos</strong> son todos los demás: los que son escasos respecto de las necesidades y cuya obtención exige trabajo, recursos y, por lo general, un pago. Casi todo lo que compras, produces o usas a diario es un bien económico: el pan, el cuaderno, el agua embotellada, incluso el agua potable entubada, que exige plantas de tratamiento, tuberías y personal. La regla es la escasez: cuando un bien abundante (libre) se vuelve escaso, se convierte en bien económico. El aire de la ciudad es libre, pero el oxígeno embotellado para clínicas es un bien económico; el agua del río es libre, pero el agua tratada y entubada es un servicio económico que se paga.</p>
+    <div class="caja">
+      <div class="rotulo">Advertencia conceptual</div>
+      <p>Lo que vuelve "económico" a un bien no es que cueste dinero, sino que sea <strong>escaso</strong> y que requiera esfuerzo para obtenerlo. Un bien puede ser gratuito en un lugar y económico en otro: el agua de lluvia en la selva es casi libre; en una ciudad costera del desierto como Piura, el agua entubada es un servicio que cuesta producir y se factura.</p>
+    </div>
+
+    <h4>3.7 Bienes de consumo, bienes de capital y bienes intermedios</h4>
+    <p>Según el <strong>destino</strong> que tienen, los bienes económicos se clasifican en tres grupos. Los <strong>bienes de consumo</strong> (también llamados bienes finales) son los que satisfacen directamente las necesidades del consumidor: el pan que se come, la chompa que se viste, el libro que se lee. Los <strong>bienes de capital</strong> (o bienes de producción) son los que no se consumen directamente, sino que sirven para producir otros bienes: las máquinas, las herramientas, las camionetas de reparto, las computadoras de la empresa, los edificios industriales. No satisfacen necesidades de manera directa; su "consumo" es colaborar en la producción.</p>
+    <p>Los <strong>bienes intermedios</strong> son los que se transforman o se integran dentro de otros bienes durante la producción: la harina que se convierte en pan, la tela que se convierte en chompa, el cuero que se convierte en zapatos. Se diferencian del bien de capital en que el intermedio "desaparece" dentro del producto final, mientras que la máquina permanece y sirve para muchos ciclos de producción. Un mismo objeto puede ser de consumo o de capital según su uso: la computadora de tu casa es un bien de consumo; la computadora de la gerencia de una empresa es un bien de capital. Lo que clasifica al bien es su destino, no el objeto en sí.</p>
+    <div class="caja ejemplo">
+      <div class="rotulo">Ejemplo desarrollado</div>
+      <p>Una panadería piurana compra harina (bien intermedio: se transformará en pan), una amasadora (bien de capital: producirá panes durante años), y paga electricidad y el alquiler del local (servicios que sostienen la producción). El pan que vende en su mostrador es un bien de consumo. Nota cómo la misma cadena contiene los tres tipos de bienes y varios servicios.</p>
+    </div>
+
+    <h4>3.8 Bienes durables, no durables y perecibles</h4>
+    <p>Según su <strong>durabilidad</strong>, es decir, según cuánto tiempo un bien puede usarse después de comprarlo, distinguimos tres grupos. Los <strong>bienes durables</strong> se usan muchas veces durante un periodo largo: una bicicleta, un refrigerador, un libro, un mueble. Los <strong>bienes no durables</strong> se agotan con uno o pocos usos: un pan, un cuaderno (que se termina al usarse), un lápiz, la gasolina. Dentro de los no durables destacan los <strong>bienes perecibles</strong>, que se dañan o descomponen con rapidez y exigen consumirse pronto o conservarse con refrigeración: las frutas, la leche fresca, el pescado fresco. Los bienes perecibles son un desafío de distribución: deben transportarse rápido y en buenas condiciones, lo que encarece su venta lejos del lugar de producción.</p>
+    <p>Esta clasificación explica comportamientos económicos cotidianos. Las familias compran con frecuencia los no durables (semanal o diariamente) y de vez en cuando los durables (cada varios años, por su mayor precio). Los comercios de barrio (bodegas, mercaditos) venden sobre todo no durables; los centros comerciales y las casas de electrodomésticos venden durables. Y en el campo, la cosecha perecible se vende rápido en el mercado local o se procesa (se congela, se envasa, se deshidrata) para alargar su vida útil y su mercado.</p>
+
+    <h4>3.9 Bienes sustitutos y bienes complementarios</h4>
+    <p>Los bienes se relacionan entre sí de dos maneras fundamentales. Los <strong>bienes sustitutos</strong> son los que pueden reemplazarse entre sí para satisfacer la misma necesidad: el arroz y el fideo como base del almuerzo, el bus y el mototaxi para trasladarse, el té y el café para despertar. Si el precio de uno sube mucho, muchos consumidores pasan al otro: la sustitución es una de las respuestas más comunes ante los cambios de precios, y la estudiaremos con detalle cuando veamos la demanda en 2.º de secundaria.</p>
+    <p>Los <strong>bienes complementarios</strong> son los que se usan juntos para satisfacer la necesidad: el pan y el queso para el desayuno, la laptop y su cargador, la impresora y sus tintas, el gas y la cocina. Cuando dos bienes son complementarios, el uso de uno arrastra el uso del otro: si el precio de las impresoras sube tanto que se compran menos impresoras, también se venderán menos tintas. Identificar sustitutos y complementarios es una habilidad de razonamiento económico que se practica en este tema y se aplica durante todo el curso.</p>
+
+    <h4>3.10 Tipos de servicios</h4>
+    <p>Los servicios también se agrupan por su naturaleza. Los <strong>servicios personales</strong> atienden directamente a la persona: la clase del profesor, la consulta del médico, el corte de pelo, el transporte en bus o mototaxi. Los <strong>servicios comerciales y financieros</strong> apoyan la actividad de compra-venta y el manejo del dinero: el transporte de carga, el almacenamiento, la publicidad, las cuentas de ahorro y los préstamos de los bancos, el cambio de moneda en las casas de cambio. Los <strong>servicios públicos</strong> son los que presta el Estado (o empresas con concesión estatal) para toda la población: la educación en los colegios públicos, la atención en los centros de salud, el alumbrado, la limpieza de calles, el agua potable y el saneamiento.</p>
+    <p>Los servicios tienen enorme peso en la economía peruana moderna: buena parte del Producto Bruto Interno del país corresponde a servicios (comercio, transporte, comunicaciones, banca, educación, salud), y la mayoría de los empleos urbanos se relaciona con prestarlos. En 3.º de secundaria estudiarás los sectores económicos del Perú y volverás a encontrar esta división entre lo que se produce como bien y lo que se presta como servicio.</p>
+
+    <h4>3.11 Bienes públicos y bienes privados</h4>
+    <p>Una última clasificación, que introducimos aquí y que profundizarás en grados superiores, distingue según quién puede usar el bien y quién lo provee. Los <strong>bienes públicos</strong> son aquellos cuyo uso por una persona no impide el uso por otras, y de los que es difícil excluir a alguien: el alumbrado público, la señal de radio abierta, la limpieza de una plaza, la defensa nacional. Los <strong>bienes privados</strong> son los que pertenecen a alguien en particular y cuyo uso se restringe a quien los compra: tu cuaderno, la cena de tu familia, la moto del repartidor. El Estado provee bienes públicos (o casi públicos) porque el mercado, por sí solo, tiende a producirlos en cantidad insuficiente: nadie pagaría voluntariamente por el alumbrado de la esquina si puede beneficiarse sin pagar.</p>
+    <p>Cuidado con una confusión frecuente: "servicio público" y "bien público" no son sinónimos exactos. Un servicio público (como el agua entubada) puede cobrarse por consumo y puede gestionarse mediante empresas concesionarias; un bien público puro (como el alumbrado) se beneficia a todos sin poder cobrar por persona. En 4.º y 5.º de secundaria retomarás esta distinción cuando estudies el rol del Estado y las fallas del mercado.</p>
+
+    <h3>4. Clasificaciones y características</h3>
+    <p>Los cuadros comparativos siguientes resumen las clasificaciones estudiadas. Úsalos para repasar y para comprobar tus respuestas en los ejercicios: clasificar correctamente exige decidir el criterio primero (origen, destino, durabilidad, relación, acceso) y solo después ubicar el bien.</p>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Bien y servicio (síntesis de la distinción básica)</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Bien</th><th>Servicio</th></tr>
+      <tr><td>Naturaleza</td><td>Objeto material tangible.</td><td>Actividad o trabajo intangible.</td></tr>
+      <tr><td>Almacenamiento</td><td>Se puede guardar y vender después.</td><td>No se almacena; se consume al prestarse.</td></tr>
+      <tr><td>Producción y consumo</td><td>Pueden separarse en el tiempo (se produce hoy, se consume mañana).</td><td>Simultáneos e inseparables.</td></tr>
+      <tr><td>Uniformidad</td><td>Unidades idénticas de una misma marca.</td><td>Variable (heterogéneo): depende de quién lo presta.</td></tr>
+      <tr><td>Ejemplos</td><td>Pan, cuaderno, bicicleta, casa.</td><td>Clase, consulta médica, transporte, depósito bancario.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Bienes libres y bienes económicos</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Bien libre</th><th>Bien económico</th></tr>
+      <tr><td>Disponibilidad</td><td>Abundante frente a las necesidades.</td><td>Escaso frente a las necesidades.</td></tr>
+      <tr><td>Forma de obtenerlo</td><td>Directamente de la naturaleza, sin esfuerzo.</td><td>Exige trabajo, recursos y, normalmente, pago.</td></tr>
+      <tr><td>Precio</td><td>No tiene precio de mercado.</td><td>Tiene precio, porque costó producirlo.</td></tr>
+      <tr><td>Ejemplos</td><td>Aire, luz del sol, viento.</td><td>Pan, cuaderno, agua entubada, oxígeno medicinal.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Bienes según su destino</caption>
+      <tr><th style="width:22%;">Tipo</th><th>¿Para qué sirve?</th><th>¿Qué pasa con él al usarse?</th><th>Ejemplos</th></tr>
+      <tr><td>Bien de consumo (final)</td><td>Satisface directamente la necesidad del consumidor.</td><td>Se consume en su uso.</td><td>Pan, chompa, libro, refrigerador.</td></tr>
+      <tr><td>Bien de capital</td><td>Produce otros bienes o servicios.</td><td>Permanece y sirve en muchos ciclos de producción.</td><td>Amasadora, camioneta de reparto, computadora de oficina.</td></tr>
+      <tr><td>Bien intermedio</td><td>Se transforma o se integra en otro bien.</td><td>Desaparece dentro del producto final.</td><td>Harina, tela, cuero, madera.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Bienes según su durabilidad</caption>
+      <tr><th style="width:22%;">Tipo</th><th>Cantidad de usos</th><th>Frecuencia típica de compra</th><th>Ejemplos</th></tr>
+      <tr><td>Durable</td><td>Muchos usos, largo periodo.</td><td>Cada varios años.</td><td>Bicicleta, refrigerador, mueble, libro.</td></tr>
+      <tr><td>No durable</td><td>Uno o pocos usos.</td><td>Diaria o semanal.</td><td>Pan, lápiz, gasolina, cuaderno.</td></tr>
+      <tr><td>Perecible</td><td>Uno o pocos usos; se descompone rápido.</td><td>Diaria; exige conservación.</td><td>Frutas, leche fresca, pescado fresco.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 5. Bienes sustitutos y bienes complementarios</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Sustitutos</th><th>Complementarios</th></tr>
+      <tr><td>Relación</td><td>Se reemplazan entre sí: satisfacen la misma necesidad.</td><td>Se usan juntos: se necesitan mutuamente.</td></tr>
+      <tr><td>Efecto del precio</td><td>Si sube el precio de uno, crece la compra del otro.</td><td>Si sube el precio de uno, cae la compra de ambos.</td></tr>
+      <tr><td>Ejemplos</td><td>Arroz y fideo; bus y mototaxi; té y café.</td><td>Pan y queso; impresora y tinta; cocina y balón de gas.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 6. Bienes públicos y bienes privados</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Bien público</th><th>Bien privado</th></tr>
+      <tr><td>¿Quién lo usa?</td><td>Todos; el uso de uno no impide el de otros.</td><td>Su dueño o quienes él autorice.</td></tr>
+      <tr><td>¿Quién lo provee?</td><td>Habitualmente el Estado.</td><td>Empresas y personas.</td></tr>
+      <tr><td>¿Cómo se paga?</td><td>Vía impuestos y presupuesto público.</td><td>Precio pagado por el comprador.</td></tr>
+      <tr><td>Ejemplos</td><td>Alumbrado público, plaza limpia, señal de radio abierta.</td><td>Cuaderno, cena familiar, moto de reparto.</td></tr>
+    </table>
+
+    <h3>5. Gráficos y esquemas</h3>
+    <p>Los dos esquemas siguientes resumen el lugar de los bienes y servicios en el proceso económico y sus clasificaciones. Estúdialos junto con los cuadros de la sección 4: el primero explica <em>de dónde salen</em> los bienes y servicios; el segundo, <em>cómo se organizan</em>.</p>
+
+    <figure class="grafico">
+      <figcaption><strong>Figura 1. De la necesidad al satisfactor.</strong> Toda actividad económica parte de una necesidad (Tema 02). Para atenderla se recurre a un satisfactor, que puede ser material (bien) o inmaterial (servicio). La satisfacción obtenida genera bienestar y, como las necesidades se renuevan, el ciclo vuelve a comenzar. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="240" viewBox="0 0 780 240" role="img" aria-label="De la necesidad al satisfactor">
+        <defs>
+          <marker id="f1a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="30" y="60" width="170" height="70" rx="8" fill="#1f3a5f" stroke="#1f3a5f"/>
+        <text x="115" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#ffffff">NECESIDAD</text>
+        <text x="115" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#ffffff">carencia sentida</text>
+        <text x="115" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#ffffff">(ej.: tener hambre)</text>
+        <line x1="200" y1="95" x2="260" y2="95" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#f1a)"/>
+        <text x="230" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#1f3a5f">motiva</text>
+        <rect x="262" y="60" width="180" height="70" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="352" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">SATISFACTOR</text>
+        <text x="352" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">medio que atiende</text>
+        <text x="352" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">la necesidad</text>
+        <line x1="442" y1="80" x2="520" y2="52" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#f1a)"/>
+        <line x1="442" y1="110" x2="520" y2="150" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#f1a)"/>
+        <rect x="522" y="18" width="238" height="62" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="641" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">BIEN (material)</text>
+        <text x="641" y="58" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">un pan, un cuaderno,</text>
+        <text x="641" y="72" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">una bicicleta</text>
+        <rect x="522" y="120" width="238" height="62" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="641" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#5b3d86">SERVICIO (intangible)</text>
+        <text x="641" y="160" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">una clase, una consulta,</text>
+        <text x="641" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">un viaje en bus</text>
+        <line x1="641" y1="182" x2="641" y2="204" stroke="#3c6e3c" stroke-width="1.5" marker-end="url(#f1a)"/>
+        <rect x="470" y="206" width="290" height="26" rx="6" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.4"/>
+        <text x="615" y="224" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">NECESIDAD SATISFECHA</text>
+        <line x1="470" y1="219" x2="115" y2="219" stroke="#1f3a5f" stroke-width="1.3" stroke-dasharray="6 4"/>
+        <line x1="115" y1="219" x2="115" y2="130" stroke="#1f3a5f" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#f1a)"/>
+        <text x="292" y="212" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#39414e">la necesidad se renueva: el ciclo económico continúa</text>
+      </svg>
+    </figure>
+
+    <figure class="grafico">
+      <figcaption><strong>Figura 2. Mapa de clasificación de los bienes económicos.</strong> Un mismo bien puede ubicarse en varias clasificaciones a la vez, porque cada rama usa un criterio distinto: el destino (para quién o para qué), la durabilidad (cuánto dura), la relación con otros bienes (sustituto o complementario) y el acceso (público o privado). Ejemplo de lectura: un refrigerador es un bien económico, de consumo, durable y privado. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="330" viewBox="0 0 780 330" role="img" aria-label="Mapa de clasificación de los bienes económicos">
+        <defs>
+          <marker id="f2a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="290" y="12" width="200" height="40" rx="8" fill="#1f3a5f" stroke="#1f3a5f"/>
+        <text x="390" y="37" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#ffffff">BIENES ECONÓMICOS</text>
+        <line x1="390" y1="52" x2="390" y2="74" stroke="#1f3a5f" stroke-width="1.5"/>
+        <line x1="110" y1="74" x2="670" y2="74" stroke="#1f3a5f" stroke-width="1.5"/>
+        <line x1="110" y1="74" x2="110" y2="94" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#f2a)"/>
+        <line x1="300" y1="74" x2="300" y2="94" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#f2a)"/>
+        <line x1="480" y1="74" x2="480" y2="94" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#f2a)"/>
+        <line x1="670" y1="74" x2="670" y2="94" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#f2a)"/>
+        <text x="110" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#39414e">criterio: destino</text>
+        <text x="300" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#39414e">criterio: durabilidad</text>
+        <text x="480" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#39414e">criterio: relación</text>
+        <text x="670" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#39414e">criterio: acceso</text>
+        <rect x="30" y="96" width="160" height="58" rx="6" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.5"/>
+        <text x="110" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">Según destino</text>
+        <text x="110" y="132" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">consumo, capital,</text>
+        <text x="110" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">intermedios</text>
+        <rect x="220" y="96" width="160" height="58" rx="6" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.5"/>
+        <text x="300" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">Según durabilidad</text>
+        <text x="300" y="132" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">durables, no durables,</text>
+        <text x="300" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">perecibles</text>
+        <rect x="410" y="96" width="140" height="58" rx="6" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.5"/>
+        <text x="480" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">Según relación</text>
+        <text x="480" y="132" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">sustitutos,</text>
+        <text x="480" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">complementarios</text>
+        <rect x="580" y="96" width="180" height="58" rx="6" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.5"/>
+        <text x="670" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">Según acceso</text>
+        <text x="670" y="132" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">públicos,</text>
+        <text x="670" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">privados</text>
+        <line x1="110" y1="154" x2="110" y2="184" stroke="#3c6e3c" stroke-width="1.3" marker-end="url(#f2a)"/>
+        <line x1="300" y1="154" x2="300" y2="184" stroke="#3c6e3c" stroke-width="1.3" marker-end="url(#f2a)"/>
+        <line x1="480" y1="154" x2="480" y2="184" stroke="#3c6e3c" stroke-width="1.3" marker-end="url(#f2a)"/>
+        <line x1="670" y1="154" x2="670" y2="184" stroke="#3c6e3c" stroke-width="1.3" marker-end="url(#f2a)"/>
+        <rect x="35" y="186" width="150" height="52" rx="6" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.3"/>
+        <text x="110" y="206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c" font-weight="bold">Ejemplo: pan</text>
+        <text x="110" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">de consumo, no durable</text>
+        <rect x="230" y="186" width="140" height="52" rx="6" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.3"/>
+        <text x="300" y="206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c" font-weight="bold">Ejemplo: refrigerador</text>
+        <text x="300" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">durable</text>
+        <rect x="425" y="186" width="110" height="52" rx="6" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.3"/>
+        <text x="480" y="206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c" font-weight="bold">Ejemplo: té/café</text>
+        <text x="480" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">sustitutos</text>
+        <rect x="615" y="186" width="110" height="52" rx="6" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.3"/>
+        <text x="670" y="206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c" font-weight="bold">Ejemplo: alumbrado</text>
+        <text x="670" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">público</text>
+        <text x="390" y="272" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#39414e">Lectura completa de un ejemplo: el refrigerador de una familia es un bien económico,</text>
+        <text x="390" y="289" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#39414e">de consumo, durable y privado; la amasadora de una panadería es un bien económico,</text>
+        <text x="390" y="306" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#39414e">de capital, durable y privado.</text>
+      </svg>
+    </figure>
+
+    <table class="datos">
+      <caption>Tabla 1. Ejemplos peruanos de bienes y servicios por clasificación (selección ilustrativa)</caption>
+      <tr><th style="width:26%;">Clasificación</th><th>Ejemplos peruanos</th></tr>
+      <tr><td>Bien de consumo, no durable y perecible</td><td>El mango piurano, el pescado fresco de Paita, la leche fresca, el pan de la mañana.</td></tr>
+      <tr><td>Bien de consumo, durable</td><td>La cerámica de Chulucanas, la filigrana de plata de Catacaos, un televisor, una bicicleta.</td></tr>
+      <tr><td>Bien de capital</td><td>El tractor de un fundo agrícola, la amasadora de una panadería, la lancha de un pescador, la computadora de una oficina.</td></tr>
+      <tr><td>Bien intermedio</td><td>La harina de la panadería, la tela del taller de confecciones, el cuero del zapatero, la madera del carpintero.</td></tr>
+      <tr><td>Servicio personal</td><td>La clase del profesor, la consulta del centro de salud, el corte de pelo, el transporte en mototaxi.</td></tr>
+      <tr><td>Servicio comercial o financiero</td><td>El transporte de carga, el depósito en una caja municipal, el envío de remesas, la publicidad.</td></tr>
+      <tr><td>Servicio público</td><td>La educación en el colegio estatal, el alumbrado de la plaza, la limpieza de calles, el agua entubada.</td></tr>
+      <tr><td>Bienes sustitutos</td><td>Arroz y fideo como guarnición; bus y mototaxi; gas natural y balón de gas.</td></tr>
+      <tr><td>Bienes complementarios</td><td>Pan y queso del desayuno; cocina y balón de gas; celular y plan de datos.</td></tr>
+    </table>
+    <p>Nota: la lista es ilustrativa y cualitativa; no incluye estadísticas. Los ejemplos de productos regionales (mango, cerámica de Chulucanas, filigrana de Catacaos, pesca de Paita) corresponden a actividades económicas reconocidas de la región Piura y se usan con fines didácticos.</p>
+
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>La vida económica peruana se organiza alrededor de bienes y servicios. En cada ciudad, los <strong>mercaditos y bodegas</strong> venden sobre todo bienes de consumo no durables: alimentos, artículos de limpieza, útiles escolares. Los <strong>centros comerciales</strong> combinan la venta de bienes durables (electrodomésticos, tecnología, muebles) con una gama enorme de servicios: restaurantes, cines, bancos, farmacias. Los <strong>mercados de abastos</strong>, herederos de la tradición comercial del país, concentran bienes perecibles que llegan cada madrugada desde los valles agrícolas y el mar, y muestran con claridad la cadena producción-distribución-consumo de la sección 3.5.</p>
+    <p>El <strong>Estado</strong> produce y financia servicios públicos esenciales: educación en los colegios públicos, salud en los establecimientos del Ministerio de Salud, alumbrado y limpieza en las municipalidades, agua y saneamiento mediante empresas concesionarias. Las <strong>empresas privadas</strong> producen la mayor variedad de bienes (agroindustria, manufactura, construcción) y prestan servicios (banca, telecomunicaciones, transporte). El conjunto de todos los bienes y servicios finales producidos en el país durante un año, valorado en dinero, es el Producto Bruto Interno, el indicador macroeconómico que presentamos en el Tema 01 y que estudiarás a fondo en 3.º de secundaria.</p>
+    <p>El Perú es, además, un país <strong>exportador de bienes</strong> con ventajas naturales y productivas: minerales (cobre, oro), productos agrícolas y agroindustriales (mango, espárrago, café, cacao, arándanos), pesca (harina y aceite de pescado) y manufacturas (textiles). También exporta <strong>servicios</strong>, sobre todo turísticos: los visitantes extranjeros que recorren Cusco, Arequipa o el norte pagan servicios de alojamiento, alimentación, transporte y guianza. Esta combinación de bienes y servicios explica el perfil del comercio exterior peruano que analizarás en los grados superiores.</p>
+
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>La región Piura ofrece ejemplos claros de todas las clasificaciones de este tema. En la <strong>producción agrícola</strong>, el mango del valle del San Lorenzo y el limón de Chulucanas son bienes de consumo, no durables y perecibles: deben venderse o procesarse con rapidez, y por eso la agroexportadora empaca, enfría y transporta en cadena de frío (bienes de capital y servicios de logística que alargan la vida del bien y amplían su mercado hasta el extranjero). La <strong>artesanía</strong> de Catacaos (filigrana de plata) y de Chulucanas (cerámica de Morropón) son bienes de consumo durables, incluso coleccionables, cuya producción combina trabajo especializado (servicio del artesano) con materias primas (bienes intermedios: plata, arcilla).</p>
+    <p>El <strong>comercio piurano</strong> muestra la distribución en acción: los productos del valle llegan al Mercado Principal de Piura y a los mercadillos de los distritos; las bodegas y las tiendas de barrio venden al por menor; las ferias y los mercados temáticos venden bienes artesanales a locales y turistas. Los <strong>servicios</strong> tienen gran peso regional: el transporte urbano en mototaxi, la banca en cajas municipales y agentes, la educación pública y privada, el turismo en Catacaos, Colán y Máncora (alojamiento, restaurantes, recreación). Y el <strong>agua</strong> es el ejemplo perfecto de bien que se vuelve económico: en una región de clima seco y con déficit de lluvias, el agua entubada exige captación, tratamiento y redes de distribución, y se factura como servicio público por consumo.</p>
+
+    <h3>8. Ejercicios resueltos</h3>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1. Clasificar bienes y servicios</div>
+      <p>Clasifica los siguientes elementos: (a) un cuaderno; (b) la clase de historia de hoy; (c) la harina de una panadería; (d) el horno de la panadería; (e) el aire de la calle; (f) el oxígeno medicinal de una clínica.</p>
+      <ol class="procedimiento">
+        <li>Para cada elemento, pregúntate: ¿es objeto o actividad? ¿es escaso y requiere esfuerzo? ¿qué destino tiene?</li>
+        <li>(a) Es un objeto tangible que se usa para estudiar: <strong>bien de consumo</strong> (no durable: se termina al usarse).</li>
+        <li>(b) Es una actividad intangible que se consume mientras se da: <strong>servicio</strong> (personal-educativo; además, caduca: no se puede "guardar" la clase de hoy).</li>
+        <li>(c) Es un objeto tangible que se transformará en pan: <strong>bien intermedio</strong> (no es de consumo directo ni de capital).</li>
+        <li>(d) Es un objeto tangible que producirá panes durante años sin consumirse: <strong>bien de capital</strong> (durable).</li>
+        <li>(e) Existe en abundancia y se obtiene sin esfuerzo ni pago: <strong>bien libre</strong>.</li>
+        <li>(f) Exige producción (envasado, control de pureza) y se compra: <strong>bien económico</strong> (de consumo). El mismo gas puede ser libre en la naturaleza y económico cuando la escasez o el uso específico lo vuelven objeto de producción.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> clasificar exige aplicar un criterio por vez y leer bien la situación: el destino (consumo, capital, intermedio) y la escasez (libre, económico) dependen del uso y del contexto, no solo del objeto.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2. Identificar sustitutos y complementarios</div>
+      <p>En una bodega se venden: arroz, fideo, pan, queso, café, té, gas y cocinas. ¿Qué pares son sustitutos y cuáles complementarios? ¿Qué pasaría con las ventas de cada par si el precio del arroz sube mucho y el de las cocinas también?</p>
+      <ol class="procedimiento">
+        <li>Sustitutos: arroz y fideo (ambos sirven de guarnición/base del almuerzo); café y té (ambos sirven como infusión de la mañana).</li>
+        <li>Complementarios: pan y queso (se consumen juntos); gas y cocinas (la cocina necesita gas para funcionar).</li>
+        <li>Si el arroz sube mucho, buena parte de los compradores pasará al fideo: las ventas de fideo tenderán a aumentar (sustitución).</li>
+        <li>Si las cocinas suben mucho y se venden menos cocinas nuevas, el uso del gas crecerá menos: las ventas de gas resentirán el efecto (complementariedad).</li>
+      </ol>
+      <p><strong>Conclusión:</strong> la relación entre bienes permite anticipar efectos de los precios en un mercado, habilidad que se formalizará al estudiar demanda y elasticidad en 2.º de secundaria.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3. La cadena económica de un bien perecible</div>
+      <p>Un productor de mango de Sullana vende su cosecha: la carga en una camioneta, la transporta al mercado mayorista, un comprador la revende a una bodega y la familia final la consume. ¿Qué etapas de la cadena económica reconoces y qué tipo de bien es el mango en cada punto?</p>
+      <ol class="procedimiento">
+        <li>Producción: el cultivo y la cosecha del mango. El mango es todavía materia prima; el productor combina tierra, trabajo y capital (herramientas).</li>
+        <li>Distribución: el transporte, la venta mayorista y la reventa a la bodega son servicios de distribución que mueven el bien del campo al barrio.</li>
+        <li>Consumo: la familia compra el mango en la bodega y lo come: ahí el mango es un bien de consumo, no durable y perecible.</li>
+        <li>En cada etapa se añade trabajo y costo (transporte, pérdida por descomposición, ganancia del intermediario), lo que explica que el precio final supere al precio pagado al productor.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> detrás de un bien sencillo existe una cadena de producción, distribución y consumo donde participan varios agentes (Tema 01) y varios servicios.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4. ¿Por qué el Estado presta ciertos servicios?</div>
+      <p>Explica por qué el alumbrado público lo financia el municipio con el presupuesto, en lugar de venderlo por persona, y por qué el colegio privado cobra mensualidades mientras el colegio estatal es gratuito.</p>
+      <ol class="procedimiento">
+        <li>El alumbrado ilumina a todos los que pasan por la calle: no es posible cobrarle a cada peatón según cuánto se benefició.</li>
+        <li>Por eso es un bien (casi) público: el mercado lo produciría muy poco, porque cada quien esperaría beneficiarse sin pagar.</li>
+        <li>El Estado lo financia con los impuestos de todos: es la forma de pagar colectivamente un beneficio colectivo.</li>
+        <li>La educación puede prestarse de ambas formas: como servicio público (gratuito, financiado con impuestos, dirigido a todos) o como servicio privado (con mensualidad, dirigido a quien paga o recibe una beca).</li>
+      </ol>
+      <p><strong>Conclusión:</strong> la naturaleza del bien (público o privado) decide quién lo provee y cómo se paga; distinción que se profundiza en 4.º y 5.º de secundaria.</p>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>Los satisfactores atienden nuestras necesidades; los materiales son <strong>bienes</strong> y los inmateriales, <strong>servicios</strong>.</li>
+      <li>Un bien es un objeto material y tangible; un servicio es una actividad intangible que se consume mientras se presta.</li>
+      <li>Los servicios se caracterizan por su intangibilidad, inseparabilidad, heterogeneidad y caducidad.</li>
+      <li>Los bienes y servicios tienen <strong>utilidad</strong>; su <strong>valor de cambio</strong> se expresa como <strong>precio</strong>.</li>
+      <li>Los bienes y servicios recorren la cadena <strong>producción, distribución y consumo</strong>, que conecta a los agentes económicos.</li>
+      <li>Según su origen: <strong>bienes libres</strong> (abundantes, sin esfuerzo) y <strong>bienes económicos</strong> (escasos, con costo y precio).</li>
+      <li>Según su destino: <strong>de consumo</strong> (directos), <strong>de capital</strong> (producen otros bienes) e <strong>intermedios</strong> (se integran en otros bienes).</li>
+      <li>Según su durabilidad: <strong>durables</strong>, <strong>no durables</strong> y <strong>perecibles</strong>; según su relación: <strong>sustitutos</strong> y <strong>complementarios</strong>; según su acceso: <strong>públicos</strong> y <strong>privados</strong>.</li>
+      <li>El conjunto de bienes y servicios finales producidos en un país en un año mide su <strong>PBI</strong>; el Perú exporta bienes (minerales, agro) y servicios (turismo).</li>
+      <li>Clasificar exige elegir primero el criterio y luego ubicar el bien: el mismo objeto puede ser de consumo o de capital según su uso.</li>
+    </ul>
+
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+      <tr><th style="width:26%;">Término</th><th>Definición</th></tr>
+      <tr><td>Satisfactor</td><td>Todo medio, material o inmaterial, capaz de atender una necesidad o un deseo.</td></tr>
+      <tr><td>Bien</td><td>Objeto material y tangible que satisface una necesidad directa o indirectamente.</td></tr>
+      <tr><td>Servicio</td><td>Actividad intangible que se presta para satisfacer una necesidad y se consume mientras se realiza.</td></tr>
+      <tr><td>Tangibilidad</td><td>Propiedad de tener existencia física: puede tocarse, medirse y almacenarse.</td></tr>
+      <tr><td>Intangibilidad</td><td>Propiedad de los servicios de no tener forma física ni poderse almacenar.</td></tr>
+      <tr><td>Inseparabilidad</td><td>Producción y consumo simultáneos del servicio.</td></tr>
+      <tr><td>Heterogeneidad</td><td>Variabilidad del servicio según quién lo presta y cómo se presta.</td></tr>
+      <tr><td>Caducidad</td><td>Imposibilidad de almacenar el servicio: si no se consume al prestarse, se pierde.</td></tr>
+      <tr><td>Utilidad</td><td>Capacidad de un bien o servicio para satisfacer una necesidad.</td></tr>
+      <tr><td>Valor de uso</td><td>Utilidad directa de un bien para quien lo posee.</td></tr>
+      <tr><td>Valor de cambio</td><td>Proporción en la que un bien puede intercambiarse por otros; se expresa como precio.</td></tr>
+      <tr><td>Precio</td><td>Cantidad de dinero que se paga por adquirir un bien o servicio.</td></tr>
+      <tr><td>Bien libre</td><td>Bien abundante en la naturaleza que se obtiene sin trabajo ni pago.</td></tr>
+      <tr><td>Bien económico</td><td>Bien escaso respecto de las necesidades, cuya obtención exige trabajo y recursos.</td></tr>
+      <tr><td>Bien de consumo</td><td>Bien final que satisface directamente la necesidad del consumidor.</td></tr>
+      <tr><td>Bien de capital</td><td>Bien que sirve para producir otros bienes o servicios.</td></tr>
+      <tr><td>Bien intermedio</td><td>Bien que se transforma o se integra dentro de otro bien durante la producción.</td></tr>
+      <tr><td>Bien durable</td><td>Bien que puede usarse muchas veces durante un periodo largo.</td></tr>
+      <tr><td>Bien perecible</td><td>Bien no durable que se descompone con rapidez y exige consumo o conservación pronta.</td></tr>
+      <tr><td>Bien sustituto</td><td>Bien que puede reemplazar a otro en la satisfacción de la misma necesidad.</td></tr>
+      <tr><td>Bien complementario</td><td>Bien que se usa junto con otro para satisfacer una necesidad.</td></tr>
+      <tr><td>Bien público</td><td>Bien cuyo uso por una persona no impide el de otras y de cuyo beneficio es difícil excluir a alguien.</td></tr>
+      <tr><td>Servicio público</td><td>Servicio prestado por el Estado o por concesionarios para atender a la población (educación, salud, saneamiento).</td></tr>
+      <tr><td>PBI</td><td>Producto Bruto Interno: valor de todos los bienes y servicios finales producidos en un país durante un periodo.</td></tr>
+    </table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <p>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning.</p>
+    <p>Parkin, M. (2018). <em>Economía</em>. Pearson Educación.</p>
+    <p>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill Interamericana.</p>
+    <p>Las definiciones y clasificaciones de esta separata siguen la presentación estándar de los manuales citados, adaptadas al nivel del grado. Los ejemplos regionales (mango, cerámica de Chulucanas, filigrana de Catacaos, pesca de Paita) corresponden a actividades económicas reconocidas de la región Piura y se emplean con fines didácticos, sin estadísticas específicas. Los datos numéricos de los ejercicios son hipotéticos y están marcados como tales.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 03 de 1.º de secundaria: Bienes y servicios. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

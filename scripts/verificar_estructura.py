@@ -28,7 +28,10 @@ DOCS_ESPERADOS = [
     "estandares_html.md",
     "control_de_calidad.md",
     "registro_de_avances.md",
-    "plantilla_index.html",
+    "plantillas/plantilla_separata.html",
+    "plantillas/plantilla_cuestionario.html",
+    "plantillas/plantilla_practica.html",
+    "plantillas/plantilla_apuntes_pizarra.html",
 ]
 
 VOID_ELEMENTS = {
@@ -133,14 +136,14 @@ def main():
             errores.append(f"Falta recursos/{sub}/ o su README.md")
 
     # 5. Estado esperado de los index.html (no creados en la Tarea 1)
-    index_creados = list(BASE.glob("*_SECUNDARIA/*/index.html"))
+    index_creados = list(BASE.glob("*_SECUNDARIA/*/index.html"))  # ya no debe existir index.html; el material usa seis archivos por tema
     if index_creados:
         errores.append(f"Existen index.html de temas en esta fase: {[str(p) for p in index_creados]}")
     else:
         print("\n[OK] Ningún index.html de tema creado todavía (correcto para la Tarea 1).")
 
     # 6. Validez estructural de la plantilla HTML
-    plantilla = BASE / "docs" / "plantilla_index.html"
+    plantilla = BASE / "docs" / "plantillas" / "plantilla_separata.html"
     if plantilla.is_file():
         verif = VerificadorEtiquetas()
         verif.feed(plantilla.read_text(encoding="utf-8"))

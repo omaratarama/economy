@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 01: Introducción a la Economía — práctica calificada A</title>
+<!--
+  ================================================================================
+  TEMA 01 — Introducción a la Economía (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada A
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada A (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 01: Introducción a la Economía</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header><section class="parte" id="parte3">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA A</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> La economía es la ciencia social que estudia:</p>
+      <ul class="alternativas">
+        <li>A) las decisiones políticas de los partidos y sus campañas.</li>
+        <li>B) el movimiento de los cuerpos celestes y de las mareas.</li>
+        <li>C) cómo administra la sociedad sus recursos escasos.</li>
+        <li>D) la clasificación de las especies de plantas y animales.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> Las raíces griegas <em>oikos</em> y <em>nomos</em> significan, respectivamente:</p>
+      <ul class="alternativas">
+        <li>A) "casa" y "norma" o "regla".</li>
+        <li>B) "mercado" y "moneda".</li>
+        <li>C) "trabajo" y "riqueza".</li>
+        <li>D) "Estado" y "leyes".</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes es un ejemplo de servicio?</p>
+      <ul class="alternativas">
+        <li>A) Un cuaderno de espiral.</li>
+        <li>B) Una naranja recién cosechada.</li>
+        <li>C) Una computadora portátil.</li>
+        <li>D) Una clase de refuerzo escolar.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> La escasez es:</p>
+      <ul class="alternativas">
+        <li>A) la falta de dinero de una familia concreta.</li>
+        <li>B) la condición en que los recursos no alcanzan para todas las necesidades.</li>
+        <li>C) el aumento generalizado de los precios de un país.</li>
+        <li>D) la abundancia de bienes en los grandes almacenes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes cuestiones corresponde a la macroeconomía?</p>
+      <ul class="alternativas">
+        <li>A) El precio de las limas en un mercado de Piura.</li>
+        <li>B) El menú de productos de una panadería del barrio.</li>
+        <li>C) El presupuesto semanal de gasto de una familia.</li>
+        <li>D) El aumento generalizado de los precios en el país.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de los siguientes es un enunciado de economía positiva?</p>
+      <ul class="alternativas">
+        <li>A) "El Estado debería subsidiar el arroz para las familias."</li>
+        <li>B) "Lo mejor sería que todas las personas ahorraran cada mes."</li>
+        <li>C) "El precio del arroz aumentó en el último mes."</li>
+        <li>D) "Los impuestos son demasiado altos, a mi criterio."</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> Las tres preguntas fundamentales que toda sociedad debe responder son:</p>
+      <ul class="alternativas">
+        <li>A) ¿qué producir?, ¿cómo producir? y ¿para quién producir?</li>
+        <li>B) ¿cuánto cobrar?, ¿cuándo vender? y ¿dónde comprar?</li>
+        <li>C) ¿quién manda?, ¿cuánto gana? y ¿qué se impone?</li>
+        <li>D) ¿cuánto ahorrar?, ¿en qué invertir? y ¿cómo gastar?</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Los agentes económicos básicos son:</p>
+      <ul class="alternativas">
+        <li>A) los impuestos, las multas y las tasas.</li>
+        <li>B) las familias, las empresas y el Estado.</li>
+        <li>C) los bancos, los mercados y las tiendas.</li>
+        <li>D) los libros, las máquinas y las herramientas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "La escasez obliga a las personas, a las empresas y al Estado a elegir." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "Un servicio se puede guardar en un almacén para venderlo más tarde." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "La economía normativa describe hechos verificables con datos oficiales." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Si compras un cuaderno con el dinero que pensabas usar en un lápiz, estás renunciando al lápiz." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: las tres preguntas básicas de toda sociedad son: <span class="linea-respuesta">&nbsp;</span> producir, <span class="linea-respuesta">&nbsp;</span> producir y <span class="linea-respuesta">&nbsp;</span> producir.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: la <span class="linea-respuesta">&nbsp;</span> es la condición en la que los recursos son insuficientes frente a las necesidades, y al elegir se abandona la mejor alternativa, a la que llamamos <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Escasez ( )</td><td>A. Una clase de refuerzo escolar.</td></tr>
+        <tr><td>2. Bien ( )</td><td>B. La inflación de un país.</td></tr>
+        <tr><td>3. Servicio ( )</td><td>C. Recursos que no alcanzan para todo.</td></tr>
+        <tr><td>4. Microeconomía ( )</td><td>D. El precio de las limas en un mercado.</td></tr>
+        <tr><td>5. Macroeconomía ( )</td><td>E. Una libreta de notas.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th style="width:34%;">Alternativa (S/12 disponibles)</th><th>Beneficio esperado</th><th>Lo que se deja de lado</th></tr>
+        <tr><td>Comprar una novela corta</td><td>Disfrutar de la lectura en la semana</td><td>Los útiles escolares y el ahorro</td></tr>
+        <tr><td>Comprar 2 útiles escolares</td><td>Material listo para las clases</td><td>La novela y el ahorro</td></tr>
+        <tr><td>Ahorrar los S/12</td><td>Dinero disponible la próxima semana</td><td>La novela y los útiles</td></tr>
+      </table>
+      <p>(a) ¿Cuál es el costo de oportunidad de comprar la novela? (0.5) (b) ¿Qué condición obliga a elegir entre las tres alternativas? (1) (c) ¿Qué principio económico ilustra la tercera columna de la tabla? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> María recibe S/20 de asignación semanal y evalúa tres opciones: comprar una novela de aventuras (S/20), comprar tres revistas de ciencia (S/20) o ahorrar el dinero para un juego de química. María elige la novela. (a) ¿Cuánto gastó? (0.5) (b) ¿Cuál es su costo de oportunidad y por qué se compara con la mejor, y no con todas, las alternativas abandonadas? (1.5) (c) ¿Qué principios económicos de la separata ilustra su decisión? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> El comité de aula de una institución de Piura recaudó una suma limitada de fondos y debe elegir entre comprar pelotas nuevas para el recreo o comprar materiales para el mural escolar del aniversario. (a) Identifica el recurso escaso y la disyuntiva. (1) (b) ¿Cuál es el costo de oportunidad de comprar las pelotas? (1) (c) Redacta una conclusión razonada sobre la decisión. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> Diferencia la economía positiva de la economía normativa y escribe un ejemplo propio de cada una (que no aparezca en la separata).</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, por qué una persona muy rica también enfrenta disyuntivas, con un ejemplo.</p>
+    </div>
+
+    <table class="datos" id="pond-A">
+      <caption>Tabla de ponderación — Práctica A (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (diferenciar conceptos)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+<h3>Solucionario de la Práctica A</h3>
+    <table class="datos" id="sol-A">
+      <caption>Solucionario de la Práctica A — 20 preguntas</caption>
+      <tr><th style="width:12%;">Pregunta</th><th style="width:30%;">Clave / respuesta</th><th>Explicación y procedimiento</th></tr>
+      <tr><td>1</td><td>C</td><td>Definición central de la economía. A, B y D pertenecen a la política, la astronomía y la biología.</td></tr>
+      <tr><td>2</td><td>A</td><td>Oikos = casa; nomos = norma o regla: "administración de la casa".</td></tr>
+      <tr><td>3</td><td>D</td><td>La clase es una actividad intangible que se consume mientras se presta; los demás son bienes.</td></tr>
+      <tr><td>4</td><td>B</td><td>Definición de escasez como condición general. C es inflación; A es pobreza en un caso particular; D describe abundancia.</td></tr>
+      <tr><td>5</td><td>D</td><td>El aumento generalizado de precios es una variable agregada (macro). Las demás son unidades individuales (micro).</td></tr>
+      <tr><td>6</td><td>C</td><td>Afirmación verificable con datos: positiva. A, B y D expresan recomendaciones o juicios: normativas.</td></tr>
+      <tr><td>7</td><td>A</td><td>Las tres preguntas fundamentales: qué, cómo y para quién producir.</td></tr>
+      <tr><td>8</td><td>B</td><td>Familias, empresas y Estado. C y D no son agentes; A son instrumentos del Estado.</td></tr>
+      <tr><td>9</td><td>V</td><td>La escasez afecta a los tres agentes y los obliga a elegir (principio de disyuntivas).</td></tr>
+      <tr><td>10</td><td>F</td><td>Los servicios son intangibles y no se almacenan; los bienes sí. El estudiante debe corregir: solo los bienes pueden guardarse.</td></tr>
+      <tr><td>11</td><td>F</td><td>La normativa no describe: opina. La descripción con datos corresponde a la positiva.</td></tr>
+      <tr><td>12</td><td>V</td><td>Al usar el dinero en el cuaderno se renuncia al uso alternativo (lápiz): costo de oportunidad.</td></tr>
+      <tr><td>13</td><td>qué; cómo; para quién</td><td>Las tres preguntas fundamentales, en ese orden.</td></tr>
+      <tr><td>14</td><td>escasez; costo de oportunidad</td><td>Primera línea: escasez; segunda: costo de oportunidad.</td></tr>
+      <tr><td>15</td><td>1-C; 2-E; 3-A; 4-D; 5-B</td><td>Escasez (C), bien (E), servicio (A), micro (D), macro (B). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) los 2 útiles escolares; (b) los recursos limitados; (c) disyuntivas/costo de oportunidad</td><td>(a) Al elegir la novela abandona los útiles y el ahorro; el costo de oportunidad es la mejor abandonada (se admite el ahorro con justificación). (b) Los S/12 son únicos e insuficientes para todo: escasez. (c) La tercera columna muestra lo que se renuncia: costo de oportunidad (principio 2) ligado a las disyuntivas (principio 1).</td></tr>
+      <tr><td>17</td><td>S/20; las 3 revistas de ciencia; principios 1 y 2</td><td>(a) Gastó S/20. (b) Su costo de oportunidad es la mejor alternativa abandonada: las tres revistas de ciencia, si eran la opción más valiosa para ella; se compara con la "mejor" porque el costo de oportunidad no es la suma de todas las renuncias, sino la alternativa más valiosa de la que se prescinde (se admite el juego/ahorro con justificación). (c) Ilustra las disyuntivas (principio 1) y el costo de oportunidad (principio 2).</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Recurso escaso: los fondos recaudados (limitados). Disyuntiva: pelotas vs. materiales del mural. (b) Costo de oportunidad de las pelotas: el mural escolar que se abandona. (c) Conclusión orientativa: comparar el beneficio del recreo (bienestar diario) con el del mural (evento del aniversario) y decidir según prioridades; toda opción implica renuncia. Rúbrica en la tabla siguiente.</td></tr>
+      <tr><td>19</td><td>Respuesta orientativa</td><td>Positiva: describe hechos verificables con datos (ejemplo orientativo: "el precio de las mandarinas subió esta semana"). Normativa: recomienda con juicio de valor (ejemplo orientativo: "el colegio debería vender fruta más barata"). Los ejemplos del estudiante deben respetar la distinción.</td></tr>
+      <tr><td>20</td><td>Respuesta orientativa</td><td>Porque sus recursos siguen siendo limitados frente a sus deseos: el tiempo, la atención y las opciones no se multiplican infinitamente con la riqueza. Ejemplo: un empresario rico que solo tiene un domingo libre debe elegir entre una reunión, un viaje o descansar.</td></tr>
+    </table>
+    <p><strong>Rúbrica Práctica A (preguntas con desarrollo):</strong></p>
+    <table class="datos">
+      <tr><th style="width:16%;">Pregunta</th><th>Criterios de evaluación</th><th style="width:18%;">Puntaje</th></tr>
+      <tr><td>17</td><td>(a) gasto correcto (0.5); (b) identifica la mejor alternativa abandonada y explica por qué no se suman todas (1.5); (c) cita los principios de disyuntivas y costo de oportunidad (1)</td><td>3</td></tr>
+      <tr><td>18</td><td>Identifica recurso escaso y disyuntiva (1); costo de oportunidad correcto (1); conclusión coherente y razonada (1)</td><td>3</td></tr>
+      <tr><td>19</td><td>Diferencia correcta (0.5); ejemplos propios válidos para cada enfoque (0.5)</td><td>1</td></tr>
+      <tr><td>20</td><td>Argumento correcto (escasez frente a deseos incluso con riqueza) y ejemplo coherente (0.5 + 0.5)</td><td>1</td></tr>
+    </table>
+
+    
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 01 de 1.º de secundaria: Introducción a la Economía. Documento: práctica calificada A (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

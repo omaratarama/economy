@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 02: Necesidades Humanas y Deseos — práctica calificada A</title>
+<!--
+  ================================================================================
+  TEMA 02 — Necesidades Humanas y Deseos (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada A
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada A (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 02: Necesidades Humanas y Deseos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header><section class="parte" id="parte3">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA A</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> Una necesidad humana es:</p>
+      <ul class="alternativas">
+        <li>A) el ahorro que una familia guarda cada mes.</li>
+        <li>B) el catálogo de productos de una tienda comercial.</li>
+        <li>C) la sensación de carencia de algo, unida al impulso de satisfacerla.</li>
+        <li>D) el registro de los gastos personales del mes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El deseo es:</p>
+      <ul class="alternativas">
+        <li>A) la forma concreta y personal en que alguien quiere satisfacer una necesidad.</li>
+        <li>B) la carencia esencial que amenaza la supervivencia.</li>
+        <li>C) la satisfacción permanente de todas las carencias.</li>
+        <li>D) la urgencia que impone el Estado en su presupuesto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes es una necesidad natural o fisiológica?</p>
+      <ul class="alternativas">
+        <li>A) Asistir a un concierto de música criolla.</li>
+        <li>B) Dormir las horas necesarias cada noche.</li>
+        <li>C) Coleccionar monedas antiguas.</li>
+        <li>D) Integrarse al club de danzas del colegio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> Las necesidades primarias son aquellas que:</p>
+      <ul class="alternativas">
+        <li>A) elevan el estatus social de la persona.</li>
+        <li>B) solo se satisfacen con productos importados.</li>
+        <li>C) aparecen únicamente durante las vacaciones.</li>
+        <li>D) sostienen la vida, como alimentarse y cuidar la salud.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> La saciedad consiste en:</p>
+      <ul class="alternativas">
+        <li>A) el crecimiento indefinido de una carencia.</li>
+        <li>B) la prohibición de satisfacer un deseo.</li>
+        <li>C) la satisfacción temporal de una necesidad, que luego reaparece.</li>
+        <li>D) la compra impulsiva motivada por la moda.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes es una necesidad colectiva?</p>
+      <ul class="alternativas">
+        <li>A) El agua potable de la red pública del distrito.</li>
+        <li>B) El almuerzo personal de un trabajador.</li>
+        <li>C) Los cuadernos de un estudiante.</li>
+        <li>D) El descanso de una persona después de su jornada.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> En la pirámide de Maslow, la cima corresponde a:</p>
+      <ul class="alternativas">
+        <li>A) las necesidades de seguridad del hogar.</li>
+        <li>B) las necesidades fisiológicas diarias.</li>
+        <li>C) las necesidades de pertenencia al grupo.</li>
+        <li>D) la autorrealización: desarrollar las propias capacidades.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La publicidad multiplica los deseos porque:</p>
+      <ul class="alternativas">
+        <li>A) administra los presupuestos de las familias.</li>
+        <li>B) asocia los productos con emociones deseables y los presenta como soluciones de carencias.</li>
+        <li>C) regula los precios de los mercados locales.</li>
+        <li>D) garantiza la calidad de todos los bienes vendidos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "El deseo es idéntico para todas las personas de una misma cultura." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "Las necesidades colectivas, como el alumbrado público, se satisfacen a la vez para todas las personas del grupo." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Todo satisfactor debe comprarse con dinero." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Cuando los recursos no alcanzan, las necesidades primarias se atienden antes que los deseos." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: beber agua es una necesidad <span class="linea-respuesta">&nbsp;</span>, mientras que estrenar la consola "última" expresa un <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: la <span class="linea-respuesta">&nbsp;</span> es la satisfacción temporal de una necesidad; y en la pirámide de Maslow, lograr la meta soñada corresponde a la <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Necesidad fisiológica ( )</td><td>A. La hidratación después del fulbito.</td></tr>
+        <tr><td>2. Necesidad de seguridad ( )</td><td>B. La medicina de emergencia del centro de salud.</td></tr>
+        <tr><td>3. Necesidad social ( )</td><td>C. El grupo de danzas del colegio.</td></tr>
+        <tr><td>4. Deseo ( )</td><td>D. Las zapatillas que están de moda.</td></tr>
+        <tr><td>5. Satisfactor ( )</td><td>E. El pan y el queso del desayuno.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th style="width:34%;">Alternativa (S/14 disponibles)</th><th>Qué atiende</th><th>Lo que se deja de lado</th></tr>
+        <tr><td>Comprar el almuerzo extra</td><td>La energía y la salud del cuerpo</td><td>El ticket del partido y el ahorro</td></tr>
+        <tr><td>Comprar el ticket del partido</td><td>La recreación y la diversión</td><td>El almuerzo y el ahorro</td></tr>
+        <tr><td>Ahorrar los S/14</td><td>Un uso futuro del dinero</td><td>El almuerzo y el partido</td></tr>
+      </table>
+      <p>(a) Clasifica las tres alternativas indicando cuál atiende una necesidad primaria, cuál un deseo y cuál un proyecto de ahorro. (0.5) (b) ¿Cuál es el costo de oportunidad de comprar el ticket del partido? (0.5) (c) ¿Qué condición económica explica que no se pueda lograr todo a la vez? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Kevin recibe S/15 de asignación semanal. Sus pendientes son: copias del cuaderno de matemática (S/8), un helado con sus amigos (S/6) y el ahorro para unos audífonos (S/15 en total). (a) Identifica cuál de las tres opciones atiende una necesidad y cuáles expresan deseos, y justifica. (1) (b) Aplica la escala de urgencia y redacta un presupuesto razonado para la semana. (1) (c) Si Kevin compra solo el helado, ¿cuál es su costo de oportunidad? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Una familia de Sullana recibió S/120 extra por la venta de su cosecha de mangos y evalúa cuatro destinos: medicinas para la abuela (S/40), reparar el tanque de agua de la casa (S/60), una consola de videojuegos para el hijo (S/120) y un almuerzo familiar de celebración (S/30). (a) Clasifica cada opción indicando si atiende una necesidad (y de qué clase y nivel de Maslow) o un deseo. (1) (b) Ordena los destinos según la escala de urgencia, considerando los S/120 disponibles, y justifica el orden. (1) (c) Redacta una conclusión razonada sobre la decisión. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> Diferencia una necesidad primaria de una terciaria y escribe un ejemplo propio de cada una (que no aparezca en la separata).</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, por qué las necesidades son ilimitadas aunque exista la saciedad, con un ejemplo.</p>
+    </div>
+
+    <table class="datos" id="pond-A">
+      <caption>Tabla de ponderación — Práctica A (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (diferenciar conceptos)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+<h3>Solucionario de la Práctica A</h3>
+    <table class="datos" id="sol-A">
+      <caption>Solucionario de la Práctica A — 20 preguntas</caption>
+      <tr><th style="width:12%;">Pregunta</th><th style="width:30%;">Clave / respuesta</th><th>Explicación y procedimiento</th></tr>
+      <tr><td>1</td><td>C</td><td>Definición de necesidad de la sección 3.1. A, B y D describen objetos, información o registros, no carencias.</td></tr>
+      <tr><td>2</td><td>A</td><td>El deseo es la forma concreta y personal de satisfacer una necesidad; por eso varía entre personas (sección 3.3).</td></tr>
+      <tr><td>3</td><td>B</td><td>Dormir nace del organismo: necesidad natural. A y D son sociales; C es un deseo de coleccionismo.</td></tr>
+      <tr><td>4</td><td>D</td><td>Las primarias sostienen la vida y la salud. A corresponde a las terciarias; B y C son condiciones falsas.</td></tr>
+      <tr><td>5</td><td>C</td><td>La saciedad es la satisfacción temporal; la carencia reaparece después (sección 3.8). A describe la intensificación; B y D son incorrectas.</td></tr>
+      <tr><td>6</td><td>A</td><td>La red de agua potable se disfruta a la vez por todo el distrito: colectiva. B, C y D son individuales.</td></tr>
+      <tr><td>7</td><td>D</td><td>La cima de Maslow es la autorrealización. A y B son niveles inferiores; C es el nivel 3.</td></tr>
+      <tr><td>8</td><td>B</td><td>La publicidad asocia productos con emociones y presenta deseos como soluciones de carencias. A, C y D le atribuyen funciones ajenas.</td></tr>
+      <tr><td>9</td><td>F</td><td>El deseo es particular: cambia entre personas, familias y grupos dentro de la misma cultura. Corrección: lo universal es la necesidad de fondo; el deseo, no.</td></tr>
+      <tr><td>10</td><td>V</td><td>Esa es la esencia de la necesidad colectiva: no se divide y se disfruta en grupo (alumbrado, agua, seguridad).</td></tr>
+      <tr><td>11</td><td>F</td><td>Hay satisfactores sin costo monetario: descansar, jugar en un parque público, la compañía de la familia. Corrección: algunos satisfactores se compran; otros no.</td></tr>
+      <tr><td>12</td><td>V</td><td>Es la regla de priorización de la sección 3.8: primero lo que sostiene la vida y la salud.</td></tr>
+      <tr><td>13</td><td>primaria (o fisiológica); deseo</td><td>Beber agua sostiene la vida: primaria. La consola "última" es una forma costosa de divertirse: deseo.</td></tr>
+      <tr><td>14</td><td>saciedad; autorrealización</td><td>En ese orden: la satisfacción temporal y el nivel 5 de la pirámide.</td></tr>
+      <tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Fisiológica (A), seguridad (B), social (C), deseo (D), satisfactor (E). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) almuerzo: necesidad primaria; ticket: deseo; ahorro: proyecto; (b) el almuerzo extra; (c) la escasez</td><td>(a) El almuerzo atiende la salud (fisiológica); el ticket es recreación (deseo con base social); ahorrar es un proyecto de uso futuro. (b) Al elegir el ticket abandona el almuerzo y el ahorro; el costo de oportunidad es la mejor abandonada (el almuerzo, por su papel en la salud; se admite el ahorro con justificación). (c) Los S/14 son únicos e insuficientes para las tres alternativas: la escasez obliga a elegir (Tema 01).</td></tr>
+      <tr><td>17</td><td>Respuesta esperada</td><td>(a) Las copias atienden una necesidad secundaria (el estudio de la semana); el helado y los audífonos expresan deseos (recreación y consumo planeado). (b) Presupuesto razonado: pagar las copias (S/8) y guardar el resto (S/7) para el ahorro del audífono o el helado de la semana siguiente, según su escala personal; se admite helado solo si se justifica que no hay pendiente académico. (c) Si compra solo el helado, su costo de oportunidad son las copias del cuaderno, mientras estén pendientes: es la mejor alternativa abandonada.</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Medicinas: necesidad primaria de salud (nivel 2 de Maslow); tanque de agua: necesidad primaria de vivienda y seguridad (niveles 1 y 2); consola: deseo de recreación; almuerzo de celebración: deseo con base social (recreación, nivel 3). (b) Orden: medicinas (S/40) y tanque (S/60) suman exactamente los S/100 disponibles y atienden la base de la pirámide; la consola y la celebración quedan postergadas hasta nuevos ingresos. (c) Conclusión orientativa: la familia protegió primero la salud y el agua; los deseos se atienden con los recursos que sobran. Se admite otra conclusión coherente con la escala de urgencia.</td></tr>
+      <tr><td>19</td><td>Ejemplos propios</td><td>Primaria: sostiene la vida (ejemplo orientativo: la canasta de alimentos). Terciaria: estatus y lujo (ejemplo orientativo: un reloj de oro). Los ejemplos del estudiante deben respetar la clasificación.</td></tr>
+      <tr><td>20</td><td>Respuesta orientativa</td><td>Porque la saciedad es temporal: el hambre vuelve mañana, el cansancio reaparece y la vida social crea nuevas carencias (tecnología, estudios, pertenencia). Ejemplo: quien compra el cuaderno que faltaba pronto siente la necesidad del libro del curso.</td></tr>
+    </table>
+    <p><strong>Rúbrica Práctica A (preguntas con desarrollo):</strong></p>
+    <table class="datos">
+      <tr><th style="width:16%;">Pregunta</th><th>Criterios de evaluación</th><th style="width:18%;">Puntaje</th></tr>
+      <tr><td>17</td><td>(a) clasificación correcta y justificada (1); (b) presupuesto razonado con la escala de urgencia (1); (c) costo de oportunidad correcto como mejor alternativa abandonada (1)</td><td>3</td></tr>
+      <tr><td>18</td><td>(a) clasificación con clase y nivel de Maslow (1); (b) orden correcto y justificado (1); (c) conclusión coherente y razonada (1)</td><td>3</td></tr>
+      <tr><td>19</td><td>Diferencia correcta (0.5); ejemplos propios válidos para cada clase (0.5)</td><td>1</td></tr>
+      <tr><td>20</td><td>Argumento correcto (saciedad temporal y renovación) y ejemplo coherente (0.5 + 0.5)</td><td>1</td></tr>
+    </table>
+
+    
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 02 de 1.º de secundaria: Necesidades Humanas y Deseos. Documento: práctica calificada A (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

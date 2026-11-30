@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 03: Bienes y servicios — práctica calificada B (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 03 — Bienes y servicios (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada B (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada B (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 03: Bienes y servicios</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte" id="parte4">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA B</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> Versión B: evalúa los mismos aprendizajes que la práctica A con preguntas, situaciones y ejercicios diferentes, y dificultad equivalente. Contiene 20 preguntas con formatos combinados.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de los siguientes es un bien?</p>
+      <ul class="alternativas">
+        <li>A) El corte de pelo en la barbería.</li>
+        <li>B) Una filigrana de plata de Catacaos.</li>
+        <li>C) El viaje en bus al centro.</li>
+        <li>D) La clase de natación de la tarde.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> La caducidad de los servicios significa que:</p>
+      <ul class="alternativas">
+        <li>A) son siempre más baratos que los bienes.</li>
+        <li>B) varían según quién los presta.</li>
+        <li>C) se producen en fábricas especiales.</li>
+        <li>D) no se pueden almacenar para venderlos después.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> La mototaxi que una bodega usa para repartir pedidos es un bien:</p>
+      <ul class="alternativas">
+        <li>A) de capital.</li>
+        <li>B) de consumo final.</li>
+        <li>C) libre.</li>
+        <li>D) perecible.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> El cuero que el zapatero convierte en zapatos es un bien:</p>
+      <ul class="alternativas">
+        <li>A) público.</li>
+        <li>B) de capital.</li>
+        <li>C) intermedio.</li>
+        <li>D) libre.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de los siguientes NO es un bien libre?</p>
+      <ul class="alternativas">
+        <li>A) La luz del sol al mediodía.</li>
+        <li>B) El aire del borde de mar.</li>
+        <li>C) El viento fresco del campo.</li>
+        <li>D) El agua embotellada de la bodega.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> La etapa de la cadena económica en la que se crea el bien o el servicio se llama:</p>
+      <ul class="alternativas">
+        <li>A) distribución.</li>
+        <li>B) producción.</li>
+        <li>C) consumo.</li>
+        <li>D) financiamiento.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> El mango piurano que la familia compra y come en la misma semana es un bien:</p>
+      <ul class="alternativas">
+        <li>A) de consumo, no durable y perecible.</li>
+        <li>B) de capital, durable y económico.</li>
+        <li>C) intermedio y público.</li>
+        <li>D) libre, porque crece en el campo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Si el precio del arroz sube mucho y muchas familias compran más fideo, ambos bienes son:</p>
+      <ul class="alternativas">
+        <li>A) complementarios.</li>
+        <li>B) públicos.</li>
+        <li>C) sustitutos.</li>
+        <li>D) de capital.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "Los bienes de capital se consumen directamente, como los alimentos." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El valor de uso es la utilidad directa que un bien tiene para quien lo posee." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Dos clases del mismo profesor siempre son exactamente idénticas." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "La limpieza de la plaza la presta el municipio para todos: es un servicio público." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: la <span class="linea-respuesta">&nbsp;</span> es la capacidad de un bien o servicio para satisfacer una necesidad.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: un bien <span class="linea-respuesta">&nbsp;</span> es aquel que puede usarse muchas veces durante un periodo largo, como una bicicleta.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Bien perecible ( )</td><td>A. La leche fresca.</td></tr>
+        <tr><td>2. Bien complementario ( )</td><td>B. La tinta de la impresora.</td></tr>
+        <tr><td>3. Bien público ( )</td><td>C. El alumbrado de la avenida.</td></tr>
+        <tr><td>4. Bien intermedio ( )</td><td>D. La harina de la pizzería.</td></tr>
+        <tr><td>5. Bien de capital ( )</td><td>E. El horno de la pizzería.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th style="width:34%;">Producto</th><th>Precio en marzo</th><th>Unidades vendidas en marzo</th><th>Precio en abril</th><th>Unidades vendidas en abril</th></tr>
+        <tr><td>Cocina a gas (tienda de electrodomésticos)</td><td>S/450 por unidad</td><td>12</td><td>S/520 por unidad</td><td>7</td></tr>
+        <tr><td>Balón de gas (bodega)</td><td>S/45 por balón</td><td>90</td><td>S/45 por balón</td><td>58</td></tr>
+      </table>
+      <p>(a) ¿Qué relación tienen la cocina y el balón de gas? (0.5) (b) ¿Qué ocurrió con la venta del balón de gas cuando subió el precio de la cocina? Explica por qué. (1) (c) ¿Cómo clasificarías el balón de gas según su durabilidad? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> La bodega El Progreso de Piura presenta los siguientes elementos: el azúcar de la estantería, la refrigeradora donde enfría gaseosas, el traslado de mercadería en motocarguillo, la cerámica de Chulucanas que vende en un estante, el préstamo que tomó de una caja municipal y el alumbrado municipal frente al local. Clasifica cada elemento (bien de consumo, bien de capital, servicio, servicio financiero, servicio público) justificando brevemente cada respuesta (0.5 puntos por elemento).</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> La madre de un estudiante elige entre comprarle una mochila reforzada (S/120, dura aproximadamente cuatro años) o dos mochilas económicas (S/60 cada una, dura aproximadamente un año cada una). (a) Clasifica ambos bienes según durabilidad. (1) (b) ¿Qué disyuntiva enfrenta y cuál sería el costo de oportunidad de comprar las mochilas económicas? (1) (c) Redacta una conclusión razonada sobre su decisión. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> Diferencia servicio personal y servicio público, con un ejemplo de cada uno que exista en tu localidad, y explica quién paga cada uno.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, por qué la misma computadora puede ser un bien de consumo en una casa y un bien de capital en una empresa, con dos ejemplos.</p>
+    </div>
+
+    <table class="datos" id="pond-B">
+      <caption>Tabla de ponderación — Práctica B (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado (clasificación)</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (diferenciar conceptos)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>Solucionario de la Práctica B</h3>
+    <table class="datos" id="sol-B">
+      <caption>Solucionario — Práctica B</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>B</td><td>La filigrana es un objeto material tangible: bien (de consumo durable). A, C y D son servicios.</td></tr>
+      <tr><td>2</td><td>D</td><td>La caducidad impide almacenar el servicio: se pierde si no se consume al prestarse. B describe heterogeneidad; A y C son falsas.</td></tr>
+      <tr><td>3</td><td>A</td><td>La mototaxi produce un servicio de reparto durante años: bien de capital. No satisface directamente la necesidad del dueño.</td></tr>
+      <tr><td>4</td><td>C</td><td>El cuero se transforma y desaparece dentro del zapato: bien intermedio.</td></tr>
+      <tr><td>5</td><td>D</td><td>El agua embotellada exige envasado, transporte y venta: bien económico. A, B y C son bienes libres.</td></tr>
+      <tr><td>6</td><td>B</td><td>La producción crea el bien o servicio; la distribución lo traslada y el consumo lo usa.</td></tr>
+      <tr><td>7</td><td>A</td><td>Satisface directamente al consumidor (consumo), se agota al comerse (no durable) y se descompone rápido (perecible).</td></tr>
+      <tr><td>8</td><td>C</td><td>Ambos sirven de base del almuerzo y se reemplazan entre sí: sustitutos; al subirse el precio de uno, la demanda pasa al otro.</td></tr>
+      <tr><td>9</td><td>F</td><td>Los bienes de capital producen otros bienes; el consumo directo corresponde a los bienes de consumo. Corrección: la maquinaria se usa para producir.</td></tr>
+      <tr><td>10</td><td>V</td><td>Definición de valor de uso: utilidad directa para el poseedor, distinta del valor de cambio (precio).</td></tr>
+      <tr><td>11</td><td>F</td><td>Los servicios son heterogéneos: varían según el día, el estado y el desarrollo de cada clase. Corrección: cada clase tiene diferencias.</td></tr>
+      <tr><td>12</td><td>V</td><td>El municipio la presta para toda la población con el presupuesto común: servicio público.</td></tr>
+      <tr><td>13</td><td>utilidad</td><td>Capacidad de satisfacer una necesidad; base del valor de uso.</td></tr>
+      <tr><td>14</td><td>durable</td><td>Se usa muchas veces durante un periodo largo.</td></tr>
+      <tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Perecible (A: leche fresca), complementario (B: tinta), público (C: alumbrado), intermedio (D: harina), capital (E: horno). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) complementarios; (b) bajó de 90 a 58; (c) no durable</td><td>(a) La cocina usa balones de gas: se necesitan mutuamente. (b) Al subir el precio de la cocina, se compraron menos cocinas y por ello menos hogares aumentaron su uso del gas: la venta del balón cayó aunque su precio no cambió. (c) El balón es no durable: se agota con pocos usos.</td></tr>
+      <tr><td>17</td><td>Azúcar: consumo; refrigeradora: capital; traslado: servicio; cerámica: consumo durable; préstamo: servicio financiero; alumbrado: servicio público</td><td>El azúcar se vende al consumidor (no durable); la refrigeradora produce la refrigeración durante años (capital); el traslado es una actividad consumida al prestarse (servicio); la cerámica es objeto durable de venta (consumo durable); el préstamo es una actividad financiera (servicio financiero); el alumbrado beneficia a todos con presupuesto común (servicio público). Se admite cualquier justificación equivalente.</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Ambas son mochilas: bienes de consumo durables; la reforzada dura cuatro años y las económicas un año cada una (la diferencia es la durabilidad relativa). (b) Disyuntiva entre mayor duración (reforzada) y menor desembolso inmediato (económicas); si elige las económicas, renuncia a la mayor duración y a la menor compra futura (su costo de oportunidad). (c) La conclusión debe comparar el costo total en cuatro años (S/120 frente a S/240 en dos compras) y la calidad; ambas decisiones son válidas si se justifican según el presupuesto disponible.</td></tr>
+      <tr><td>19</td><td>Respuesta esperada</td><td>Servicio personal: pagado por el usuario (ejemplo: clase particular de matemática). Servicio público: prestado por el Estado para todos y financiado con impuestos (ejemplo: colegio estatal, centro de salud público). La diferencia es quién paga y a quién atiende.</td></tr>
+      <tr><td>20</td><td>Respuesta esperada</td><td>La clasificación depende del destino: en la casa, la computadora satisface directamente necesidades de estudio y entretenimiento (bien de consumo); en la empresa produce bienes o servicios, por ejemplo diseños o facturación (bien de capital). El objeto es el mismo; cambia el uso económico.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 03 de 1.º de secundaria: Bienes y servicios. Documento: práctica calificada B (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

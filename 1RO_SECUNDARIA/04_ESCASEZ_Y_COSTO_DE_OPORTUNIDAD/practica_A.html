@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 04: Escasez y costo de oportunidad — práctica calificada A (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 04 — Escasez y costo de oportunidad (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada A (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada A (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 04: Escasez y costo de oportunidad</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte" id="parte3">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA A</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> La escasez es la condición en la que:</p>
+      <ul class="alternativas">
+        <li>A) los recursos ilimitados no alcanzan para las necesidades.</li>
+        <li>B) los recursos limitados no alcanzan para todas las necesidades y deseos.</li>
+        <li>C) solo las familias pobres carecen de recursos.</li>
+        <li>D) los precios suben todos los meses.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El costo de oportunidad de una decisión es:</p>
+      <ul class="alternativas">
+        <li>A) la suma de todas las alternativas abandonadas.</li>
+        <li>B) el dinero que se paga por el producto elegido.</li>
+        <li>C) el valor de la mejor alternativa que se abandona.</li>
+        <li>D) el impuesto que cobra el Estado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de los siguientes es un recurso de capital?</p>
+      <ul class="alternativas">
+        <li>A) El agua de un canal de riego.</li>
+        <li>B) Las horas de trabajo de un agricultor.</li>
+        <li>C) El deseo de tener una fábrica.</li>
+        <li>D) La amasadora de una panadería.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> Sobre la relación entre escasez y pobreza, es correcto que:</p>
+      <ul class="alternativas">
+        <li>A) la escasez afecta a todas las sociedades y la pobreza es la carencia de recursos mínimos de determinados grupos.</li>
+        <li>B) son dos palabras para el mismo fenómeno.</li>
+        <li>C) la escasez desaparece cuando la pobreza disminuye.</li>
+        <li>D) la pobreza afecta a todos y la escasez a pocos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> Un estudiante elige estudiar una tarde en lugar de trabajar con su tío y ganar S/40. Su costo de oportunidad es:</p>
+      <ul class="alternativas">
+        <li>A) el precio del cuaderno de apuntes.</li>
+        <li>B) los S/40 que dejó de ganar, si esa era su mejor alternativa.</li>
+        <li>C) las horas que durará la película de la noche.</li>
+        <li>D) cero, porque estudiar no cuesta dinero.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> En la frontera de posibilidades de producción, los puntos ubicados sobre la curva son:</p>
+      <ul class="alternativas">
+        <li>A) inalcanzables.</li>
+        <li>B) ineficientes.</li>
+        <li>C) eficientes: usan todos los recursos disponibles.</li>
+        <li>D) puntos de desperdicio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de las siguientes situaciones es un ejemplo de incentivo?</p>
+      <ul class="alternativas">
+        <li>A) La escasez de tiempo del estudiante.</li>
+        <li>B) La curva de posibilidades de producción.</li>
+        <li>C) La pobreza de un distrito rural.</li>
+        <li>D) El descuento de la bodega por pago puntual, que inclina la compra.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La veda temporal de una especie pesquera ejemplifica:</p>
+      <ul class="alternativas">
+        <li>A) un costo de oportunidad colectivo aceptado para conservar el recurso.</li>
+        <li>B) la abundancia total del recurso.</li>
+        <li>C) la eliminación de la escasez.</li>
+        <li>D) un incentivo para pescar más.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "La escasez solo afecta a las familias de menores ingresos." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El costo de oportunidad se compara con la mejor alternativa abandonada, no con todas." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Un punto ubicado dentro de la FPP es inalcanzable." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "El tiempo es un recurso escaso incluso para la persona más rica." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: la <span class="linea-respuesta">&nbsp;</span> obliga a elegir, porque los recursos disponibles no alcanzan para todas las necesidades.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: al ganar 2 puntos de matemática y renunciar a 2 puntos de comunicación, los 2 puntos de comunicación abandonados son el costo de <span class="linea-respuesta">&nbsp;</span> de la decisión.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Escasez ( )</td><td>A. La amasadora de la panadería.</td></tr>
+        <tr><td>2. Recurso de capital ( )</td><td>B. Elegir implica renunciar a otras opciones.</td></tr>
+        <tr><td>3. Disyuntiva ( )</td><td>C. El descuento que inclina la compra.</td></tr>
+        <tr><td>4. Punto eficiente ( )</td><td>D. Ubicado sobre la curva de la FPP.</td></tr>
+        <tr><td>5. Incentivo ( )</td><td>E. Los recursos no alcanzan para todo.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th style="width:34%;">Opción (S/60 disponibles)</th><th>Beneficio esperado</th><th>Lo que se deja de lado</th></tr>
+        <tr><td>Comprar una chaqueta durable</td><td>Abrigo para dos inviernos</td><td>Los dos polos y el ahorro</td></tr>
+        <tr><td>Comprar dos polos</td><td>Ropa para el verano</td><td>La chaqueta y el ahorro</td></tr>
+        <tr><td>Ahorrar los S/60</td><td>Comprar un libro de ciencias después</td><td>La chaqueta y los polos</td></tr>
+      </table>
+      <p>(a) Si el estudiante elige los polos y valoraba más la chaqueta, ¿cuál es su costo de oportunidad? (0.5) (b) ¿Por qué no se suma "chaqueta más ahorro" como costo de la decisión? (1) (c) ¿Qué recurso escaso opera en la tabla? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Con S/60, una estudiante evalúa tres opciones: una chaqueta (S/60), dos polos (S/60) o ahorrar para un libro de ciencias (S/60). Sus valoraciones, de mayor a menor, son: chaqueta, ahorro, polos. (a) Si compra la chaqueta, indica su costo monetario y su costo de oportunidad. (1.5) (b) Si en cambio eligiera los polos, ¿cuál sería su costo de oportunidad? (1) (c) ¿Por qué el costo de oportunidad cambia al cambiar la valoración personal, si el costo monetario es el mismo? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> El municipio de un distrito de Piura dispone de recursos para una sola obra: asfaltar la avenida principal o construir el parque del barrio. (a) Identifica el recurso escaso y la disyuntiva. (1) (b) ¿Cuál es el costo de oportunidad de asfaltar la avenida? ¿Y el del parque? (1) (c) Redacta una conclusión razonada sobre cómo debería decidir el municipio. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> Diferencia costo monetario y costo de oportunidad usando la salida al cine (entrada de S/15 y dos horas de película) como ejemplo.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, por qué los puntos dentro de la FPP representan desperdicio de recursos, con un ejemplo de un estudiante que estudia con distracciones.</p>
+    </div>
+
+    <table class="datos" id="pond-A">
+      <caption>Tabla de ponderación — Práctica A (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado (costo de oportunidad)</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (diferenciar conceptos)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>Solucionario de la Práctica A</h3>
+    <table class="datos" id="sol-A">
+      <caption>Solucionario — Práctica A</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>B</td><td>Definición de escasez: recursos limitados frente a necesidades y deseos que no alcanzan. A es contradictoria; C confunde con pobreza; D es inflación.</td></tr>
+      <tr><td>2</td><td>C</td><td>Costo de oportunidad = valor de la mejor alternativa abandonada. A es el error de la suma; B es costo monetario; D no es un costo de la decisión.</td></tr>
+      <tr><td>3</td><td>D</td><td>La amasadora es maquinaria para producir: recurso de capital. A es recurso natural; B es humano; C es un deseo, no un recurso.</td></tr>
+      <tr><td>4</td><td>A</td><td>La escasez es universal; la pobreza es una condición social específica. B las confunde; C es falsa (la escasez no desaparece con más dinero); D invierte los alcances.</td></tr>
+      <tr><td>5</td><td>B</td><td>Si trabajar por S/40 era su mejor alternativa, los S/40 abandonados son el costo de oportunidad. A es un gasto; C no es la alternativa comparada; D niega el costo de oportunidad, que existe aunque no se pague dinero.</td></tr>
+      <tr><td>6</td><td>C</td><td>Los puntos sobre la curva usan todos los recursos: son eficientes. Inalcanzables están fuera; ineficientes dentro.</td></tr>
+      <tr><td>7</td><td>D</td><td>Un incentivo es el premio o castigo que inclina decisiones: el descuento. A es un recurso escaso; B es una herramienta gráfica; C es una condición social.</td></tr>
+      <tr><td>8</td><td>A</td><td>La veda renuncia a capturas presentes para conservar el recurso: costo de oportunidad colectivo. B, C y D contradicen la lógica de la veda.</td></tr>
+      <tr><td>9</td><td>F</td><td>La escasez afecta a todas las familias y sociedades, porque ningún conjunto de recursos alcanza para todo. Corrección: también las familias y países ricos enfrentan disyuntivas.</td></tr>
+      <tr><td>10</td><td>V</td><td>Porque solo una alternativa habría sido elegida si la escogida quedara descartada: la mejor de las abandonadas.</td></tr>
+      <tr><td>11</td><td>F</td><td>Los puntos dentro de la curva son ineficientes (se desperdician recursos), pero sí posibles. Corrección: inalcanzables son los que están fuera de la curva.</td></tr>
+      <tr><td>12</td><td>V</td><td>El día tiene 24 horas para todos: el dinero no compra más horas; por eso incluso el más rico elige cómo usar su tiempo.</td></tr>
+      <tr><td>13</td><td>escasez</td><td>Condición que motiva la elección: recursos que no alcanzan.</td></tr>
+      <tr><td>14</td><td>oportunidad</td><td>El costo de oportunidad se mide en la alternativa abandonada: aquí, los puntos de comunicación.</td></tr>
+      <tr><td>15</td><td>1-E; 2-A; 3-B; 4-D; 5-C</td><td>Escasez (E), capital (A), disyuntiva (B), punto eficiente (D), incentivo (C). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) la chaqueta; (b) porque solo una alternativa habría sido elegida; (c) los S/60</td><td>(a) Si valoraba más la chaqueta, es la mejor alternativa abandonada. (b) Las alternativas abandonadas nunca compitieron simultáneamente: el costo se compara con la mejor, no con la suma. (c) El recurso escaso es el dinero disponible (S/60) que se usa una sola vez.</td></tr>
+      <tr><td>17</td><td>(a) S/60 monetario; el ahorro para el libro; (b) la chaqueta; (c) la valoración define la mejor abandonada</td><td>(a) Costo monetario: S/60 pagados; costo de oportunidad: el ahorro para el libro (mejor alternativa tras la chaqueta). (b) Si eligiera los polos, la mejor abandonada sería la chaqueta. (c) El costo monetario depende del precio; el costo de oportunidad depende de cuál alternativa valoraba más la persona: cambia con sus prioridades.</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Recurso escaso: el presupuesto municipal; disyuntiva: avenida frente a parque (una obra excluye la otra). (b) Costo de oportunidad de la avenida: el parque no construido; del parque: la avenida sin asfaltar. (c) La conclusión debe comparar beneficios (movilidad y comercio frente a recreación y ambiente) con criterios públicos; se admite cualquier decisión justificada.</td></tr>
+      <tr><td>19</td><td>Respuesta esperada</td><td>Costo monetario: los S/15 de la entrada (aparecen en el recibo). Costo de oportunidad: la mejor alternativa abandonada durante esas dos horas (estudiar, trabajar o descansar, según la persona). El costo real de la salida incluye ambos.</td></tr>
+      <tr><td>20</td><td>Respuesta esperada</td><td>Dentro de la FPP se usan menos recursos de los disponibles o se usan mal: hay margen para mejorar sin renunciar a nada. Ejemplo: un estudiante con 4 horas y distracciones rinde menos que su potencial; reorganizar sus horas (moverse hacia la curva) mejora ambos cursos sin sacrificar tiempo adicional.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 04 de 1.º de secundaria: Escasez y costo de oportunidad. Documento: práctica calificada A (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -58,9 +58,9 @@ Comprobar:
 - [ ] Integridad del documento (una sola sección de cada parte; sin secciones duplicadas ni vacías).
 - [ ] Ausencia de dependencias innecesarias (sin recursos externos, sin JavaScript, sin bases de datos).
 - [ ] Visualización local correcta (abre en el navegador sin conexión).
-- [ ] Presentación adecuada para impresión (cada PARTE en página nueva; sin cortes indebidos).
-- [ ] Organización correcta de las secciones (encabezado, Partes I–V, material docente).
-- [ ] El archivo se guardó como `index.html` en la carpeta correcta del tema.
+- [ ] Presentación adecuada para impresión de cada archivo del tema (sin cortes indebidos; la zona docente inicia en página nueva).
+- [ ] Organización correcta de los seis archivos del tema (separata, cuestionario, prácticas A/B/C y apuntes de pizarra) con sus zonas docentes.
+- [ ] Los seis archivos se guardaron en la carpeta correcta del tema (separata.html, cuestionario.html, practica_A.html, practica_B.html, practica_C.html, apuntes_pizarra.html); sin index.html residual.
 
 ## 5. Procedimiento de revisión
 
