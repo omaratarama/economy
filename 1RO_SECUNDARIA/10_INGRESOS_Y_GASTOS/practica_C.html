@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 10: Ingresos y gastos — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 10 — Ingresos y gastos (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 10: Ingresos y gastos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> Un gasto fijo es:</p>
+      <ul class="alternativas">
+        <li>A) la golosina por impulso.</li>
+        <li>B) el paseo de la semana.</li>
+        <li>C) la medicina imprevista.</li>
+        <li>D) la cuota mensual del colegio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El interés es el ingreso por:</p>
+      <ul class="alternativas">
+        <li>A) el trabajo ofrecido.</li>
+        <li>B) el capital ahorrado en el sistema financiero.</li>
+        <li>C) el local alquilado.</li>
+        <li>D) el programa social.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> El balance del periodo se calcula:</p>
+      <ul class="alternativas">
+        <li>A) sumando los gastos de la casa.</li>
+        <li>B) multiplicando ingresos por gastos.</li>
+        <li>C) restando los gastos de los ingresos.</li>
+        <li>D) restando los ingresos de los gastos siempre.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> Si el balance es cero, hay:</p>
+      <ul class="alternativas">
+        <li>A) equilibrio.</li>
+        <li>B) déficit.</li>
+        <li>C) deuda.</li>
+        <li>D) superávit.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> El gasto impulsivo conviene:</p>
+      <ul class="alternativas">
+        <li>A) aumentarlo cada semana.</li>
+        <li>B) esperar y evaluarlo antes de ejecutarlo.</li>
+        <li>C) sustituir a la canasta.</li>
+        <li>D) registrarlo como necesidad.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Un ingreso variable es:</p>
+      <ul class="alternativas">
+        <li>A) la venta diaria del puesto del mercado.</li>
+        <li>B) el sueldo estable del mes.</li>
+        <li>C) el alquiler del cuarto.</li>
+        <li>D) el interés de la cuenta.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> El presupuesto familiar sirve para:</p>
+      <ul class="alternativas">
+        <li>A) eliminar todos los deseos.</li>
+        <li>B) aumentar el déficit.</li>
+        <li>C) sustituir a las necesidades.</li>
+        <li>D) planificar ingresos y gastos antes de gastar.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Pedir la boleta contribuye a:</p>
+      <ul class="alternativas">
+        <li>A) subir el déficit familiar.</li>
+        <li>B) ocultar el gasto del mes.</li>
+        <li>C) registrar el gasto y al circuito tributario.</li>
+        <li>D) sustituir la canasta.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "Los ingresos fijos mantienen el mismo monto cada periodo." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El gasto de necesidad puede esperarse igual que el de deseo." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El ahorro se forma con la diferencia cuando los ingresos superan a los gastos." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "El presupuesto se revisa periódicamente para ajustar el plan." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: La compra no planificada que responde a un deseo del momento es el gasto <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: El <span class="linea-respuesta">&nbsp;</span> es la parte del ingreso reservada para metas e imprevistos.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Gasto fijo ( )</td><td>A. La salida al cine del sábado.</td></tr><tr><td>2. Gasto variable ( )</td><td>B. Ingreso del programa social.</td></tr><tr><td>3. Gasto de deseo ( )</td><td>C. Ingresos menos gastos.</td></tr><tr><td>4. Transferencia ( )</td><td>D. El alquiler del mes.</td></tr><tr><td>5. Balance ( )</td><td>E. El combustible imprevisto.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa el presupuesto semanal de un estudiante y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th>Rubro</th><th>Monto (S/)</th></tr>
+        <tr><td>Propina semanal</td><td>30</td></tr><tr><td>Transporte</td><td>10</td></tr><tr><td>Recreo</td><td>12</td></tr><tr><td>Golosinas extra</td><td>8</td></tr>
+      </table>
+      <p>(a) Calcula el balance semanal. (1) (b) ¿Qué rubro es de deseo y qué pasaría si se reduce a S/3? (1) (c) ¿Qué meta de ahorro semanal se logra con ese ajuste? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> La familia Mendoza registra en julio ingresos de S/1,100 y gastos de S/1,060, con recreación de S/100. (a) Calcula el balance. (1.5) (b) Proponga un ajuste para ahorrar S/80 mensuales sin tocar necesidades. (1) (c) ¿Qué función cumple ese ahorro en agosto? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> El verano llega a Piura y los recibos de luz de una familia suben de S/110 a S/170 por los ventiladores. (a) ¿Cómo cambia la clasificación de ese gasto? (1) (b) ¿Qué ajustes razonables mantienen el balance sin recortar necesidades? (1.5) (c) ¿Por qué planificar el verano ayuda a evitar el déficit? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> ¿Por qué el hábito de registrar gastos es el punto de partida de todo presupuesto, incluso el del estudiante?</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Un compañero dice que ahorrar es no disfrutar. ¿Está correcto? Argumenta con el balance y las metas.</p>
+    </div>
+
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (balance y ahorro)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (estacionalidad del gasto)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>D</td><td>La cuota del colegio se repite con el mismo monto: gasto fijo; el resto son variables o deseos.</td></tr><tr><td>2</td><td>B</td><td>El interés remunera el capital ahorrado; el trabajo recibe salario y el local renta.</td></tr><tr><td>3</td><td>C</td><td>Balance = ingresos − gastos; se resta en ese orden.</td></tr><tr><td>4</td><td>A</td><td>Balance cero: ingresos iguales a gastos: equilibrio.</td></tr><tr><td>5</td><td>B</td><td>Esperar y evaluar evita la compra impulsiva; no conviene aumentarlo ni confundirlo con necesidad.</td></tr><tr><td>6</td><td>A</td><td>La venta diaria cambia según el día: ingreso variable; los otros son estables.</td></tr><tr><td>7</td><td>D</td><td>El presupuesto planifica antes de gastar; no elimina deseos ni sustituye necesidades.</td></tr><tr><td>8</td><td>C</td><td>La boleta ordena el registro del gasto y alimenta el circuito tributario.</td></tr><tr><td>9</td><td>V</td><td>Los ingresos fijos mantienen el monto; los variables cambian.</td></tr><tr><td>10</td><td>F</td><td>Es lo contrario. Corrección: la necesidad es prioritaria; el deseo puede esperar.</td></tr><tr><td>11</td><td>V</td><td>Superávit menos gastos: la diferencia no gastada forma el ahorro.</td></tr><tr><td>12</td><td>V</td><td>El presupuesto se revisa y ajusta periódicamente.</td></tr><tr><td>13</td><td>impulsivo</td><td>Compra no planificada por deseo del momento.</td></tr><tr><td>14</td><td>ahorro</td><td>Parte del ingreso reservada para metas e imprevistos.</td></tr><tr><td>15</td><td>1-C; 2-E; 3-D; 4-A; 5-B</td><td>Deseo (C), transferencia (E), balance (D), fijo (A), variable (B). Cada letra se usa una sola vez.</td></tr><tr><td>16</td><td>(a) 30 − (10 + 12 + 8) = 0; (b) la golosina extra; reducirla a S/3 libera S/5; (c) ahorro de S/5 semanales</td><td>(a) Restar los gastos de la propina. (b) Las golosinas extra son deseo. (c) Con el ajuste, el balance pasa de 0 a +S/5.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) 1,100 − 1,060 = +S/40. (b) Reducir la recreación de S/100 a S/60 libera S/40 y optimizar luz con horarios: total S/80. (c) En agosto, el ahorro cubre imprevistos o metas sin recurrir a deuda.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) El recibo de luz pasa de fijo estable a gasto variable mayor en verano. (b) Usar ventiladores en horarios definidos, revisar el frasco/consumo, ajustar deseos del mes. (c) Prever la estacionalidad evita sorpresas y déficit: el presupuesto anticipa el gasto mayor.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Sin registro no hay datos: el presupuesto se construye sobre gastos reales y solo el registro los revela; vale para la familia y para la propina del estudiante.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Ahorrar no es negar el disfrute: primero se cubren las necesidades, se deja margen para deseos y la diferencia se reserva para metas mayores; el balance ordena el presente y financia el futuro.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 10 de 1.º de secundaria: Ingresos y gastos. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
