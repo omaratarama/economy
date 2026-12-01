@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 09: Elasticidad de oferta y demanda — práctica calificada B (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 09 — Elasticidad de oferta y demanda (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada B (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada B (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 09: Elasticidad de oferta y demanda</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte4">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA B</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El coeficiente de elasticidad se calcula:</p>
+      <ul class="alternativas">
+        <li>A) sumando los dos porcentajes.</li>
+        <li>B) multiplicando los dos porcentajes.</li>
+        <li>C) dividiendo el % de cambio de la cantidad entre el % de cambio del precio.</li>
+        <li>D) restando el precio del ingreso.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> Un coeficiente de 0.5 indica una demanda:</p>
+      <ul class="alternativas">
+        <li>A) inelástica.</li>
+        <li>B) elástica.</li>
+        <li>C) de elasticidad unitaria.</li>
+        <li>D) nula.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> La demanda de un producto de lujo suele ser:</p>
+      <ul class="alternativas">
+        <li>A) inelástica.</li>
+        <li>B) nula.</li>
+        <li>C) de elasticidad unitaria.</li>
+        <li>D) elástica: el comprador puede prescindir de él.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> En el largo plazo, la oferta es:</p>
+      <ul class="alternativas">
+        <li>A) más inelástica.</li>
+        <li>B) más elástica: hay tiempo para ampliar la producción.</li>
+        <li>C) imposible de cambiar.</li>
+        <li>D) siempre unitaria.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> Con demanda elástica, rebajar el precio:</p>
+      <ul class="alternativas">
+        <li>A) reduce siempre el ingreso total.</li>
+        <li>B) no cambia nada.</li>
+        <li>C) aumenta el ingreso total si llegan muchos compradores nuevos.</li>
+        <li>D) elimina la demanda.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Un producto que ocupa una parte pequeña del presupuesto suele tener demanda:</p>
+      <ul class="alternativas">
+        <li>A) más inelástica.</li>
+        <li>B) más elástica.</li>
+        <li>C) de elasticidad unitaria.</li>
+        <li>D) nula.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> Si sube el precio internacional del mango, la oferta peruana responde:</p>
+      <ul class="alternativas">
+        <li>A) de inmediato, con más cajas la misma semana.</li>
+        <li>B) sin posibilidad alguna de cambio.</li>
+        <li>C) rebajando los precios locales.</li>
+        <li>D) solo en las próximas temporadas: la oferta de la cosecha actual es inelástica.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Los impuestos recaudan con más facilidad sobre productos con demanda:</p>
+      <ul class="alternativas">
+        <li>A) elástica.</li>
+        <li>B) inelástica: el consumo casi no cae.</li>
+        <li>C) nula.</li>
+        <li>D) unitaria forzosa.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "Una curva de demanda empinada representa una demanda elástica." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El tiempo amplía la elasticidad de la demanda." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Con demanda inelástica, rebajar el precio aumenta el ingreso total." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "La oferta de una cosecha ya cosechada es inelástica." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: Cuando el comprador puede elegir otra marca, la demanda es más <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: El coeficiente se calcula dividiendo el % de cambio de la cantidad entre el % de cambio del <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Coeficiente menor que 1 ( ) ( )</td><td>A. Demanda elástica.</td></tr><tr><td>2. Curva plana ( ) ( )</td><td>B. Demanda inelástica.</td></tr><tr><td>3. P × Q ( ) ( )</td><td>C. Ingreso total.</td></tr><tr><td>4. Sustitutos abundantes ( ) ( )</td><td>D. Hacen la demanda más elástica.</td></tr><tr><td>5. El camión ya llegó ( ) ( )</td><td>E. Oferta del corto plazo.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa las ventas de una estación de gasolina de Piura y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Semana</th><th>Precio (S/ por galón)</th><th>Galones vendidos</th></tr>
+        <tr><td>1</td><td>16.00</td><td>1200</td></tr><tr><td>2</td><td>17.60</td><td>1140</td></tr>
+      </table>
+      <p>(a) El precio subió 10 %: ¿cuánto bajaron las ventas en porcentaje? (0.5) (b) ¿Cómo es esa demanda y por qué? (0.5) (c) Calcula el ingreso total de cada semana e indica qué decisión sugiere. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> El quiosco de helados de Máncora vende 300 vasos a S/3.00; cuando rebaja a S/2.70 (−10 %), vende 360 (+20 %). (a) Calcula el coeficiente y clasifica la demanda. (1) (b) Calcula el ingreso total en cada precio. (1) (c) ¿Qué estrategia recomienda? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> El celular de última generación se rebaja y las ventas se duplican; el gas doméstico sube de precio y casi ninguna familia cambia su consumo. (a) Clasifica la demanda de cada producto. (1) (b) ¿Qué determinante explica cada caso? (1) (c) ¿Qué decisión tomaría el vendedor en cada mercado? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué la oferta agrícola del largo plazo es más elástica que la de esta cosecha?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Cómo usaría el cálculo del ingreso total el puesto de frutas del mercado?</p>    </div>
+    <table class="datos" id="pond-B">
+      <caption>Tabla de ponderación — Práctica B (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (elasticidad e ingreso total)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (determinantes de la elasticidad)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (elasticidad de la oferta)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica B</h3>
+    <table class="datos" id="sol-B">
+      <caption>Solucionario — Práctica B</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>C</td><td>Coeficiente = % de cambio de la cantidad ÷ % de cambio del precio.</td></tr><tr><td>2</td><td>A</td><td>Menor que 1: la cantidad apenas reacciona; demanda inelástica.</td></tr><tr><td>3</td><td>D</td><td>El lujo se puede prescindir: al subir el precio, muchos compradores se retiran.</td></tr><tr><td>4</td><td>B</td><td>Con tiempo se siembra, se amplía y se contrata: la oferta reacciona más.</td></tr><tr><td>5</td><td>C</td><td>La rebaja atrae tantos compradores que P × Q crece: elasticidad trabajando a favor.</td></tr><tr><td>6</td><td>A</td><td>Un gasto pequeño casi no se nota aunque suba: demanda más inelástica.</td></tr><tr><td>7</td><td>D</td><td>La plantación ya está: la respuesta requiere temporadas (largo plazo).</td></tr><tr><td>8</td><td>B</td><td>El consumo de un bien inelástico casi no cae, así que la recaudación es estable.</td></tr><tr><td>9</td><td>F</td><td>Es al revés. Corrección: la curva empinada es inelástica; la plana, elástica.</td></tr><tr><td>10</td><td>V</td><td>Con el tiempo aparecen sustitutos y cambian los hábitos.</td></tr><tr><td>11</td><td>F</td><td>Es al revés. Corrección: con demanda inelástica, subir el precio aumenta el ingreso total; rebajar lo reduce.</td></tr><tr><td>12</td><td>V</td><td>El camión ya llegó: no hay más cajas aunque el precio suba.</td></tr><tr><td>13</td><td>elástica</td><td>Más opciones del comprador = más reacción de la cantidad.</td></tr><tr><td>14</td><td>precio</td><td>Denominador del coeficiente de elasticidad-precio.</td></tr><tr><td>15</td><td>1-B; 2-A; 3-C; 4-D; 5-E</td><td>Coeficiente menor que 1 (B), curva plana (A), P × Q (C), sustitutos abundantes (D), el camión ya llegó (E). Cada letra se usa una sola vez.</td></tr><tr><td>16</td><td>(a) −5 % (de 1200 a 1140); (b) inelástica: coeficiente 0.5; (c) IT: 16.00 × 1200 = S/19,200 y 17.60 × 1140 = S/20,064: el alza suma ingreso</td><td>(a) Baja 60 galones sobre 1200. (b) La demanda de gasolina a corto plazo apenas reacciona. (c) Con demanda inelástica, el alza moderada aumenta el ingreso total.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) 20 ÷ 10 = 2: demanda elástica. (b) IT con S/3.00: 3.00 × 300 = S/900; IT con S/2.70: 2.70 × 360 = S/972. (c) Promocionar y rebajar: la demanda elástica premia el precio menor.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) El celular tiene demanda elástica; el gas, inelástica. (b) El celular es prescindible y tiene sustitutos (marcas, modelos); el gas es una necesidad de la cocina con pocos reemplazos. (c) En celulares, promociones y rebajas para ganar volumen; en gas, cuidar el margen porque el consumo no se mueve.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Porque el largo plazo permite ampliar plantaciones, locales e inventarios, contratar y comprar insumos. La capacidad de producción casi fija del corto plazo se vuelve flexible: la misma alza de precio produce una reacción de cantidad mucho mayor.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Puede calcular P × Q con precio alto y con rebaja, y comparar: si la demanda de su fruta es elástica, la rebaja suma compradores e ingreso; si es inelástica, conviene sostener el precio. Cada decisión queda medida, no adivinada.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 09 de 2.º de secundaria: Elasticidad de oferta y demanda. Documento: práctica calificada B (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
