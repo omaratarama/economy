@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 07: Proceso económico — cuestionario de estudio, con solucionario del docente</title>
+<!--
+  ================================================================================
+  TEMA 07 — Proceso económico (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: cuestionario de estudio, con solucionario del docente
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Cuestionario de estudio del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 07: Proceso económico</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte2">
+    <h2 class="parte-titulo">CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la zona docente de este mismo archivo.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B, C), aplicación (bloques C, D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> El proceso económico comprende las fases de:</p>
+      <ul class="alternativas">
+        <li>A) ahorrar, invertir, vender y regalar.</li>
+        <li>B) producir, distribuir, intercambiar y consumir.</li>
+        <li>C) comprar, comprar y volver a comprar.</li>
+        <li>D) desear, elegir, pagar y arrepentirse.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> En la fase de producción se:</p>
+      <ul class="alternativas">
+        <li>A) pagan los impuestos.</li>
+        <li>B) venden los productos en el mercado.</li>
+        <li>C) combinan factores para crear bienes y servicios.</li>
+        <li>D) usan los productos para satisfacer necesidades.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> ¿Cuál de las siguientes es una producción de servicio?</p>
+      <ul class="alternativas">
+        <li>A) La cosecha de mango del valle.</li>
+        <li>B) La fábrica de galletas.</li>
+        <li>C) La clase que dicta el docente.</li>
+        <li>D) La construcción de una pared.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> Distribuir consiste en:</p>
+      <ul class="alternativas">
+        <li>A) repartir las retribuciones entre quienes aportaron factores.</li>
+        <li>B) comprar y vender en los mercados.</li>
+        <li>C) crear bienes y servicios.</li>
+        <li>D) usar el producto final.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> El trueque es:</p>
+      <ul class="alternativas">
+        <li>A) pagar con tarjeta.</li>
+        <li>B) pedir prestado al banco.</li>
+        <li>C) el pago de impuestos antiguo.</li>
+        <li>D) intercambiar producto por producto sin usar dinero.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> Consumir es:</p>
+      <ul class="alternativas">
+        <li>A) fabricar el producto.</li>
+        <li>B) usar el bien o servicio para satisfacer una necesidad.</li>
+        <li>C) repartir los salarios.</li>
+        <li>D) vender al exterior.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> La fase que une al productor con el consumidor a través de los mercados es:</p>
+      <ul class="alternativas">
+        <li>A) la producción.</li>
+        <li>B) la inversión.</li>
+        <li>C) el intercambio.</li>
+        <li>D) el ahorro.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> Un bien durable es:</p>
+      <ul class="alternativas">
+        <li>A) el pan del desayuno.</li>
+        <li>B) la olla que se usa durante años.</li>
+        <li>C) la fruta del día.</li>
+        <li>D) la gasolina.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> El dinero facilita el intercambio porque:</p>
+      <ul class="alternativas">
+        <li>A) todos lo aceptan a cambio de cualquier producto.</li>
+        <li>B) solo sirve para ahorrar.</li>
+        <li>C) se puede comer como el mango.</li>
+        <li>D) reemplaza la producción.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> En la cadena del mango, el precio crece de la chacra al mercado porque:</p>
+      <ul class="alternativas">
+        <li>A) el mango cambia de color.</li>
+        <li>B) el chacarero sube su precio de gusto.</li>
+        <li>C) el consumidor paga un impuesto extra.</li>
+        <li>D) cada eslabón añade servicios reales: acopio, transporte y venta.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> ¿A qué nivel de producción pertenece la pesca de anchoveta?</p>
+      <ul class="alternativas">
+        <li>A) Secundario, porque transforma.</li>
+        <li>B) Terciario, porque vende.</li>
+        <li>C) Primario, porque toma los recursos de la naturaleza.</li>
+        <li>D) Ninguno, porque es un servicio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> Consumir con responsabilidad significa:</p>
+      <ul class="alternativas">
+        <li>A) comprar sin plan.</li>
+        <li>B) comparar alternativas, cuidar el presupuesto y evitar el desperdicio.</li>
+        <li>C) gastar todo el ingreso de una vez.</li>
+        <li>D) tirar lo que no se usa.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> El nivel secundario de la producción corresponde a:</p>
+      <ul class="alternativas">
+        <li>A) la pesca y la agricultura.</li>
+        <li>B) los servicios educativos.</li>
+        <li>C) la banca.</li>
+        <li>D) la transformación de materias primas en productos (fábricas y talleres).</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> Si se rompe un eslabón de la cadena productiva:</p>
+      <ul class="alternativas">
+        <li>A) la cadena entera lo siente: faltan productos, ingresos o consumo.</li>
+        <li>B) las demás fases siguen igual.</li>
+        <li>C) solo afecta al Estado.</li>
+        <li>D) el producto mejora.</li>
+      </ul>
+    </div>
+
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>Producir y consumir son la misma fase del proceso económico.</td><td></td><td></td></tr>
+      <tr><td>2</td><td>En la distribución las familias reciben salarios, rentas e intereses.</td><td></td><td></td></tr>
+      <tr><td>3</td><td>El dinero hace el intercambio más fácil que el trueque.</td><td></td><td></td></tr>
+      <tr><td>4</td><td>El proceso económico termina en la producción.</td><td></td><td></td></tr>
+      <tr><td>5</td><td>Las familias participan en las cuatro fases del proceso económico.</td><td></td><td></td></tr>
+      <tr><td>6</td><td>El trueque es el intercambio de producto por producto.</td><td></td><td></td></tr>
+      <tr><td>7</td><td>El pan del desayuno es un bien durable.</td><td></td><td></td></tr>
+      <tr><td>8</td><td>El nivel primario toma los recursos directamente de la naturaleza.</td><td></td><td></td></tr>
+    </table>
+
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> La fase en la que se combinan los factores para crear productos es la <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>2.</strong> El reparto de las retribuciones entre quienes aportaron factores se llama <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>3.</strong> El medio de intercambio aceptado por todos es el <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>4.</strong> El bien que se usa muchas veces antes de agotarse es un bien <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>5.</strong> La sucesión de eslabones por la que pasa un producto hasta el consumidor se llama cadena <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>6.</strong> El nivel de producción que ofrece actividades como la educación o el transporte es el nivel <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Producción ( )</td><td>A. La cosecha del mango en el valle.</td></tr>
+      <tr><td>2. Distribución ( )</td><td>B. El sándwich que se come en el recreo.</td></tr>
+      <tr><td>3. Intercambio ( )</td><td>C. El salario que llega a la familia.</td></tr>
+      <tr><td>4. Consumo ( )</td><td>D. La venta en el Mercado Modelo.</td></tr>
+      <tr><td>5. Bien durable ( )</td><td>E. La ollita que dura años en la cocina.</td></tr>
+      <tr><td>6. Trueque ( )</td><td>F. Cambiar mango por pescado sin dinero.</td></tr>
+    </table>
+
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos hipotéticos.)</p>
+    <table class="datos">
+      <caption>Tabla 2. La cadena del chape de Catacaos: precios por eslabón (datos hipotéticos)</caption>
+      <tr><th style="width:26%;">Eslabón</th><th style="width:30%;">Qué hace</th><th style="width:20%;">Precio al que vende</th><th>Valor que añade</th></tr>
+      <tr><td>Artesano de Chulucanas</td><td>Produce el chape con su torno y su destreza</td><td>S/80</td><td>La pieza y su diseño</td></tr>
+      <tr><td>Comprador mayorista</td><td>Junta piezas de varios talleres y las transporta</td><td>S/95</td><td>S/15 (acopio y transporte)</td></tr>
+      <tr><td>Tienda de Catacaos</td><td>Exhibe, atiende y vende al turista</td><td>S/120</td><td>S/25 (exhibición y venta)</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> ¿Qué fases del proceso económico reconoce en la tabla? Justifica cada una.</p>
+      <p><strong>2.</strong> ¿Cuánto añade el mayorista y cuánto la tienda? ¿Qué servicios justifican esos valores?</p>
+      <p><strong>3.</strong> ¿Qué pasaría con la cadena si los turistas dejaran de comprar el chape? Piensa en todas las fases.</p>
+      <p><strong>4.</strong> Si el artesano vendiera directamente al turista, ¿qué cambiaría en la cadena y en los precios?</p>
+    </div>
+
+    <h3>Bloque F. Ejercicios numéricos, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica las fases, los agentes y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> (Numérico) Con la Tabla 1 de la separata (cadena del mango): calcula cuánto añade cada eslabón al precio y cuánto crece el precio total entre la chacra y el mercado local. ¿Qué porcentaje del precio final se explica por los servicios de la cadena?</p>
+      <p><strong>2.</strong> (Clasificar) Identifica la fase del proceso económico: (a) se hornea el pan de madrugada; (b) la ayudante cobra su sueldo; (c) la señora compra el pan; (d) la familia desayuna; (e) el Estado entrega la canasta escolar.</p>
+      <p><strong>3.</strong> (Caso) El Mercado Modelo de Piura un sábado por la mañana: identifica las fases que se ven, los agentes que actúan y qué ocurriría si un camión de fruta no llega.</p>
+      <p><strong>4.</strong> (Razonar) ¿Por qué el trueque tiene límites y el dinero los resuelve? Explica con un ejemplo de doble coincidencia imposible (quien tiene mango quiere uniforme, no pescado).</p>
+      <p><strong>5.</strong> (Aplicar) Sigue la cadena del pan que desayunas: harina importada, panadería, bodega, tu mesa. Nombra fase y agente en cada eslabón, incluyendo al sector externo.</p>
+      <p><strong>6.</strong> (Concluir) Redacta una conclusión de tres a cuatro líneas: ¿por qué se dice que el proceso económico es un circuito y no una línea recta?</p>
+    </div>
+  </section>
+
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario del cuestionario de estudio, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>A. Solucionario del cuestionario de estudio</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>B</td><td>Las fases son producir, distribuir, intercambiar y consumir. A, C y D mezclan actos que no son las fases.</td></tr>
+      <tr><td>A-2</td><td>C</td><td>Producir es combinar factores para crear bienes y servicios. A es tributar; B es intercambiar; D es consumir.</td></tr>
+      <tr><td>A-3</td><td>C</td><td>La clase es una actividad intangible: servicio. A, B y D producen bienes tangibles.</td></tr>
+      <tr><td>A-4</td><td>A</td><td>Distribuir es repartir retribuciones y productos. B es intercambiar; C es producir; D es consumir.</td></tr>
+      <tr><td>A-5</td><td>D</td><td>El trueque es el cambio directo de producto por producto. A, B y C son operaciones con dinero o tributarias.</td></tr>
+      <tr><td>A-6</td><td>B</td><td>Consumir es usar el bien o servicio para satisfacer una necesidad. A es producir; C es distribuir; D es exportar.</td></tr>
+      <tr><td>A-7</td><td>C</td><td>El intercambio conecta productores y consumidores en los mercados. B y D no son fases; A es el inicio.</td></tr>
+      <tr><td>A-8</td><td>B</td><td>La olla se usa muchas veces: durable. A, C y D se agotan en pocos usos: no durables.</td></tr>
+      <tr><td>A-9</td><td>A</td><td>El dinero es medio de intercambio universal: todos lo aceptan. B, C y D no describen su función.</td></tr>
+      <tr><td>A-10</td><td>D</td><td>Cada eslabón añade servicios reales (acopio, transporte, venta). A, B y C no explican el crecimiento del precio.</td></tr>
+      <tr><td>A-11</td><td>C</td><td>La pesca toma recursos de la naturaleza: nivel primario. A y B son otros niveles; D es incorrecta.</td></tr>
+      <tr><td>A-12</td><td>B</td><td>Consumo responsable = comparar, cuidar el presupuesto y evitar desperdicios. A, C y D son lo contrario.</td></tr>
+      <tr><td>A-13</td><td>D</td><td>El nivel secundario transforma materias primas. A es primario; B y C son terciarios.</td></tr>
+      <tr><td>A-14</td><td>A</td><td>Las fases son interdependientes: si falta una, la cadena sufre. B, C y D niegan la interdependencia.</td></tr>
+      <tr><td>B-1</td><td>F</td><td>Son fases distintas y consecutivas. Corrección: producir es crear; consumir es usar lo creado para satisfacer necesidades.</td></tr>
+      <tr><td>B-2</td><td>V</td><td>La distribución reparte las retribuciones de los factores: salarios, rentas e intereses (y beneficio al empresario).</td></tr>
+      <tr><td>B-3</td><td>V</td><td>El dinero elimina la exigencia del trueque de encontrar al que exactamente quiere lo que ofreces.</td></tr>
+      <tr><td>B-4</td><td>F</td><td>Termina en el consumo. Corrección: la producción es la primera fase; el consumo es la final y da sentido a la cadena.</td></tr>
+      <tr><td>B-5</td><td>V</td><td>La familia consume (fase 4), ofrece trabajo (recibe retribuciones en la fase 2), compra y a veces produce.</td></tr>
+      <tr><td>B-6</td><td>V</td><td>Es la definición del trueque: cambio directo sin dinero.</td></tr>
+      <tr><td>B-7</td><td>F</td><td>El pan se agota hoy. Corrección: es un bien no durable; un durable es la olla o la bicicleta.</td></tr>
+      <tr><td>B-8</td><td>V</td><td>Agricultura, pesca y minería toman los recursos de la naturaleza: nivel primario.</td></tr>
+      <tr><td>C-1</td><td>producción</td><td>Primera fase: se combinan los factores para crear.</td></tr>
+      <tr><td>C-2</td><td>distribución</td><td>Reparto de retribuciones y productos.</td></tr>
+      <tr><td>C-3</td><td>dinero</td><td>Medio de intercambio aceptado por todos.</td></tr>
+      <tr><td>C-4</td><td>durable</td><td>Se usa muchas veces antes de agotarse.</td></tr>
+      <tr><td>C-5</td><td>productiva</td><td>La cadena productiva reúne fases y agentes hasta el consumidor.</td></tr>
+      <tr><td>C-6</td><td>terciario</td><td>Educación, transporte y comercio son servicios: nivel terciario.</td></tr>
+      <tr><td>D</td><td>1-A; 2-C; 3-D; 4-B; 5-E; 6-F</td><td>Clave completa: producción (A), distribución (C), intercambio (D), consumo (B), bien durable (E), trueque (F). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>E-1</td><td>Producción, intercambio y distribución</td><td>El artesano produce (crea la pieza); los dos tratos con mayorista y tienda son intercambio; el cobro que cada uno recibe reparte retribuciones (distribución); el turista consumirá la pieza.</td></tr>
+      <tr><td>E-2</td><td>S/15 y S/25</td><td>El mayorista añade S/15 (juntar piezas y transportar); la tienda añade S/25 (exhibir, atender y vender). Son servicios reales que acercan la pieza al comprador final.</td></tr>
+      <tr><td>E-3</td><td>Toda la cadena sufre</td><td>El artesano deja de vender (menos ingreso, menos producción), el mayorista y la tienda pierden ventas, y se reduce el consumo y el empleo ligado al chape. Las fases son interdependientes.</td></tr>
+      <tr><td>E-4</td><td>Menos eslabones; el margen se reubica</td><td>Desaparecerían los márgenes de mayorista y tienda (S/40 en total); el artesano podría cobrar menos al turista o quedarse con más valor. Cambiaría también su trabajo: tendría que exhibir, atender y vender, no solo producir.</td></tr>
+      <tr><td>F-1</td><td>Acopio +0.50; mayorista +0.80; mercado +0.70; total +2.00 (57% del precio final)</td><td>Añadidos: 2.00−1.50=0.50; 2.80−2.00=0.80; 3.50−2.80=0.70. Crecimiento total: 3.50−1.50=2.00. Porcentaje por servicios: 2.00/3.50 ≈ 57% del precio final.</td></tr>
+      <tr><td>F-2</td><td>(a) producción; (b) distribución; (c) intercambio; (d) consumo; (e) distribución (redistribución del Estado)</td><td>Crear = producción; cobrar el sueldo = distribución; comprar = intercambio; desayunar = consumo; la canasta escolar es redistribución que antecede al consumo escolar.</td></tr>
+      <tr><td>F-3</td><td>Respuesta esperada</td><td>Se ve intercambio (cada venta), distribución (los vendedores cobran y pagan), consumo anticipado (las familias eligen) y producción en tránsito (la carga que llega). Si un camión no llega, falta oferta en el intercambio, suben los precios y bajan los ingresos de los puestos de esa fruta.</td></tr>
+      <tr><td>F-4</td><td>Respuesta esperada</td><td>El trueque exige doble coincidencia: cada parte debe querer exactamente lo que la otra ofrece. Con mango y deseo de uniforme, el chacarero tendría que encontrar a un vendedor de uniformes que quiera mango justo ese día. El dinero resuelve: vende el mango a cualquiera y con ese dinero compra el uniforme.</td></tr>
+      <tr><td>F-5</td><td>Respuesta esperada</td><td>Sector externo: la harina importada llega al país (importación). Producción: la panadería hornea. Distribución: panadero y transportista cobran. Intercambio: la bodega vende el pan. Consumo: tu familia desayuna. Cada eslabón tiene fase y agente.</td></tr>
+      <tr><td>F-6</td><td>Respuesta esperada</td><td>Porque el pago del consumidor vuelve hacia atrás como ingresos (salarios, rentas, beneficios) que financian nueva producción: el dinero y los productos circulan sin detenerse. Si fuera una línea recta, la economía se detendría al terminar cada producto.</td></tr>
+    </table>
+
+    <h3>B. Registro de distribución de claves (control de patrones)</h3>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>3</td><td>4</td><td>4</td><td>3</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>C. Observaciones para el docente</h3>
+    <ul>
+      <li>El error más frecuente es ubicar la distribución como "venta". Refuérzalo con la pregunta: ¿quién recibe dinero por aportar un factor?</li>
+      <li>En el bloque D, la correspondencia consumo (B) suele confundirse con intercambio (D): pedir el ejemplo del sándwich frente al puesto del mercado.</li>
+      <li>La tabla del bloque E permite una actividad de cálculo: construir la columna "valor añadido" en la pizarra y graficarla como barras ascendentes.</li>
+      <li>El caso del Mercado Modelo (bloque F, pregunta 3) puede llevarse a la realidad con una visita guiada o con fotografías que traigan los estudiantes.</li>
+      <li>El registro global de claves de las prácticas A, B y C está en la zona docente de cada archivo de práctica; este registro consolida las distribuciones para detectar patrones memorísticos.</li>
+    </ul>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 07 de 1.º de secundaria: Proceso económico. Documento: cuestionario de estudio, con solucionario del docente.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

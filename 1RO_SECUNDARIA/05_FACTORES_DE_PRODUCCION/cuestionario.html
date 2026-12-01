@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 05: Factores de producción — cuestionario de estudio, con solucionario del docente</title>
+<!--
+  ================================================================================
+  TEMA 05 — Factores de producción (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: cuestionario de estudio, con solucionario del docente
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Cuestionario de estudio del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 05: Factores de producción</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte2">
+    <h2 class="parte-titulo">CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la zona docente de este mismo archivo.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B, C), aplicación (bloques C, D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Los factores de producción son:</p>
+      <ul class="alternativas">
+        <li>A) solo el dinero que dispone la empresa.</li>
+        <li>B) los recursos productivos organizados para producir bienes y servicios.</li>
+        <li>C) las necesidades ilimitadas de las personas.</li>
+        <li>D) los impuestos que se pagan al Estado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> El factor tierra incluye:</p>
+      <ul class="alternativas">
+        <li>A) únicamente el terreno donde se construye una tienda.</li>
+        <li>B) solo las máquinas y herramientas del campo.</li>
+        <li>C) todos los recursos naturales: suelo, agua, minerales, pesquería y clima.</li>
+        <li>D) el trabajo del agricultor y de la cosechadora.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> ¿Cuál de los siguientes es capital físico?</p>
+      <ul class="alternativas">
+        <li>A) Los soles guardados en la caja fuerte.</li>
+        <li>B) El deseo del empresario de producir más.</li>
+        <li>C) La amasadora de una panadería.</li>
+        <li>D) La experiencia acumulada del panadero.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> El dinero que una empresa tiene en su cuenta bancaria es:</p>
+      <ul class="alternativas">
+        <li>A) capital financiero: permite comprar factores, pero no produce por sí mismo.</li>
+        <li>B) capital físico, porque compra máquinas.</li>
+        <li>C) un recurso natural renovable.</li>
+        <li>D) trabajo calificado depositado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> El factor trabajo incluye:</p>
+      <ul class="alternativas">
+        <li>A) solo el esfuerzo físico de las manos.</li>
+        <li>B) solo las máquinas que maneja el obrero.</li>
+        <li>C) únicamente el pago que recibe el trabajador.</li>
+        <li>D) el esfuerzo físico y mental, las habilidades y la experiencia de las personas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> El empresario es quien:</p>
+      <ul class="alternativas">
+        <li>A) solo aporta dinero para financiar.</li>
+        <li>B) decide producir, organiza los otros factores y asume el riesgo.</li>
+        <li>C) trabaja siempre como empleado del Estado.</li>
+        <li>D) cobra la renta por el uso del suelo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> La retribución del factor tierra es:</p>
+      <ul class="alternativas">
+        <li>A) el salario.</li>
+        <li>B) el beneficio.</li>
+        <li>C) la renta.</li>
+        <li>D) el interés.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> La retribución del trabajo es:</p>
+      <ul class="alternativas">
+        <li>A) la renta.</li>
+        <li>B) el interés.</li>
+        <li>C) el beneficio.</li>
+        <li>D) el salario.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> El beneficio es la retribución de:</p>
+      <ul class="alternativas">
+        <li>A) el empresario, por organizar la producción y asumir el riesgo.</li>
+        <li>B) la tierra, por su fertilidad.</li>
+        <li>C) el trabajo, por su esfuerzo.</li>
+        <li>D) el capital financiero, por estar depositado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> La productividad mide:</p>
+      <ul class="alternativas">
+        <li>A) cuánto dinero gana la empresa al mes.</li>
+        <li>B) cuántos trabajadores tiene la empresa.</li>
+        <li>C) cuánto produce cada unidad de factor (por ejemplo, sacos por jornal).</li>
+        <li>D) cuánto cuesta cada máquina nueva.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> ¿Cuál de las siguientes situaciones ejemplifica la sustitución entre factores?</p>
+      <ul class="alternativas">
+        <li>A) Pagar más impuestos por la cosecha.</li>
+        <li>B) Usar una sembradora en lugar de diez personas sembrando a mano.</li>
+        <li>C) Subir el precio del producto terminado.</li>
+        <li>D) Sembrar sin agua durante el verano.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> El capital humano es:</p>
+      <ul class="alternativas">
+        <li>A) el dinero invertido en el banco.</li>
+        <li>B) los conocimientos, destrezas y salud que acumula una persona.</li>
+        <li>C) el edificio donde funciona la empresa.</li>
+        <li>D) la renta que paga el arrendatario.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> Una chacra de mango del valle del Chira es una producción intensiva en:</p>
+      <ul class="alternativas">
+        <li>A) capital exclusivamente.</li>
+        <li>B) servicios exclusivamente.</li>
+        <li>C) capital financiero depositado.</li>
+        <li>D) tierra y trabajo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> Para producir cualquier bien o servicio se requiere:</p>
+      <ul class="alternativas">
+        <li>A) combinar varios factores de producción, pues ninguno produce solo.</li>
+        <li>B) solo tener dinero suficiente.</li>
+        <li>C) solo contar con máquinas modernas.</li>
+        <li>D) solo contratar muchos trabajadores.</li>
+      </ul>
+    </div>
+
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>El dinero guardado en la caja fuerte de la bodega es capital físico.</td><td></td><td></td></tr>
+      <tr><td>2</td><td>El factor tierra incluye el agua, los minerales y la pesquería.</td><td></td><td></td></tr>
+      <tr><td>3</td><td>El salario es la retribución del empresario.</td><td></td><td></td></tr>
+      <tr><td>4</td><td>El empresario organiza los factores y asume el riesgo de la producción.</td><td></td><td></td></tr>
+      <tr><td>5</td><td>La productividad de un factor no puede mejorarse.</td><td></td><td></td></tr>
+      <tr><td>6</td><td>En toda producción se combinan varios factores: ninguno produce solo.</td><td></td><td></td></tr>
+      <tr><td>7</td><td>El interés es la retribución asociada al capital.</td><td></td><td></td></tr>
+      <tr><td>8</td><td>En una chacra de mango el factor más intensivo suele ser el capital físico.</td><td></td><td></td></tr>
+    </table>
+
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Los <span class="linea-respuesta">&nbsp;</span> de producción son tierra, trabajo, capital y el empresario.</p>
+      <p><strong>2.</strong> La retribución de la tierra se llama <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>3.</strong> La retribución del trabajo es el <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>4.</strong> Las máquinas, herramientas e instalaciones son capital <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>5.</strong> Los conocimientos y la experiencia de las personas son capital <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>6.</strong> El empresario asume el <span class="linea-respuesta">&nbsp;</span> de la producción: puede ganar o perder.</p>
+    </div>
+
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Tierra ( )</td><td>A. Organiza los factores y asume el riesgo.</td></tr>
+      <tr><td>2. Trabajo ( )</td><td>B. Retribución asociada al capital.</td></tr>
+      <tr><td>3. Capital ( )</td><td>C. Suelo, agua, minerales y pesquería.</td></tr>
+      <tr><td>4. Empresario ( )</td><td>D. Sacos producidos por cada jornal.</td></tr>
+      <tr><td>5. Renta ( )</td><td>E. Retribución de la tierra.</td></tr>
+      <tr><td>6. Productividad ( )</td><td>F. Esfuerzo físico y mental de las personas.</td></tr>
+    </table>
+
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos hipotéticos.)</p>
+    <table class="datos">
+      <caption>Tabla 2. Panes producidos al día en una panadería según la combinación de factores (datos hipotéticos)</caption>
+      <tr><th style="width:34%;">Modo de trabajo</th><th style="width:16%;">Jornales</th><th style="width:24%;">Piezas de capital en uso</th><th style="width:14%;">Panes al día</th><th>Panes por jornal</th></tr>
+      <tr><td>Todo a mano</td><td>4</td><td>8 (utensilios básicos)</td><td>160</td><td>40</td></tr>
+      <tr><td>Con amasadora</td><td>3</td><td>12 (incluye amasadora)</td><td>180</td><td>60</td></tr>
+      <tr><td>Con amasadora y horno rotativo</td><td>2</td><td>15 (horno rotativo incluido)</td><td>200</td><td>100</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> ¿Qué le ocurre a la producción diaria de panes cuando la panadería incorpora más capital y reduce trabajo? ¿Y a la productividad por jornal?</p>
+      <p><strong>2.</strong> Calcula el aumento de la productividad por jornal entre el modo a mano y el modo con amasadora, y entre este último y el modo con horno rotativo.</p>
+      <p><strong>3.</strong> ¿Qué factor está sustituyendo parcialmente a cuál en esta tabla? Menciona otro ejemplo de tu localidad.</p>
+      <p><strong>4.</strong> ¿Qué límites o riesgos podría tener reemplazar por completo el trabajo con máquinas? Piensa en el costo de comprarlas, mantenerlas y en lo que solo la persona sabe hacer.</p>
+    </div>
+
+    <h3>Bloque F. Ejercicios numéricos, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica los factores, las cifras y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> (Numérico) Don Julián alquila una hectárea por S/300 la temporada, contrata 6 jornales a S/40 cada uno, paga S/20 de interés por un préstamo de S/200 y espera vender la cosecha en S/1 000. Calcula los pagos a cada factor, el total pagado y el beneficio del empresario.</p>
+      <p><strong>2.</strong> (Clasificar) Clasifica cada elemento en el factor correcto: (a) el río Piura; (b) la experiencia del artesano de Catacaos; (c) la furgoneta de reparto; (d) la señora que decide abrir una bodega; (e) las horas del albañil; (f) los S/2 000 depositados en el banco para comprar equipos.</p>
+      <p><strong>3.</strong> (Caso) Un taller de Chulucanas produce 12 chapes por día con 4 artesanos a mano; tras comprar un torno produce 40 chapes por día con los mismos 4 artesanos. Identifica los factores que cambian, calcula la productividad antes y después, y menciona un posible costo que no aparece en la factura del torno.</p>
+      <p><strong>4.</strong> (Razonar) ¿Por qué el dinero no es un factor de producción, aunque en la vida diaria se diga que "hay que tener capital"? Distingue capital financiero y capital físico con un ejemplo.</p>
+      <p><strong>5.</strong> (Aplicar) El Perú exporta mango, cobre y espárrago. Explica qué factor predomina en cada producto y por qué, usando el Cuadro comparativo 3.</p>
+      <p><strong>6.</strong> (Concluir) Redacta una conclusión de tres a cuatro líneas: ¿qué le pasaría a una economía si sus habitantes no quisieran asumir el riesgo de producir (es decir, si faltara el factor empresario)?</p>
+    </div>
+  </section>
+
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario del cuestionario de estudio, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>A. Solucionario del cuestionario de estudio</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>B</td><td>Los factores son los recursos productivos organizados para producir. A confunde con capital financiero; C describe el problema económico; D es un pago al Estado.</td></tr>
+      <tr><td>A-2</td><td>C</td><td>La tierra reúne todos los recursos naturales. A es una visión estrecha; B describe capital; D describe trabajo.</td></tr>
+      <tr><td>A-3</td><td>C</td><td>La amasadora es una herramienta para producir: capital físico. A es capital financiero; B es una intención; D es capital humano.</td></tr>
+      <tr><td>A-4</td><td>A</td><td>El dinero depositado es capital financiero: sirve para comprar factores, no produce directamente. B, C y D lo clasifican mal.</td></tr>
+      <tr><td>A-5</td><td>D</td><td>El trabajo incluye esfuerzo físico y mental, habilidades y experiencia. A lo recorta; B describe capital; C es su retribución, no el factor.</td></tr>
+      <tr><td>A-6</td><td>B</td><td>Definición del empresario: decide, organiza y asume riesgo. A es solo financiamiento; C y D describen funciones de otros agentes.</td></tr>
+      <tr><td>A-7</td><td>C</td><td>La renta retribuye la tierra. A retribuye el trabajo; B al empresario; D al capital.</td></tr>
+      <tr><td>A-8</td><td>D</td><td>El salario retribuye el trabajo (sueldo o jornal). Las demás retribuciones corresponden a otros factores.</td></tr>
+      <tr><td>A-9</td><td>A</td><td>El beneficio es del empresario por organizar y arriesgar. B, C y D corresponden a renta, salario e interés.</td></tr>
+      <tr><td>A-10</td><td>C</td><td>Productividad = producción por unidad de factor. A es utilidad monetaria; B es cantidad de empleo; D es precio del capital.</td></tr>
+      <tr><td>A-11</td><td>B</td><td>La sembradora (capital) sustituye trabajo manual. A, C y D no son sustituciones entre factores.</td></tr>
+      <tr><td>A-12</td><td>B</td><td>El capital humano está dentro de la persona: conocimientos, destrezas, salud. A es financiero; C es capital físico; D es retribución.</td></tr>
+      <tr><td>A-13</td><td>D</td><td>La chacra usa mucha tierra y trabajo, con capital moderado. A, B y C no describen su mezcla real.</td></tr>
+      <tr><td>A-14</td><td>A</td><td>Producir exige combinar factores; ninguno basta solo. B, C y D proponen factores aislados.</td></tr>
+      <tr><td>B-1</td><td>F</td><td>El dinero en caja es capital financiero. Corrección: el capital físico son las máquinas, herramientas e instalaciones.</td></tr>
+      <tr><td>B-2</td><td>V</td><td>El factor tierra reúne todos los recursos naturales, incluidos agua, minerales y pesquería.</td></tr>
+      <tr><td>B-3</td><td>F</td><td>El salario retribuye el trabajo. Corrección: la retribución del empresario es el beneficio.</td></tr>
+      <tr><td>B-4</td><td>V</td><td>Es la definición del factor empresario: organiza los otros factores y asume el riesgo.</td></tr>
+      <tr><td>B-5</td><td>F</td><td>La productividad sí mejora. Corrección: crece con más capital, capacitación, tecnología y mejor organización.</td></tr>
+      <tr><td>B-6</td><td>V</td><td>Toda producción combina factores: tierra sin trabajo o horno sin panadero no producen.</td></tr>
+      <tr><td>B-7</td><td>V</td><td>El interés es la retribución asociada al capital, como pago por su uso o financiación.</td></tr>
+      <tr><td>B-8</td><td>F</td><td>La chacra es intensiva en tierra y trabajo. Corrección: el capital físico es moderado; domina la tierra regada y los jornales de cosecha.</td></tr>
+      <tr><td>C-1</td><td>factores</td><td>Tierra, trabajo, capital y empresario son los cuatro factores de producción.</td></tr>
+      <tr><td>C-2</td><td>renta</td><td>Retribución del factor tierra por su uso.</td></tr>
+      <tr><td>C-3</td><td>salario</td><td>Retribución del trabajo; también se llama sueldo o jornal.</td></tr>
+      <tr><td>C-4</td><td>físico</td><td>Máquinas, herramientas e instalaciones son capital físico, el factor productivo.</td></tr>
+      <tr><td>C-5</td><td>humano</td><td>Conocimientos y experiencia: capital humano dentro de la persona.</td></tr>
+      <tr><td>C-6</td><td>riesgo</td><td>El empresario asume el riesgo: gana beneficio o soporta pérdida.</td></tr>
+      <tr><td>D</td><td>1-C; 2-F; 3-B; 4-A; 5-E; 6-D</td><td>Clave completa: tierra (C), trabajo (F), capital (B), empresario (A), renta (E), productividad (D). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>E-1</td><td>Crece producción y productividad</td><td>La producción sube de 160 a 180 y a 200 panes; la productividad por jornal sube de 40 a 60 y a 100. Más capital bien combinado eleva el rendimiento del trabajo.</td></tr>
+      <tr><td>E-2</td><td>+20 y +40 panes por jornal</td><td>De 40 a 60: aumento de 20 panes por jornal. De 60 a 100: aumento de 40. La incorporación de capital acelera el trabajo de cada persona.</td></tr>
+      <tr><td>E-3</td><td>Capital sustituye trabajo</td><td>La amasadora y el horno rotativo reemplazan jornales de amasado y horneado manual. Otro ejemplo: la sembradora que reemplaza personas sembrando a mano, o el software de caja en una bodega.</td></tr>
+      <tr><td>E-4</td><td>Respuesta esperada</td><td>Límites: el alto costo de compra y mantenimiento; los trabajos donde la destreza humana es insustituible (el acabado artesanal del chape, el punto de la masa); y el riesgo de quedar dependiente de equipos costosos. Se admite cualquier razonamiento equivalente.</td></tr>
+      <tr><td>F-1</td><td>Renta S/300; salarios S/240; interés S/20; total S/560; beneficio S/440</td><td>Salarios: 6 × 40 = 240. Pagos totales: 300 + 240 + 20 = 560. Beneficio: 1 000 − 560 = 440. El beneficio queda tras pagar renta, salarios e interés; el riesgo es del empresario.</td></tr>
+      <tr><td>F-2</td><td>(a) tierra; (b) capital humano (trabajo); (c) capital físico; (d) empresario; (e) trabajo; (f) capital financiero</td><td>(a) recurso natural; (b) destreza acumulada que mejora el trabajo; (c) herramienta productiva; (d) decisión y riesgo; (e) esfuerzo humano; (f) dinero disponible, no factor productivo directo.</td></tr>
+      <tr><td>F-3</td><td>Productividad de 3 a 10 chapes por artesano</td><td>Antes: 12 ÷ 4 = 3. Después: 40 ÷ 4 = 10. Cambian el capital (nuevo torno) y la combinación de factores. Costos no facturados: capacitación, mantenimiento, y quizá piezas con menos acabado manual o artesanos que se reorganizan a otras tareas.</td></tr>
+      <tr><td>F-4</td><td>Respuesta esperada</td><td>El dinero no amasa, no siembra ni transporta: solo permite comprar factores (capital financiero). El capital físico (horno, torno, camioneta) sí produce. Ejemplo: con S/10 000 en caja no hay pan; con ese dinero compradas una amasadora y un horno, la panadería produce.</td></tr>
+      <tr><td>F-5</td><td>Respuesta esperada</td><td>Mango: tierra y trabajo (valle del Chira con riego). Cobre: capital (plantas y equipos de gran escala). Espárrago: tierra más capital (riego tecnificado en Ica). La mezcla depende del producto, como en el Cuadro comparativo 3.</td></tr>
+      <tr><td>F-6</td><td>Respuesta esperada</td><td>Sin empresarios no habría quien decida producir, combine factores y arriesgue: los recursos quedarían sin organizar, habría menos bienes y servicios, menos empleo y menos retribuciones. Se admite cualquier conclusión equivalente con ejemplo.</td></tr>
+    </table>
+
+    <h3>B. Registro de distribución de claves (control de patrones)</h3>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>3</td><td>4</td><td>4</td><td>3</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>C. Observaciones para el docente</h3>
+    <ul>
+      <li>El error más extendido del tema es igualar capital con dinero. Refuércalo con la regla práctica: pregúntate si el elemento produce algo por sí mismo; el dinero no produce, compra.</li>
+      <li>En el bloque D, pide justificar cada correspondencia antes de mostrar la clave: la correspondencia productividad (D) suele confundirse con beneficio.</li>
+      <li>La tabla del bloque E permite derivar una mini clase de cálculo: pedir el promedio de panes por jornal en cada modo y graficar las tres barras en la pizarra.</li>
+      <li>En los casos (bloque F, pregunta 3), valoriza explicaciones que distingan el costo facturado del torno de sus costos ocultos (capacitación, mantenimiento, reorganización del trabajo).</li>
+      <li>El registro global de claves de las prácticas A, B y C está en la zona docente de cada archivo de práctica; este registro consolida las distribuciones para detectar patrones memorísticos.</li>
+    </ul>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 05 de 1.º de secundaria: Factores de producción. Documento: cuestionario de estudio, con solucionario del docente.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

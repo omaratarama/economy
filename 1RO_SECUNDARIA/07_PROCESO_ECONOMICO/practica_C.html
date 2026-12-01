@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 07: Proceso económico — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 07 — Proceso económico (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 07: Proceso económico</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de cadenas productivas locales.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El orden correcto del proceso económico es:</p>
+      <ul class="alternativas">
+        <li>A) consumir, producir, intercambiar y distribuir.</li>
+        <li>B) intercambiar, consumir, producir y distribuir.</li>
+        <li>C) distribuir, intercambiar, producir y consumir.</li>
+        <li>D) producir, distribuir, intercambiar y consumir.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> La fase donde las familias reciben salarios, rentas e intereses es:</p>
+      <ul class="alternativas">
+        <li>A) la producción.</li>
+        <li>B) el consumo.</li>
+        <li>C) la distribución.</li>
+        <li>D) el intercambio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> Un ejemplo de producción de bien es:</p>
+      <ul class="alternativas">
+        <li>A) el corte de pelo.</li>
+        <li>B) la fabricación de chape.</li>
+        <li>C) la clase del docente.</li>
+        <li>D) la consulta médica.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> En los mercados (bodega, feria, Mercado Modelo) se realiza la fase de:</p>
+      <ul class="alternativas">
+        <li>A) intercambio.</li>
+        <li>B) distribución.</li>
+        <li>C) producción.</li>
+        <li>D) planificación.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> El pan del desayuno es un bien:</p>
+      <ul class="alternativas">
+        <li>A) durable.</li>
+        <li>B) no durable.</li>
+        <li>C) público.</li>
+        <li>D) de capital.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> La bicicleta que la familia usa por años es un bien:</p>
+      <ul class="alternativas">
+        <li>A) no durable.</li>
+        <li>B) intermedio.</li>
+        <li>C) público.</li>
+        <li>D) durable.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Qué fase sigue a la producción antes del intercambio?</p>
+      <ul class="alternativas">
+        <li>A) La distribución.</li>
+        <li>B) El consumo.</li>
+        <li>C) La inversión.</li>
+        <li>D) El ahorro.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Consumir responsablemente implica:</p>
+      <ul class="alternativas">
+        <li>A) comprar sin plan.</li>
+        <li>B) gastar todo el ingreso de una vez.</li>
+        <li>C) comparar alternativas y cuidar el bolsillo y el ambiente.</li>
+        <li>D) nunca guardar nada.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "La distribución reparte salarios, rentas, intereses y beneficios." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El intercambio solo se puede hacer mediante trueque." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El estudiante es un consumidor de servicios educativos." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "El precio de un producto suele crecer a lo largo de su cadena." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: el reparto de las retribuciones entre quienes aportan factores se llama <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: el bien que se consume en un solo uso es un bien no <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Bien durable ( )</td><td>A. La olla de la cocina.</td></tr>
+        <tr><td>2. Bien no durable ( )</td><td>B. El pan de hoy.</td></tr>
+        <tr><td>3. Producción ( )</td><td>C. La fábrica de galletas.</td></tr>
+        <tr><td>4. Intercambio ( )</td><td>D. El puesto del mercado de Catacaos.</td></tr>
+        <tr><td>5. Consumo ( )</td><td>E. La fruta que la familia se come.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos de la cadena del mango.)</p>
+      <table class="datos">
+        <caption>Precio del kilo de mango por eslabón (datos hipotéticos)</caption>
+        <tr><th style="width:34%;">Eslabón</th><th style="width:28%;">Precio del kilo</th><th>Qué añade</th></tr>
+        <tr><td>Chacra del valle del Chira</td><td>S/1.50</td><td>La cosecha</td></tr>
+        <tr><td>Acopio</td><td>S/2.00</td><td>Juntar la fruta de varias chacras</td></tr>
+        <tr><td>Mayorista</td><td>S/2.80</td><td>Transporte y venta por cajas</td></tr>
+        <tr><td>Mercado local</td><td>S/3.50</td><td>Exhibición y venta al consumidor</td></tr>
+      </table>
+      (a) ¿Cuánto añade el acopio y cuánto el mayorista? (0.5) (b) ¿Cuánto crece el precio entre la chacra y el mercado local? (0.5) (c) ¿Qué porcentaje del precio final corresponde a los servicios de la cadena? (1)
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Una familia almuerza en un restaurant de Piura pagando S/15 por persona. (a) ¿En qué fase está gastando y en qué mercado? (1) (b) ¿Quiénes recibieron ese dinero antes de que se abra el restaurant y por qué? (1) (c) Redacta una conclusión razonada sobre cómo el pago del almuerzo reinicia el ciclo. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Un estudiante compra galletas en el puesto informal de la puerta del colegio. (a) Identifica las fases de la cadena de esas galletas. (1) (b) ¿Qué agente falta si el producto no pasó por registros formales y qué riesgo hay? (1) (c) Redacta una conclusión razonada sobre la formalidad y el consumo seguro. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> ¿Por qué se dice que el estudiante participa en las cuatro fases del proceso económico? Da un ejemplo de cada fase en su día escolar.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, cómo este tema conecta los temas anteriores del año: factores (Tema 05), agentes (Tema 06) y necesidades (Tema 02).</p>
+    </div>
+
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado (fases y circuito)</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (fases en el día escolar)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>D</td><td>Producir, distribuir, intercambiar y consumir es el orden de las fases. A, B y C desordenan la secuencia.</td></tr>
+      <tr><td>2</td><td>C</td><td>Son las retribuciones de los factores: fase de distribución. A crea; B usa; D vende.</td></tr>
+      <tr><td>3</td><td>B</td><td>El chape es tangible: bien. A, C y D son servicios.</td></tr>
+      <tr><td>4</td><td>A</td><td>Los mercados son el ámbito del intercambio. B reparte retribuciones; C crea; D no es fase.</td></tr>
+      <tr><td>5</td><td>B</td><td>El pan se agota en un uso: no durable. A sería la olla; C es el parque; D es la máquina.</td></tr>
+      <tr><td>6</td><td>D</td><td>Se usa muchas veces: durable. A es el pan; B y C no corresponden.</td></tr>
+      <tr><td>7</td><td>A</td><td>El orden es producir, distribuir, intercambiar y consumir. B es la última; C y D no son fases.</td></tr>
+      <tr><td>8</td><td>C</td><td>Es la definición de consumo responsable. A, B y D son lo contrario.</td></tr>
+      <tr><td>9</td><td>V</td><td>Las cuatro retribuciones del Tema 05 se reparten en la fase de distribución.</td></tr>
+      <tr><td>10</td><td>F</td><td>El trueque es una forma antigua. Corrección: hoy el intercambio se realiza con dinero en los mercados.</td></tr>
+      <tr><td>11</td><td>V</td><td>La educación es un servicio que el estudiante recibe y "consume" al aprender.</td></tr>
+      <tr><td>12</td><td>V</td><td>Cada eslabón añade servicios (acopio, transporte, venta): el precio crece con el valor añadido.</td></tr>
+      <tr><td>13</td><td>distribución</td><td>Fase en la que se reparten las retribuciones.</td></tr>
+      <tr><td>14</td><td>durable</td><td>El bien no durable se agota en uno o pocos usos.</td></tr>
+      <tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Durable (A), no durable (B), producción (C), intercambio (D), consumo (E). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) +0.50 y +0.80; (b) S/2.00; (c) 57%</td><td>(a) Acopio: 2.00−1.50 = 0.50; mayorista: 2.80−2.00 = 0.80. (b) 3.50−1.50 = S/2.00. (c) 2.00 ÷ 3.50 ≈ 57% del precio final son servicios de la cadena.</td></tr>
+      <tr><td>17</td><td>Respuesta esperada</td><td>(a) Fase de consumo en el mercado de servicios. (b) El restaurant pagó a sus proveedores (pollo, arroz, gas), a sus trabajadores y sus impuestos: el dinero ya circuló por la cadena antes de servir el plato. (c) El pago de S/15 sigue circulando: cubre insumos, salarios y beneficio, y de nuevo se vuelve gasto de otras familias: el ciclo no se detiene.</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Producción (la fábrica), distribución (el mayorista y el puesto), intercambio (la venta al estudiante) y consumo (comer la galleta). (b) Falta el Estado regulador: sin registro formal no hay control de calidad ni trazabilidad; el riesgo es consumir productos sin garantías sanitarias. (c) La formalidad protege el consumo seguro y financia bienes públicos; se admite cualquier conclusión equivalente.</td></tr>
+      <tr><td>19</td><td>Respuesta esperada</td><td>Consume servicios educativos (fase 4); su familia o él mismo aportan trabajo en algún negocio (recibe retribuciones, fase 2); compra el recreo (fase 3); y en proyectos o talleres produce algo (fase 1). El día escolar recorre el proceso económico completo.</td></tr>
+      <tr><td>20</td><td>Respuesta esperada</td><td>La producción usa los factores del Tema 05; en cada fase actúan los agentes del Tema 06; y todo el proceso existe para satisfacer las necesidades del Tema 02. El proceso económico es el puente que une conceptos y vida diaria.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 07 de 1.º de secundaria: Proceso económico. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

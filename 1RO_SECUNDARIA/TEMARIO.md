@@ -18,12 +18,12 @@ Cada tema dispone de una carpeta propia. El material del tema se divide en seis 
 | 02 | Necesidades humanas y deseos | `02_NECESIDADES_HUMANAS_Y_DESEOS` | seis archivos creados y verificados (2026-12-01) |
 | 03 | Bienes y servicios | `03_BIENES_Y_SERVICIOS` | seis archivos creados y verificados (2026-12-01) |
 | 04 | Escasez y costo de oportunidad | `04_ESCASEZ_Y_COSTO_DE_OPORTUNIDAD` | seis archivos creados y verificados (2026-12-01) |
-| 05 | Factores de producción | `05_FACTORES_DE_PRODUCCION` | seis archivos (por crear) |
-| 06 | Agentes económicos | `06_AGENTES_ECONOMICOS` | seis archivos (por crear) |
-| 07 | Proceso económico | `07_PROCESO_ECONOMICO` | seis archivos (por crear) |
-| 08 | Intercambio y comercio | `08_INTERCAMBIO_Y_COMERCIO` | seis archivos (por crear) |
-| 09 | Dinero | `09_DINERO` | seis archivos (por crear) |
-| 10 | Ingresos y gastos | `10_INGRESOS_Y_GASTOS` | seis archivos (por crear) |
+| 05 | Factores de producción | `05_FACTORES_DE_PRODUCCION` | seis archivos creados y verificados (2026-12-01) |
+| 06 | Agentes económicos | `06_AGENTES_ECONOMICOS` | seis archivos creados y verificados (2026-12-01) |
+| 07 | Proceso económico | `07_PROCESO_ECONOMICO` | seis archivos creados y verificados (2026-12-01) |
+| 08 | Intercambio y comercio | `08_INTERCAMBIO_Y_COMERCIO` | seis archivos creados y verificados (2026-12-01) |
+| 09 | Dinero | `09_DINERO` | seis archivos creados y verificados (2026-12-01) |
+| 10 | Ingresos y gastos | `10_INGRESOS_Y_GASTOS` | seis archivos creados y verificados (2026-12-01) |
 | 11 | Presupuesto y ahorro | `11_PRESUPUESTO_Y_AHORRO` | seis archivos (por crear) |
 | 12 | Consumo responsable | `12_CONSUMO_RESPONSABLE` | seis archivos (por crear) |
 | 13 | Economía de mi localidad y del Perú | `13_ECONOMIA_DE_MI_LOCALIDAD_Y_DEL_PERU` | seis archivos (por crear) |

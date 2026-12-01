@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 05: Factores de producción — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 05 — Factores de producción (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 05: Factores de producción</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+
+    <h3>1. Introducción</h3>
+    <p>En el Tema 01 definimos la economía como la ciencia que estudia cómo las sociedades usan recursos limitados para satisfacer necesidades ilimitadas. En el Tema 02 estudiamos las necesidades; en el Tema 03, los bienes y servicios que las satisfacen; y en el Tema 04 descubrimos la escasez y el costo de oportunidad, el motor de todas las decisiones. Ahora nos toca responder la pregunta siguiente: cuando una persona, una familia o una empresa decide <strong>producir</strong> algo, ¿de dónde sale el producto? La respuesta está en los <strong>factores de producción</strong>: la tierra, el trabajo, el capital y el empresario que los organiza.</p>
+    <p>Este tema está en todas partes de tu vida diaria. El pan de tu desayuno se hizo porque alguien combinó trigo y agua (recursos naturales), el esfuerzo del panadero (trabajo), el horno y la amasadora (capital) y la decisión de un emprendedor que arriesgó su dinero para abrir la panadería. Lo mismo pasa con el mango de Piura que llega a tu mesa, con el chape de Chulucanas que se vende a los turistas y con la clase que estás recibiendo ahora mismo.</p>
+    <p>En esta separata aprenderás qué son los factores de producción y cómo se clasifican, qué retribución recibe cada factor, cómo distinguir el capital físico del dinero y del conocimiento, qué papel cumple el empresario, cómo se combinan los factores y qué es la productividad. Al final deberías poder mirar cualquier negocio o producción de tu localidad y nombrar, sin equivocarte, cada factor que interviene.</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li><strong>Identificar y clasificar</strong> los cuatro factores de producción (tierra, trabajo, capital y empresario) en situaciones reales de producción.</li>
+      <li><strong>Distinguir</strong> el capital físico del capital financiero (el dinero) y del capital humano (los conocimientos y la experiencia).</li>
+      <li><strong>Explicar</strong> la retribución de cada factor: renta de la tierra, salario del trabajo, interés del capital y beneficio del empresario.</li>
+      <li><strong>Reconocer</strong> al empresario como el factor que organiza los demás y asume el riesgo de la producción.</li>
+      <li><strong>Analizar</strong> combinaciones de factores y cambios de productividad usando tablas y gráficos sencillos.</li>
+      <li><strong>Aplicar</strong> estos conceptos a producciones reales del Perú y de la región Piura, y formular conclusiones razonadas.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+
+    <h4>3.1 De los recursos a los factores: la producción necesita organización</h4>
+    <p>En el Tema 04 aprendimos que los <strong>recursos</strong> (naturales, humanos y de capital) son limitados. Ahora damos un paso más: para que esos recursos se conviertan en un bien o servicio que satisfaga una necesidad, alguien tiene que <strong>combinarlos y organizarlos</strong>. Cuando los recursos se emplean de manera organizada en una producción, la economía los llama <strong>factores de producción</strong>. El agua del río Chira es un recurso; el agua que riega una hectárea de mango es ya el factor tierra trabajando.</p>
+    <p>La tradición económica reconoce cuatro factores: la <strong>tierra</strong> (todos los recursos naturales), el <strong>trabajo</strong> (el esfuerzo humano), el <strong>capital</strong> (las herramientas, máquinas e instalaciones) y el <strong>empresario</strong> (quien organiza los otros tres y asume el riesgo). Ninguno produce solo: una hectárea sin jornales ni riego no da mango, y un horno sin panadero ni harina no da pan. Producir es siempre combinar factores.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Factores de producción:</strong> los recursos productivos organizados para generar bienes y servicios. Son cuatro: tierra, trabajo, capital y empresario. Cada uno recibe una retribución por su participación.</p>
+    </div>
+
+    <h4>3.2 La tierra: el factor que viene de la naturaleza</h4>
+    <p>El factor <strong>tierra</strong> no es solo el terreno: incluye todos los <strong>recursos naturales</strong> usados en la producción: el suelo agrícola, el agua de ríos y del mar, los minerales (cobre, oro, fosfatos de Sechura), la pesquería (la anchoveta), los bosques, el clima y hasta la energía del viento y del sol. Sus rasgos principales son dos: la <strong>naturaleza lo ofrece en cantidades dadas</strong> (nadie fabrica el mar ni el suelo) y su <strong>calidad es distinta</strong> según el lugar: el valle del Chira no produce igual que una zona desértica sin riego.</p>
+    <p>La retribución que recibe este factor es la <strong>renta</strong>: el pago que hace el productor por usar un recurso natural que le pertenece a otra persona (por ejemplo, el arrendamiento de una hectárea) o por su uso. En muchas producciones piureras el productor es dueño del suelo y no paga renta a un tercero, pero la renta sigue existiendo como valor que el suelo aporta: si se alquilara, alguien pagaría por ella.</p>
+
+    <h4>3.3 El trabajo: el esfuerzo humano en todas sus formas</h4>
+    <p>El factor <strong>trabajo</strong> es el <strong>esfuerzo físico y mental</strong> que las personas dedican a producir: las horas, las habilidades, la experiencia y la energía del agricultor, del pescador, de la docente, de la enfermera, del chofer o de la vendedora de la bodega. La cantidad de trabajo de un país depende de su población, de las horas que la gente trabaja y de su calificación; la calidad del trabajo, en cambio, crece con la educación y la salud.</p>
+    <p>La retribución del trabajo es el <strong>salario</strong> (también llamado sueldo o jornal). Un trabajador más calificado suele recibir más salario, porque su trabajo produce más o mejor: el artesano de Catacaos que domina la filigrana de plata cobra más por sus piezas que quien recién aprende. Esa diferencia enseña algo central: invertir en la persona (educación, salud, práctica) mejora el trabajo.</p>
+    <p>Aquí conviene presentar una idea que usaremos mucho: el <strong>capital humano</strong>, es decir, los conocimientos, las destrezas, la experiencia y la salud que acumula una persona y que la hacen más productiva. El capital humano pertenece al factor trabajo (está dentro de la persona), pero su nombre recuerda que se construye con inversión y tiempo, igual que una máquina.</p>
+
+    <h4>3.4 El capital: las herramientas que ayudan a producir</h4>
+    <p>El factor <strong>capital</strong> está formado por los <strong>bienes producidos que sirven para producir otros bienes</strong>: las máquinas, las herramientas, las instalaciones, los medios de transporte, las redes de riego y de electricidad. La amasadora de la panadería, el torno del taller, la camioneta de reparto, el muelle de Paita y la tractora del fundo son capital: no se consumen para satisfacer directamente una necesidad, sino que ayudan a producir.</p>
+    <p>Hay una confusión muy frecuente que debemos desarmar desde ahora: <strong>el dinero no es capital productivo</strong>. Los soles en la caja fuerte o en una cuenta bancaria son <strong>capital financiero</strong>: no amasan, no siegan, no transportan; su función es permitir <strong>comprar</strong> capital físico o pagar otros factores. La economía reserva el nombre de capital para el factor productivo. Esta distinción aparecerá en los cuadros, en los ejercicios y en las prácticas del tema.</p>
+    <p>La retribución asociada al capital es el <strong>interés</strong>: el pago que se hace por usar capital, ya sea porque el productor tomó dinero prestado para comprarlo (y paga interés al que lo financió) o porque el capital propio podría haberse colocado en otra parte. En este grado basta con entender el interés como el costo de usar capital ajeno o el rendimiento del capital.</p>
+
+    <h4>3.5 El empresario: quien organiza y asume el riesgo</h4>
+    <p>El cuarto factor es el <strong>empresario</strong> (también llamado emprendedor): la persona que <strong>decide producir</strong>, <strong>combina</strong> la tierra, el trabajo y el capital, <strong>organiza</strong> la operación diaria y, sobre todo, <strong>asume el riesgo</strong>: si el negocio va bien, gana; si el producto no se vende, pierde su inversión. El agricultor que siembra mango sin saber qué precio tendrá, la señora que abre una bodega en su cuadra y el joven que pone un taller de celulares son empresarios.</p>
+    <p>La retribución del empresario es el <strong>beneficio</strong>: lo que queda de las ventas después de pagar la renta, los salarios y el interés. Si las ventas no alcanzan para cubrir los pagos, el empresario tiene pérdidas y las asume él. Por eso el beneficio se entiende como la recompensa por organizar bien la producción y por arriesgar; también explica por qué el empresario cuida tanto la productividad y los costos.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Beneficio:</strong> diferencia entre lo que la producción vende y lo que se pagó a los otros factores (renta, salarios e interés). Es la retribución del empresario por organizar y asumir el riesgo.</p>
+    </div>
+
+    <h4>3.6 La combinación de factores: cada producto pide su mezcla</h4>
+    <p>Toda producción usa los cuatro factores, pero <strong>no en la misma proporción</strong>. Una chacra de mango usa mucha tierra y mucho trabajo, y poco capital. Una fábrica de galletas usa mucho capital y menos trabajo. Un servicio de taxi combina un bien de capital (el auto) con un trabajo (el chofer). El producto que se quiere elaborar <strong>determina la mezcla</strong>, y el empresario decide la combinación que le resulta más conveniente según los precios de cada factor.</p>
+    <p>Los factores también pueden <strong>sustituirse parcialmente</strong>: una amasadora puede reemplazar el esfuerzo de dos personas amasando a mano, aunque nunca reemplazará del todo la experiencia del panadero para saber el punto exacto de la masa. Observa la tabla siguiente: en una hectárea fija de mango, al añadir jornales la producción crece, pero <strong>cada jornal adicional aporta menos sacos</strong> que el anterior, porque la tierra disponible es la misma y no se puede duplicar.</p>
+    <table class="datos">
+      <caption>Tabla 1. Producción de una hectárea de mango al añadir jornales de trabajo (datos hipotéticos)</caption>
+      <tr><th style="width:22%;">Jornales de trabajo</th><th style="width:34%;">Sacos de mango por temporada</th><th>Sacos adicionales que aporta cada jornal nuevo</th></tr>
+      <tr><td>1</td><td>10</td><td>10</td></tr>
+      <tr><td>2</td><td>19</td><td>9</td></tr>
+      <tr><td>3</td><td>27</td><td>8</td></tr>
+      <tr><td>4</td><td>34</td><td>7</td></tr>
+      <tr><td>5</td><td>40</td><td>6</td></tr>
+    </table>
+    <p>Este patrón se llama <strong>rendimientos decrecientes</strong>: cuando un factor es fijo (la hectárea), añadir más y más de otro factor (jornales) rinde cada vez menos por unidad añadida. Es la versión simple de una idea que, en el Tema 04, viste de curva en la frontera de posibilidades de producción.</p>
+
+    <h4>3.7 La retribución de los factores: por qué cada uno cobra</h4>
+    <p>Quien aporta un factor a la producción recibe a cambio una <strong>retribución</strong>: el dueño de la tierra recibe renta; quien trabaja recibe salario; quien financia el capital recibe interés; y el empresario recibe el beneficio si queda algo después de pagar a los demás. Esta regla conecta la producción con los ingresos de las familias (tema que retomaremos en el Tema 10) y con los agentes económicos (Tema 06): las familias ofertan trabajo y otros factores, y las empresas los demandan y pagan.</p>
+    <p>Comprender las retribuciones ayuda a leer la vida económica: cuando el precio del cobre sube, la renta de las zonas mineras mejora; cuando un trabajador se capacita, aspira a un salario mayor; cuando el crédito se encarece, el interés sube y producir con capital prestado cuesta más. Cada retribución tiene su lógica, y todas se deciden en mercados que estudiaremos en el segundo grado.</p>
+
+    <h4>3.8 La productividad: cuánto produce cada unidad de factor</h4>
+    <p>La <strong>productividad</strong> mide <strong>cuánto produce cada unidad de un factor</strong>: sacos por jornal de trabajo, panes por hora de horno, piezas por turno de máquina. Es una de las ideas más importantes del curso, porque la vida material de una sociedad depende de que sus factores produzcan más y mejor con los mismos recursos limitados.</p>
+    <p>¿Cómo se mejora la productividad? Principales caminos: <strong>más y mejor capital</strong> (una desmotadora acelera el trabajo que antes se hacía a mano), <strong>más calificación</strong> (capital humano: capacitación, práctica, salud), <strong>mejor tecnología</strong> (métodos, semillas mejoradas, equipos modernos) y <strong>mejor organización</strong> (distribuir tareas, evitar desperdicios, planificar). El mismo factor con mejor herramientas y métodos produce más: por eso la inversión en personas y en equipos es la palanca del desarrollo.</p>
+
+    <h3>4. Clasificaciones y características</h3>
+    <p>Los cuadros siguientes ordenan los conceptos del tema. Úsalos al repasar y para comprobar los ejercicios: en economía, la primera pregunta ante una producción es qué factores intervienen y quién aporta cada uno.</p>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Los cuatro factores de producción</caption>
+      <tr><th style="width:16%;">Factor</th><th>¿Qué incluye?</th><th>¿Quién lo aporta?</th><th>Retribución</th><th>Ejemplo piurano</th></tr>
+      <tr><td>Tierra</td><td>Suelo, agua, minerales, pesquería, bosques, clima: todos los recursos naturales.</td><td>La naturaleza (y quienes tienen derechos sobre ella).</td><td>Renta</td><td>El suelo del valle del Chira.</td></tr>
+      <tr><td>Trabajo</td><td>Esfuerzo físico y mental, horas, habilidades y experiencia de las personas.</td><td>Las personas (familias).</td><td>Salario</td><td>Las horas del artesano de Catacaos.</td></tr>
+      <tr><td>Capital</td><td>Máquinas, herramientas, instalaciones, transporte y redes que sirven para producir.</td><td>Empresas o personas que los compraron o financiaron.</td><td>Interés</td><td>El torno del taller de chape.</td></tr>
+      <tr><td>Empresario</td><td>La decisión, la organización de los otros factores y el riesgo asumido.</td><td>El emprendedor o la familia emprendedora.</td><td>Beneficio</td><td>La señora que abrió la bodega de la esquina.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Capital físico, capital financiero y capital humano (no confundir)</caption>
+      <tr><th style="width:22%;">Concepto</th><th>¿Qué es?</th><th>¿Produce directamente?</th><th>Ejemplos</th></tr>
+      <tr><td>Capital físico</td><td>Bienes producidos que sirven para producir otros bienes.</td><td>Sí: es un factor de producción.</td><td>Amasadora, tractor, muelle, red de riego.</td></tr>
+      <tr><td>Capital financiero</td><td>Dinero disponible para comprar factores.</td><td>No: permite comprar capital físico, pero no produce por sí mismo.</td><td>Los soles en la caja, un depósito bancario, un préstamo.</td></tr>
+      <tr><td>Capital humano</td><td>Conocimientos, destrezas, experiencia y salud acumulados por las personas.</td><td>Mejora el factor trabajo; pertenece a la persona.</td><td>La técnica del maestro filigranista, el título técnico, la práctica del panadero.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 3. La mezcla de factores según el producto</caption>
+      <tr><th style="width:24%;">Tipo de producción</th><th>Factor más intensivo</th><th>Ejemplo</th><th>Explicación</th></tr>
+      <tr><td>Agrícola (chacra)</td><td>Tierra y trabajo</td><td>Mango del valle del Chira.</td><td>Necesita suelo fértil, agua y muchos jornales de cosecha; el capital es moderado.</td></tr>
+      <tr><td>Manufactura (taller)</td><td>Trabajo calificado y capital</td><td>Chape de Chulucanas.</td><td>La pieza valiosa sale de la mano del artesano con sus herramientas y hornos.</td></tr>
+      <tr><td>Servicio (transporte)</td><td>Capital y trabajo</td><td>El mototaxi o la camioneta de reparto.</td><td>Un bien de capital (el vehículo) operado por un trabajador.</td></tr>
+      <tr><td>Minera (gran escala)</td><td>Capital</td><td>Fosfatos de Sechura.</td><td>Equipos y plantas industriales enormes frente a un número menor de trabajadores calificados.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Cómo se mejora la productividad de cada factor</caption>
+      <tr><th style="width:20%;">Factor</th><th>Camino principal de mejora</th><th>Ejemplo escolar o local</th></tr>
+      <tr><td>Tierra</td><td>Riego tecnificado, fertilidad, conservación del suelo y del agua.</td><td>Riego por goteo en lugar de regar por inundación.</td></tr>
+      <tr><td>Trabajo</td><td>Educación, capacitación, práctica y salud (capital humano).</td><td>El artesano que toma un curso de diseño cobra mejor y produce más rápido.</td></tr>
+      <tr><td>Capital</td><td>Inversión en equipos, mantenimiento y tecnología apropiada.</td><td>Mantener el torno en buen estado y calibrarlo cada mes.</td></tr>
+      <tr><td>Empresario</td><td>Información, planificación y gestión de los costos y los riesgos.</td><td>El bodeguero que anota sus ventas y decide qué comprar según lo que se vende.</td></tr>
+    </table>
+
+    <h3>5. Gráficos y esquemas</h3>
+    <p>El esquema siguiente muestra el circuito completo de los factores: los cuatro factores entran a la producción; la empresa los combina; sale el producto; y las retribuciones vuelven a cada factor. Memoriza este circuito: es el mapa mental que usarás para analizar cualquier producción de tu entorno.</p>
+    <figure class="grafico">
+      <figcaption><strong>Figura 1. Circuito de los factores de producción.</strong> Esquema ilustrativo elaborado para la clase: la empresa recibe los cuatro factores (tierra, trabajo, capital y empresario), los combina y genera bienes y servicios; a cambio, cada factor recibe su retribución (renta, salario, interés y beneficio). Si falta un factor, la producción se debilita; si mejora la productividad de los factores, con los mismos recursos se produce más.</figcaption>
+      <svg width="780" height="300" viewBox="0 0 780 300" role="img" aria-label="Circuito de los factores de producción">
+        <defs>
+          <marker id="t5a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="20" y="30" width="160" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="100" y="52" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">TIERRA</text>
+        <text x="100" y="70" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">suelo, agua, minerales</text>
+        <rect x="20" y="94" width="160" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="100" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">TRABAJO</text>
+        <text x="100" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">esfuerzo y habilidades</text>
+        <rect x="20" y="158" width="160" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="100" y="180" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">CAPITAL</text>
+        <text x="100" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">máquinas y herramientas</text>
+        <rect x="20" y="222" width="160" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="100" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">EMPRESARIO</text>
+        <text x="100" y="262" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">organiza y arriesga</text>
+        <line x1="180" y1="56" x2="290" y2="120" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t5a)"/>
+        <line x1="180" y1="120" x2="290" y2="140" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t5a)"/>
+        <line x1="180" y1="184" x2="290" y2="160" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t5a)"/>
+        <line x1="180" y1="248" x2="290" y2="180" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t5a)"/>
+        <rect x="295" y="110" width="200" height="90" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="395" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#7a1e1e">LA EMPRESA</text>
+        <text x="395" y="160" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">combina los factores</text>
+        <text x="395" y="178" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">y organiza la producción</text>
+        <line x1="495" y1="155" x2="600" y2="155" stroke="#1f3a5f" stroke-width="2" marker-end="url(#t5a)"/>
+        <rect x="605" y="115" width="155" height="80" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="682" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#3c6e3c">BIENES Y</text>
+        <text x="682" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#3c6e3c">SERVICIOS</text>
+        <rect x="60" y="286" width="700" height="0" fill="none"/>
+        <rect x="20" y="278" width="740" height="18" rx="6" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.2"/>
+        <text x="390" y="291" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#1f3a5f">Las retribuciones vuelven a cada factor: renta (tierra), salario (trabajo), interés (capital) y beneficio (empresario).</text>
+      </svg>
+    </figure>
+    <p>El segundo gráfico traduce la Tabla 1 a barras: muestra cuántos sacos adicionales aporta cada jornal nuevo sobre una hectárea fija. La lectura es directa: la producción total crece, pero el aporte de cada trabajador adicional se reduce; es la señal de que los factores deben combinarse en proporciones sensatas.</p>
+    <figure class="grafico">
+      <figcaption><strong>Figura 2. Sacos adicionales por cada jornal añadido (según la Tabla 1).</strong> Cómo leerlo: cada barra es el aporte de un jornal más sobre la misma hectárea. El primero aporta 10 sacos; el quinto, solo 6. Interpretación: con un factor fijo (la tierra), cada unidad adicional de otro factor rinde menos: son los rendimientos decrecientes. Para producir más de forma sostenida, no basta con añadir trabajo: hay que mejorar la tierra (riego), el capital y la técnica.</figcaption>
+      <svg width="640" height="310" viewBox="0 0 640 310" role="img" aria-label="Barras de sacos adicionales por jornal">
+        <line x1="70" y1="260" x2="600" y2="260" stroke="#20242c" stroke-width="1.6" marker-end="url(#t5b)"/>
+        <defs>
+          <marker id="t5b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="260" x2="70" y2="40" stroke="#20242c" stroke-width="1.6" marker-end="url(#t5b)"/>
+        <text x="34" y="160" font-family="Segoe UI, Arial" font-size="12" fill="#20242c" transform="rotate(-90 34 160)">Sacos adicionales por jornal</text>
+        <text x="335" y="295" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Jornal añadido a la hectárea (1.º al 5.º)</text>
+        <rect x="110" y="70" width="60" height="190" fill="#1f3a5f"/>
+        <text x="140" y="62" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">10</text>
+        <text x="140" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">1.º</text>
+        <rect x="230" y="88" width="60" height="172" fill="#3c6e3c"/>
+        <text x="260" y="80" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">9</text>
+        <text x="260" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">2.º</text>
+        <rect x="350" y="104" width="60" height="156" fill="#5b3d86"/>
+        <text x="380" y="96" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">8</text>
+        <text x="380" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">3.º</text>
+        <rect x="470" y="120" width="60" height="140" fill="#7a1e1e"/>
+        <text x="500" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">7</text>
+        <text x="500" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">4.º</text>
+        <rect x="560" y="136" width="40" height="124" fill="#4a5361"/>
+        <text x="580" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#4a5361">6</text>
+        <text x="580" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">5.º</text>
+        <text x="335" y="25" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">Cada jornal adicional aporta menos: rendimientos decrecientes</text>
+      </svg>
+    </figure>
+
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El Perú es un laboratorio de factores. En la <strong>costa agrícola</strong> (espárragos de Ica, uvas, ají) el factor decisivo es la combinación de tierra con riego tecnificado: donde no había agua, la inversión en capital (pozos, riego por goteo) convirtió desiertos en valles exportadores. En la <strong>minería</strong> (cobre del sur, fosfatos de Sechura) domina el capital: plantas y equipos gigantes operados por trabajadores muy calificados. En la <strong>pesca</strong>, la anchoveta es un recurso natural que requiere flotas industriales (capital) y que se administra con vedas para conservar el factor tierra-mar.</p>
+    <p>El Perú exporta hoy productos que reflejan distintas mezclas de factores: minerales (capital intensivo), agroexportación (tierra más capital en riego y frío industrial), y artesanías o turismo (trabajo calificado y cultura). Esta lectura de la economía real por sus factores es una herramienta que usarás en los temas de los grados siguientes: cada actividad de un país puede describirse como una combinación de tierra, trabajo, capital y organización.</p>
+
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>La región Piura muestra los cuatro factores en acción. El <strong>mango</strong> del valle del Chira nace de la tierra regada por el río, del trabajo de las familias chacareras y de un capital moderado (herramientas, bombas de agua); el empresario es el mismo chacarero o la asociación de productores que organiza la cosecha y la venta. En <strong>Catacaos y Chulucanas</strong>, el chape y la filigrana son trabajo calificado (capital humano acumulado por generaciones) con herramientas simples: el valor de la pieza está en la destreza.</p>
+    <p>En el <strong>puerto de Paita</strong>, la pesca industrial combina el recurso marino con capital pesado (embarcaciones, plantas de congelado). En la <strong>ciudad de Piura</strong>, miles de pequeñas empresas (bodegas, mototaxis, talleres, restaurantes) muestran al empresario popular: familias que organizan factores pequeños, asumen riesgos y viven de su beneficio. Cuando recorras tu ciudad o un valle, pregúntate: aquí, ¿qué factor es el más decisivo y cómo se le retribuye?</p>
+
+    <h3>8. Ejercicios resueltos</h3>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1. Clasificar los factores de una panadería</div>
+      <p>En una panadería de barrio se observan: el local alquilado, el horno, la amasadora, el panadero y su ayudante, la harina, el agua, la energía y la señora que gestiona el negocio y decide qué producir. Clasifica cada elemento según el factor correspondiente.</p>
+      <ol class="procedimiento">
+        <li>Tierra (recursos naturales): el agua y la energía que provienen de recursos naturales; la harina es un insumo producido (trigo procesado), por lo que en este nivel se agrupa con los insumos que compra la empresa.</li>
+        <li>Trabajo: el esfuerzo del panadero y del ayudante, incluida su destreza (capital humano).</li>
+        <li>Capital físico: el horno, la amasadora y las demás herramientas e instalaciones.</li>
+        <li>Empresario: la señora que organiza la producción, decide qué hacer y asume el riesgo; ella recibe el beneficio.</li>
+        <li>El local alquilado corresponde al factor tierra (uso de un recurso ajeno) y se paga con renta.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> la misma producción puede leerse como una lista de factores; la clave es preguntarse qué aporta cada elemento: naturaleza, esfuerzo, herramienta u organización.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2. Calcular las retribuciones y el beneficio</div>
+      <p>Don Julián alquila una hectárea de mango por S/300 por temporada, contrata 6 jornales a S/40 cada uno, pidió S/200 en préstamo por los cuales pagará S/20 de interés, y espera vender su cosecha en S/1 000. Calcula los pagos a los factores y el beneficio del empresario.</p>
+      <ol class="procedimiento">
+        <li>Renta de la tierra: S/300 (pago por la hectárea alquilada).</li>
+        <li>Salarios del trabajo: 6 × S/40 = S/240.</li>
+        <li>Interés del capital financiado: S/20.</li>
+        <li>Pagos totales a los factores: S/300 + S/240 + S/20 = S/560.</li>
+        <li>Beneficio del empresario: ventas − pagos = S/1 000 − S/560 = <strong>S/440</strong>.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> don Julián es el empresario: si la cosecha vende lo esperado, su beneficio es S/440; si el precio cae, el beneficio baja o se vuelve pérdida, y el riesgo es suyo.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3. Distinguir capital físico, financiero y humano</div>
+      <p>Clasifica: (a) S/5 000 ahorrados en el banco; (b) el torno de un taller; (c) el curso de soldadura aprobado por un joven; (d) un préstamo para comprar equipos; (e) la experiencia de la abuela tejedora.</p>
+      <ol class="procedimiento">
+        <li>(a) Capital financiero: dinero disponible, no produce por sí mismo.</li>
+        <li>(b) Capital físico: herramienta que produce otras cosas.</li>
+        <li>(c) Capital humano: conocimiento adquirido que mejora el trabajo.</li>
+        <li>(d) Capital financiero: dinero prestado destinado a comprar capital físico.</li>
+        <li>(e) Capital humano: destreza acumulada dentro de la persona.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> solo el capital físico es factor de producción en sentido estricto; el financiero sirve para comprarlo, y el humano mejora al trabajo.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4. Comparar la productividad con y sin capital</div>
+      <p>Un taller de chape produce 12 chapes por día con 4 artesanos trabajando a mano. Tras comprar un torno, produce 40 chapes por día con los mismos 4 artesanos. ¿Cuánto sube la productividad por artesano?</p>
+      <ol class="procedimiento">
+        <li>Productividad a mano: 12 chapes ÷ 4 artesanos = 3 chapes por artesano al día.</li>
+        <li>Productividad con torno: 40 chapes ÷ 4 artesanos = 10 chapes por artesano al día.</li>
+        <li>Cambio: 10 − 3 = 7 chapes más por artesano; la productividad se multiplicó por 10 ÷ 3 ≈ 3.3 veces.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> la inversión en capital elevó la productividad del mismo trabajo. El empresario comparará ese aumento con el costo del torno (y su mantenimiento) para decidir si la inversión conviene.</p>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>Los <strong>factores de producción</strong> son los recursos productivos organizados para producir: tierra, trabajo, capital y empresario.</li>
+      <li>La <strong>tierra</strong> incluye todos los recursos naturales; su retribución es la <strong>renta</strong>.</li>
+      <li>El <strong>trabajo</strong> es el esfuerzo físico y mental de las personas; su retribución es el <strong>salario</strong>.</li>
+      <li>El <strong>capital físico</strong> son los bienes producidos que sirven para producir otros bienes; su retribución asociada es el <strong>interés</strong>.</li>
+      <li><strong>El dinero no es capital productivo</strong>: es capital financiero, sirve para comprar factores, no para producir directamente.</li>
+      <li>El <strong>capital humano</strong> (conocimientos, destrezas, salud) mejora el factor trabajo y se construye con inversión y tiempo.</li>
+      <li>El <strong>empresario</strong> organiza los factores y asume el riesgo; su retribución es el <strong>beneficio</strong>, que puede volverse pérdida.</li>
+      <li>Todo producto nace de una <strong>combinación</strong> de factores; la mezcla depende del producto y de los precios de cada factor.</li>
+      <li>Con un factor fijo, añadir más unidades de otro rinde cada vez menos: <strong>rendimientos decrecientes</strong>.</li>
+      <li>La <strong>productividad</strong> (producción por unidad de factor) mejora con más capital, más calificación, mejor tecnología y mejor organización.</li>
+    </ul>
+
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+      <tr><th style="width:26%;">Término</th><th>Definición</th></tr>
+      <tr><td>Factores de producción</td><td>Recursos productivos organizados para generar bienes y servicios: tierra, trabajo, capital y empresario.</td></tr>
+      <tr><td>Tierra</td><td>Factor que reúne todos los recursos naturales: suelo, agua, minerales, pesquería, bosques y clima.</td></tr>
+      <tr><td>Trabajo</td><td>Esfuerzo físico y mental que las personas dedican a la producción; incluye habilidades y experiencia.</td></tr>
+      <tr><td>Capital físico</td><td>Bienes producidos que sirven para producir otros bienes: máquinas, herramientas, instalaciones y transporte.</td></tr>
+      <tr><td>Capital financiero</td><td>Dinero disponible para comprar factores; no produce por sí mismo.</td></tr>
+      <tr><td>Capital humano</td><td>Conocimientos, destrezas, experiencia y salud acumulados por una persona que la hacen más productiva.</td></tr>
+      <tr><td>Empresario</td><td>Factor que decide producir, organiza los otros factores y asume el riesgo de la producción.</td></tr>
+      <tr><td>Renta</td><td>Retribución del factor tierra por su uso en la producción.</td></tr>
+      <tr><td>Salario</td><td>Retribución del trabajo; también se llama sueldo o jornal.</td></tr>
+      <tr><td>Interés</td><td>Retribución asociada al capital; pago por usar capital ajeno o rendimiento del capital propio.</td></tr>
+      <tr><td>Beneficio</td><td>Lo que queda de las ventas tras pagar renta, salarios e interés; retribución del empresario por organizar y arriesgar.</td></tr>
+      <tr><td>Productividad</td><td>Cantidad producida por cada unidad de factor (por ejemplo, sacos por jornal de trabajo).</td></tr>
+      <tr><td>Rendimientos decrecientes</td><td>Patrón por el cual, con un factor fijo, cada unidad adicional de otro factor aporta menos producción.</td></tr>
+    </table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <p>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning.</p>
+    <p>Parkin, M. (2018). <em>Economía</em>. Pearson Educación.</p>
+    <p>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill Interamericana.</p>
+    <p>Las definiciones de factores de producción, retribuciones y productividad siguen la presentación estándar de los manuales citados, adaptadas al nivel del grado. Los ejemplos regionales (mango del valle del Chira, chape de Chulucanas, filigrana de Catacaos, pesca en Paita, fosfatos de Sechura) corresponden a actividades reconocidas de la región Piura y del Perú, tratadas cualitativamente y con fines didácticos. Todos los datos numéricos de la separata y de los ejercicios son hipotéticos y están rotulados como tales.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 05 de 1.º de secundaria: Factores de producción. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

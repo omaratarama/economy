@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 06: Agentes económicos — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 06 — Agentes económicos (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Agentes económicos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+
+    <h3>1. Introducción</h3>
+    <p>En el Tema 05 aprendimos que producir exige combinar factores: tierra, trabajo, capital y el empresario que los organiza. Pero surge la pregunta natural: ¿quiénes son, exactamente, los que ofrecen esos factores, los que los compran, los que producen y los que consumen? En economía, a esas unidades de decisión se les llama <strong>agentes económicos</strong>, y estudiarlos es entender quién hace qué en la vida diaria de un país.</p>
+    <p>Este tema también está en tu cuadra. La señora de la bodega compra pan al panadero, que a su vez compra harina al molino; tu madre recibe un salario por su trabajo; tu familia paga el recibo de luz y el municipio enciende el farol de la esquina con lo que todos aportamos; el mango del valle del Chira se vende en Piura y también viaja por barco a otros países. Familias, empresas, Estado y el resto del mundo están actuando todo el tiempo, conectados entre sí.</p>
+    <p>En esta separata aprenderás quiénes son los agentes económicos y qué funciones cumple cada uno, qué distingue a un bien privado de un bien público, cómo se clasifican las empresas por su tamaño, y cómo todo se une en el flujo circular de la economía. Al final deberías poder leer cualquier noticia o situación de tu barrio y responder: ¿qué agente está actuando aquí y qué está haciendo?</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li><strong>Identificar</strong> los agentes económicos principales (familias, empresas y Estado) y reconocer al sector externo como cuarto agente.</li>
+      <li><strong>Describir</strong> las funciones de cada agente: qué consume, qué produce, qué ofrece y qué recibe.</li>
+      <li><strong>Distinguir</strong> bienes privados y bienes públicos, y explicar por qué el Estado ofrece estos últimos.</li>
+      <li><strong>Clasificar</strong> las empresas por su tamaño (micro, pequeña, mediana y grande) con criterios sencillos.</li>
+      <li><strong>Dibujar e interpretar</strong> el flujo circular simple entre familias y empresas a través de los dos mercados (bienes y factores).</li>
+      <li><strong>Aplicar</strong> estos conceptos a situaciones reales del Perú y de la región Piura, y formular conclusiones razonadas.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+
+    <h4>3.1 ¿Quién hace qué en la economía?</h4>
+    <p>La economía no la hace "el mercado" en abstracto: la hacen personas y organizaciones concretas que <strong>deciden</strong>. Las principales unidades de decisión son tres: las <strong>familias</strong>, las <strong>empresas</strong> y el <strong>Estado</strong>. A ellas se suma, cuando compramos o vendemos con otros países, el <strong>sector externo</strong> (el resto del mundo), que la mayoría de manuales cuenta como cuarto agente. Cada agente cumple funciones propias, pero todos están conectados: lo que uno vende, otro lo compra; lo que uno paga, otro lo recibe.</p>
+    <p>Una regla útil para leer la vida económica: detrás de cada transacción hay al menos dos agentes y un <strong>mercado</strong> donde se encuentran. Cuando compras pan, tu familia (consumidora) se encuentra con la panadería (productora) en el mercado de bienes. Cuando el panadero recibe su sueldo, él (como familia) se encuentra con la panadería (como empleadora) en el mercado de factores. Los dos mercados se repiten por toda la economía.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Agentes económicos:</strong> unidades de decisión de la economía. Los principales son las familias (consumen y ofertan factores), las empresas (producen y demandan factores) y el Estado (ofrece bienes públicos, cobra impuestos y redistribuye). El sector externo completa la lista cuando hay comercio internacional.</p>
+    </div>
+
+    <h4>3.2 Las familias: consumen y ofertan factores</h4>
+    <p>La <strong>familia</strong> es la unidad donde vivimos y tomamos las decisiones de consumo diario: qué comer, dónde estudiar, cuánto ahorrar. Pero las familias hacen algo más, y es esencial: <strong>ofertan los factores de producción</strong> que aprendimos en el Tema 05. Cada persona de la familia ofrece su trabajo (el panadero, la docente, el arquitecto); algunas ofrecen tierra (el chacarero dueño de su parcela); otras ofrecen capital (el ahorro que financia una máquina o el local que se alquila).</p>
+    <p>A cambio de esos factores, las familias reciben <strong>retribuciones</strong>: salarios, rentas, intereses y, cuando alguien de la casa emprende un negocio, beneficio. Con esos ingresos compran bienes y servicios, pagan impuestos y ahorrando lo que sobra. Por eso se dice que la familia es doblemente importante: es el gran <strong>consumidor</strong> de la economía y, a la vez, la gran <strong>ofertante de trabajo</strong>. Además, muchas familias son también <strong>productoras</strong>: la bodega de la esquina, el taller del patio, la chacra familiar son emprendimientos familiares donde la familia actúa como empresaria.</p>
+
+    <h4>3.3 Las empresas: producen y demandan factores</h4>
+    <p>La <strong>empresa</strong> es la unidad que <strong>combina los factores de producción para crear bienes y servicios</strong> y venderlos buscando un beneficio. La panadería de la esquina, la bodega, la agroexportadora del Chira, el banco y la mina son empresas: distintas en tamaño y tecnología, iguales en su función. Para producir, las empresas <strong>demandan factores</strong>: contratan trabajadores (pagan salarios), alquilan terrenos (pagan rentas), compran o financian máquinas (pagan o asumen intereses).</p>
+    <p>Las empresas se clasifican por su tamaño. En el Perú, la normativa de micro y pequeña empresa (Ley MYPE) distingue <strong>microempresas, pequeñas, medianas y grandes</strong> según sus ventas anuales y su número de trabajadores. La enorme mayoría de empresas peruanas son micro y pequeñas: bodegas, talleres, restaurants, transporte, servicios. Todas cuentan: la microempresa del barrio emplea a la familia y a un ayudante; la gran empresa agroexportadora emplea a cientos en la campaña del mango. En el Perú existe además la plataforma <strong>Ana MyMicro</strong>, con la que un emprendedor puede formalizar su microempresa por internet, un paso que le permite acceder a bancos, contratos y mercados.</p>
+
+    <h4>3.4 El Estado: bienes públicos, impuestos y redistribución</h4>
+    <p>El tercer agente es el <strong>Estado</strong>, que actúa de tres maneras. Primero, <strong>ofrece bienes y servicios públicos</strong>: parques, avenidas, faroles, serenazgo, escuelas públicas, hospitales, carreteras. Segundo, <strong>cobra impuestos</strong> a las familias y a las empresas (el IGV en cada compra, el impuesto a la renta) para financiar esos bienes y servicios; en el Perú administra los impuestos la <strong>SUNAT</strong>. Tercero, <strong>redistribuye</strong>: con los recursos públicos sostiene programas sociales como <strong>Pensión 65</strong> (pensión para adultos mayores en pobreza) y <strong>Qali Warma</strong> (alimentación escolar), que devuelven a los hogares con menos recursos parte de lo que la sociedad aporta.</p>
+    <p>¿Por qué el Estado y no una empresa privada ofrece el parque o el farol? Porque son <strong>bienes públicos</strong>: los disfruta el barrio entero sin que cada persona pague su parte, y sería casi imposible cobrarle a cada vecino por el farol que ilumina su cuadra. Las empresas producen muy bien los bienes privados (el pan, el celular, la gaseosa), donde se puede cobrar a cada comprador; el Estado se encarga de lo que beneficia a todos y de servicios esenciales como la educación y la salud públicas. El Estado actúa por niveles: la <strong>municipalidad</strong> de tu distrito (limpieza, parques, local), el <strong>gobierno nacional</strong> (ministerios, programas sociales) y organismos como el <strong>BCRP</strong> (Banco Central de Reserva), que cuida la estabilidad del dinero y de los precios.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Bien público:</strong> bien o servicio que beneficia a la comunidad entera y de cuyo uso no se puede excluir a las personas (parque, farol, serenazgo, carretera). Se financia con impuestos porque no se cobra a cada usuario.</p>
+    </div>
+
+    <h4>3.5 El sector externo: el cuarto agente</h4>
+    <p>La economía de un país no termina en sus fronteras. Cuando compramos o vendemos con el resto del mundo aparece el <strong>sector externo</strong>. <strong>Exportar</strong> es vender productos nacionales al exterior: el Perú exporta cobre, mango, espárrago, café y chape. <strong>Importar</strong> es comprar productos del exterior: el Perú importa trigo, celulares, computadoras y muchos bienes industriales. Las exportaciones traen dinero al país y sostienen empleos (piensa en las miles de familias del valle del Chira que viven del mango); las importaciones traen productos que aquí no se producen o que saldrían más caros.</p>
+    <p>El sector externo es un agente "silencioso": no lo ves en la cuadra, pero está detrás de la etiqueta de tu casaca, del precio del arroz (que compite con el importado) y del tipo de cambio que oyen mencionar en las noticias. Lo estudiaremos a fondo en los grados siguientes; por ahora basta reconocerlo como el cuarto agente de la circulación económica.</p>
+
+    <h4>3.6 La circulación económica: los dos mercados y el flujo circular</h4>
+    <p>Ahora unamos a los agentes. Entre familias y empresas operan <strong>dos grandes mercados</strong>. En el <strong>mercado de factores</strong>, las familias ofertan trabajo y otros factores, y las empresas los demandan y pagan (salarios, rentas, intereses). En el <strong>mercado de bienes y servicios</strong>, las empresas ofertan lo producido y las familias lo compran con sus ingresos. Los flujos reales (trabajo, pan) van en una dirección y los flujos monetarios (salarios, pagos de consumo) van en la contraria: esto es el <strong>flujo circular</strong> de la economía.</p>
+    <p>Observa la simetría: lo que para la familia es gasto, para la empresa es venta; lo que para la empresa es salario pagado, para la familia es ingreso. El dinero no desaparece: circula. El Estado se conecta con ambos agentes cobrando impuestos y devolviendo bienes públicos y programas sociales; el sector externo se conecta con las empresas (exportaciones) y con las familias (importaciones). En la sección 5 dibujaremos este circuito; en la pizarra lo trazaremos flecha por flecha.</p>
+
+    <h4>3.7 ¿Qué une a los agentes? El dinero, los mercados y las reglas</h4>
+    <p>Tres elementos unen a los agentes. Primero, el <strong>dinero</strong>, que facilita todo intercambio (lo estudiaremos en el Tema 09). Segundo, los <strong>mercados</strong>, los lugares o sistemas donde compradores y vendedores se encuentran: la tienda, la feria dominical, el Mercado Modelo, el supermercado, la app de pedidos. Tercero, las <strong>reglas</strong> que fija el Estado: leyes, registros, impuestos y control de calidad, que hacen que el intercambio sea seguro (quien compra sabe qué está comprando; quien vende puede exigir el pago).</p>
+    <p>Y recuerda el hilo de los temas anteriores: <strong>cada agente decide bajo escasez</strong>. La familia tiene un presupuesto limitado y elige; la empresa tiene recursos limitados y elige qué producir y cómo; el Estado tiene un presupuesto público limitado y elige entre asfaltar o construir el parque (recuerda el Tema 04). Los incentivos inclinan todas estas decisiones: un descuento, un subsidio, una multa o un impuesto cambian el comportamiento de familias, empresas y hasta municipios.</p>
+
+    <h4>3.8 Los agentes en acción: el mango piurano de principio a fin</h4>
+    <p>Sigamos un kilo de mango y nombremos a los agentes. La <strong>familia chacarera</strong> (que además es empresaria) organiza la cosecha en su hectárea del valle del Chira. Una <strong>empresa agroexportadora</strong> compra parte de la cosecha, la procesa en su planta (contratando más trabajo de familias de la zona) y la <strong>exporta</strong> (sector externo): ese mango sale por el puerto y llega a mercados de otros países. La parte de la cosecha que queda en el país llega al <strong>Mercado Modelo</strong> de Piura y de allí a las bodegas y mercados de barrio, donde tu <strong>familia</strong> lo compra.</p>
+    <p>En el recorrido, el <strong>Estado</strong> está presente: la municipalidad mantiene la carretera por la que viaja el camión, SUNAT recibe los impuestos de la empresa y de la bodega, y los programas públicos garantizan que parte del alimento llegue a las escuelas. Un solo kilo de mango puso a trabajar a los cuatro agentes y los dos mercados. Esta lectura "de agente en agente" es la herramienta central del tema: aplícala a cualquier producto de tu entorno.</p>
+
+    <h3>4. Clasificaciones y características</h3>
+    <p>Los cuadros siguientes ordenan los conceptos del tema. Úsalos al repasar y para comprobar los ejercicios: ante cualquier situación, la primera pregunta es qué agente actúa y en qué mercado.</p>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Los agentes económicos: quién es, qué hace, qué ofrece y qué recibe</caption>
+      <tr><th style="width:15%;">Agente</th><th>¿Quién es?</th><th>Funciones principales</th><th>Qué ofrece</th><th>Qué recibe</th></tr>
+      <tr><td>Familias</td><td>Las personas que viven y deciden juntas.</td><td>Consumen bienes y servicios; ofertan trabajo y otros factores; ahorrando y emprendiendo.</td><td>Trabajo, tierra, capital, emprendimiento.</td><td>Salarios, rentas, intereses, beneficios; bienes y servicios que compran.</td></tr>
+      <tr><td>Empresas</td><td>Unidades productivas de todo tamaño.</td><td>Producen y venden bienes y servicios; demandan factores.</td><td>Bienes y servicios para el consumo.</td><td>Ingresos por ventas; factores que contratan.</td></tr>
+      <tr><td>Estado</td><td>Municipalidades, gobierno nacional y organismos públicos.</td><td>Ofrece bienes públicos; cobra impuestos; regula y redistribuye.</td><td>Parques, carreteras, escuelas, hospitales, seguridad; programas sociales.</td><td>Impuestos y contribuciones de familias y empresas.</td></tr>
+      <tr><td>Sector externo</td><td>El resto del mundo.</td><td>Compra y vende con el país.</td><td>Importaciones (trigo, tecnología).</td><td>Pago por importaciones; recibe exportaciones nacionales.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Familias y empresas frente a frente</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Familias</th><th>Empresas</th></tr>
+      <tr><td>Función central</td><td>Consumir y ofertar factores.</td><td>Producir y vender.</td></tr>
+      <tr><td>En el mercado de factores</td><td>Ofertan trabajo y otros factores.</td><td>Los demandan y pagan retribuciones.</td></tr>
+      <tr><td>En el mercado de bienes</td><td>Compran (demandan) bienes y servicios.</td><td>Los ofertan y venden.</td></tr>
+      <tr><td>Objetivo típico</td><td>El bienestar de sus miembros con el presupuesto disponible.</td><td>El beneficio con los recursos disponibles.</td></tr>
+      <tr><td>Cruce de papeles</td><td>Una familia con negocio también es empresa (empresaria).</td><td>La empresa está formada por familias (dueños, trabajadores).</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Bienes privados y bienes públicos</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Bien privado</th><th>Bien público</th></tr>
+      <tr><td>¿Quién lo ofrece?</td><td>Las empresas (y a veces las familias).</td><td>El Estado (municipalidad, gobierno nacional).</td></tr>
+      <tr><td>¿Cómo se paga?</td><td>Lo paga quien lo compra (precio).</td><td>Se financia con impuestos de todos.</td></tr>
+      <tr><td>¿Quién lo disfruta?</td><td>Solo el comprador: quien no paga, no consume.</td><td>La comunidad entera: no se puede excluir a los vecinos.</td></tr>
+      <tr><td>Ejemplos</td><td>Pan, celular, gaseosa, calzado.</td><td>Parque, farol, serenazgo, carretera, escuela pública.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Las empresas por tamaño (criterios generales en el Perú)</caption>
+      <tr><th style="width:20%;">Tamaño</th><th>Criterio general</th><th>Ejemplo típico</th><th>Su papel en la economía</th></tr>
+      <tr><td>Microempresa</td><td>Emprendimiento muy pequeño; ventas y personal mínimos.</td><td>La bodega, el puesto de la feria, el taller del patio.</td><td>Empleo familiar y abastecimiento del barrio.</td></tr>
+      <tr><td>Pequeña empresa</td><td>Ya tiene trabajadores contratados y ventas estables.</td><td>El restaurant del centro, la panadería con varios obreros.</td><td>Crecimiento y formalización creciente.</td></tr>
+      <tr><td>Mediana empresa</td><td>Operación mayor, con varios servicios y procesos.</td><td>La fábrica regional de alimentos.</td><td>Empleo formal y producción en escala.</td></tr>
+      <tr><td>Gran empresa</td><td>Operación grande, nacional o internacional.</td><td>La agroexportadora del Chira, el banco, la mina.</td><td>Grandes volúmenes, exportación e inversión.</td></tr>
+    </table>
+
+    <h3>5. Gráficos y esquemas</h3>
+    <p>El primer esquema muestra el circuito simple entre familias y empresas a través de los dos mercados. Sigue las flechas hasta poder reproducirlo de memoria: es el dibujo que más se pide en las evaluaciones del curso.</p>
+    <figure class="grafico">
+      <figcaption><strong>Figura 1. El flujo circular simple: familias y empresas en dos mercados.</strong> Esquema ilustrativo elaborado para la clase. En el mercado de factores, las familias ofertan trabajo y las empresas pagan salarios; en el mercado de bienes, las empresas ofertan productos y las familias pagan sus compras. Los flujos reales (trabajo, bienes) y los monetarios (pagos) corren en direcciones contrarias y cierran un círculo: lo que es gasto para la familia es ingreso para la empresa, y viceversa.</figcaption>
+      <svg width="780" height="320" viewBox="0 0 780 320" role="img" aria-label="Flujo circular simple entre familias y empresas">
+        <defs>
+          <marker id="t6a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="60" y="110" width="180" height="90" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="150" y="145" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#1f3a5f">FAMILIAS</text>
+        <text x="150" y="166" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">consumen y ofertan</text>
+        <text x="150" y="182" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">los factores</text>
+        <rect x="540" y="110" width="180" height="90" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="630" y="145" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#5b3d86">EMPRESAS</text>
+        <text x="630" y="166" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">producen y venden</text>
+        <text x="630" y="182" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">bienes y servicios</text>
+        <rect x="300" y="34" width="180" height="56" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="390" y="58" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">MERCADO DE FACTORES</text>
+        <text x="390" y="76" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">se ofrece y demanda el trabajo</text>
+        <rect x="300" y="226" width="180" height="56" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="390" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">MERCADO DE BIENES</text>
+        <text x="390" y="268" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">se compra y vende el producto</text>
+        <line x1="242" y1="140" x2="298" y2="80" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#t6a)"/>
+        <line x1="482" y1="80" x2="538" y2="140" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#t6a)"/>
+        <text x="255" y="78" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#3c6e3c">trabajo y factores</text>
+        <text x="522" y="78" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#1f3a5f">salarios y pagos</text>
+        <line x1="538" y1="178" x2="482" y2="240" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#t6a)"/>
+        <line x1="298" y1="240" x2="242" y2="178" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#t6a)"/>
+        <text x="522" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#3c6e3c">bienes y servicios</text>
+        <text x="258" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#1f3a5f">pagos de consumo</text>
+        <rect x="60" y="292" width="660" height="20" rx="6" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.2"/>
+        <text x="390" y="306" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#1f3a5f">El círculo no se rompe: el gasto de la familia es venta de la empresa; el salario pagado es ingreso de otra familia.</text>
+      </svg>
+    </figure>
+    <p>El segundo esquema agrega al Estado y al sector externo sobre el circuito base, mostrando los cuatro agentes conectados. Úsalo para responder la pregunta "¿dónde está el Estado en el mango piurano?".</p>
+    <figure class="grafico">
+      <figcaption><strong>Figura 2. Los cuatro agentes conectados.</strong> Sobre el circuito base, el Estado cobra impuestos a familias y empresas y devuelve bienes públicos y programas sociales; el sector externo compra las exportaciones (mango, cobre) y vende las importaciones (trigo, tecnología). Interpretación: toda la economía es un circuito con tres circuitos internos (factores, bienes y público) y una ventana al mundo.</figcaption>
+      <svg width="780" height="330" viewBox="0 0 780 330" role="img" aria-label="Los cuatro agentes conectados">
+        <defs>
+          <marker id="t6b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#7a1e1e"/>
+          </marker>
+        </defs>
+        <rect x="290" y="14" width="200" height="52" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="390" y="36" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#7a1e1e">ESTADO</text>
+        <text x="390" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">impuestos dentro; bienes públicos fuera</text>
+        <line x1="300" y1="66" x2="190" y2="118" stroke="#7a1e1e" stroke-width="1.6" marker-end="url(#t6b)"/>
+        <line x1="480" y1="66" x2="590" y2="118" stroke="#7a1e1e" stroke-width="1.6" marker-end="url(#t6b)"/>
+        <text x="230" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#7a1e1e">bienes públicos</text>
+        <text x="552" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#7a1e1e">bienes públicos</text>
+        <line x1="230" y1="112" x2="320" y2="46" stroke="#1f3a5f" stroke-width="1.4"/>
+        <line x1="560" y1="112" x2="470" y2="46" stroke="#1f3a5f" stroke-width="1.4"/>
+        <text x="230" y="100" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#1f3a5f">impuestos</text>
+        <text x="556" y="100" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#1f3a5f">impuestos</text>
+        <rect x="80" y="120" width="220" height="80" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="190" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#1f3a5f">FAMILIAS</text>
+        <text x="190" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">ofertan factores y consumen</text>
+        <rect x="480" y="120" width="220" height="80" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="590" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#5b3d86">EMPRESAS</text>
+        <text x="590" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">producen, venden y contratan</text>
+        <line x1="300" y1="150" x2="478" y2="150" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#t6b)"/>
+        <line x1="478" y1="176" x2="302" y2="176" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t6b)"/>
+        <text x="390" y="143" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#3c6e3c">bienes y servicios</text>
+        <text x="390" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#1f3a5f">salarios y pagos</text>
+        <rect x="290" y="252" width="200" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="274" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">SECTOR EXTERNO</text>
+        <text x="390" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">exportaciones e importaciones</text>
+        <line x1="540" y1="202" x2="450" y2="250" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#t6b)"/>
+        <line x1="330" y1="250" x2="240" y2="202" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#t6b)"/>
+        <text x="510" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#5b3d86">exporta mango</text>
+        <text x="265" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#5b3d86">importa trigo y tecnología</text>
+      </svg>
+    </figure>
+
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El Perú cotidiano se lee con los agentes. En el <strong>mercado</strong>, la familia consume y el vendedor produce; en el <strong>banco</strong>, la empresa pide crédito y el sistema financiero financia; en la <strong>carretera nueva</strong>, el Estado invierte recursos públicos que provienen de los impuestos de todos. Los programas <strong>Pensión 65</strong> y <strong>Qali Warma</strong> muestran al Estado redistribuidor; la plataforma <strong>Ana MyMicro</strong> muestra al Estado facilitador que ayuda al emprendedor a formalizarse; la <strong>SUNAT</strong> muestra al Estado recaudador.</p>
+    <p>Con el <strong>sector externo</strong> estamos conectados todos los días: el cobre y el mango que salen por los puertos pagan salarios en sierra y costa; el trigo que entra se vuelve pan en las panaderías del país; el celular importado llega a la bodega más pequeña. Cuando en las noticias se menciona el tipo de cambio o el precio del cobre, se está hablando de cómo nos afecta el cuarto agente. Entender agentes y mercados es el primer paso para entender las noticias económicas del país.</p>
+
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>En <strong>Piura</strong>, los agentes están a la vista. Las <strong>familias</strong> consumen en el Mercado Modelo y en las bodegas de barrio, y ofertan trabajo en chacras, talleres y servicios. Las <strong>empresas</strong> van de la bodega de la esquina a las agroexportadoras del valle del Chira, pasando por los talleres de chape de Chulucanas y los hoteles de Máncora. El <strong>Estado</strong> actúa como la Municipalidad de Piura (parques, limpieza, serenazgo, mercados), el Gobierno Nacional (escuelas y hospitales públicos, programas sociales) y los organismos reguladores.</p>
+    <p>El <strong>sector externo</strong> es clave regional: el mango y el chape de Piura viajan al mundo, y el trigo de la canasta local llega importado. Un ejercicio piurano completo: elige un producto (el mango, el chape, la gasolina) y nombra, agente por agente, quién lo produce, quién lo transporta, quién lo vende, quién lo compra, quién lo regula y quién lo exporta o importa. Si puedes completar la cadena, ya dominas el tema.</p>
+
+    <h3>8. Ejercicios resueltos</h3>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1. Identificar el agente en cada situación</div>
+      <p>Identifica el agente que actúa: (a) una madre ofrece su trabajo como cajera; (b) una panadería contrata dos obreros; (c) la municipalidad asfalta una avenida; (d) una empresa de Piura vende chape a España; (e) una familia compra arroz importado.</p>
+      <ol class="procedimiento">
+        <li>(a) La familia, ofertando el factor trabajo en el mercado de factores.</li>
+        <li>(b) La empresa, demandando trabajo y pagando salarios.</li>
+        <li>(c) El Estado, ofreciendo un bien público financiado con impuestos.</li>
+        <li>(d) La empresa junto con el sector externo: es una exportación.</li>
+        <li>(e) La familia junto con el sector externo: es una importación que llega al consumo local.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> en cada situación hay al menos un agente y un mercado; nombrarlos es la mitad del análisis económico.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2. Leer el flujo circular</div>
+      <p>En la panadería del barrio: el panadero entrega su trabajo, la panadería paga su salario, el cliente compra el pan y la panadería vende. ¿Qué fluye en cada flecha del circuito y por qué el círculo se cierra?</p>
+      <ol class="procedimiento">
+        <li>Del panadero (familia) a la panadería (empresa) fluye un factor: el trabajo.</li>
+        <li>De la panadería al panadero fluye la retribución: el salario.</li>
+        <li>De la panadería al cliente (familia) fluye el producto: el pan.</li>
+        <li>Del cliente a la panadería fluye el pago: el dinero de la compra.</li>
+        <li>El círculo se cierra porque el dinero que la panadería recibe le permite pagar salarios y comprar harina, y el salario del panadero le permite comprar pan de otra panadería.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> factores, productos y pagos circulan siempre; el dinero de hoy es el ingreso de mañana de otra familia.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3. Clasificar bienes privados y públicos</div>
+      <p>Clasifica: (a) una gaseosa; (b) el serenazgo municipal; (c) un celular; (d) la escuela pública; (e) el farol de la cuadra; (f) una torta de cumpleaños.</p>
+      <ol class="procedimiento">
+        <li>Privados: (a), (c) y (f), porque los paga quien los consume y solo él los disfruta.</li>
+        <li>Públicos: (b), (d) y (e), porque benefician a la comunidad y se financian con impuestos.</li>
+        <li>Prueba del farol: si no se puede cobrar a cada vecino por la luz que recibe, no es vendible uno a uno: es público.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> el criterio no es quién lo fabrica, sino cómo se paga y quién lo disfruta.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4. Los cuatro agentes en la cadena del mango</div>
+      <p>Un kilo de mango del valle del Chira se vende en Piura y otro se exporta. Nombra a los cuatro agentes en la cadena.</p>
+      <ol class="procedimiento">
+        <li>Familias: la chacarera organiza la cosecha; las familias consumen el mango en el mercado y ofertan trabajo en la campaña.</li>
+        <li>Empresas: la agroexportadora procesa y transporta; la bodega revende al consumidor.</li>
+        <li>Estado: la municipalidad mantiene la carretera; SUNAT cobra impuestos; Qali Warma lleva fruta a las escuelas.</li>
+        <li>Sector externo: el mango que sale por el puerto es exportación; el fertilizante que llegó de afuera fue importación.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> un solo producto conecta los cuatro agentes y los dos mercados; la economía es una cadena, no actos aislados.</p>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>Los <strong>agentes económicos</strong> son las unidades que deciden: familias, empresas y Estado, más el sector externo como cuarto agente.</li>
+      <li>Las <strong>familias</strong> consumen bienes y ofertan trabajo y otros factores; muchas además producen (emprendimientos familiares).</li>
+      <li>Las <strong>empresas</strong> combinan factores para producir y vender; demandan trabajo y pagan salarios, rentas e intereses.</li>
+      <li>El <strong>Estado</strong> ofrece bienes públicos, cobra impuestos, regula y redistribuye (Pensión 65, Qali Warma).</li>
+      <li>Un <strong>bien público</strong> beneficia a todos y no se cobra a cada usuario; el criterio es cómo se paga y quién lo disfruta.</li>
+      <li>El <strong>sector externo</strong> conecta el país con el mundo: exportar es vender afuera; importar es comprar afuera.</li>
+      <li>Entre familias y empresas operan <strong>dos mercados</strong>: el de factores (trabajo) y el de bienes y servicios.</li>
+      <li>El <strong>flujo circular</strong> muestra que el gasto de unos es ingreso de otros: el dinero circula.</li>
+      <li>Cada agente <strong>decide bajo escasez</strong> y responde a incentivos: el hilo del Tema 04 sigue presente.</li>
+      <li>Leer la economía real es nombrar agente y mercado en cada situación: el mango piurano lo muestra de principio a fin.</li>
+    </ul>
+
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+      <tr><th style="width:26%;">Término</th><th>Definición</th></tr>
+      <tr><td>Agente económico</td><td>Unidad de decisión de la economía: familias, empresas y Estado; el sector externo actúa como cuarto agente.</td></tr>
+      <tr><td>Familias</td><td>Agentes que consumen bienes y servicios y ofertan trabajo y otros factores de producción.</td></tr>
+      <tr><td>Empresas</td><td>Agentes que combinan factores para producir y vender bienes y servicios buscando un beneficio.</td></tr>
+      <tr><td>Estado</td><td>Agente que ofrece bienes y servicios públicos, cobra impuestos, regula la economía y redistribuye.</td></tr>
+      <tr><td>Sector externo</td><td>El resto del mundo como agente: compra exportaciones y vende importaciones.</td></tr>
+      <tr><td>Exportación</td><td>Venta de productos nacionales al exterior.</td></tr>
+      <tr><td>Importación</td><td>Compra de productos del exterior.</td></tr>
+      <tr><td>Bien público</td><td>Bien que beneficia a toda la comunidad y se financia con impuestos, porque no se cobra a cada usuario.</td></tr>
+      <tr><td>Bien privado</td><td>Bien que se paga con precio y solo lo disfruta quien lo compra.</td></tr>
+      <tr><td>Impuesto</td><td>Pago obligatorio que hacen familias y empresas al Estado para financiar bienes y servicios públicos.</td></tr>
+      <tr><td>Mercado de factores</td><td>Ámbito donde las familias ofertan trabajo y otros factores y las empresas los demandan y pagan.</td></tr>
+      <tr><td>Mercado de bienes</td><td>Ámbito donde las empresas ofertan productos y las familias los compran.</td></tr>
+      <tr><td>Flujo circular</td><td>Circuito por el que circulan factores, productos y pagos entre los agentes de la economía.</td></tr>
+      <tr><td>Redistribución</td><td>Acción del Estado de devolver recursos y servicios a los hogares, en especial a los de menores ingresos.</td></tr>
+    </table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <p>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning.</p>
+    <p>Parkin, M. (2018). <em>Economía</em>. Pearson Educación.</p>
+    <p>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill Interamericana.</p>
+    <p>La presentación de los agentes económicos, los bienes públicos y el flujo circular sigue la exposición estándar de los manuales citados, adaptada al nivel del grado. Las referencias institucionales (SUNAT; BCRP; programas sociales Pensión 65 y Qali Warma; plataforma Ana MyMicro; normativa de micro y pequeña empresa) se citan cualitativamente y con fines didácticos, sin cifras. Los ejemplos regionales (Mercado Modelo de Piura, agroexportación del valle del Chira, chape de Chulucanas) corresponden a actividades reconocidas de la región, tratadas con fines educativos. Todos los datos numéricos de la separata y de los ejercicios son hipotéticos y están rotulados como tales.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 1.º de secundaria: Agentes económicos. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

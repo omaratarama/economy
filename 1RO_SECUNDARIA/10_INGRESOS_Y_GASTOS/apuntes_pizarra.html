@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 10: Ingresos y gastos — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 10 — Ingresos y gastos (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 10: Ingresos y gastos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 10: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Adónde se fue tu propina de la semana?" Concluir: sin registro, nadie lo sabe; hoy aprendemos a ordenar el dinero.<br>☐ Conectar con temas anteriores: los ingresos son las remuneraciones de los factores.<br>☐ Anunciar el tema: ingresos, gastos, balance y presupuesto.</td>
+        <td>☐</td>
+      </tr><tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Dibujar el flujo del dinero de la familia (Figura 2): ingresos, familia, gastos y ahorro.<br>☐ Tipos de ingresos en la pizarra: salario, renta, interés, ganancia y transferencias, con ejemplos de la sección.<br>☐ Distinguir ingresos fijos y variables con casos locales.</td>
+        <td>☐</td>
+      </tr><tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Clasificar gastos en la pizarra: necesidad frente a deseo, con casos de Piura (canasta, luz, colegio, cine).<br>☐ Gastos fijos y variables: alquiler y colegio frente a medicina y recreo.<br>☐ Subrayar: cuando el dinero no alcanza, primero se ajustan los deseos, nunca las necesidades.</td>
+        <td>☐</td>
+      </tr><tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Calcular juntos el balance de la familia Ríos: 1,050 − 990 = S/60 (superávit).<br>☐ Superávit, déficit y equilibrio: los tres resultados del balance con ejemplos.<br>☐ Dibujar el presupuesto de barras (Figura 3) y leer la brecha de ahorro.</td>
+        <td>☐</td>
+      </tr><tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Pasos del presupuesto: registrar ingresos, listar gastos por prioridad, calcular el balance y ajustar.<br>☐ Hábitos: registrar los gastos, comparar precios y pedir la boleta.<br>☐ Aplicar a Piura: la luz del verano, el fiado del barrio y el presupuesto semanal de la propina.</td>
+        <td>☐</td>
+      </tr><tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+    <figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: el dinero que entra, el que sale y lo que queda.</strong> Los ingresos entran a la familia; de ahí salen los gastos por necesidad y por deseo; la parte no gastada se convierte en ahorro; el balance del periodo decide entre superávit, equilibrio y déficit. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="380" viewBox="0 0 780 380" role="img" aria-label="Mapa conceptual de ingresos y gastos">
+        <defs>
+          <marker id="m10c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="270" y="14" width="240" height="42" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#3c6e3c">INGRESOS (entra)</text>
+        <line x1="390" y1="56" x2="390" y2="92" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m10c)"/>
+        <rect x="250" y="94" width="280" height="64" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="390" y="122" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#1f3a5f">FAMILIA</text>
+        <text x="390" y="144" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">planifica y decide el destino del dinero</text>
+        <line x1="330" y1="158" x2="240" y2="196" stroke="#7a1e1e" stroke-width="1.8" marker-end="url(#m10c)"/>
+        <line x1="450" y1="158" x2="540" y2="196" stroke="#5b3d86" stroke-width="1.8" marker-end="url(#m10c)"/>
+        <rect x="40" y="198" width="280" height="80" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="180" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">GASTOS (sale)</text>
+        <text x="180" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">por necesidad: canasta, luz, colegio</text>
+        <text x="180" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">por deseo: recreo, caprichos</text>
+        <text x="180" y="272" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">fijos y variables</text>
+        <rect x="460" y="198" width="280" height="80" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="600" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">AHORRO (queda)</text>
+        <text x="600" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">la parte del ingreso no gastada</text>
+        <text x="600" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">para metas futuras o imprevistos</text>
+        <text x="600" y="272" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">protege frente al déficit</text>
+        <line x1="180" y1="278" x2="300" y2="308" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m10c)"/>
+        <line x1="600" y1="278" x2="480" y2="308" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m10c)"/>
+        <rect x="120" y="310" width="540" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="332" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">BALANCE = ingresos − gastos</text>
+        <text x="390" y="352" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">positivo: superávit (ahorro) · cero: equilibrio · negativo: déficit (deuda o ahorro previo)</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar primero la caja de la familia y preguntar de dónde viene el dinero y a dónde se va; completar las ramas con participación de la sección. Encerrar "ingresos − gastos" en un recuadro doble: es la fórmula que más se olvida en las prácticas.</p>
+
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+    <figure class="grafico">
+      <figcaption><strong>Figura 2. El presupuesto mensual de barras, dibujado paso a paso.</strong> Cómo dibujarlo: (1) ejes: soles (vertical) y rubros (horizontal); (2) barra de ingresos (S/1,050) y barra de gastos (S/990); (3) trazar la línea del nivel de ingresos; (4) la brecha entre ambas barras es el ahorro (S/60); (5) leer la lección: si la barra de gastos toca la de ingresos, no hay margen. Interpretación: el presupuesto busca dejar un margen deliberado frente a imprevistos. Datos hipotéticos de estudio.</figcaption>
+      <svg width="700" height="330" viewBox="0 0 700 330" role="img" aria-label="Presupuesto mensual de barras para la pizarra">
+        <defs>
+          <marker id="m10d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="270" x2="640" y2="270" stroke="#20242c" stroke-width="1.6" marker-end="url(#m10d)"/>
+        <line x1="70" y1="270" x2="70" y2="40" stroke="#20242c" stroke-width="1.6" marker-end="url(#m10d)"/>
+        <text x="60" y="46" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">paso 1: ejes</text>
+        <text x="340" y="302" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Presupuesto mensual de una familia (datos hipotéticos)</text>
+        <rect x="130" y="105" width="90" height="165" fill="#3c6e3c"/>
+        <text x="175" y="98" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">1,050</text>
+        <text x="175" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">paso 2: ingresos</text>
+        <rect x="330" y="113" width="90" height="157" fill="#7a1e1e"/>
+        <text x="375" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">990</text>
+        <text x="375" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">paso 2: gastos</text>
+        <rect x="520" y="258" width="90" height="12" fill="#5b3d86"/>
+        <text x="565" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">60</text>
+        <text x="565" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">paso 3: ahorro</text>
+        <line x1="70" y1="105" x2="640" y2="105" stroke="#8b97a8" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="640" y="100" text-anchor="end" font-family="Segoe UI, Arial" font-size="11" fill="#4a5361">paso 4: nivel de ingresos</text>
+        <text x="90" y="325" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c">paso 5: leer la brecha entre barras = ahorro disponible</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: hacer participar a la sección en el cálculo (1,050 − 990 = S/60) y preguntar qué pasaría si la recreación subiera a S/150 (el ahorro se vuelve negativo: déficit). Cerrar preguntando qué rubro se ajustaría primero (el deseo, nunca las necesidades).</p>
+
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Tipos de ingresos (versión corta para pizarra)</caption>
+<tr><th style="width:24%;">Ingreso</th><th style="width:40%;">¿De dónde viene?</th><th style="width:36%;">Ejemplo</th></tr>
+<tr><td>Salario</td><td>Del trabajo ofrecido</td><td>El sueldo del padre</td></tr>
+<tr><td>Renta</td><td>Del local o tierra alquilados</td><td>El alquiler del cuarto</td></tr>
+<tr><td>Interés</td><td>Del capital ahorrado</td><td>El rendimiento de la cuenta</td></tr>
+<tr><td>Ganancia</td><td>De la actividad empresarial</td><td>El excedente del puesto</td></tr>
+<tr><td>Transferencia</td><td>Del Estado u otras familias</td><td>Un programa social</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 3. Necesidad frente a deseo (versión corta)</caption>
+<tr><th style="width:28%;">Aspecto</th><th style="width:36%;">Gasto de necesidad</th><th style="width:36%;">Gasto de deseo</th></tr>
+<tr><td>¿Qué sostiene?</td><td>La vida y el futuro</td><td>El disfrute del presente</td></tr>
+<tr><td>¿Puede esperar?</td><td>No, es prioritario</td><td>Sí, se puede recortar</td></tr>
+<tr><td>Ejemplo</td><td>Canasta, luz, colegio</td><td>Cine, golosinas</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 4. Gastos fijos y variables (versión corta)</caption>
+<tr><th style="width:28%;">Aspecto</th><th style="width:36%;">Gasto fijo</th><th style="width:36%;">Gasto variable</th></tr>
+<tr><td>¿Cambia cada mes?</td><td>No: mismo monto</td><td>Sí: uso o imprevisto</td></tr>
+<tr><td>¿Cómo se planifica?</td><td>Se reserva primero</td><td>Se estima y se vigila</td></tr>
+<tr><td>Ejemplo</td><td>Alquiler, colegio</td><td>Medicina, recreo</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 5. Pasos del presupuesto (versión corta)</caption>
+<tr><th style="width:14%;">Paso</th><th style="width:86%;">Qué hacer</th></tr>
+<tr><td>1</td><td>Registrar los ingresos esperados del periodo.</td></tr>
+<tr><td>2</td><td>Listar los gastos: primero necesidades, después deseos.</td></tr>
+<tr><td>3</td><td>Calcular el balance previsto: ingresos − gastos.</td></tr>
+<tr><td>4</td><td>Ajustar el plan recortando deseos, nunca necesidades.</td></tr>
+<tr><td>5</td><td>Registrar y revisar cada semana.</td></tr>
+</table>
+
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Tratar todos los gastos como iguales. Corrección: primero prioridad (necesidad), después deseo; se recorta el deseo.</li>
+      <li>☐ Recortar necesidades para cubrir deseos. Corrección: la canasta, la salud y el colegio son prioritarios.</li>
+      <li>☐ Elaborar el presupuesto después de gastar. Corrección: se planifica antes y se revisa cada semana.</li>
+      <li>☐ No registrar el fiado. Corrección: el fiado es una deuda pendiente; sin registro se pierde la cuenta.</li>
+      <li>☐ Confundir ingreso fijo con variable. Corrección: el sueldo estable es fijo; la venta del día es variable.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Cuántos ingresos distintos tiene tu familia y de dónde vienen?</li>
+      <li>☐ ¿Qué gasto de deseo recortarías esta semana sin afectar tus necesidades?</li>
+      <li>☐ ¿Por qué el déficit recurrente por deseos es evitable y el de una emergencia de salud no siempre lo es?</li>
+      <li>☐ La luz del verano en Piura, ¿es gasto fijo o variable? ¿Cómo se planifica?</li>
+      
+    </ul>
+
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Identificar los tipos de ingresos de una familia y su origen en los factores.</li>
+      <li>☐ Clasificar los gastos por prioridad y por estabilidad, con ejemplos propios.</li>
+      <li>☐ Calcular el balance de un periodo y nombrar superávit, déficit y equilibrio.</li>
+      <li>☐ Elaborar un presupuesto simple y ajustarlo recortando deseos, nunca necesidades.</li>
+      <li>☐ Practicar hábitos de gasto responsable: registrar, comparar precios y pedir boleta.</li>
+      
+    </ul>
+  </section>
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 10 de 1.º de secundaria: Ingresos y gastos. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

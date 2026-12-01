@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 06: Agentes económicos — cuestionario de estudio, con solucionario del docente</title>
+<!--
+  ================================================================================
+  TEMA 06 — Agentes económicos (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: cuestionario de estudio, con solucionario del docente
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Cuestionario de estudio del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Agentes económicos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte2">
+    <h2 class="parte-titulo">CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la zona docente de este mismo archivo.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B, C), aplicación (bloques C, D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Los agentes económicos principales son:</p>
+      <ul class="alternativas">
+        <li>A) solo las empresas.</li>
+        <li>B) las familias, las empresas y el Estado.</li>
+        <li>C) solo las familias.</li>
+        <li>D) los bancos y las tiendas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> ¿Qué hacen las familias en la economía?</p>
+      <ul class="alternativas">
+        <li>A) Solo cobran impuestos.</li>
+        <li>B) Solo regulan los mercados.</li>
+        <li>C) Consumen bienes y servicios y ofertan trabajo y otros factores.</li>
+        <li>D) Solo producen máquinas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> Las empresas son agentes que:</p>
+      <ul class="alternativas">
+        <li>A) cobran los impuestos de la nación.</li>
+        <li>B) solo consumen lo que otras producen.</li>
+        <li>C) combinan factores para producir y vender bienes y servicios.</li>
+        <li>D) financian los parques públicos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> ¿Cuál de los siguientes es un bien público?</p>
+      <ul class="alternativas">
+        <li>A) El parque de la plaza y el farol de la cuadra.</li>
+        <li>B) El pan de la bodega.</li>
+        <li>C) Un celular nuevo.</li>
+        <li>D) Una gaseosa.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> Los impuestos son:</p>
+      <ul class="alternativas">
+        <li>A) donaciones voluntarias a las empresas.</li>
+        <li>B) el salario que paga el Estado.</li>
+        <li>C) los precios de los bienes públicos.</li>
+        <li>D) pagos obligatorios que financian bienes y servicios públicos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> El sector externo se refiere a:</p>
+      <ul class="alternativas">
+        <li>A) los mercados internos del país.</li>
+        <li>B) el resto del mundo, con quien el país exporta e importa.</li>
+        <li>C) las familias que viven en el extranjero.</li>
+        <li>D) los ministros de Economía.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> En el mercado de factores, las familias:</p>
+      <ul class="alternativas">
+        <li>A) compran el pan y el arroz.</li>
+        <li>B) venden los productos de la chacra.</li>
+        <li>C) ofertan trabajo y otros factores.</li>
+        <li>D) cobran los peajes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> En el mercado de bienes y servicios, las empresas:</p>
+      <ul class="alternativas">
+        <li>A) ofertan su trabajo.</li>
+        <li>B) pagan salarios.</li>
+        <li>C) importan trigo.</li>
+        <li>D) ofertan los productos que las familias compran.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> Ana MyMicro es una plataforma peruana que sirve para:</p>
+      <ul class="alternativas">
+        <li>A) formalizar micro y pequeñas empresas por internet.</li>
+        <li>B) exportar mango sin papeles.</li>
+        <li>C) cobrar el sueldo de los maestros.</li>
+        <li>D) medir la inflación.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> La municipalidad que mantiene los parques y el serenazgo actúa como:</p>
+      <ul class="alternativas">
+        <li>A) una familia consumidora.</li>
+        <li>B) el Estado ofreciendo bienes y servicios públicos.</li>
+        <li>C) una empresa exportadora.</li>
+        <li>D) el sector externo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> El flujo circular muestra que:</p>
+      <ul class="alternativas">
+        <li>B) el gasto de unos agentes es el ingreso de otros: todo circula.</li>
+        <li>A) el dinero desaparece al gastarse.</li>
+        <li>C) las empresas no dependen de nadie.</li>
+        <li>D) solo importa el mercado de factores.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> Exportar es:</p>
+      <ul class="alternativas">
+        <li>A) comprar productos del exterior.</li>
+        <li>B) pagar los impuestos.</li>
+        <li>C) vender productos nacionales al resto del mundo.</li>
+        <li>D) comprar en el mercado local.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> ¿Quién demanda trabajo en el mercado de factores?</p>
+      <ul class="alternativas">
+        <li>A) Las familias consumidoras.</li>
+        <li>B) El sector externo.</li>
+        <li>C) Los clientes de la bodega.</li>
+        <li>D) Las empresas que producen y pagan salarios.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> Que el Estado devuelva servicios y programas a los hogares con menos recursos se llama:</p>
+      <ul class="alternativas">
+        <li>A) redistribución.</li>
+        <li>B) exportación.</li>
+        <li>C) producción.</li>
+        <li>D) especulación.</li>
+      </ul>
+    </div>
+
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>Las familias solo consumen; nunca producen ni ofertan factores.</td><td></td><td></td></tr>
+      <tr><td>2</td><td>Las empresas demandan trabajo y otros factores para producir.</td><td></td><td></td></tr>
+      <tr><td>3</td><td>El Estado cobra impuestos para financiar bienes y servicios públicos.</td><td></td><td></td></tr>
+      <tr><td>4</td><td>El parque público y el farol de la cuadra son bienes privados.</td><td></td><td></td></tr>
+      <tr><td>5</td><td>El sector externo se refiere a las relaciones comerciales con el resto del mundo.</td><td></td><td></td></tr>
+      <tr><td>6</td><td>En el mercado de factores, las familias ofertan trabajo.</td><td></td><td></td></tr>
+      <tr><td>7</td><td>Las empresas pagan salarios, rentas e intereses a las familias.</td><td></td><td></td></tr>
+      <tr><td>8</td><td>Exportar es comprar productos del exterior.</td><td></td><td></td></tr>
+    </table>
+
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Las personas que viven juntas y deciden qué consumir forman una <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>2.</strong> La unidad que combina factores para producir y vender es la <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>3.</strong> Los pagos obligatorios que financian los bienes públicos se llaman <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>4.</strong> El bien que beneficia a toda la comunidad y no se cobra a cada usuario es un bien <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>5.</strong> Vender productos nacionales al resto del mundo se llama <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>6.</strong> El circuito que une a los agentes por los dos mercados se llama flujo <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Familias ( )</td><td>A. Cobra impuestos y ofrece bienes públicos.</td></tr>
+      <tr><td>2. Empresas ( )</td><td>B. Mercado donde se ofrece y demanda el trabajo.</td></tr>
+      <tr><td>3. Estado ( )</td><td>C. Producen y venden bienes y servicios.</td></tr>
+      <tr><td>4. Sector externo ( )</td><td>D. Mercado donde se vende el pan y el arroz.</td></tr>
+      <tr><td>5. Mercado de factores ( )</td><td>E. Consumen y ofertan factores.</td></tr>
+      <tr><td>6. Mercado de bienes ( )</td><td>F. Exportaciones e importaciones.</td></tr>
+    </table>
+
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos hipotéticos.)</p>
+    <table class="datos">
+      <caption>Tabla 2. Un día en la economía de la familia Ríos de Piura (datos hipotéticos)</caption>
+      <tr><th style="width:26%;">Decisión de hoy</th><th style="width:22%;">Agente que actúa</th><th style="width:30%;">Qué ofrece o compra</th><th>Qué recibe a cambio</th></tr>
+      <tr><td>La madre trabaja en la agroexportadora</td><td>Familia (oferta de trabajo)</td><td>Su trabajo en el mercado de factores</td><td>Salario</td></tr>
+      <tr><td>El padre atiende su bodega</td><td>Familia (como empresaria)</td><td>Organización, productos y venta</td><td>Beneficio</td></tr>
+      <tr><td>La abuela cobra Pensión 65</td><td>Estado (redistribución)</td><td>El programa público</td><td>Transferencia para el hogar</td></tr>
+      <tr><td>La familia compra pan y frutas</td><td>Familia (consumo)</td><td>Dinero en el mercado de bienes</td><td>Bienes para el hogar</td></tr>
+      <tr><td>Todas las compras pagan IGV</td><td>Estado (recaudación)</td><td>Servicios públicos financiados</td><td>Impuestos</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> ¿Qué papeles distintos cumple la familia Ríos en un solo día? Menciona al menos tres.</p>
+      <p><strong>2.</strong> ¿Qué recibe el Estado en esta tabla y qué devuelve a la comunidad?</p>
+      <p><strong>3.</strong> ¿Por qué se dice que la madre actúa en dos mercados distintos el mismo día?</p>
+      <p><strong>4.</strong> ¿Qué agente no aparece en la tabla y cómo se haría presente en la vida de esta familia?</p>
+    </div>
+
+    <h3>Bloque F. Ejercicios numéricos, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica los agentes, los mercados y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> (Numérico) La panadería de la familia Quispe vende S/3 000 al mes; paga el alquiler del local (S/300), dos ayudantes (S/400 cada uno) e interés de un préstamo (S/100). (a) Nombra los agentes y los factores que aparecen. (b) Calcula el total pagado a los factores. (c) Calcula el beneficio de la familia como empresaria.</p>
+      <p><strong>2.</strong> (Clasificar) Identifica el agente y el mercado en cada situación: (a) un joven entrega su currículum en una agroexportadora; (b) la señora compra verduras en el mercado; (c) la municipalidad construye el parque; (d) la fábrica envía chape a Europa; (e) la familia paga el IGV de una compra.</p>
+      <p><strong>3.</strong> (Caso) El parque del barrio está abandonado y ninguna empresa lo quiere mantener. ¿Por qué? ¿Qué agente debe intervenir y con qué recursos?</p>
+      <p><strong>4.</strong> (Razonar) ¿Por qué se dice que "cada familia es una pequeña economía"? Justifica con los papeles de consumir, ofertar, ahorrar y emprender.</p>
+      <p><strong>5.</strong> (Aplicar) Sigue la cadena del mango piurano y nombra los cuatro agentes en cada paso, de la chacra hasta la mesa o el puerto.</p>
+      <p><strong>6.</strong> (Concluir) Redacta una conclusión de tres a cuatro líneas: ¿qué pasaría en tu barrio si las familias dejaran de ofertar trabajo durante un mes?</p>
+    </div>
+  </section>
+
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario del cuestionario de estudio, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>A. Solucionario del cuestionario de estudio</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>B</td><td>Los agentes principales son familias, empresas y Estado; el sector externo es el cuarto. A y C recortan la lista; D confunde intermediarios con agentes.</td></tr>
+      <tr><td>A-2</td><td>C</td><td>La familia consume y ofertar factores es su doble función. A, B y D describen funciones de otros agentes.</td></tr>
+      <tr><td>A-3</td><td>C</td><td>La empresa produce y vende combinando factores. A es función del Estado; B es función del consumidor; D es una posibilidad, no la definición.</td></tr>
+      <tr><td>A-4</td><td>A</td><td>Parque y farol benefician a todos y se financian con impuestos. B, C y D son bienes privados que paga quien los compra.</td></tr>
+      <tr><td>A-5</td><td>D</td><td>El impuesto es un pago obligatorio que financia bienes públicos. A, B y C lo describen mal.</td></tr>
+      <tr><td>A-6</td><td>B</td><td>Sector externo = resto del mundo como agente comercial. A, C y D no corresponden.</td></tr>
+      <tr><td>A-7</td><td>C</td><td>En el mercado de factores las familias ofertan trabajo y otros factores. A y D son mercados de bienes; B es venta de producto.</td></tr>
+      <tr><td>A-8</td><td>D</td><td>En el mercado de bienes las empresas ofertan productos. A es lo que hacen en el mercado de factores; B es un pago; C es importación.</td></tr>
+      <tr><td>A-9</td><td>A</td><td>Ana MyMicro permite registrar y formalizar micro y pequeñas empresas. B, C y D no son sus funciones.</td></tr>
+      <tr><td>A-10</td><td>B</td><td>La municipalidad actúa como Estado local ofreciendo bienes públicos. A, C y D no corresponden a su rol.</td></tr>
+      <tr><td>A-11</td><td>B</td><td>El flujo circular muestra la circulación: gasto de unos = ingreso de otros. A, C y D contradicen el circuito.</td></tr>
+      <tr><td>A-12</td><td>C</td><td>Exportar es vender al exterior. A es importar; B y D no son comercio exterior.</td></tr>
+      <tr><td>A-13</td><td>D</td><td>Las empresas demandan trabajo y pagan por él. A, B y C no demandan factores en ese mercado.</td></tr>
+      <tr><td>A-14</td><td>A</td><td>Devolver servicios y programas a los hogares es redistribución. B, C y D nombran otros conceptos.</td></tr>
+      <tr><td>B-1</td><td>F</td><td>Las familias también ofertan factores y muchas producen. Corrección: consumen, ofertan trabajo y a veces emprenden negocios.</td></tr>
+      <tr><td>B-2</td><td>V</td><td>Para producir, la empresa demanda factores y paga retribuciones.</td></tr>
+      <tr><td>B-3</td><td>V</td><td>Ese es el papel recaudador y proveedor del Estado.</td></tr>
+      <tr><td>B-4</td><td>F</td><td>Son bienes públicos. Corrección: benefician a toda la comunidad y se financian con impuestos, no con precio por usuario.</td></tr>
+      <tr><td>B-5</td><td>V</td><td>El sector externo es el resto del mundo como agente comercial.</td></tr>
+      <tr><td>B-6</td><td>V</td><td>La familia ofrece su trabajo en el mercado de factores.</td></tr>
+      <tr><td>B-7</td><td>V</td><td>Son las retribuciones por los factores que las familias aportan.</td></tr>
+      <tr><td>B-8</td><td>F</td><td>Exportar es vender al exterior. Corrección: comprar productos del exterior es importar.</td></tr>
+      <tr><td>C-1</td><td>familia</td><td>Unidad donde se toman las decisiones de consumo y se ofertan factores.</td></tr>
+      <tr><td>C-2</td><td>empresa</td><td>Agente productivo que combina factores para vender.</td></tr>
+      <tr><td>C-3</td><td>impuestos</td><td>Pagos obligatorios que financian bienes y servicios públicos.</td></tr>
+      <tr><td>C-4</td><td>público</td><td>Beneficia a la comunidad entera y no se cobra a cada usuario.</td></tr>
+      <tr><td>C-5</td><td>exportar (exportación)</td><td>Venta de productos nacionales al resto del mundo.</td></tr>
+      <tr><td>C-6</td><td>circular</td><td>El flujo circular conecta los agentes por los dos mercados.</td></tr>
+      <tr><td>D</td><td>1-E; 2-C; 3-A; 4-F; 5-B; 6-D</td><td>Clave completa: familias (E), empresas (C), Estado (A), sector externo (F), mercado de factores (B), mercado de bienes (D). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>E-1</td><td>Consumidora, ofertante de trabajo y empresaria</td><td>La madre ofrece trabajo; todos consumen; el padre atiende la bodega como empresario; además reciben la transferencia de Pensión 65. La familia cumple varios papeles el mismo día.</td></tr>
+      <tr><td>E-2</td><td>Recibe impuestos; devuelve bienes públicos y programas</td><td>Cobra el IGV de cada compra y financia con ello servicios y programas como Pensión 65: redistribuye.</td></tr>
+      <tr><td>E-3</td><td>Oferta trabajo (mercado de factores) y consume (mercado de bienes)</td><td>En el mercado de factores vende su trabajo a la empresa; en el mercado de bienes compra pan y frutas. Los dos mercados la conectan con empresas distintas.</td></tr>
+      <tr><td>E-4</td><td>El sector externo</td><td>Aparecería con el mango que la agroexportadora envía al exterior (exportación) o con el trigo con el que se hace el pan que compran (importación).</td></tr>
+      <tr><td>F-1</td><td>(b) S/1 200; (c) S/1 800</td><td>(a) Familia Quispe como empresaria; ayudantes y alquiler del local: trabajo y tierra (renta); préstamo: capital (interés). (b) 300 + 400 + 400 + 100 = 1 200. (c) 3 000 − 1 200 = S/1 800, beneficio del empresario.</td></tr>
+      <tr><td>F-2</td><td>Respuesta esperada</td><td>(a) Familia en el mercado de factores. (b) Familia en el mercado de bienes. (c) Estado ofreciendo un bien público. (d) Empresa con el sector externo (exportación). (e) Familia pagando impuesto al Estado. Cada situación nombra agente y mercado.</td></tr>
+      <tr><td>F-3</td><td>Respuesta esperada</td><td>Ninguna empresa lo mantiene porque el parque es un bien público: no se puede cobrar a cada vecino por su uso, así que no habría quién pague. Debe intervenir el Estado (municipalidad) financiándolo con los impuestos de todos.</td></tr>
+      <tr><td>F-4</td><td>Respuesta esperada</td><td>Porque la familia decide con un presupuesto limitado (escasez), consume, ofrece sus factores a cambio de ingresos, ahorra y a veces emprende: cumple funciones de consumidor, ofertante y empresario, como un mini sistema económico completo.</td></tr>
+      <tr><td>F-5</td><td>Respuesta esperada</td><td>Chacra: familia chacarera (empresaria y ofertante de trabajo). Proceso y exportación: empresa agroexportadora con el sector externo. Mercados locales: bodegas y mercados (empresas) donde consumen las familias. Todo el trayecto: Estado (carretera, impuestos, programas). Se admite cualquier cadena equivalente.</td></tr>
+      <tr><td>F-6</td><td>Respuesta esperada</td><td>Bajaría la producción local: las empresas perderían su fuerza de trabajo, habría menos bienes en las tiendas, menos ingresos familiares y menos consumo; el círculo se debilita. Se admite cualquier conclusión equivalente con ejemplo.</td></tr>
+    </table>
+
+    <h3>B. Registro de distribución de claves (control de patrones)</h3>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>3</td><td>4</td><td>4</td><td>3</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>C. Observaciones para el docente</h3>
+    <ul>
+      <li>El error más frecuente es creer que las familias "solo consumen". Refuérzalo con la pregunta: ¿quién amaneció hoy trabajando para una empresa?</li>
+      <li>En el bloque D, la correspondencia que más cuesta es mercado de factores (B) frente a mercado de bienes (D): pedir un ejemplo de cada uno antes de mostrar la clave.</li>
+      <li>La tabla del bloque E permite derivar una actividad: pedir a los estudiantes construir una tabla similar con su propia familia (sin montos, solo agentes y decisiones).</li>
+      <li>Al hablar del Estado, cuidar la precisión: municipalidad (bienes públicos locales), gobierno nacional (programas), SUNAT (recaudación), BCRP (estabilidad). Nivel básico, sin cifras.</li>
+      <li>El registro global de claves de las prácticas A, B y C está en la zona docente de cada archivo de práctica; este registro consolida las distribuciones para detectar patrones memorísticos.</li>
+    </ul>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 1.º de secundaria: Agentes económicos. Documento: cuestionario de estudio, con solucionario del docente.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

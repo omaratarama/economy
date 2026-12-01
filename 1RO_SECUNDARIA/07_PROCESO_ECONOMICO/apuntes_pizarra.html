@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 07: Proceso económico — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 07 — Proceso económico (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 07: Proceso económico</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Organiza la clase del tema en bloques con apuntes por checks, el mapa conceptual para dibujar en la pizarra, los gráficos esenciales, tablas cortas para copiar, los errores frecuentes que conviene anticipar y la lista de cotejo de cierre. Los tiempos son orientativos.</p>
+    </div>
+
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Cuántas manos tocaron tu desayuno antes de llegar a tu mesa?"<br>☐ Anotar las respuestas en la pizarra como una cadena: chacra, camión, mercado, cocina.<br>☐ Anunciar el tema: las cuatro fases del proceso económico.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Dibujar la cadena completa (Figura 1): producir, distribuir, intercambiar, consumir y el retorno del pago.<br>☐ Producción: bienes frente a servicios; niveles primario, secundario y terciario con ejemplos piuranos.<br>☐ Subrayar: producir es combinar los factores del Tema 05.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 2<br>(11 min)</td>
+        <td>☐ Distribución: quién recibe renta, salario, interés y beneficio (tabla corta).<br>☐ Conectar con los agentes del Tema 06: la familia que recibe su sueldo.<br>☐ Redistribución del Estado: impuestos que vuelven como programas y servicios.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Intercambio: mercados de Piura (bodega, feria, Mercado Modelo).<br>☐ Trueque frente a dinero: dramatizar el chacarero que necesita uniforme.<br>☐ Consumo: durable, no durable y de servicios; criterios de consumo responsable.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Bloque 4<br>(10 min)</td>
+        <td>☐ Dibujar las barras del precio del mango por eslabón (Figura 2) con la Tabla 1 de la separata.<br>☐ Calcular juntos el valor añadido de cada eslabón y el 57% del precio final.<br>☐ Caso integrador: ¿qué pasa si no llega el camión? La cadena entera lo siente.</td>
+        <td>☐</td>
+      </tr>
+      <tr>
+        <td>Cierre<br>(10 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1) de memoria.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer separata.html (apartados 3.1 a 3.8) y resolver el bloque B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+    <figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: el proceso económico.</strong> El proceso económico es una cadena de cuatro fases: la producción combina factores y crea bienes y servicios; la distribución reparte las retribuciones (renta, salario, interés y beneficio); el intercambio lleva el producto por los mercados hasta el consumidor; y el consumo satisface la necesidad con responsabilidad. El pago vuelve hacia atrás y reinicia el ciclo: la economía es un circuito. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="380" viewBox="0 0 780 380" role="img" aria-label="Mapa conceptual del Tema 07">
+        <defs>
+          <marker id="t7m" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="240" y="14" width="300" height="48" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="390" y="36" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="bold" fill="#7a1e1e">PROCESO ECONÓMICO</text>
+        <text x="390" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">el viaje de cualquier producto hasta la mesa</text>
+        <line x1="330" y1="62" x2="130" y2="104" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t7m)"/>
+        <line x1="370" y1="62" x2="300" y2="104" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t7m)"/>
+        <line x1="410" y1="62" x2="480" y2="104" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t7m)"/>
+        <line x1="450" y1="62" x2="640" y2="104" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t7m)"/>
+        <rect x="30" y="106" width="175" height="60" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="117" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">1. PRODUCIR</text>
+        <text x="117" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">combinar factores;</text>
+        <text x="117" y="160" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">bienes y servicios</text>
+        <rect x="225" y="106" width="170" height="60" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="310" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">2. DISTRIBUIR</text>
+        <text x="310" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">renta, salario,</text>
+        <text x="310" y="160" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">interés y beneficio</text>
+        <rect x="415" y="106" width="170" height="60" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="500" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#5b3d86">3. INTERCAMBIAR</text>
+        <text x="500" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">mercados y dinero</text>
+        <text x="500" y="160" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">(antes: trueque)</text>
+        <rect x="605" y="106" width="145" height="60" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="677" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">4. CONSUMIR</text>
+        <text x="677" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">satisfacer necesidades</text>
+        <text x="677" y="160" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">con responsabilidad</text>
+        <line x1="205" y1="136" x2="223" y2="136" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#t7m)"/>
+        <line x1="395" y1="136" x2="413" y2="136" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#t7m)"/>
+        <line x1="585" y1="136" x2="603" y2="136" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#t7m)"/>
+        <rect x="60" y="196" width="200" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.5"/>
+        <text x="160" y="218" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">AGENTES (Tema 06)</text>
+        <text x="160" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">familias, empresas, Estado y mundo</text>
+        <rect x="290" y="196" width="200" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.5"/>
+        <text x="390" y="218" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">FACTORES (Tema 05)</text>
+        <text x="390" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">tierra, trabajo, capital, empresario</text>
+        <rect x="520" y="196" width="200" height="52" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.5"/>
+        <text x="620" y="218" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">NECESIDADES (Tema 02)</text>
+        <text x="620" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">el destino de todo el proceso</text>
+        <line x1="677" y1="166" x2="677" y2="194" stroke="#3c6e3c" stroke-width="1.5" marker-end="url(#t7m)"/>
+        <line x1="500" y1="166" x2="410" y2="194" stroke="#1f3a5f" stroke-width="1.3"/>
+        <line x1="310" y1="166" x2="180" y2="194" stroke="#1f3a5f" stroke-width="1.3"/>
+        <line x1="390" y1="248" x2="390" y2="288" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#t7m)"/>
+        <rect x="120" y="290" width="540" height="42" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="390" y="309" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">EL PAGO DEL CONSUMIDOR VUELVE COMO INGRESOS</text>
+        <text x="390" y="326" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">salarios, rentas y beneficios reinician el ciclo; si falta un eslabón, la cadena entera lo siente</text>
+        <rect x="30" y="348" width="720" height="20" rx="6" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.2"/>
+        <text x="390" y="362" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#1f3a5f">PIURA: chacra del Chira, camión, Mercado Modelo, mesa del hogar. La cadena es un circuito.</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar las cuatro fases en fila con sus flechas y, debajo, las tres cajas de conexión (agentes, factores y necesidades). Encerrar en doble recuadro la frase "el pago vuelve como ingresos": es la idea del circuito que más se olvida.</p>
+
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+    <figure class="grafico">
+      <figcaption><strong>Figura 2. Las barras del precio del mango por eslabón, dibujadas paso a paso.</strong> Cómo dibujarlas: (1) cuatro marcas en el eje horizontal: chacra, acopio, mayorista, mercado local; (2) primera barra en S/1.50; (3) las siguientes en 2.00, 2.80 y 3.50, cada vez más altas; (4) anotar sobre cada salto el valor añadido (+0.50, +0.80, +0.70); (5) leer la lección: cada eslabón añade un servicio real. Interpretación: el precio final crece porque alguien junta, transporta, cuida y vende la fruta; el 57% del precio final son servicios de la cadena.</figcaption>
+      <svg width="640" height="320" viewBox="0 0 640 320" role="img" aria-label="Barras del precio del mango para la pizarra">
+        <defs>
+          <marker id="t7g" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="270" x2="600" y2="270" stroke="#20242c" stroke-width="1.6" marker-end="url(#t7g)"/>
+        <line x1="70" y1="270" x2="70" y2="50" stroke="#20242c" stroke-width="1.6" marker-end="url(#t7g)"/>
+        <text x="30" y="165" font-family="Segoe UI, Arial" font-size="12" fill="#20242c" transform="rotate(-90 30 165)">Precio por kilo (S/)</text>
+        <text x="335" y="305" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Eslabón de la cadena del mango</text>
+        <rect x="110" y="210" width="70" height="60" fill="#1f3a5f"/>
+        <text x="145" y="202" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">1.50</text>
+        <text x="145" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Chacra</text>
+        <rect x="230" y="190" width="70" height="80" fill="#3c6e3c"/>
+        <text x="265" y="182" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">2.00</text>
+        <text x="265" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Acopio</text>
+        <rect x="350" y="158" width="70" height="112" fill="#5b3d86"/>
+        <text x="385" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">2.80</text>
+        <text x="385" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Mayorista</text>
+        <rect x="470" y="130" width="70" height="140" fill="#7a1e1e"/>
+        <text x="505" y="122" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">3.50</text>
+        <text x="505" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Mercado</text>
+        <text x="220" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#3c6e3c">+0.50</text>
+        <text x="340" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#3c6e3c">+0.80</text>
+        <text x="460" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#3c6e3c">+0.70</text>
+        <text x="335" y="35" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">Cada eslabón añade un servicio real al producto</text>
+      </svg>
+    </figure>
+    <p>Guía rápida de dibujo en pizarra: pedir a la sección que adivine los precios antes de dibujar las barras; el salto de la chacra al mercado casi siempre sorprende y da pie a preguntar "¿quién hizo ese trabajo?".</p>
+
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Las cuatro fases y sus protagonistas (versión corta para pizarra)</caption>
+      <tr><th style="width:24%;">Fase</th><th>Qué ocurre</th><th>Protagonista</th></tr>
+      <tr><td>Producción</td><td>Se combinan factores y se crea el producto.</td><td>Empresas y familias emprendedoras.</td></tr>
+      <tr><td>Distribución</td><td>Se reparten renta, salario, interés y beneficio.</td><td>Aportantes de factores; el Estado.</td></tr>
+      <tr><td>Intercambio</td><td>Se compra y se vende en los mercados.</td><td>Comerciantes y familias.</td></tr>
+      <tr><td>Consumo</td><td>Se usa el producto para satisfacer necesidades.</td><td>Familias y estudiantes.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Bien frente a servicio (versión corta para pizarra)</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Bien</th><th>Servicio</th></tr>
+      <tr><td>¿Qué es?</td><td>Producto tangible.</td><td>Actividad intangible.</td></tr>
+      <tr><td>Ejemplo</td><td>Mango, chape, galleta.</td><td>Clase, viaje en mototaxi, consulta.</td></tr>
+      <tr><td>¿Cuándo se consume?</td><td>Después de producirse.</td><td>Mientras se produce.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Durable y no durable (versión corta para pizarra)</caption>
+      <tr><th style="width:24%;">Tipo</th><th>Se usa</th><th>Ejemplo</th></tr>
+      <tr><td>Durable</td><td>Muchas veces.</td><td>Olla, bicicleta, uniforme.</td></tr>
+      <tr><td>No durable</td><td>Uno o pocos usos.</td><td>Pan, fruta, gasolina.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. Pasos para analizar un producto con las cuatro fases (versión corta para pizarra)</caption>
+      <tr><th style="width:14%;">Paso</th><th>Pregunta guía</th></tr>
+      <tr><td>1</td><td>¿Quién lo creó y con qué factores? (producción)</td></tr>
+      <tr><td>2</td><td>¿Quién recibió pagos por hacerlo? (distribución)</td></tr>
+      <tr><td>3</td><td>¿Dónde se compró y quién lo vendió? (intercambio)</td></tr>
+      <tr><td>4</td><td>¿Quién lo usa y para qué necesidad? (consumo)</td></tr>
+      <tr><td>5</td><td>¿El producto cruzó la frontera? (sector externo)</td></tr>
+    </table>
+
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir distribución con venta. Corrección: la distribución reparte retribuciones; la venta es intercambio.</li>
+      <li>☐ Creer que el proceso termina al producirse. Corrección: termina en el consumo; sin consumidor no hay sentido ni ingreso.</li>
+      <li>☐ Pensar que el precio final "es puro margen". Corrección: cada eslabón añade servicios reales (acopio, transporte, venta).</li>
+      <li>☐ Creer que los servicios "no se producen". Corrección: la clase y el viaje se producen; son intangibles.</li>
+      <li>☐ Olvidar al sector externo: el trigo del pan es importado y el mango puede ser exportado.</li>
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué fase está ocurriendo cuando el jornalero cobra su día? ¿Y cuando la familia paga el kilo?</li>
+      <li>☐ ¿Por qué el chape cuesta más en la tienda de Catacaos que en el taller de Chulucanas?</li>
+      <li>☐ Si mañana nadie comprara mangos, ¿qué fases y agentes se verían afectados?</li>
+      <li>☐ ¿Qué decides tú hoy como consumidor y qué criterios usaste para elegir?</li>
+    </ul>
+
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Ordenar las cuatro fases del proceso económico y explicar cada una con un ejemplo.</li>
+      <li>☐ Distinguir bienes y servicios, y ubicar los tres niveles de producción.</li>
+      <li>☐ Explicar la distribución con las cuatro retribuciones del Tema 05.</li>
+      <li>☐ Explicar por qué el dinero facilita el intercambio frente al trueque.</li>
+      <li>☐ Recorrer la cadena del mango ubicando fases, agentes y valor añadido.</li>
+    </ul>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 07 de 1.º de secundaria: Proceso económico. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 06: Agentes económicos — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 06 — Agentes económicos (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Agentes económicos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de la vida económica local.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuáles son los agentes económicos principales?</p>
+      <ul class="alternativas">
+        <li>A) solo las empresas.</li>
+        <li>B) solo el Estado.</li>
+        <li>C) solo las familias.</li>
+        <li>D) las familias, las empresas y el Estado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Qué hacen las familias en la economía?</p>
+      <ul class="alternativas">
+        <li>A) Solo cobran los impuestos.</li>
+        <li>B) Solo regulan los mercados.</li>
+        <li>C) Consumen bienes y servicios y ofertan trabajo y otros factores.</li>
+        <li>D) Solo producen maquinaria.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> El farol de la cuadra y el serenazgo municipal son:</p>
+      <ul class="alternativas">
+        <li>A) bienes privados.</li>
+        <li>B) bienes públicos que ofrece el Estado.</li>
+        <li>C) importaciones.</li>
+        <li>D) salarios del Estado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> En el mercado de factores, las empresas:</p>
+      <ul class="alternativas">
+        <li>A) demandan trabajo y pagan salarios.</li>
+        <li>B) venden el pan del día.</li>
+        <li>C) exportan fruta fresca.</li>
+        <li>D) cobran los impuestos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> El flujo circular muestra:</p>
+      <ul class="alternativas">
+        <li>A) solo el pago de los impuestos.</li>
+        <li>B) cómo circulan factores, productos y pagos entre los agentes.</li>
+        <li>C) el clima de la economía mundial.</li>
+        <li>D) solo las exportaciones.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Si el Perú vende mango a un país europeo, esa operación es:</p>
+      <ul class="alternativas">
+        <li>A) un bien público.</li>
+        <li>B) un impuesto.</li>
+        <li>C) una importación.</li>
+        <li>D) una exportación.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> El agente que ofrece seguridad (serenazgo), parques y escuelas públicas es:</p>
+      <ul class="alternativas">
+        <li>A) el Estado.</li>
+        <li>B) las familias.</li>
+        <li>C) el mercado de factores.</li>
+        <li>D) las empresas importadoras.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Una familia que atiende una bodega en el frente de su casa actúa como:</p>
+      <ul class="alternativas">
+        <li>A) solo consumidora.</li>
+        <li>B) solo empleadora estatal.</li>
+        <li>C) consumidora y productora (empresaria).</li>
+        <li>D) sector externo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "El serenazgo municipal es un ejemplo del Estado como agente económico." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "Las empresas ofertan factores y las familias los demandan." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El dinero que gastas en la bodega termina, en parte, como ingreso de otra familia." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Importar es vender productos nacionales al exterior." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: el conjunto de personas que viven juntas y deciden qué consumir forma una <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: los pagos obligatorios que financian los bienes públicos son los <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Familias ( )</td><td>A. Ofrece bienes públicos y cobra impuestos.</td></tr>
+        <tr><td>2. Estado ( )</td><td>B. Vender mango al mundo.</td></tr>
+        <tr><td>3. Exportación ( )</td><td>C. Ofertan trabajo y consumen.</td></tr>
+        <tr><td>4. Mercado de factores ( )</td><td>D. Allí se paga salario por el trabajo.</td></tr>
+        <tr><td>5. Beneficio ( )</td><td>E. Retribución del empresario.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos de los gastos mensuales de una familia piurana.)</p>
+      <table class="datos">
+        <caption>Gastos mensuales de la familia Poma (datos hipotéticos)</caption>
+        <tr><th style="width:40%;">Rubro</th><th style="width:26%;">Gasto mensual</th><th>En qué mercado compra</th></tr>
+        <tr><td>Canasta de alimentos</td><td>S/500</td><td>Mercado de bienes</td></tr>
+        <tr><td>Transporte</td><td>S/150</td><td>Mercado de bienes</td></tr>
+        <tr><td>Servicios (agua, luz, internet)</td><td>S/120</td><td>Mercado de bienes</td></tr>
+        <tr><td>Útiles y cuota de la escuela</td><td>S/180</td><td>Mercado de bienes</td></tr>
+        <tr><td>Otros gastos</td><td>S/100</td><td>Mercado de bienes</td></tr>
+      </table>
+      (a) ¿Cuál es el rubro de mayor gasto? (0.5) (b) ¿Cuál es el gasto total mensual? (0.5) (c) ¿En qué mercado opera esta familia al gastar y cuál es el otro mercado donde también actúa? (1)
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> El taller de la familia Poma vende S/2 000 al mes; paga el alquiler del local (S/250), un ayudante (S/350) e interés de un préstamo (S/50). (a) Identifica los agentes y factores. (1) (b) Calcula el total pagado a los factores. (1) (c) Calcula el beneficio mensual de la familia como empresaria. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Tras una fuerte lluvia, una avenida de un barrio de Piura queda destruida y varios hogares pierden víveres. (a) ¿Qué agentes económicos intervienen y cómo? (1) (b) ¿Qué bienes públicos se ven comprometidos? (1) (c) Redacta una conclusión razonada sobre la coordinación de los agentes ante una emergencia. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> Diferencia importar y exportar usando el ejemplo del trigo que llega al país y del mango que sale del valle del Chira.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, la frase: "la economía de Piura es un circuito, no actos aislados". Menciona al menos dos conexiones entre agentes.</p>
+    </div>
+
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado (agentes y beneficio)</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (importar y exportar)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>D</td><td>Familias, empresas y Estado son los agentes principales; el sector externo es el cuarto. A, B y C recortan la lista.</td></tr>
+      <tr><td>2</td><td>C</td><td>Doble función de la familia: consumir y ofertar factores. A y B son funciones del Estado; D no es función de las familias.</td></tr>
+      <tr><td>3</td><td>B</td><td>Benefician a toda la comunidad y se financian con impuestos: bienes públicos. A los paga quien compra; C y D no corresponden.</td></tr>
+      <tr><td>4</td><td>A</td><td>En el mercado de factores las empresas demandan trabajo. B es el mercado de bienes; C es sector externo; D es función del Estado.</td></tr>
+      <tr><td>5</td><td>B</td><td>El flujo circular muestra la circulación de factores, productos y pagos. A, C y D recortan el circuito.</td></tr>
+      <tr><td>6</td><td>D</td><td>Vender al exterior es exportar. A, B y C no corresponden a la operación.</td></tr>
+      <tr><td>7</td><td>A</td><td>Son bienes y servicios públicos del Estado. B, C y D no los ofrecen.</td></tr>
+      <tr><td>8</td><td>C</td><td>La familia consume y además emprende: es empresaria en su bodega. A recorta su papel; B es incorrecto; D es otro agente.</td></tr>
+      <tr><td>9</td><td>V</td><td>El serenazgo es un servicio público municipal: el Estado actuando como agente.</td></tr>
+      <tr><td>10</td><td>F</td><td>Es al revés. Corrección: las familias ofertan factores y las empresas los demandan y pagan.</td></tr>
+      <tr><td>11</td><td>V</td><td>El gasto del cliente es venta de la bodega; con ella la bodeguera paga a proveedores y a sus ayudantes: ingresos de otras familias.</td></tr>
+      <tr><td>12</td><td>F</td><td>Importar es comprar del exterior. Corrección: vender productos nacionales al exterior es exportar.</td></tr>
+      <tr><td>13</td><td>familia</td><td>Unidad de consumo y oferta de factores.</td></tr>
+      <tr><td>14</td><td>impuestos</td><td>Pagos obligatorios que financian bienes y servicios públicos.</td></tr>
+      <tr><td>15</td><td>1-C; 2-A; 3-B; 4-D; 5-E</td><td>Familias (C), Estado (A), exportación (B), mercado de factores (D), beneficio (E). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) canasta de alimentos (S/500); (b) S/1 050; (c) opera en el mercado de bienes; también actúa en el de factores</td><td>(a) Alimentos, S/500. (b) 500 + 150 + 120 + 180 + 100 = S/1 050. (c) Al gastar compra en el mercado de bienes; la familia también actúa en el mercado de factores, donde ofrece su trabajo.</td></tr>
+      <tr><td>17</td><td>(b) S/650; (c) S/1 350</td><td>(a) Familia Poma: empresaria; ayudante: trabajo (salario S/350); local: tierra (renta S/250); préstamo: capital (interés S/50). (b) 250 + 350 + 50 = S/650. (c) 2 000 − 650 = S/1 350.</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Familias afectadas (consumen y piden ayuda), Estado (municipalidad y gobierno: limpieza, refugios, alimentos), empresas (donaciones, repone productos), sector externo (posible ayuda humanitaria). (b) La avenida destruida es un bien público dañado: hay que reconstruir la infraestructura. (c) En una emergencia los agentes se coordinan: el Estado sostiene lo público, las empresas y familias aportan; se admite cualquier conclusión equivalente.</td></tr>
+      <tr><td>19</td><td>Respuesta esperada</td><td>Importar es comprar del exterior: el trigo que llega se vuelve pan en las panaderías peruanas. Exportar es vender al exterior: el mango del Chira sale por el puerto y trae ingresos a la región. Son dos sentidos del comercio con el sector externo.</td></tr>
+      <tr><td>20</td><td>Respuesta esperada</td><td>El gasto de una familia es venta de una empresa; el trabajo que otra familia ofrece es salario que la empresa paga; los impuestos que todos pagan vuelven como parques, serenazgo y escuelas. Nada es aislado: factores, productos y pagos circulan entre agentes.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 1.º de secundaria: Agentes económicos. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

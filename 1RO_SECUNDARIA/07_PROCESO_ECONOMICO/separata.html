@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 07: Proceso económico — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 07 — Proceso económico (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 07: Proceso económico</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+
+    <h3>1. Introducción</h3>
+    <p>Llegamos al tema que une los anteriores en una sola cadena. En el Tema 05 aprendimos que producir exige combinar factores; en el Tema 06 conocimos a los agentes que deciden (familias, empresas, Estado y sector externo). Ahora seguiremos el camino completo de cualquier producto: se <strong>produce</strong>, se <strong>distribuye</strong>, se <strong>intercambia</strong> y se <strong>consume</strong>. Esas cuatro etapas son el <strong>proceso económico</strong>, y se repiten todos los días en cada pan, cada mango y cada clase de este colegio.</p>
+    <p>El proceso económico está vivo en Piura desde el amanecer: el chacarero cosecha el mango (producción), la familia del chacarero y los jornaleros reciben sus pagos (distribución), el camión lleva la fruta al Mercado Modelo y allí se vende (intercambio), y en el desayuno de tu casa alguien la come (consumo). Si se rompe cualquier eslabón, la cadena entera lo siente: sin cosecha no hay venta; sin venta no hay ingreso; sin ingreso no hay compra.</p>
+    <p>En esta separata aprenderás qué ocurre en cada fase, quién la protagoniza, cómo el dinero y los mercados facilitan el intercambio, y qué significa consumir con responsabilidad. Al final deberías poder tomar cualquier producto de tu entorno y recorrer sus cuatro fases, nombrando agentes, mercados y decisiones.</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li><strong>Definir</strong> el proceso económico y ordenar sus cuatro fases: producción, distribución, intercambio y consumo.</li>
+      <li><strong>Distinguir</strong> la producción de bienes de la producción de servicios, con ejemplos locales de cada tipo.</li>
+      <li><strong>Explicar</strong> la distribución como reparto de las retribuciones (salarios, rentas, intereses y beneficios) y del producto.</li>
+      <li><strong>Describir</strong> el intercambio en los mercados y el papel del dinero frente al trueque.</li>
+      <li><strong>Identificar</strong> los tipos de consumo y formular criterios de consumo responsable.</li>
+      <li><strong>Analizar</strong> una cadena productiva real del Perú y de Piura, ubicando fases, agentes y valores.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+
+    <h4>3.1 El proceso económico: la cadena completa</h4>
+    <p>El <strong>proceso económico</strong> es la secuencia por la que pasan los recursos y los productos en una sociedad: <strong>producir</strong> (crear bienes y servicios), <strong>distribuir</strong> (repartir entre los participantes lo que se ganó con la producción), <strong>intercambiar</strong> (comprar y vender en los mercados) y <strong>consumir</strong> (usar el producto para satisfacer necesidades). Es un ciclo, no una línea recta: el dinero que el consumidor paga vuelve al productor como ingreso, se vuelve salario, renta e interés, y de nuevo se gasta. Por eso decimos que la economía es un circuito.</p>
+    <p>Las cuatro fases son inseparables. La producción sin intercambio deja productos sin llegar a quien los necesita; el intercambio sin consumo no tiene sentido; el consumo sin producción no tendría qué consumir. Cada fase depende de las demás, y en cada una actúan los agentes del Tema 06 con los factores del Tema 05.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Proceso económico:</strong> secuencia de fases por la que pasan los recursos y los productos: producción, distribución, intercambio y consumo. Se repite como un ciclo que conecta a todos los agentes.</p>
+    </div>
+
+    <h4>3.2 La producción: crear bienes y servicios</h4>
+    <p>La <strong>producción</strong> es la fase en la que se combinan los factores (tierra, trabajo, capital y empresario) para crear bienes y servicios. Recordemos la diferencia del Tema 03: el <strong>bien</strong> es tangible (el mango, la silla, la galleta) y el <strong>servicio</strong> es una actividad que satisface sin dejar producto físico (la clase, la consulta médica, el viaje en mototaxi). Ambos se producen: el docente "produce" aprendizaje; el conductor "produce" traslados.</p>
+    <p>La producción se organiza en niveles. El <strong>nivel primario</strong> toma los recursos directamente de la naturaleza (agricultura, pesca, minería): la cosecha de mango, la pesca de anchoveta en Paita. El <strong>nivel secundario</strong> transforma materias primas en productos (la fábrica de galletas, el taller de chape). El <strong>nivel terciario</strong> son los servicios (comercio, transporte, educación, banca). Una economía completa necesita los tres niveles, y en Piura los tienes a la vista: chacra, taller y mercado.</p>
+
+    <h4>3.3 La distribución: repartir lo producido y lo ganado</h4>
+    <p>La <strong>distribución</strong> es la fase en la que se reparten, por un lado, las <strong>retribuciones</strong> que genera la producción y, por otro, los propios productos hacia donde se los necesita. Conecta directamente con el Tema 05: quien aporta tierra recibe renta; quien aporta trabajo recibe salario; quien financia capital recibe interés; quien organiza y arriesga recibe beneficio. Esas retribuciones son los ingresos de las familias del Tema 06.</p>
+    <p>La distribución también tiene una dimensión social: no todos los participantes reciben lo mismo, y el Estado interviene para <strong>redistribuir</strong> (impuestos que financian programas como Pensión 65 o Qali Warma). Cuando en clase se discute si los pagos son justos, se está discutiendo la distribución: es una fase económica y también una decisión social. En este grado basta con entender el reparto básico y su conexión con los factores.</p>
+
+    <h4>3.4 El intercambio: los mercados y el dinero</h4>
+    <p>El <strong>intercambio</strong> es la fase en la que los productos pasan de quien los produce a quien los va a usar, a cambio de dinero, en los <strong>mercados</strong>: la bodega, la feria dominical, el Mercado Modelo, la tienda por internet. Antes de que existiera el dinero, la gente usaba el <strong>trueque</strong>: cambiar producto por producto (mango por pescado). El trueque tenía un límite serio: cada persona debía querer exactamente lo que la otra ofrecía, al mismo tiempo y en la proporción justa.</p>
+    <p>El <strong>dinero</strong> resolvió ese problema: todos lo aceptan, porque con él se puede comprar cualquier otra cosa. Gracias al dinero, el chacarero vende su mango a quien quiera mango (no solo a quien tenga pescado) y con ese dinero compra lo que necesite. El dinero es el <strong>medio de intercambio</strong> de la economía moderna; lo estudiaremos en detalle en el Tema 09. En el intercambio participan las empresas y comerciantes que venden y las familias que compran; el Estado también intercambia cuando compra bienes para sus obras.</p>
+
+    <h4>3.5 El consumo: satisfacer necesidades y decidir con criterio</h4>
+    <p>El <strong>consumo</strong> es la fase final y el propósito de todo el proceso: usar el bien o servicio para satisfacer una necesidad (recuerda el Tema 02). Se distingue el consumo de <strong>bienes durables</strong> (la olla, la bicicleta, el mueble: se usan muchas veces) del consumo de <strong>bienes no durables</strong> (el pan, la fruta, la gasolina: se agotan en uno o pocos usos). Los servicios también se consumen: la clase que recibes hoy se "gasta" hoy.</p>
+    <p>Consumir es también decidir. <strong>Consumir con responsabilidad</strong> significa comparar alternativas antes de comprar (recuerda el costo de oportunidad del Tema 04), cuidar el presupuesto familiar, evitar desperdicios y pensar en el ambiente (elegir productos menos contaminantes, no tirar comida). El consumo inteligente mejora la vida del hogar y, multiplicado por millones de hogares, mejora la economía del país; lo retomaremos en el Tema 12.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p><strong>Consumo responsable:</strong> decidir qué comprar comparando alternativas, cuidando el presupuesto, evitando el desperdicio y considerando el impacto en el ambiente.</p>
+    </div>
+
+    <h4>3.6 Las cuatro fases en la vida de un producto: la cadena del mango</h4>
+    <p>Nada enseña el proceso económico como seguir un producto real de punta a punta. Tomemos el mango del valle del Chira y observemos su tabla de fases, con precios ilustrativos (datos hipotéticos, solo para el ejercicio):</p>
+    <table class="datos">
+      <caption>Tabla 1. La cadena del mango piurano: fases, protagonistas y precios ilustrativos (datos hipotéticos)</caption>
+      <tr><th style="width:16%;">Fase</th><th style="width:26%;">Qué ocurre</th><th style="width:30%;">Quién protagoniza</th><th>Precio ilustrativo del kilo</th></tr>
+      <tr><td>Producción</td><td>Cosecha del mango en la parcela del valle.</td><td>La familia chacarera y los jornaleros.</td><td>S/1.50 en chacra</td></tr>
+      <tr><td>Distribución</td><td>Reparto de pagos: renta de la parcela, salarios, interés y beneficio.</td><td>El chacarero, los jornaleros, quien financió.</td><td>—</td></tr>
+      <tr><td>Intercambio (acopio)</td><td>El acopiador junta la fruta de varias chacras.</td><td>El acopiador y las familias productoras.</td><td>S/2.00</td></tr>
+      <tr><td>Intercambio (mayorista)</td><td>El mayorista transporta y vende por cajas.</td><td>El mayorista y los comerciantes.</td><td>S/2.80</td></tr>
+      <tr><td>Intercambio (menudeo)</td><td>Venta al consumidor en el mercado de barrio.</td><td>La vendedora del mercado y las familias.</td><td>S/3.50</td></tr>
+      <tr><td>Consumo</td><td>La familia elige, compra por partes y come la fruta.</td><td>Las familias consumidoras.</td><td>—</td></tr>
+    </table>
+    <p>La lectura de la tabla enseña dos lecciones. Primera: el precio del kilo crece a lo largo de la cadena porque cada eslabón añade un <strong>servicio real</strong>: acopio, transporte, cuidado de la fruta, exhibición y venta. Segunda: el dinero que paga el consumidor vuelve hacia atrás por la cadena y se convierte en los ingresos de cada participante: el circuito se cierra.</p>
+
+    <h4>3.7 Quién protagoniza cada fase: agentes por etapa</h4>
+    <p>Cada fase tiene protagonistas propios, y un mismo agente puede actuar en varias. La <strong>producción</strong> protagonizan las empresas y las familias emprendedoras con sus factores. En la <strong>distribución</strong> participan todos los aportantes de factores y el Estado con su redistribución. En el <strong>intercambio</strong> se encuentran comerciantes, empresas y familias compradoras. En el <strong>consumo</strong>, el protagonista es la familia (y el estudiante, como consumidor de alimentos, útiles y servicios educativos). El <strong>sector externo</strong> interviene cuando el producto viaja: el mango que se exporta y el trigo que se importa.</p>
+    <p>Este mapa por fases es la herramienta de análisis del tema: ante cualquier producto, pregúntate qué fase estás viendo y quién la protagoniza. Es la misma lógica que usarás en las prácticas y en la vida: en la feria, en la bodega y en la noticia económica.</p>
+
+    <h4>3.8 El proceso económico y tu vida diaria</h4>
+    <p>Tu día es un resumen del proceso económico. Desayunas (consumo) el pan que se horneó de madrugada (producción) con harina comprada en el mercado (intercambio); tu padre o madre recibe su sueldo por el mes trabajado (distribución); el colegio te brinda un servicio educativo (producción de servicio) que tu familia "consume" con tu asistencia; el recibo de luz que se paga financia un servicio que el Estado y las empresas garantizan. Participas en las cuatro fases sin darte cuenta: por eso dominar este tema es dominar la lectura de tu propia vida económica.</p>
+
+    <h3>4. Clasificaciones y características</h3>
+    <p>Los cuadros siguientes ordenan los conceptos del tema. Úsalos al repasar y para comprobar los ejercicios: ante cualquier situación, la pregunta clave es en qué fase del proceso está ocurriendo y quién la protagoniza.</p>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Las cuatro fases del proceso económico</caption>
+      <tr><th style="width:18%;">Fase</th><th>¿Qué ocurre?</th><th>¿Quién protagoniza?</th><th>Ejemplo con el mango</th></tr>
+      <tr><td>Producción</td><td>Se combinan factores para crear bienes y servicios.</td><td>Empresas y familias emprendedoras, con los factores del Tema 05.</td><td>La cosecha en la parcela del valle.</td></tr>
+      <tr><td>Distribución</td><td>Se reparten las retribuciones y los productos.</td><td>Aportantes de factores; el Estado redistribuye.</td><td>Salarios de los jornaleros; renta de la parcela.</td></tr>
+      <tr><td>Intercambio</td><td>Se compran y venden productos en los mercados.</td><td>Comerciantes y empresas que venden; familias que compran.</td><td>Del acopiador al mercado de barrio.</td></tr>
+      <tr><td>Consumo</td><td>Se usa el producto para satisfacer necesidades.</td><td>Familias y estudiantes.</td><td>El mango en el desayuno de tu casa.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Producción de bienes y producción de servicios</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Producción de bienes</th><th>Producción de servicios</th></tr>
+      <tr><td>¿Qué se obtiene?</td><td>Producto tangible que se guarda y transporta.</td><td>Actividad intangible que se recibe al momento.</td></tr>
+      <tr><td>¿Dónde ocurre?</td><td>Chacras, fábricas, talleres.</td><td>Aulas, consultorios, mototaxis, bancos.</td></tr>
+      <tr><td>¿Cómo se consume?</td><td>Suele consumirse después de producirse.</td><td>Se consume mientras se produce (la clase de hoy).</td></tr>
+      <tr><td>Ejemplos piuranos</td><td>Mango del Chira, chape de Chulucanas, galletas.</td><td>La clase del colegio, el viaje en mototaxi, la venta en el mercado.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Distribución e intercambio (no confundir)</caption>
+      <tr><th style="width:24%;">Criterio</th><th>Distribución</th><th>Intercambio</th></tr>
+      <tr><td>¿Qué reparte?</td><td>Las retribuciones (renta, salario, interés, beneficio) y los productos.</td><td>Transfiere el producto de quien vende a quien compra, con pago.</td></tr>
+      <tr><td>¿Dónde ocurre?</td><td>Al interior del proceso productivo y con el Estado.</td><td>En los mercados: bodega, feria, mercado, internet.</td></tr>
+      <tr><td>¿Qué exige?</td><td>Que alguien haya aportado un factor.</td><td>Que existan oferta, demanda y dinero.</td></tr>
+      <tr><td>Ejemplo</td><td>El jornalero recibe S/40 por su jornada.</td><td>La familia paga S/3.50 por el kilo de mango.</td></tr>
+    </table>
+
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Tipos de consumo</caption>
+      <tr><th style="width:24%;">Tipo</th><th>Característica</th><th>Ejemplo</th><th>Consejo responsable</th></tr>
+      <tr><td>Consumo durable</td><td>El bien se usa muchas veces.</td><td>La olla, la bicicleta, el uniforme.</td><td>Cuidarlo para que dure más.</td></tr>
+      <tr><td>Consumo no durable</td><td>El bien se agota en pocos usos.</td><td>El pan, la fruta, la gasolina.</td><td>Comprar lo justo; no desperdiciar.</td></tr>
+      <tr><td>Consumo de servicios</td><td>Se recibe una actividad.</td><td>La clase, la consulta, el viaje.</td><td>Valorar lo que se recibe.</td></tr>
+      <tr><td>Consumo responsable</td><td>Decisión informada y cuidada.</td><td>Comparar precios y calidad antes de comprar.</td><td>Presupuesto, comparación, ambiente.</td></tr>
+    </table>
+
+    <h3>5. Gráficos y esquemas</h3>
+    <p>El primer esquema muestra la cadena completa del proceso económico con su ciclo de retorno. Sigue las flechas hasta poder reproducirlo de memoria: es el dibujo central del tema.</p>
+    <figure class="grafico">
+      <figcaption><strong>Figura 1. La cadena del proceso económico.</strong> Esquema ilustrativo elaborado para la clase. La producción combina factores y crea el producto; la distribución reparte las retribuciones a quienes aportaron; el intercambio lleva el producto por los mercados hasta el consumidor; el consumo satisface la necesidad y su pago vuelve hacia atrás convirtiéndose en ingresos: el ciclo reinicia. Si se rompe un eslabón, la cadena entera lo siente.</figcaption>
+      <svg width="780" height="300" viewBox="0 0 780 300" role="img" aria-label="Cadena del proceso económico">
+        <defs>
+          <marker id="t7a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="20" y="60" width="165" height="80" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="102" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#1f3a5f">PRODUCCIÓN</text>
+        <text x="102" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">factores del Tema 05</text>
+        <text x="102" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">crean bienes y servicios</text>
+        <rect x="215" y="60" width="165" height="80" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="297" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#7a1e1e">DISTRIBUCIÓN</text>
+        <text x="297" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">renta, salario, interés</text>
+        <text x="297" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">y beneficio</text>
+        <rect x="410" y="60" width="165" height="80" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="492" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#5b3d86">INTERCAMBIO</text>
+        <text x="492" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">mercados y dinero</text>
+        <text x="492" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">(antes: trueque)</text>
+        <rect x="605" y="60" width="155" height="80" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="682" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#3c6e3c">CONSUMO</text>
+        <text x="682" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">satisface necesidades</text>
+        <text x="682" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">(con responsabilidad)</text>
+        <line x1="185" y1="100" x2="213" y2="100" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#t7a)"/>
+        <line x1="380" y1="100" x2="408" y2="100" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#t7a)"/>
+        <line x1="575" y1="100" x2="603" y2="100" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#t7a)"/>
+        <line x1="682" y1="142" x2="682" y2="188" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#t7a)"/>
+        <rect x="170" y="190" width="440" height="40" rx="6" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.4"/>
+        <text x="390" y="214" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">El pago del consumidor vuelve como ingresos y reinicia el ciclo</text>
+        <line x1="170" y1="210" x2="102" y2="142" stroke="#1f3a5f" stroke-width="1.4" marker-end="url(#t7a)"/>
+        <rect x="20" y="248" width="740" height="22" rx="6" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.2"/>
+        <text x="390" y="263" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c">Si se rompe un eslabón (no hay cosecha, no hay venta, no hay ingreso), la cadena entera lo siente.</text>
+      </svg>
+    </figure>
+    <p>El segundo gráfico traduce la Tabla 1 a barras: el precio ilustrativo del kilo de mango en cada eslabón. La lectura enseña dónde se añade valor en la cadena.</p>
+    <figure class="grafico">
+      <figcaption><strong>Figura 2. Precio ilustrativo del kilo de mango en cada eslabón (datos hipotéticos).</strong> Cómo leerlo: cada barra es un eslabón de la cadena. De la chacra (S/1.50) al mercado de barrio (S/3.50) el precio crece S/2.00, porque cada paso añade un servicio real: acopio (S/0.50), transporte y venta al por mayor (S/0.80) y menudeo (S/0.70). Interpretación: no es "subida injusta" automática: es el valor de los servicios que acercan la fruta al consumidor; analizarlo con datos es parte del razonamiento económico.</figcaption>
+      <svg width="640" height="310" viewBox="0 0 640 310" role="img" aria-label="Barras del precio del mango por eslabón">
+        <defs>
+          <marker id="t7b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="260" x2="600" y2="260" stroke="#20242c" stroke-width="1.6" marker-end="url(#t7b)"/>
+        <line x1="70" y1="260" x2="70" y2="40" stroke="#20242c" stroke-width="1.6" marker-end="url(#t7b)"/>
+        <text x="34" y="160" font-family="Segoe UI, Arial" font-size="12" fill="#20242c" transform="rotate(-90 34 160)">Precio por kilo (S/)</text>
+        <text x="335" y="295" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Eslabón de la cadena del mango</text>
+        <rect x="110" y="200" width="70" height="60" fill="#1f3a5f"/>
+        <text x="145" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">1.50</text>
+        <text x="145" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Chacra</text>
+        <rect x="230" y="180" width="70" height="80" fill="#3c6e3c"/>
+        <text x="265" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">2.00</text>
+        <text x="265" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Acopio</text>
+        <rect x="350" y="148" width="70" height="112" fill="#5b3d86"/>
+        <text x="385" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">2.80</text>
+        <text x="385" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Mayorista</text>
+        <rect x="470" y="120" width="70" height="140" fill="#7a1e1e"/>
+        <text x="505" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">3.50</text>
+        <text x="505" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Mercado local</text>
+        <text x="335" y="25" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">Cada eslabón añade un servicio: acopio, transporte y venta</text>
+      </svg>
+    </figure>
+
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El proceso económico se lee en las cadenas peruanas. La del <strong>cacao</strong> va de las chacras de la Amazonía a la barra de chocolate que llega a las tiendas (y a la exportación); la del <strong>cobre</strong> va de la mina al puerto y al mundo. En ambos casos las fases son las mismas: producir, distribuir, intercambiar y consumir, con agentes distintos en cada eslabón. Los <strong>comedores populares</strong> y la <strong>canasta básica</strong> muestran la fase de consumo y la redistribución del Estado; las <strong>ferias y mercados</strong> muestran el intercambio en todas sus formas.</p>
+    <p>Leer cadenas productivas es una herramienta para entender el país: cuando el precio de un alimento sube, conviene preguntarse en qué eslabón ocurre (¿cosecha corta?, ¿transporte?, ¿venta?). Esta lectura por fases prepara los temas de los grados siguientes: producción nacional (3.º), mercados (2.º) y política económica (4.º y 5.º).</p>
+
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura ofrece la cadena más didáctica del país: el <strong>mango</strong> del valle del Chira (producción en Sullana y el valle, acopio, mayorista y mercado local), el <strong>chape de Chulucanas</strong> (producción artesanal, intercambio en Catacaos y ferias, consumo en los hogares y en el extranjero) y el <strong>servicio turístico</strong> de Máncora (producción de servicio, intercambio en temporada, consumo del visitante). El <strong>Mercado Modelo</strong> de Piura es una sala de clases al aire libre: cada puesto es intercambio; cada carga que llega es producción en tránsito.</p>
+    <p>Un ejercicio piurano completo: elige un producto de tu casa, recorre sus cuatro fases y nombra agente y mercado en cada eslabón. Si el producto es importado (el trigo del pan), agregarás al sector externo; si es exportado (el mango que sale), lo verás partir hacia el mundo. La cadena es la prueba de que la economía local está conectada con el país y con el planeta.</p>
+
+    <h3>8. Ejercicios resueltos</h3>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1. Identificar la fase en cada situación</div>
+      <p>Identifica la fase del proceso económico: (a) la cosecha de la parcela; (b) el jornalero recibe su pago; (c) la vendedora ofrece el kilo en el mercado; (d) la familia almuerza; (e) el Estado entrega la canasta escolar.</p>
+      <ol class="procedimiento">
+        <li>(a) Producción: se crean bienes combinando factores.</li>
+        <li>(b) Distribución: el trabajo recibe su retribución (salario).</li>
+        <li>(c) Intercambio: venta en el mercado con pago en dinero.</li>
+        <li>(d) Consumo: la familia usa el alimento para satisfacer su necesidad.</li>
+        <li>(e) Distribución (redistribución del Estado) que antecede al consumo escolar.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> cada situación cotidiana tiene fase y protagonista; nombrarlas es el primer paso del análisis económico.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2. La cadena del chape de Catacaos</div>
+      <p>Un artesano produce el chape (S/80 de costo de materiales y su trabajo); el comprador mayorista lo lleva a su tienda (S/95); la tienda de Catacaos lo exhibe y lo vende al turista (S/120). ¿Qué fases reconoces y qué añade cada eslabón?</p>
+      <ol class="procedimiento">
+        <li>Producción: el artesano combina su trabajo y sus herramientas para crear el chape.</li>
+        <li>Intercambio 1: la venta al mayorista (S/95) remunera el producto y su acopio (+S/15).</li>
+        <li>Intercambio 2: la venta al turista (S/120) añade exhibición, ubicación y venta (+S/25).</li>
+        <li>Distribución: con lo cobrado, el artesano y el comerciante pagan sus retribuciones (materiales, alquiler, ganancia).</li>
+        <li>Consumo: el turista usa o regala el chape; su pago reinicia el ciclo.</li>
+      </ol>
+      <p><strong>Conclusión:</strong> el precio final no es solo el costo del artesano: cada eslabón añade servicios reales que acercan el producto a quien lo consume.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3. Tipos de consumo en la casa</div>
+      <p>En el hogar hay: una olla (5 años de uso), el pan del día, la consulta médica de la abuela y la decisión de comparar precios antes de comprar la fruta. Clasifica y da un criterio de consumo responsable para cada uno.</p>
+      <ol class="procedimiento">
+        <li>La olla: consumo durable (se usa muchas veces); criterio: cuidarla y no cambiarla sin necesidad.</li>
+        <li>El pan: consumo no durable (se agota hoy); criterio: comprar lo que se comerá para no desperdiciar.</li>
+        <li>La consulta: consumo de servicio (se recibe al momento); criterio: valorar la atención y cumplirla.</li>
+        <li>Comparar precios: consumo responsable en acción (recuerda el costo de oportunidad del Tema 04).</li>
+      </ol>
+      <p><strong>Conclusión:</strong> el tipo de consumo orienta la decisión responsable; comprar comparando es economía aplicada al bolsillo.</p>
+    </div>
+
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4. Calcular el valor añadido en la cadena del mango</div>
+      <p>Con la Tabla 1: la chacra vende a S/1.50, el acopio a S/2.00, el mayorista a S/2.80 y el mercado local a S/3.50. ¿Cuánto añade cada eslabón y cuánto crece el precio total?</p>
+      <ol class="procedimiento">
+        <li>Acopio: 2.00 − 1.50 = S/0.50 añadidos.</li>
+        <li>Mayorista: 2.80 − 2.00 = S/0.80 añadidos.</li>
+        <li>Mercado local: 3.50 − 2.80 = S/0.70 añadidos.</li>
+        <li>Crecimiento total: 3.50 − 1.50 = S/2.00 (el precio final es más del doble del precio en chacra).</li>
+      </ol>
+      <p><strong>Conclusión:</strong> el valor añadido compensa acopio, transporte, cuidado de la fruta y venta; el consumidor paga los servicios que acercan el producto a su mesa.</p>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>El <strong>proceso económico</strong> tiene cuatro fases: producir, distribuir, intercambiar y consumir.</li>
+      <li>La <strong>producción</strong> crea bienes (tangibles) y servicios (actividades) combinando factores del Tema 05.</li>
+      <li>La economía se organiza en niveles <strong>primario, secundario y terciario</strong>: chacra, taller y servicios.</li>
+      <li>La <strong>distribución</strong> reparte las retribuciones (renta, salario, interés, beneficio) y el Estado redistribuye con programas.</li>
+      <li>El <strong>intercambio</strong> ocurre en los mercados; el <strong>dinero</strong> facilita lo que el trueque hacía difícil.</li>
+      <li>El <strong>consumo</strong> satisface necesidades; puede ser durable, no durable o de servicios.</li>
+      <li><strong>Consumir con responsabilidad</strong> es comparar alternativas, cuidar el presupuesto y evitar el desperdicio.</li>
+      <li>El precio de un producto suele <strong>crecer a lo largo de la cadena</strong>: cada eslabón añade servicios reales.</li>
+      <li>Cada fase tiene protagonistas del Tema 06, y un mismo agente puede actuar en varias fases.</li>
+      <li>Si se rompe un eslabón, toda la cadena lo siente: el proceso económico es un circuito interdependiente.</li>
+    </ul>
+
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+      <tr><th style="width:26%;">Término</th><th>Definición</th></tr>
+      <tr><td>Proceso económico</td><td>Secuencia de fases que recorren recursos y productos: producción, distribución, intercambio y consumo.</td></tr>
+      <tr><td>Producción</td><td>Fase en la que se combinan factores para crear bienes y servicios.</td></tr>
+      <tr><td>Distribución</td><td>Fase en la que se reparten las retribuciones por los factores y los productos hacia su destino.</td></tr>
+      <tr><td>Intercambio</td><td>Fase en la que se compran y venden productos en los mercados.</td></tr>
+      <tr><td>Consumo</td><td>Fase en la que se usa el bien o servicio para satisfacer una necesidad.</td></tr>
+      <tr><td>Bien durable</td><td>Bien que se usa muchas veces antes de agotarse (olla, bicicleta).</td></tr>
+      <tr><td>Bien no durable</td><td>Bien que se agota en uno o pocos usos (pan, fruta).</td></tr>
+      <tr><td>Trueque</td><td>Intercambio de producto por producto sin usar dinero.</td></tr>
+      <tr><td>Dinero</td><td>Medio de intercambio aceptado por todos que facilita las compras y ventas.</td></tr>
+      <tr><td>Cadena productiva</td><td>Sucesión de eslabones (fases y agentes) por la que pasa un producto hasta el consumidor.</td></tr>
+      <tr><td>Valor añadido</td><td>El valor que cada eslabón agrega al producto con sus servicios (acopio, transporte, venta).</td></tr>
+      <tr><td>Consumo responsable</td><td>Decidir qué comprar comparando alternativas, cuidando el presupuesto y evitando el desperdicio.</td></tr>
+    </table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <p>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning.</p>
+    <p>Parkin, M. (2018). <em>Economía</em>. Pearson Educación.</p>
+    <p>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill Interamericana.</p>
+    <p>La presentación de las fases del proceso económico, el trueque y el dinero como medio de intercambio sigue la exposición estándar de los manuales citados, adaptada al nivel del grado. Los ejemplos regionales (cadena del mango del valle del Chira, chape de Chulucanas y Catacaos, Mercado Modelo de Piura, turismo de Máncora) corresponden a actividades reconocidas de la región, tratadas cualitativamente y con fines didácticos. Todos los datos numéricos (precios por eslabón, costos y pagos) son hipotéticos y están rotulados como tales.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 07 de 1.º de secundaria: Proceso económico. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

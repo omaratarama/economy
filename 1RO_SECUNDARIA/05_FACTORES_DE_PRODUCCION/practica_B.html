@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 05: Factores de producción — práctica calificada B (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 05 — Factores de producción (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada B (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada B (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 05: Factores de producción</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte4">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA B</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de producción local.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El factor tierra incluye:</p>
+      <ul class="alternativas">
+        <li>A) solo el terreno donde se ha construido una tienda.</li>
+        <li>B) únicamente las máquinas del campo.</li>
+        <li>C) el suelo, el agua, los minerales, la pesquería y el clima.</li>
+        <li>D) los salarios que se pagan en el campo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El salario es la retribución de:</p>
+      <ul class="alternativas">
+        <li>A) el trabajo.</li>
+        <li>B) la tierra.</li>
+        <li>C) el capital.</li>
+        <li>D) el empresario.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Quién actúa como empresario en una bodega familiar?</p>
+      <ul class="alternativas">
+        <li>A) El proveedor que entrega los productos.</li>
+        <li>B) El cliente que compra la canasta.</li>
+        <li>C) El banco que presta el dinero.</li>
+        <li>D) La persona que decidió abrir la bodega, organiza la operación y arriesga su inversión.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> El capital humano es:</p>
+      <ul class="alternativas">
+        <li>A) el dinero depositado en la cuenta.</li>
+        <li>B) los conocimientos, destrezas y salud que acumula la persona.</li>
+        <li>C) el edificio donde funciona la empresa.</li>
+        <li>D) la renta que paga el arrendatario.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> Con una hectárea fija, cada jornal adicional aporta menos sacos que el anterior. Este patrón se llama:</p>
+      <ul class="alternativas">
+        <li>A) rendimientos decrecientes.</li>
+        <li>B) beneficio creciente.</li>
+        <li>C) inflación.</li>
+        <li>D) escasez absoluta.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> La retribución asociada al capital es:</p>
+      <ul class="alternativas">
+        <li>A) la renta.</li>
+        <li>B) el beneficio.</li>
+        <li>C) el interés.</li>
+        <li>D) el jornal.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> ¿Cuál de los siguientes NO es un factor de producción?</p>
+      <ul class="alternativas">
+        <li>A) El torno del taller.</li>
+        <li>B) El deseo de tener más productos.</li>
+        <li>C) La experiencia del artesano.</li>
+        <li>D) El suelo del valle.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La combinación de factores que usa una producción depende de:</p>
+      <ul class="alternativas">
+        <li>A) solo del gusto del dueño.</li>
+        <li>B) solo de la marca del producto.</li>
+        <li>C) solo del color del empaque.</li>
+        <li>D) del producto que se elabora y del costo de cada factor.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "La pesca industrial de Paita es una producción intensiva en capital." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El mototaxista aporta trabajo y, si el motocarro es suyo, también capital." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "La renta se paga por el uso del trabajo." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Toda producción necesita combinar varios factores; ninguno produce solo." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: el <span class="linea-respuesta">&nbsp;</span> es el factor que organiza los otros factores y asume el riesgo de la producción.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: la cantidad producida por cada unidad de factor se llama <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Renta ( )</td><td>A. El curso de soldadura aprobado por un joven.</td></tr>
+        <tr><td>2. Interés ( )</td><td>B. Los soles depositados para comprar equipos.</td></tr>
+        <tr><td>3. Capital humano ( )</td><td>C. El factor que organiza y arriesga.</td></tr>
+        <tr><td>4. Capital financiero ( )</td><td>D. Pago por la hectárea alquilada.</td></tr>
+        <tr><td>5. Empresario ( )</td><td>E. Retribución asociada al capital.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos de una zona de Piura.)</p>
+      <table class="datos">
+        <caption>Motocarros en una zona de la ciudad y viajes por día</caption>
+        <tr><th style="width:40%;">Motocarros en la zona (capital)</th><th style="width:30%;">Viajes totales por día</th><th>Viajes por motocarro</th></tr>
+        <tr><td>1</td><td>15</td><td>15</td></tr>
+        <tr><td>2</td><td>28</td><td>14</td></tr>
+        <tr><td>3</td><td>36</td><td>12</td></tr>
+        <tr><td>4</td><td>40</td><td>10</td></tr>
+      </table>
+      (a) ¿Cuántos viajes totales se hacen con 3 motocarros? (0.5) (b) ¿Cuántos viajes por motocarro hay con 2 y con 4 motocarros? (0.5) (c) ¿Por qué los viajes por motocarro caen al añadir más unidades en la misma zona? (1)
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Un pescador artesanal alquila su embarcación por S/200 la semana, contrata 2 ayudantes pagando S/150 a cada uno y paga S/60 de interés por el préstamo del equipo de pesca. Espera vender el pescado en S/900. (a) Identifica los factores y sus retribuciones. (1) (b) Calcula el total pagado a los factores. (1) (c) Calcula el beneficio del pescador como empresario. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> La filigrana de plata de Catacaos es famosa por la destreza de sus artesanos. (a) ¿Qué factor predomina en esta producción y por qué? (1) (b) ¿Qué podría perderse si la producción se mecanizara por completo? (1) (c) Redacta una conclusión razonada sobre el valor del capital humano en la artesanía. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> ¿Por qué un trabajador capacitado suele recibir un mejor salario que uno sin capacitación? Conecta tu respuesta con el capital humano.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, la frase: "la productividad es la palanca de la producción". Usa un ejemplo de una chacra o de un taller.</p>
+    </div>
+
+    <table class="datos" id="pond-B">
+      <caption>Tabla de ponderación — Práctica B (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado (retribuciones y beneficio)</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (salario y capital humano)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>Solucionario de la Práctica B</h3>
+    <table class="datos" id="sol-B">
+      <caption>Solucionario — Práctica B</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>C</td><td>La tierra reúne todos los recursos naturales. A es visión estrecha; B es capital; D es retribución del trabajo.</td></tr>
+      <tr><td>2</td><td>A</td><td>El salario retribuye el trabajo. B renta; C interés; D beneficio.</td></tr>
+      <tr><td>3</td><td>D</td><td>El empresario es quien decide, organiza y arriesga. A y C proveen insumos o financian; B consume.</td></tr>
+      <tr><td>4</td><td>B</td><td>El capital humano está dentro de la persona. A es financiero; C es capital físico; D es una retribución.</td></tr>
+      <tr><td>5</td><td>A</td><td>Con un factor fijo (la hectárea), cada unidad adicional de trabajo rinde menos: rendimientos decrecientes. B, C y D nombran fenómenos distintos.</td></tr>
+      <tr><td>6</td><td>C</td><td>El interés se asocia al capital. A retribuye la tierra; B al empresario; D es una forma del salario.</td></tr>
+      <tr><td>7</td><td>B</td><td>El deseo de tener más es la fuente del problema económico, no un factor productivo. A y D son capital y tierra; C es capital humano.</td></tr>
+      <tr><td>8</td><td>D</td><td>La mezcla depende del producto y de los costos de cada factor. A, B y C son criterios irrelevantes para la producción.</td></tr>
+      <tr><td>9</td><td>V</td><td>La pesca industrial usa embarcaciones y plantas de congelado: capital pesado operado por tripulaciones calificadas.</td></tr>
+      <tr><td>10</td><td>V</td><td>Aporta su trabajo (conducir) y, si es dueño del motocarro, aporta también capital físico; si él decide la ruta y arriesga, además actúa como empresario.</td></tr>
+      <tr><td>11</td><td>F</td><td>La renta se paga por el uso de la tierra y los recursos naturales. Corrección: por el uso del trabajo se paga salario.</td></tr>
+      <tr><td>12</td><td>V</td><td>Toda producción combina factores: el ejemplo del pan (harina, panadero, horno, organizador) lo muestra en cualquier negocio.</td></tr>
+      <tr><td>13</td><td>empresario</td><td>Factor que decide producir, organiza los otros y asume el riesgo.</td></tr>
+      <tr><td>14</td><td>productividad</td><td>Producción por unidad de factor (sacos por jornal, viajes por unidad de capital).</td></tr>
+      <tr><td>15</td><td>1-D; 2-E; 3-A; 4-B; 5-C</td><td>Renta (D), interés (E), capital humano (A), capital financiero (B), empresario (C). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) 36; (b) 14 y 10; (c) rendimientos decrecientes</td><td>(a) Con 3 motocarros: 36 viajes. (b) Con 2: 14 por unidad; con 4: 10. (c) La zona y sus pasajeros son fijos; más unidades compiten por los mismos clientes, así que cada unidad adicional reporta menos viajes: patrón de rendimientos decrecientes sobre un mercado fijo.</td></tr>
+      <tr><td>17</td><td>(a) renta, salarios e interés; (b) S/560; (c) S/340</td><td>(a) Embarcación alquilada: capital/tierra con renta (S/200); 2 ayudantes: trabajo con salarios (2 × 150 = 300); préstamo del equipo: capital con interés (S/60); el pescador: empresario. (b) 200 + 300 + 60 = S/560. (c) 900 − 560 = S/340.</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) Predomina el trabajo calificado: el capital humano acumulado en años de práctica define la calidad de la pieza. (b) Se perdería el acabado artesanal y el valor cultural de la pieza, además de la identidad del producto. (c) La inversión en capital humano (escuelas de artesanos, transmisión familiar) sostiene el valor y los precios de la artesanía; se admite cualquier conclusión equivalente.</td></tr>
+      <tr><td>19</td><td>Respuesta esperada</td><td>La capacitación es capital humano: el trabajador calificado produce más o mejor en la misma jornada, y su mayor productividad justifica un salario más alto. El artesano experto cobra más por su pieza que el aprendiz.</td></tr>
+      <tr><td>20</td><td>Respuesta esperada</td><td>Con los mismos factores, una mayor productividad genera más unidades (o de mejor calidad): la chacra que riega mejor y el taller con torno producen más con lo mismo. Por eso elevar la productividad (capital, capacitación, tecnología, organización) es la palanca para producir más sin gastar más recursos escasos.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 05 de 1.º de secundaria: Factores de producción. Documento: práctica calificada B (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

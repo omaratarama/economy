@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 06: Agentes económicos — práctica calificada B (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 06 — Agentes económicos (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada B (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada B (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Agentes económicos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte4">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA B</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de la vida económica local.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El agente que combina factores para producir y vender es:</p>
+      <ul class="alternativas">
+        <li>A) la familia consumidora.</li>
+        <li>B) el sector externo.</li>
+        <li>C) la empresa.</li>
+        <li>D) el municipio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> En el mercado de factores se ofrecen y se demandan:</p>
+      <ul class="alternativas">
+        <li>A) el trabajo y los demás factores de producción.</li>
+        <li>B) el pan y el arroz.</li>
+        <li>C) celulares y gaseosas.</li>
+        <li>D) parques y faroles.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> Un bien público es:</p>
+      <ul class="alternativas">
+        <li>A) el pan de la bodega.</li>
+        <li>B) la gaseosa de la tienda.</li>
+        <li>C) el teléfono de un empresario.</li>
+        <li>D) el farol que ilumina la cuadra.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> El dinero de los impuestos se usa principalmente para:</p>
+      <ul class="alternativas">
+        <li>A) repartirlo entre las empresas.</li>
+        <li>B) financiar bienes y servicios públicos.</li>
+        <li>C) pagar salarios privados.</li>
+        <li>D) comprar importaciones.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> Pensión 65 y Qali Warma son ejemplos de:</p>
+      <ul class="alternativas">
+        <li>A) redistribución del Estado hacia los hogares.</li>
+        <li>B) exportaciones del Perú.</li>
+        <li>C) impuestos de las familias.</li>
+        <li>D) ventas de las empresas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Importar es:</p>
+      <ul class="alternativas">
+        <li>A) vender al exterior.</li>
+        <li>B) cobrar la renta.</li>
+        <li>C) comprar productos del resto del mundo.</li>
+        <li>D) cobrar impuestos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> En el flujo circular, las empresas pagan a las familias:</p>
+      <ul class="alternativas">
+        <li>A) impuestos.</li>
+        <li>B) salarios y otras retribuciones por los factores.</li>
+        <li>C) servicios públicos.</li>
+        <li>D) multas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La plataforma Ana MyMicro se usa para:</p>
+      <ul class="alternativas">
+        <li>A) exportar mango sin documentos.</li>
+        <li>B) medir la inflación.</li>
+        <li>C) cobrar impuestos a las grandes minas.</li>
+        <li>D) registrar y formalizar micro y pequeñas empresas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "El municipio que asfalta una avenida actúa como agente económico." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "Las familias solo reciben dinero del Estado; nunca aportan nada." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Las empresas pequeñas no son agentes económicos importantes." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "En el mercado de bienes se compra y vende el pan, el arroz y la ropa." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: la unidad donde las personas viven juntas y deciden qué consumir es la <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: el circuito que conecta a los agentes por los dos mercados se llama flujo <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Mercado de bienes ( )</td><td>A. El parque de la plaza.</td></tr>
+        <tr><td>2. Mercado de factores ( )</td><td>B. Pago obligatorio que financia bienes públicos.</td></tr>
+        <tr><td>3. Bien público ( )</td><td>C. Allí se vende el pan y el arroz.</td></tr>
+        <tr><td>4. Impuesto ( )</td><td>D. Allí se ofrece y se demanda el trabajo.</td></tr>
+        <tr><td>5. Redistribución ( )</td><td>E. El Estado devuelve servicios a los hogares que más lo necesitan.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla y responde. (Datos hipotéticos de una agroexportadora del valle del Chira.)</p>
+      <table class="datos">
+        <caption>Operación de una agroexportadora en una campaña</caption>
+        <tr><th style="width:36%;">Decisión</th><th style="width:34%;">Agente que actúa</th><th>Qué intercambia</th></tr>
+        <tr><td>Alquila tierras para cultivar</td><td>Empresa con familias propietarias</td><td>Uso de la tierra por renta</td></tr>
+        <tr><td>Contrata 300 trabajadores en campaña</td><td>Empresa con familias trabajadoras</td><td>Trabajo por salario</td></tr>
+        <tr><td>Envía mango a Europa</td><td>Empresa con el sector externo</td><td>Producto por pago de exportación</td></tr>
+        <tr><td>Paga IGV y arancel de sus ventas</td><td>Empresa con el Estado</td><td>Impuestos por servicios públicos</td></tr>
+      </table>
+      (a) ¿En qué mercado la empresa demanda factores? (0.5) (b) ¿Con qué agente exporta? (0.5) (c) ¿Qué dos funciones del Estado aparecen en la tabla? (1)
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Una agroexportadora del Chira vende su campaña en S/1 500; paga el alquiler de las tierras (S/500), contrata 10 jornales a S/40 cada uno y paga S/100 de interés por un préstamo. (a) Identifica los agentes y factores. (1) (b) Calcula el total pagado a los factores. (1) (c) Calcula el beneficio de la empresa como empresaria. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> La dueña de una bodega decide formalizarse usando la plataforma Ana MyMicro. (a) ¿Qué agente la ayuda y cómo? (1) (b) ¿Qué implica formalizarse respecto de los impuestos? (1) (c) Redacta una conclusión razonada sobre la formalización y los bienes públicos. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> ¿Por qué el parque público no lo construye ni lo mantiene una empresa privada? Explica con el concepto de bien público.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Explica, en tres o cuatro líneas, la frase: "sin impuestos no habría faroles, parques ni escuelas públicas". Conecta impuestos, Estado y bienes públicos.</p>
+    </div>
+
+    <table class="datos" id="pond-B">
+      <caption>Tabla de ponderación — Práctica B (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+      <tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+      <tr><td>13</td><td>Completar</td><td>1</td></tr>
+      <tr><td>14</td><td>Completar</td><td>1</td></tr>
+      <tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+      <tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+      <tr><td>17</td><td>Ejercicio aplicado (agentes y beneficio)</td><td>3</td></tr>
+      <tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+      <tr><td>19</td><td>Razonamiento (bien público)</td><td>1</td></tr>
+      <tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    <p>Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.</p>
+
+    <h3>Solucionario de la Práctica B</h3>
+    <table class="datos" id="sol-B">
+      <caption>Solucionario — Práctica B</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>C</td><td>La empresa produce y vende combinando factores. A consume; B es el resto del mundo; D es un nivel del Estado.</td></tr>
+      <tr><td>2</td><td>A</td><td>El mercado de factores conecta la oferta de trabajo de las familias con la demanda de las empresas. B, C y D son bienes, no factores.</td></tr>
+      <tr><td>3</td><td>D</td><td>El farol beneficia a todos y no se cobra por usuario. A, B y C son bienes privados.</td></tr>
+      <tr><td>4</td><td>B</td><td>Los impuestos financian bienes y servicios públicos. A, C y D no son su función principal.</td></tr>
+      <tr><td>5</td><td>A</td><td>Son programas sociales con los que el Estado redistribuye. B, C y D no corresponden.</td></tr>
+      <tr><td>6</td><td>C</td><td>Importar es comprar del exterior. A es exportar; B y D no son comercio exterior.</td></tr>
+      <tr><td>7</td><td>B</td><td>Las empresas pagan salarios y retribuciones por los factores que las familias ofrecen. A va de los agentes al Estado; C es del Estado; D no aplica.</td></tr>
+      <tr><td>8</td><td>D</td><td>Ana MyMicro permite registrar y formalizar micro y pequeñas empresas por internet.</td></tr>
+      <tr><td>9</td><td>V</td><td>El municipio es el Estado local: ofrece un bien público (la avenida) financiado con recursos públicos.</td></tr>
+      <tr><td>10</td><td>F</td><td>Las familias aportan factores e impuestos. Corrección: ofertan trabajo, pagan IGV y reciben en cambio salarios y bienes públicos.</td></tr>
+      <tr><td>11</td><td>F</td><td>Las micro y pequeñas empresas son la gran mayoría del parque empresarial peruano. Corrección: emplean a las familias y abastecen los barrios.</td></tr>
+      <tr><td>12</td><td>V</td><td>Esos productos son bienes y servicios: se compran y venden en el mercado de bienes.</td></tr>
+      <tr><td>13</td><td>familia</td><td>Unidad de consumo y oferta de factores.</td></tr>
+      <tr><td>14</td><td>circular</td><td>El flujo circular une los agentes por el mercado de factores y el de bienes.</td></tr>
+      <tr><td>15</td><td>1-C; 2-D; 3-A; 4-B; 5-E</td><td>Mercado de bienes (C), mercado de factores (D), bien público (A), impuesto (B), redistribución (E). Cada letra se usa una sola vez.</td></tr>
+      <tr><td>16</td><td>(a) en el mercado de factores; (b) con el sector externo; (c) recaudar (impuestos) y proveer bienes públicos</td><td>(a) Demanda tierras y trabajo: mercado de factores. (b) Exporta con el sector externo (resto del mundo). (c) El Estado cobra IGV y aranceles (recaudación) y con esos recursos ofrece bienes y servicios públicos.</td></tr>
+      <tr><td>17</td><td>(b) S/1 000; (c) S/500</td><td>(a) La empresa demanda tierra (renta S/500) y trabajo (10 × 40 = S/400) y paga interés (S/100) por el capital prestado; las familias ofertan esos factores; el Estado recibe impuestos. (b) 500 + 400 + 100 = S/1 000. (c) 1 500 − 1 000 = S/500.</td></tr>
+      <tr><td>18</td><td>Respuesta esperada</td><td>(a) El Estado, mediante la plataforma Ana MyMicro que permite registrar la microempresa por internet. (b) Implica pagar impuestos (como el IGV) y cumplir reglas; a cambio accede a bancos, contratos y mercados. (c) Los impuestos de las empresas formalizadas financian los bienes públicos de todos: la formalización conecta a la bodega con el bienestar del barrio.</td></tr>
+      <tr><td>19</td><td>Respuesta esperada</td><td>Porque el parque es un bien público: todos los vecinos lo disfrutan y no se puede cobrar a cada uno por su uso; sin precio no hay venta privada que lo sostenga. Por eso lo financia el Estado con los impuestos de la comunidad.</td></tr>
+      <tr><td>20</td><td>Respuesta esperada</td><td>Los impuestos son el dinero que familias y empresas aportan al Estado; con ese dinero se financian los faroles, los parques, las escuelas y los programas sociales. Sin impuestos, el Estado no tendría recursos para ofrecer bienes públicos: pagarlos es financiar el bienestar común.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+  <footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 1.º de secundaria: Agentes económicos. Documento: práctica calificada B (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
