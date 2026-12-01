@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Auditoría integral del grado 1.º de secundaria (estructura de seis archivos).
-Comprueba, para cada tema 01-10: archivos presentes y sin residuos, verificación
+Comprueba, para cada tema 01-13: archivos presentes y sin residuos, verificación
 v2 aprobada, portadas y pies consistentes (título, comentario, fila Tema, subtítulo),
 separata con 11 apartados / cuadros / figuras / ejercicios resueltos / glosario /
 bibliografía, cuestionario con bloques y solucionario completo (39 filas) y claves
@@ -14,7 +14,7 @@ import re
 import subprocess
 import sys
 
-BASE = os.path.join(os.path.dirname(__file__), "..", "download", "ECONOMIA_SECUNDARIA")
+BASE = os.path.join(os.path.dirname(__file__), "..")
 GRADO = os.path.join(BASE, "1RO_SECUNDARIA")
 V2 = os.path.join(os.path.dirname(__file__), "verificar_tema_v2.py")
 
@@ -29,6 +29,9 @@ TEMAS = [
     ("08", "Intercambio y comercio", "08_INTERCAMBIO_Y_COMERCIO"),
     ("09", "Dinero", "09_DINERO"),
     ("10", "Ingresos y gastos", "10_INGRESOS_Y_GASTOS"),
+    ("11", "Presupuesto y ahorro", "11_PRESUPUESTO_Y_AHORRO"),
+    ("12", "Consumo responsable", "12_CONSUMO_RESPONSABLE"),
+    ("13", "Economía de mi localidad y del Perú", "13_ECONOMIA_DE_MI_LOCALIDAD_Y_DEL_PERU"),
 ]
 
 DOCS = [
@@ -238,15 +241,15 @@ def main():
         if f"| {num} | {nombre} | `{carpeta}` | seis archivos creados y verificados (2026-12-01) |" not in temario:
             aviso.append(f"TEMARIO.md fila {num} no refleja el estado creado/verificado")
     resto = re.findall(r"seis archivos \(por crear\)", temario)
-    print(f"TEMARIO.md: filas pendientes restantes: {len(resto)} (esperadas 3 para temas 11-13)")
+    print(f"TEMARIO.md: filas pendientes restantes: {len(resto)} (esperadas 0 para el grado completo de 13 temas)")
 
     registro = leer(os.path.join(BASE, "docs", "registro_de_avances.md"))
     m = re.search(r"\| Completado \| (\d+) \|", registro)
-    if not m or m.group(1) != "10":
-        aviso.append("registro_de_avances.md: resumen no declara 10 completados")
+    if not m or m.group(1) != "13":
+        aviso.append("registro_de_avances.md: resumen no declara 13 completados")
     mp = re.search(r"\| Pendiente \| (\d+) \|", registro)
-    if not mp or mp.group(1) != "55":
-        aviso.append("registro_de_avances.md: resumen no declara 55 pendientes")
+    if not mp or mp.group(1) != "52":
+        aviso.append("registro_de_avances.md: resumen no declara 52 pendientes")
     for num, _, _ in TEMAS:
         if not re.search(rf"\| 1\.º de secundaria \| {num} \| .*\| Completado \|", registro):
             aviso.append(f"registro_de_avances.md: tema {num} no marcado Completado")

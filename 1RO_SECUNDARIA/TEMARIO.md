@@ -24,10 +24,10 @@ Cada tema dispone de una carpeta propia. El material del tema se divide en seis 
 | 08 | Intercambio y comercio | `08_INTERCAMBIO_Y_COMERCIO` | seis archivos creados y verificados (2026-12-01) |
 | 09 | Dinero | `09_DINERO` | seis archivos creados y verificados (2026-12-01) |
 | 10 | Ingresos y gastos | `10_INGRESOS_Y_GASTOS` | seis archivos creados y verificados (2026-12-01) |
-| 11 | Presupuesto y ahorro | `11_PRESUPUESTO_Y_AHORRO` | seis archivos (por crear) |
-| 12 | Consumo responsable | `12_CONSUMO_RESPONSABLE` | seis archivos (por crear) |
-| 13 | Economía de mi localidad y del Perú | `13_ECONOMIA_DE_MI_LOCALIDAD_Y_DEL_PERU` | seis archivos (por crear) |
+| 11 | Presupuesto y ahorro | `11_PRESUPUESTO_Y_AHORRO` | seis archivos creados y verificados (2026-12-01) |
+| 12 | Consumo responsable | `12_CONSUMO_RESPONSABLE` | seis archivos creados y verificados (2026-12-01) |
+| 13 | Economía de mi localidad y del Perú | `13_ECONOMIA_DE_MI_LOCALIDAD_Y_DEL_PERU` | seis archivos creados y verificados (2026-12-01) |
 
 ## Observaciones del grado
 
-- Sin observaciones específicas de este grado al 2026-11-30. Las observaciones generales sobre el temario están registradas en `docs/registro_de_avances.md` y requieren autorización del propietario antes de cualquier cambio.
+- Sin observaciones específicas de este grado al 2026-12-01. El grado cuenta con los 13 temas elaborados y verificados en la estructura de seis archivos. Las observaciones generales sobre el temario están registradas en `docs/registro_de_avances.md` y requieren autorización del propietario antes de cualquier cambio.
