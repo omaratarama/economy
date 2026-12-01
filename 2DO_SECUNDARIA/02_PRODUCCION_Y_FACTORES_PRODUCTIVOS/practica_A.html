@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 02: Producción y factores productivos — práctica calificada A (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 02 — Producción y factores productivos (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada A (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada A (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 02: Producción y factores productivos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte3">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA A</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> La producción consiste en:</p>
+      <ul class="alternativas">
+        <li>A) guardar dinero en una cuenta.</li>
+        <li>B) combinar factores para transformar recursos en bienes y servicios.</li>
+        <li>C) comprar dólares.</li>
+        <li>D) pedir fiado en la bodega.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> La recompensa del factor tierra es:</p>
+      <ul class="alternativas">
+        <li>A) el salario.</li>
+        <li>B) el interés.</li>
+        <li>C) la renta.</li>
+        <li>D) el beneficio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> El valor agregado de una etapa se calcula:</p>
+      <ul class="alternativas">
+        <li>A) sumando todos los sueldos.</li>
+        <li>B) multiplicando precio por cantidad.</li>
+        <li>C) sumando los impuestos.</li>
+        <li>D) restando al precio de venta el valor de los insumos comprados.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> La pesca de anchoveta pertenece al sector:</p>
+      <ul class="alternativas">
+        <li>A) primario.</li>
+        <li>B) secundario.</li>
+        <li>C) terciario.</li>
+        <li>D) financiero.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> En una panadería, el horno es:</p>
+      <ul class="alternativas">
+        <li>A) capital.</li>
+        <li>B) trabajo.</li>
+        <li>C) tierra.</li>
+        <li>D) un insumo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Si una planta compra jugo de mango en pulpa por S/4 y vende botellas por S/7, su valor agregado es:</p>
+      <ul class="alternativas">
+        <li>A) S/11.</li>
+        <li>B) S/3.</li>
+        <li>C) S/4.</li>
+        <li>D) S/7.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> La productividad de un panadero que hace 150 panes en 6 horas es:</p>
+      <ul class="alternativas">
+        <li>A) 9 panes por hora.</li>
+        <li>B) 150 panes por hora.</li>
+        <li>C) 24 panes por hora.</li>
+        <li>D) 25 panes por hora.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> El Producto Bruto Interno (PBI) mide:</p>
+      <ul class="alternativas">
+        <li>A) solo las exportaciones.</li>
+        <li>B) el valor de todo lo producido en el país durante un periodo.</li>
+        <li>C) la deuda del Estado.</li>
+        <li>D) el número de empresas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "El salario es la recompensa del trabajo." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "La harina en una panadería es un factor productivo fijo, igual que el horno." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "En el Perú, los servicios concentran más de la mitad de la producción." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "La productividad puede aumentar con capacitación y mejores máquinas." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: El precio de venta de una etapa menos el valor de los insumos comprados se llama valor <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: La recompensa del empresario por asumir riesgo es el <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Tierra ( )</td><td>A. Renta</td></tr><tr><td>2. Trabajo ( )</td><td>B. Salario</td></tr><tr><td>3. Capital ( )</td><td>C. Interés</td></tr><tr><td>4. Organización ( )</td><td>D. Beneficio o pérdida</td></tr><tr><td>5. Sector secundario ( )</td><td>E. Manufactura y construcción</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la producción de un taller de cerámica de Chulucanas y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th>Semana</th><th>Horas de trabajo</th><th>Vasijas producidas</th></tr>
+        <tr><td>1</td><td>20</td><td>60</td></tr><tr><td>2</td><td>20</td><td>60</td></tr><tr><td>3</td><td>20</td><td>80</td></tr><tr><td>4</td><td>20</td><td>80</td></tr>
+      </table>
+      <p>(a) Calcula la productividad de la semana 1 en vasijas por hora. (0.5) (b) ¿En qué semana cambió la productividad y a cuánto subió? (1) (c) Menciona una posible causa del cambio y una medida para sostenerlo. (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> En una cadena de banano orgánico: el productor vende a S/3; la empacadora compra a S/3 y vende a S/5; el exportador compra a S/5 y vende a S/9. (a) Calcula el valor agregado de cada etapa. (1.5) (b) Comprueba que el precio final es la suma de los valores agregados. (1) (c) ¿Qué factores aporta la empacadora? (0.5)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> La familia Ríos abre un pequeño taller de mermeladas en Castilla: alquila un local, compra fruta y frascos, contrata a una vecina y administra el negocio. (a) Identifica los factores productivos del taller. (1.5) (b) Indica la recompensa de cada factor. (1) (c) ¿Cuál es el insumo principal y a qué sector pertenece el taller? (0.5)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué la productividad es clave para que los salarios puedan crecer?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué los sectores primario, secundario y terciario son complementarios y no rivales?</p>    </div>
+    <table class="datos" id="pond-A">
+      <caption>Tabla de ponderación — Práctica A (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (valor agregado)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (productividad)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (sectores económicos)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica A</h3>
+    <table class="datos" id="sol-A">
+      <caption>Solucionario — Práctica A</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>C</td><td>La producción combina factores para transformar recursos en bienes y servicios.</td></tr><tr><td>2</td><td>C</td><td>La renta recompensa a la tierra; el salario al trabajo, el interés al capital y el beneficio a la organización.</td></tr><tr><td>3</td><td>D</td><td>Valor agregado = precio de venta − valor de los insumos comprados.</td></tr><tr><td>4</td><td>A</td><td>La pesca obtiene recursos de la naturaleza: sector primario.</td></tr><tr><td>5</td><td>A</td><td>El horno es capital: máquina e instalación productiva.</td></tr><tr><td>6</td><td>B</td><td>7 − 4 = S/3 de valor agregado.</td></tr><tr><td>7</td><td>D</td><td>150 ÷ 6 = 25 panes por hora.</td></tr><tr><td>8</td><td>B</td><td>El PBI mide el valor de todo lo producido en el país en un periodo.</td></tr><tr><td>9</td><td>V</td><td>El trabajo se recompensa con salario.</td></tr><tr><td>10</td><td>F</td><td>La harina se transforma en el producto. Corrección: la harina es un insumo; el horno es capital.</td></tr><tr><td>11</td><td>V</td><td>Los servicios concentran más de la mitad de la producción peruana.</td></tr><tr><td>12</td><td>V</td><td>Capacitación, tecnología y mejor organización aumentan la productividad.</td></tr><tr><td>13</td><td>agregado</td><td>Valor agregado: precio de venta menos insumos.</td></tr><tr><td>14</td><td>beneficio</td><td>Recompensa de la organización; también puede ser pérdida.</td></tr><tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Tierra (A), trabajo (B), capital (C), organización (D), sector secundario (E). Cada letra se usa una sola vez.</td></tr><tr><td>16</td><td>(a) 60 ÷ 20 = 3 vasijas por hora; (b) cambia en la semana 3: 80 ÷ 20 = 4 vasijas por hora; (c) causa posible: capacitación o mejora del torno; medida: sostener la capacitación y replicar el cambio en todo el taller</td><td>(a) Se divide la producción entre las horas. (b) La semana 3 produce 4 vasijas por hora frente a 3. (c) Se admite cualquier causa y medida coherentes con la sección 3.5 de la separata.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) Productor: 3 − 0 = S/3; empacadora: 5 − 3 = S/2; exportador: 9 − 5 = S/4. (b) 3 + 2 + 4 = S/9, el precio final. (c) Capital (instalaciones de empaque), trabajo (operarios) y organización (gerencia).</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) Tierra: local alquilado; trabajo: la vecina contratada; capital: ollas, frascos y dinero invertido; organización: la familia Ríos. (b) Renta (propietario), salario (vecina), interés (capital), beneficio (familia). (c) La fruta y los frascos son insumos; el taller pertenece al sector secundario por transformar la fruta.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Con mayor productividad, el mismo tiempo de trabajo produce más valor; la empresa puede pagar salarios mayores sin subir precios, porque cada hora genera más. Si la productividad no crece, subir salarios solo traslada costos a los precios.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>El primario entrega la materia prima, el secundario la transforma y el terciario distribuye, financia y atiende; si uno falla, los demás lo sienten. Son eslabones de la misma cadena económica del país.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 02 de 2.º de secundaria: Producción y factores productivos. Documento: práctica calificada A (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

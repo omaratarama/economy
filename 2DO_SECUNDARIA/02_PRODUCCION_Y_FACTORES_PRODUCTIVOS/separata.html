@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 02: Producción y factores productivos — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 02 — Producción y factores productivos (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 02: Producción y factores productivos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>En 1.º de secundaria se conocieron los factores de producción: la tierra, el trabajo, el capital y la organización. Este tema da el paso siguiente: entender la <strong>producción</strong> como el proceso que combina esos factores para transformar recursos en bienes y servicios, medir el <strong>valor agregado</strong> que cada etapa aporta a lo largo de la <strong>cadena productiva</strong>, ordenar la economía por <strong>sectores</strong> y calcular la <strong>productividad</strong>, que es la medida de cuánto se produce con los factores disponibles.</p>
+    <p>La región de Piura es un buen laboratorio: una chacra de mango, una empacadora, una planta de pulpa y un exportador forman una cadena productiva completa; el taller de cerámica de Chulucanas agrega valor a la arcilla; y los hoteles y bancos de la región muestran la etapa de servicios. Estudiar producción es, en el fondo, estudiar de dónde sale lo que usamos todos los días.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar la producción como combinación de factores productivos y nombrar la recompensa de cada uno.</li>
+      <li>Calcular el valor agregado de una etapa y comprobar que el precio final suma los valores agregados de la cadena.</li>
+      <li>Clasificar actividades en los sectores primario, secundario y terciario, con ejemplos del Perú y de Piura.</li>
+      <li>Calcular la productividad simple y proponer medidas para aumentarla.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 La producción: transformar para satisfacer necesidades</h4>
+    <p>La <strong>producción</strong> es el proceso por el cual los recursos se transforman en <strong>bienes</strong> (objetos materiales, como pan, vasijas o mangos) y <strong>servicios</strong> (atenciones inmateriales, como clases, viajes o depósitos bancarios). Nadie produce con un solo elemento: para hacer pan se necesita el local y el horno, la harina, el trabajo del panadero y alguien que organice la compra de insumos, fije el horario y venda. Esa mezcla organizada de recursos es la esencia del proceso productivo.</p>
+    <p>Un concepto útil es el de <strong>insumo</strong>: el bien que se compra para transformarse dentro de la producción, como la harina en la panadería o la arcilla en el taller de cerámica. El insumo se convierte en parte del producto final; por eso, al medir el aporte de una etapa productiva, se descuenta su costo del precio de venta.</p>
+    <h4>3.2 Los factores productivos y su recompensa</h4>
+    <p>Los factores productivos son cuatro. La <strong>tierra</strong> incluye el suelo, el agua y todos los recursos naturales; su recompensa es la <strong>renta</strong> que paga quien la usa. El <strong>trabajo</strong> es el esfuerzo físico e intelectual de las personas; su recompensa es el <strong>salario</strong>. El <strong>capital</strong> comprende las máquinas, herramientas, instalaciones y dinero invertido; su recompensa es el <strong>interés</strong>. Y la <strong>organización</strong> (el empresario o empresaria) combina los demás factores, toma decisiones y asume el riesgo del negocio; su recompensa es el <strong>beneficio</strong>, y también puede asumir la pérdida. La <strong>tecnología</strong> acompaña a los cuatro: mejores máquinas, métodos y capacitaciones permiten producir más con los mismos recursos.</p>
+    <h4>3.3 La cadena productiva y el valor agregado</h4>
+    <p>Casi ningún producto llega al consumidor en una sola etapa. La <strong>cadena productiva</strong> es la serie de etapas que transforma un recurso en un producto terminado: en el mango piurano, el agricultor cosecha, la empacadora selecciona y encaja, la planta procesa en pulpa o jugo y el exportador vende al exterior. Cada etapa compra insumos a la anterior, agrega trabajo y transformación, y vende más caro: esa diferencia se llama <strong>valor agregado</strong>.</p>
+    <p>El cálculo es directo: valor agregado = precio de venta − valor de los insumos comprados. La suma de los valores agregados de todas las etapas coincide con el precio final del producto. Esta regla es la base de cómo se mide la producción de todo un país: el <strong>Producto Bruto Interno (PBI)</strong> suma el valor de todos los bienes y servicios finales producidos en el país durante un periodo, y el INEI y el BCRP lo difunden cada mes y cada año.</p>
+    <h4>3.4 Los sectores económicos</h4>
+    <p>Las actividades productivas se ordenan en tres sectores. El <strong>sector primario</strong> obtiene recursos directamente de la naturaleza: agricultura, ganadería, pesca, minería e hidrocarburos. El <strong>sector secundario</strong> transforma recursos en productos: la manufactura (harina de pescado, textiles, alimentos procesados) y la construcción. El <strong>sector terciario</strong> o de servicios atiende necesidades sin producir bienes materiales: comercio, transporte, banca, turismo, educación y salud.</p>
+    <p>En el Perú, los servicios concentran más de la mitad de la producción; el sector secundario aporta cerca de una sexta parte y el primario cerca de un quinto. Los tres son complementarios: el primario abastece la materia prima, el secundario la transforma y el terciario distribuye, financia y atiende a las personas. Las proporciones cambian poco de un año a otro, y conocerlas permite leer mejor las noticias económicas: cuando crece la agroexportación o la construcción, crece un sector con efectos en los demás.</p>
+    <h4>3.5 La productividad</h4>
+    <p>La <strong>productividad</strong> mide cuánto se produce con cada unidad de factor usada: por ejemplo, panes por hora de trabajo, o vasijas por trabajador. Se calcula dividiendo la producción entre la cantidad de factor empleado. Si un panadero produce 120 panes en 6 horas, su productividad es de 20 panes por hora; si con un horno mejorado produce 150 panes en las mismas 6 horas, la productividad sube a 25 panes por hora.</p>
+    <p>Productividad no significa trabajar más horas, sino producir más o mejor con la misma cantidad de factores. Se aumenta con capacitación, mejores máquinas y herramientas, mejor organización del proceso y uso de tecnología. Por eso la productividad es una palabra clave del desarrollo: cuando un país produce más con sus recursos, los salarios pueden crecer, los precios bajan y la economía se fortalece.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La cadena productiva del mango piurano.</strong> Cada etapa compra el producto de la anterior, agrega trabajo, transformación y transporte, y vende más caro: la diferencia es el <strong>valor agregado</strong>. El precio final (S/10, datos de estudio) es la suma de los valores agregados de todas las etapas. Datos de estudio, no estadística oficial.</figcaption>
+      <svg width="780" height="310" viewBox="0 0 780 310" role="img" aria-label="Cadena productiva del mango">
+        <defs>
+          <marker id="m22a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#3c6e3c"/>
+          </marker>
+        </defs>
+        <rect x="14" y="70" width="160" height="90" rx="9" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="2"/>
+        <text x="94" y="92" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">1. PRODUCCIÓN</text>
+        <text x="94" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Agricultor de Tambogrande</text>
+        <text x="94" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">cosecha y selección</text>
+        <text x="94" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">vende: S/2 (VA: S/2)</text>
+        <line x1="176" y1="115" x2="214" y2="115" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m22a)"/>
+        <rect x="216" y="70" width="160" height="90" rx="9" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="296" y="92" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">2. ACOPIO Y EMPAQUE</text>
+        <text x="296" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Empacadora regional</text>
+        <text x="296" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">lavado, calibrado, cajas</text>
+        <text x="296" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">vende: S/4 (VA: S/2)</text>
+        <line x1="378" y1="115" x2="416" y2="115" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m22a)"/>
+        <rect x="418" y="70" width="160" height="90" rx="9" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="2"/>
+        <text x="498" y="92" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">3. PROCESAMIENTO</text>
+        <text x="498" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Planta de pulpa y jugo</text>
+        <text x="498" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">transformación, botellas</text>
+        <text x="498" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">vende: S/7 (VA: S/3)</text>
+        <line x1="580" y1="115" x2="618" y2="115" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m22a)"/>
+        <rect x="620" y="70" width="150" height="90" rx="9" fill="#f4f1f9" stroke="#5b3d86" stroke-width="2"/>
+        <text x="695" y="92" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">4. EXPORTACIÓN</text>
+        <text x="695" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Exportador</text>
+        <text x="695" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">logística y venta al exterior</text>
+        <text x="695" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">vende: S/10 (VA: S/3)</text>
+        <text x="390" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#20242c">Precio final = suma de los valores agregados: 2 + 2 + 3 + 3 = S/10</text>
+        <text x="390" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Cada etapa aporta factores productivos: tierra y trabajo en la chacra, capital y organización en la planta</text>
+        <text x="390" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">El valor agregado = precio de venta − valor de los insumos comprados a la etapa anterior</text>
+        <text x="390" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Esquema didáctico con precios hipotéticos; datos de estudio, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Factores productivos y su recompensa</caption>
+<tr><th style="width:18%;">Factor</th><th style="width:34%;">Qué incluye</th><th style="width:20%;">Recompensa</th><th style="width:28%;">Ejemplo en Piura</th></tr>
+<tr><td>Tierra</td><td>Suelo, agua y recursos naturales.</td><td>Renta</td><td>Chacra de mango en Tambogrande.</td></tr>
+<tr><td>Trabajo</td><td>Esfuerzo físico e intelectual de las personas.</td><td>Salario</td><td>El panadero y la ceramista.</td></tr>
+<tr><td>Capital</td><td>Máquinas, herramientas, instalaciones, dinero invertido.</td><td>Interés</td><td>El horno del taller y el camión de la empacadora.</td></tr>
+<tr><td>Organización</td><td>Decisiones, gestión y asunción del riesgo.</td><td>Beneficio o pérdida</td><td>El dueño del taller de filigrana.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Sectores económicos</caption>
+<tr><th style="width:16%;">Sector</th><th style="width:34%;">Actividades</th><th style="width:26%;">Ejemplo peruano</th><th style="width:24%;">Ejemplo piurano</th></tr>
+<tr><td>Primario</td><td>Obtener recursos de la naturaleza.</td><td>Minería del cobre, pesca de anchoveta.</td><td>Mango, limón, pesca artesanal en Paita.</td></tr>
+<tr><td>Secundario</td><td>Transformar recursos en productos.</td><td>Harina de pescado, textiles, construcción.</td><td>Planta de pulpa de mango, ladrilleras.</td></tr>
+<tr><td>Terciario</td><td>Atender necesidades con servicios.</td><td>Banca, transporte, telecomunicaciones.</td><td>Hoteles de Máncora, banco del centro.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Cadena productiva del mango: quién agrega valor</caption>
+<tr><th style="width:16%;">Etapa</th><th style="width:30%;">Actor</th><th style="width:30%;">Qué agrega</th><th style="width:24%;">Valor agregado (S/)</th></tr>
+<tr><td>1</td><td>Agricultor</td><td>Cosecha y selección inicial.</td><td>2</td></tr>
+<tr><td>2</td><td>Empacadora</td><td>Lavado, calibrado y empaque.</td><td>2</td></tr>
+<tr><td>3</td><td>Planta procesadora</td><td>Transformación en pulpa o jugo.</td><td>3</td></tr>
+<tr><td>4</td><td>Exportador</td><td>Logística y venta al exterior.</td><td>3</td></tr>
+<tr><td colspan="3">Precio final del producto exportado (suma de valores agregados)</td><td>10</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. ¿Cómo se aumenta la productividad?</caption>
+<tr><th style="width:28%;">Medida</th><th style="width:40%;">Efecto</th><th style="width:32%;">Ejemplo</th></tr>
+<tr><td>Capacitación</td><td>Mejor uso del tiempo y menos errores.</td><td>Curso de nuevas técnicas para ceramistas.</td></tr>
+<tr><td>Mejores máquinas</td><td>Más producción por hora de trabajo.</td><td>Horno mejorado en la panadería.</td></tr>
+<tr><td>Mejor organización</td><td>Menos esperas y menos desperdicio.</td><td>Ordenar la fila de producción del taller.</td></tr>
+<tr><td>Tecnología</td><td>Nuevos métodos y control de calidad.</td><td>Catálogo digital para vender desde Catacaos.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Los tres sectores económicos del Perú.</strong> Barras apiladas sobre el total de la producción nacional: los servicios (terciario) concentran más de la mitad; el sector secundario (manufactura y construcción) aporta cerca de una sexta parte y el primario (agro, pesca, minería, hidrocarburos) cerca de un quinto. Proporciones aproximadas de estudio; el INEI y el BCRP publican las cifras oficiales cada periodo.</figcaption>
+      <svg width="700" height="320" viewBox="0 0 700 320" role="img" aria-label="Sectores económicos del Perú">
+        <rect x="60" y="80" width="380" height="86" fill="#1f3a5f"/>
+        <rect x="440" y="80" width="90" height="86" fill="#8a5a13"/>
+        <rect x="530" y="80" width="110" height="86" fill="#3c6e3c"/>
+        <text x="250" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#ffffff">TERCIARIO (servicios)</text>
+        <text x="250" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#ffffff">comercio, transporte, banca, turismo,</text>
+        <text x="250" y="156" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#ffffff">educación y salud — más de la mitad</text>
+        <text x="485" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#ffffff">SECUNDARIO</text>
+        <text x="485" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#ffffff">manufactura y</text>
+        <text x="485" y="144" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#ffffff">construcción</text>
+        <text x="585" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#ffffff">PRIMARIO</text>
+        <text x="585" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#ffffff">agro, pesca,</text>
+        <text x="585" y="144" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#ffffff">minería, gas</text>
+        <line x1="60" y1="166" x2="640" y2="166" stroke="#20242c" stroke-width="1.4"/>
+        <text x="350" y="190" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Producción total del Perú (PBI) en un año</text>
+        <text x="350" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Lectura económica: el Perú produce de todo, pero el mayor aporte proviene de los servicios;</text>
+        <text x="350" y="246" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">el primario abastece la materia prima y el secundario la transforma.</text>
+        <text x="350" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Datos de estudio, proporciones aproximadas con fines didácticos; no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: los tres sectores son eslabones de una misma cadena nacional. El mango sale de la chacra (primario), se convierte en pulpa (secundario) y llega al consumidor con ayuda del transporte, la banca y el comercio (terciario). Cuando una etapa crece, las demás lo sienten: por eso el PBI se mide por el valor agregado de todas ellas y no solo por el precio final.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El Perú es un país diversificado: exporta minerales del sector primario, harina de pescado y textiles del secundario, y sus servicios concentran la mayor parte de la producción interna. El INEI y el BCRP miden el PBI sumando los valores agregados de todas las actividades, y sus reportes muestran cada mes qué sector crece o cae. La productividad es el tema central de las políticas de desarrollo: capacitar trabajadores, apoyar a las pequeñas empresas con tecnología y mejorar la infraestructura permiten producir más con los mismos recursos, y eso se traduce en mejores rentas, salarios y beneficios.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>La cadena del mango piurano muestra el tema completo: agricultores de Tambogrande y Chulucanas producen, empacadoras seleccionan, plantas procesan pulpa y el producto sale al mundo; cada etapa agrega valor y empleo a la región. La cerámica de Chulucanas convierte arcilla y pigmentos en vasijas reconocidas internacionalmente, apoyada por centros públicos de innovación productiva que capacitan a los artesanos. La pesca artesanal de Paita abastece mercados y restaurantes, y el turismo de Máncora agrega el servicio que completa la experiencia. El estudiante puede aplicar el cálculo del valor agregado a un producto de su propio distrito y descubrir cuántas personas intervienen antes de que llegue a sus manos.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Calcular el valor agregado</div>
+      <p>En la cadena del mango: el agricultor vende a S/2; la empacadora compra a S/2 y vende a S/4; la planta compra a S/4 y vende jugo a S/7; el exportador compra a S/7 y vende a S/10. Calcula el valor agregado de cada etapa y comprueba el precio final.</p>
+      <ol class="procedimiento">
+        <li>Agricultor: 2 − 0 = S/2 (no compra insumos de otra etapa).</li>
+        <li>Empacadora: 4 − 2 = S/2. Planta: 7 − 4 = S/3. Exportador: 10 − 7 = S/3.</li>
+        <li>Comprobación: 2 + 2 + 3 + 3 = S/10, que coincide con el precio final.</li>
+      </ol>
+      <p>Respuesta: valores agregados de S/2, S/2, S/3 y S/3; el precio final es la suma de todos.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Identificar factores en una panadería</div>
+      <p>En una panadería del distrito de Castilla trabajan el local alquilado, el horno, la harina, el panadero y el dueño que administra. Identifica los factores productivos y su recompensa.</p>
+      <ol class="procedimiento">
+        <li>Tierra: el local y el agua (recompensa: renta al propietario).</li>
+        <li>Trabajo: el panadero (recompensa: salario).</li>
+        <li>Capital: el horno y el dinero invertido (recompensa: interés).</li>
+        <li>Organización: el dueño que decide y asume riesgo (recompensa: beneficio o pérdida).</li>
+        <li>La harina es un insumo: se transforma en el producto final y se descuenta al medir el valor agregado.</li>
+      </ol>
+      <p>Respuesta: los cuatro factores conviven en la panadería; la harina es insumo, no factor fijo.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Calcular la productividad</div>
+      <p>Un panadero produce 120 panes en 6 horas. Con un horno mejorado produce 150 panes en las mismas 6 horas. Calcula la productividad en ambos casos y el aumento.</p>
+      <ol class="procedimiento">
+        <li>Productividad inicial: 120 ÷ 6 = 20 panes por hora.</li>
+        <li>Productividad con horno nuevo: 150 ÷ 6 = 25 panes por hora.</li>
+        <li>Aumento: (25 − 20) ÷ 20 = 0.25, es decir, 25 %.</li>
+      </ol>
+      <p>Respuesta: sube de 20 a 25 panes por hora, un aumento de 25 % sin trabajar más horas.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Clasificar por sector económico</div>
+      <p>Clasifica: (a) cosecha de limón; (b) fábrica de ladrillos; (c) banco de la esquina; (d) pesca de anchoveta; (e) construcción de una escuela; (f) transporte escolar.</p>
+      <ol class="procedimiento">
+        <li>(a) y (d) sector primario: se obtienen recursos de la naturaleza.</li>
+        <li>(b) y (e) sector secundario: manufactura y construcción.</li>
+        <li>(c) y (f) sector terciario: servicios financieros y de transporte.</li>
+      </ol>
+      <p>Respuesta: primario a y d; secundario b y e; terciario c y f.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La producción combina tierra, trabajo, capital y organización para transformar recursos en bienes y servicios.</li>
+      <li>Cada factor tiene su recompensa: renta, salario, interés y beneficio o pérdida por asumir el riesgo.</li>
+      <li>El valor agregado de una etapa es el precio de venta menos el valor de los insumos; el precio final suma todos los valores agregados.</li>
+      <li>Los sectores primario, secundario y terciario son complementarios; en el Perú los servicios concentran más de la mitad del PBI.</li>
+      <li>La productividad (producción por unidad de factor) crece con capacitación, tecnología y mejor organización.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+<table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+<tr><td>Producción</td><td>Proceso que combina factores para transformar recursos en bienes y servicios.</td></tr>
+<tr><td>Factor productivo</td><td>Recurso básico de la producción: tierra, trabajo, capital u organización.</td></tr>
+<tr><td>Tierra</td><td>Suelo, agua y recursos naturales empleados en la producción.</td></tr>
+<tr><td>Trabajo</td><td>Esfuerzo físico e intelectual de las personas aplicado a producir.</td></tr>
+<tr><td>Capital</td><td>Máquinas, herramientas, instalaciones y dinero invertido en producir.</td></tr>
+<tr><td>Organización</td><td>Función del empresario: combina los factores, decide y asume el riesgo.</td></tr>
+<tr><td>Renta</td><td>Recompensa del factor tierra.</td></tr>
+<tr><td>Salario</td><td>Recompensa del factor trabajo.</td></tr>
+<tr><td>Interés</td><td>Recompensa del capital.</td></tr>
+<tr><td>Beneficio</td><td>Recompensa de la organización; puede ser también pérdida.</td></tr>
+<tr><td>Insumo</td><td>Bien que se compra para transformarse dentro de la producción.</td></tr>
+<tr><td>Valor agregado</td><td>Precio de venta de una etapa menos el valor de los insumos comprados.</td></tr>
+<tr><td>Cadena productiva</td><td>Serie de etapas que transforma un recurso en producto terminado.</td></tr>
+<tr><td>Sector primario</td><td>Actividades que obtienen recursos de la naturaleza: agro, pesca, minería.</td></tr>
+<tr><td>Sector secundario</td><td>Actividades que transforman recursos: manufactura y construcción.</td></tr>
+<tr><td>Sector terciario</td><td>Actividades de servicios: comercio, transporte, banca, turismo, educación.</td></tr>
+<tr><td>Producto Bruto Interno (PBI)</td><td>Valor de todos los bienes y servicios finales producidos en el país en un periodo.</td></tr>
+<tr><td>Productividad</td><td>Producción dividida entre la cantidad de factor usado, por ejemplo panes por hora.</td></tr>
+<tr><td>Tecnología</td><td>Métodos, máquinas y conocimientos que permiten producir más o mejor.</td></tr>
+</table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos de producción, crecimiento y medición del ingreso nacional.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre producción, productividad y niveles de vida.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de PBI y sectores productivos.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de contabilidad nacional y producción.</li>
+      <li>Instituto Nacional de Estadística e Informática (INEI). Producción y PBI por actividades económicas (referencia institucional general).</li>
+      <li>Banco Central de Reserva del Perú (BCRP). Estadísticas del PBI y reportes de actividad económica (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 02 de 2.º de secundaria: Producción y factores productivos. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

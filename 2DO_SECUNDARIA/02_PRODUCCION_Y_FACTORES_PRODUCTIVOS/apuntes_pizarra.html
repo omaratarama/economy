@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 02: Producción y factores productivos — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 02 — Producción y factores productivos (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 02: Producción y factores productivos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 02: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿De dónde sale el pan que comiste hoy?" Concluir: detrás de cada producto hay un proceso productivo.<br>☐ Conectar con 1.º: ya conocemos los factores de producción; hoy los combinamos y medimos.<br>☐ Anunciar el tema: producción, valor agregado, sectores y productividad.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Factores en la pizarra con su recompensa: tierra-renta, trabajo-salario, capital-interés, organización-beneficio.<br>☐ Diferenciar factor e insumo: el horno permanece, la harina se transforma.<br>☐ Ejemplo aplicado: identificar factores en la panadería del distrito.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Dibujar la cadena del mango (separata, Figura 1): chacra → empaque → planta → exportación.<br>☐ Calcular el valor agregado de cada etapa: venta − insumos.<br>☐ Comprobar en pizarra: la suma de valores agregados = precio final.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Sectores económicos: primario, secundario y terciario con ejemplos peruanos.<br>☐ Dibujar la composición del PBI (separata, Figura 2): los servicios concentran más de la mitad.<br>☐ Subrayar: los tres sectores son complementarios, no rivales.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Productividad: calcular panes por hora antes y después de una mejora.<br>☐ Medidas para subir la productividad: capacitación, máquinas, organización, tecnología.<br>☐ Aplicar a Piura: mango de Tambogrande, cerámica de Chulucanas, pesca de Paita, turismo de Máncora.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: de los factores al PBI.</strong> La producción combina cuatro factores (con sus recompensas), se organiza en tres sectores y se mide con el valor agregado a lo largo de la cadena productiva; la productividad indica cuán eficientemente se producen los recursos. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="400" viewBox="0 0 780 400" role="img" aria-label="Mapa conceptual de producción y factores productivos">
+        <defs>
+          <marker id="m22c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="290" y="14" width="200" height="42" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#3c6e3c">PRODUCCIÓN</text>
+        <line x1="390" y1="56" x2="390" y2="90" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m22c)"/>
+        <rect x="230" y="92" width="320" height="58" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="390" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">FACTORES PRODUCTIVOS</text>
+        <text x="390" y="136" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">tierra → renta · trabajo → salario · capital → interés · organización → beneficio</text>
+        <line x1="310" y1="150" x2="220" y2="188" stroke="#7a1e1e" stroke-width="1.8" marker-end="url(#m22c)"/>
+        <line x1="470" y1="150" x2="560" y2="188" stroke="#5b3d86" stroke-width="1.8" marker-end="url(#m22c)"/>
+        <rect x="40" y="190" width="300" height="86" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="190" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">SECTORES ECONÓMICOS</text>
+        <text x="190" y="230" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">primario: agro, pesca, minería</text>
+        <text x="190" y="246" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">secundario: manufactura y construcción</text>
+        <text x="190" y="262" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">terciario: comercio, banca, turismo, salud</text>
+        <rect x="440" y="190" width="300" height="86" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="590" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">CADENA PRODUCTIVA</text>
+        <text x="590" y="230" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">cada etapa agrega valor:</text>
+        <text x="590" y="246" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">valor agregado = venta − insumos</text>
+        <text x="590" y="262" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">precio final = suma de los valores agregados</text>
+        <line x1="190" y1="276" x2="330" y2="316" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m22c)"/>
+        <line x1="590" y1="276" x2="450" y2="316" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m22c)"/>
+        <rect x="220" y="318" width="340" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="338" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">PBI y PRODUCTIVIDAD</text>
+        <text x="390" y="356" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">productividad = producción ÷ factor usado (sube con capacitación y tecnología)</text>
+        <text x="390" y="390" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">El INEI y el BCRP miden el PBI del Perú cada periodo</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar la caja central y pedir a la sección los cuatro factores con sus recompensas antes de mostrar las ramas; completar sectores y cadena con ejemplos de la región. Encerrar «precio final = suma de los valores agregados» en un recuadro doble: es la identidad que más se olvida al calcular.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. La cadena productiva, dibujada paso a paso.</strong> Cómo dibujarla en la pizarra: (1) ejes: soles (vertical) y etapas (horizontal); (2) barras del precio acumulado en cada etapa: 2, 4, 7 y 10; (3) marcar el valor agregado de cada etapa como el salto de una barra a la siguiente; (4) leer: el precio final es la suma de los saltos. Datos de estudio.</figcaption>
+      <svg width="700" height="330" viewBox="0 0 700 330" role="img" aria-label="Cadena productiva para la pizarra">
+        <defs>
+          <marker id="m22d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="270" x2="640" y2="270" stroke="#20242c" stroke-width="1.6" marker-end="url(#m22d)"/>
+        <line x1="70" y1="270" x2="70" y2="40" stroke="#20242c" stroke-width="1.6" marker-end="url(#m22d)"/>
+        <text x="62" y="46" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">paso 1: ejes</text>
+        <text x="340" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Precio acumulado en cada etapa de la cadena del mango (datos de estudio)</text>
+        <rect x="100" y="230" width="52" height="40" fill="#3c6e3c"/>
+        <rect x="180" y="190" width="52" height="80" fill="#1f3a5f"/>
+        <rect x="260" y="130" width="52" height="140" fill="#7a1e1e"/>
+        <rect x="340" y="70" width="52" height="200" fill="#5b3d86"/>
+        <text x="126" y="223" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">2</text>
+        <text x="206" y="183" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#1f3a5f">4</text>
+        <text x="286" y="123" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#7a1e1e">7</text>
+        <text x="366" y="63" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">10</text>
+        <text x="126" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">paso 2:</text>
+        <text x="126" y="302" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">chacra</text>
+        <text x="206" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">empaque</text>
+        <text x="286" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">planta</text>
+        <text x="366" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">exporta</text>
+        <line x1="152" y1="230" x2="176" y2="196" stroke="#4a5361" stroke-width="1.2" marker-end="url(#m22d)"/>
+        <line x1="232" y1="190" x2="256" y2="136" stroke="#4a5361" stroke-width="1.2" marker-end="url(#m22d)"/>
+        <line x1="312" y1="130" x2="336" y2="76" stroke="#4a5361" stroke-width="1.2" marker-end="url(#m22d)"/>
+        <text x="190" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#4a5361">paso 3: cada salto = valor agregado (+2, +3, +3)</text>
+        <text x="90" y="322" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c">paso 4: leer — el precio final S/10 es la suma de los saltos (2 + 2 + 3 + 3)</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que calcule cada salto (valor agregado) antes de dibujar la barra siguiente; preguntar qué pasaría si una etapa desaparece (la cadena se rompe y el valor se redistribuye). Cerrar con el cálculo de productividad del horno mejorado.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Factores y recompensas (versión corta)</caption>
+<tr><th style="width:28%;">Factor</th><th style="width:36%;">Qué incluye</th><th style="width:36%;">Recompensa</th></tr>
+<tr><td>Tierra</td><td>Suelo, agua, recursos naturales</td><td>Renta</td></tr>
+<tr><td>Trabajo</td><td>Esfuerzo físico e intelectual</td><td>Salario</td></tr>
+<tr><td>Capital</td><td>Máquinas, herramientas, dinero</td><td>Interés</td></tr>
+<tr><td>Organización</td><td>Decisiones y riesgo</td><td>Beneficio o pérdida</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 3. Sectores económicos (versión corta)</caption>
+<tr><th style="width:24%;">Sector</th><th style="width:38%;">Actividades</th><th style="width:38%;">Ejemplo de Piura</th></tr>
+<tr><td>Primario</td><td>Agro, pesca, minería</td><td>Mango, pesca de Paita</td></tr>
+<tr><td>Secundario</td><td>Manufactura, construcción</td><td>Pulpa de mango, ladrilleras</td></tr>
+<tr><td>Terciario</td><td>Comercio, banca, turismo</td><td>Hoteles de Máncora</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 4. Cadena del mango (versión corta)</caption>
+<tr><th style="width:24%;">Etapa</th><th style="width:40%;">Qué agrega</th><th style="width:36%;">Valor agregado (S/)</th></tr>
+<tr><td>Chacra</td><td>Cosecha</td><td>2</td></tr>
+<tr><td>Empaque</td><td>Selección y cajas</td><td>2</td></tr>
+<tr><td>Planta</td><td>Pulpa o jugo</td><td>3</td></tr>
+<tr><td>Exportación</td><td>Logística y venta</td><td>3</td></tr>
+<tr><td colspan="2">Precio final</td><td>10</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 5. Cómo subir la productividad (versión corta)</caption>
+<tr><th style="width:26%;">Medida</th><th style="width:74%;">Efecto</th></tr>
+<tr><td>Capacitación</td><td>Mejor uso del tiempo y menos errores</td></tr>
+<tr><td>Mejores máquinas</td><td>Más producción por hora</td></tr>
+<tr><td>Organización</td><td>Menos esperas y desperdicio</td></tr>
+<tr><td>Tecnología</td><td>Nuevos métodos y calidad</td></tr>
+</table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir renta con salario. Corrección: renta recompensa la tierra; salario, el trabajo.</li>
+      <li>☐ Asignar la minería al sector secundario. Corrección: la minería es primaria; la fundición, secundaria.</li>
+      <li>☐ Sumar al calcular el valor agregado. Corrección: venta − insumos.</li>
+      <li>☐ Creer que productividad es trabajar más horas. Corrección: producir más con los mismos factores.</li>
+      <li>☐ Confundir insumo con capital. Corrección: el insumo se transforma; el capital permanece.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué factores productivos usa el puesto de comida de tu mercado y cuál es su recompensa?</li>
+      <li>☐ ¿Por qué el jugo de mango cuesta más que el mango fresco?</li>
+      <li>☐ ¿Qué le pasaría a la cadena del mango si fallara la etapa de empaque?</li>
+      <li>☐ ¿Cómo subiría la productividad del taller de cerámica de tu distrito?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Nombrar los cuatro factores productivos y la recompensa de cada uno.</li>
+      <li>☐ Diferenciar factor productivo e insumo con ejemplos.</li>
+      <li>☐ Calcular el valor agregado de una etapa y comprobar el precio final de la cadena.</li>
+      <li>☐ Clasificar actividades en los tres sectores económicos con ejemplos piuranos.</li>
+      <li>☐ Calcular la productividad simple y proponer medidas para aumentarla.</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 02 de 2.º de secundaria: Producción y factores productivos. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
