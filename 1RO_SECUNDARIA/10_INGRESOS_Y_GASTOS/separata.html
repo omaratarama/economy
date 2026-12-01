@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 10: Ingresos y gastos — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 10 — Ingresos y gastos (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 10: Ingresos y gastos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>Toda familia administra un circuito pequeño pero decisivo: entra dinero (<strong>ingresos</strong>) y sale dinero (<strong>gastos</strong>); lo que queda es <strong>ahorro</strong> y lo que falta se convierte en deuda. Este tema ordena ese circuito con las herramientas básicas de la economía personal: distinguir ingresos y gastos, clasificarlos por prioridad y por estabilidad, calcular el balance y elaborar un <strong>presupuesto</strong> simple.</p>
+    <p>Las habilidades del tema son de por vida: quien sabe cuánto entra, cuánto sale y en qué se va su dinero, toma mejores decisiones y evita el déficit evitable. Además, conecta con los temas anteriores: los ingresos de la familia son las remuneraciones de los factores y el consumo que estudiamos en el proceso económico.</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Identificar los tipos de ingresos de una familia y su origen en los factores de producción.</li>
+      <li>Clasificar los gastos por prioridad (necesidad o deseo) y por estabilidad (fijos o variables).</li>
+      <li>Calcular el balance mensual y distinguir superávit, déficit y equilibrio.</li>
+      <li>Elaborar un presupuesto simple y proponer hábitos de gasto responsable.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+
+    <h4>3.1 Los ingresos: el dinero que entra</h4>
+    <p>Los <strong>ingresos</strong> son el dinero que entra a la familia en un periodo. Sus fuentes son las que estudiamos en los factores de producción: el <strong>salario</strong> (por el trabajo), la <strong>renta</strong> (por la tierra o el local alquilado), el <strong>interés</strong> (por el capital ahorrado), la <strong>ganancia</strong> (por la actividad empresarial del negocio familiar) y las <strong>transferencias</strong> (dinero del Estado o de otras familias sin contraprestación directa, como los programas sociales). Los ingresos pueden ser <strong>fijos</strong> (la misma cantidad cada mes, como un sueldo estable) o <strong>variables</strong> (cambian con las ventas, la cosecha o las comisiones).</p>
+<div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p>Ingresos son el dinero que entra a la familia; gastos, el que sale; y ahorro, la parte del ingreso que no se gasta. El balance del periodo se calcula restando: ingresos − gastos.</p>
+    </div>
+    <h4>3.2 Los gastos: el dinero que sale</h4>
+    <p>Los <strong>gastos</strong> son el dinero que sale para comprar bienes y servicios. Se clasifican por <strong>prioridad</strong>: los de <strong>necesidad</strong> (canasta alimentaria, vivienda, luz y agua, salud, educación) son prioritarios porque sostienen la vida y el futuro de la familia; los de <strong>deseo</strong> (entretenimiento, golosinas, caprichos) mejoran el presente pero pueden esperar. También se clasifican por <strong>estabilidad</strong>: <strong>fijos</strong> (no cambian cada mes: alquiler, cuota del colegio) y <strong>variables</strong> (cambian: medicina imprevista, recreo, fiestas).</p>
+<div class="caja">
+      <div class="rotulo">Ejemplo</div>
+      <p>En una casa de Piura, la canasta y el recibo de luz son gastos de necesidad; la salida al polideportivo es de deseo; el alquiler es fijo; el ventilador extra del verano, variable. Clasificar así permite saber qué se puede ajustar cuando el dinero no alcanza.</p>
+    </div>
+    <h4>3.3 El balance: superávit, déficit y equilibrio</h4>
+    <p>El <strong>balance</strong> de un periodo se obtiene restando: <strong>ingresos − gastos</strong>. Si el resultado es positivo hay <strong>superávit</strong>: la familia puede ahorrar; si es negativo hay <strong>déficit</strong>: gastó más de lo que entró y recurre a deudas o al ahorro previo; si es cero hay <strong>equilibrio</strong>. El déficit no siempre es malo (un crédito productivo, como estudiar o comprar herramientas, puede generar ingresos futuros), pero el déficit recurrente por gastos de deseo es un problema evitable.</p>
+<div class="caja">
+      <div class="rotulo">Fórmula del tema</div>
+      <p>Balance del periodo = ingresos totales − gastos totales. Resultado positivo: superávit (ahorro). Resultado negativo: déficit. Resultado cero: equilibrio.</p>
+    </div>
+    <h4>3.4 El presupuesto: planificar antes de gastar</h4>
+    <p>El <strong>presupuesto</strong> es el plan de ingresos y gastos de un periodo, elaborado <strong>antes</strong> de gastar. Sus pasos son sencillos: registrar los ingresos esperados; listar los gastos de necesidad primero y los de deseo después; calcular el balance previsto; y ajustar hasta que el plan sea viable. Una regla orientativa conocida sugiere repartir el ingreso en tres partes: cerca de la mitad para necesidades, un tercio para deseos y una quinta parte para ahorro; cada familia la adapta a su realidad. Lo decisivo no es el número exacto, sino el hábito de planificar y registrar.</p>
+    <h4>3.5 Hábitos de gasto responsable</h4>
+    <p>El gasto responsable se practica con hábitos concretos: <strong>comparar precios</strong> antes de comprar; <strong>esperar</strong> ante el deseo impulsivo (la compra con apuro suele ser de deseo); <strong>distinguir precio de valor</strong> (lo barato que se rompe sale caro); <strong>registrar los gastos</strong> para saber en qué se va el dinero; y <strong>pedir la boleta</strong>, que ordena el gasto y contribuye al circuito tributario. Estos hábitos convierten el presupuesto en una rutina, no en una promesa.</p>
+<table class="datos">
+      <caption>Cuadro comparativo 1. Tipos de ingresos de una familia</caption>
+<tr><th style="width:22%;">Ingreso</th><th style="width:40%;">¿De dónde viene?</th><th style="width:38%;">Ejemplo</th></tr>
+<tr><td>Salario</td><td>Del trabajo ofrecido</td><td>El sueldo del padre en la empresa</td></tr>
+<tr><td>Renta</td><td>De la tierra o el local alquilado</td><td>El alquiler del cuarto de la casa</td></tr>
+<tr><td>Interés</td><td>Del capital ahorrado</td><td>El rendimiento de la cuenta de ahorros</td></tr>
+<tr><td>Ganancia</td><td>De la actividad empresarial</td><td>El excedente del puesto del mercado</td></tr>
+<tr><td>Transferencia</td><td>Del Estado u otras familias</td><td>El apoyo de un programa social</td></tr>
+</table>
+
+    <h3>4. Clasificaciones y características</h3>
+<table class="datos">
+      <caption>Cuadro comparativo 2. Gastos por prioridad: necesidad frente a deseo</caption>
+<tr><th style="width:26%;">Aspecto</th><th style="width:37%;">Gasto de necesidad</th><th style="width:37%;">Gasto de deseo</th></tr>
+<tr><td>¿Qué sostiene?</td><td>La vida y el futuro: canasta, salud, educación</td><td>El disfrute: entretenimiento, caprichos</td></tr>
+<tr><td>¿Puede esperar?</td><td>No, es prioritario</td><td>Sí, se puede diferir o recortar</td></tr>
+<tr><td>Ejemplo</td><td>La canasta del mes, el recibo de luz</td><td>La golosina del recreo, el videojuego</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 3. Gastos fijos y variables</caption>
+<tr><th style="width:28%;">Aspecto</th><th style="width:36%;">Gasto fijo</th><th style="width:36%;">Gasto variable</th></tr>
+<tr><td>¿Cambia cada mes?</td><td>No: es el mismo monto</td><td>Sí: depende del uso o del imprevisto</td></tr>
+<tr><td>¿Cómo se planifica?</td><td>Se reserva primero</td><td>Se estima y se vigila</td></tr>
+<tr><td>Ejemplo</td><td>Alquiler, cuota del colegio</td><td>Medicina, recreo, fiestas</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 4. Los tres resultados del balance</caption>
+<tr><th style="width:24%;">Resultado</th><th style="width:40%;">¿Cuándo ocurre?</th><th style="width:36%;">¿Qué sigue?</th></tr>
+<tr><td>Superávit</td><td>Ingresos mayores que gastos</td><td>La diferencia se ahorra o se invierte</td></tr>
+<tr><td>Equilibrio</td><td>Ingresos iguales a gastos</td><td>No queda ahorro; vigilar los imprevistos</td></tr>
+<tr><td>Déficit</td><td>Gastos mayores que ingresos</td><td>Se gasta ahorro previo o se contrae deuda</td></tr>
+</table>
+
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. El flujo del dinero de la familia.</strong> El dinero entra como ingresos, la familia lo administra, sale en gastos de necesidad y de deseo, y la parte no gastada se convierte en ahorro para metas o imprevistos. Esquema ilustrativo elaborado para el tema.</figcaption>
+      <svg width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="Flujo del dinero familiar">
+        <defs>
+          <marker id="m10a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="270" y="14" width="220" height="52" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="380" y="36" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">INGRESOS</text>
+        <text x="380" y="56" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">salarios, rentas, transferencias</text>
+        <line x1="380" y1="66" x2="380" y2="104" stroke="#3c6e3c" stroke-width="2" marker-end="url(#m10a)"/>
+        <rect x="250" y="108" width="260" height="80" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="380" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#1f3a5f">FAMILIA</text>
+        <text x="380" y="164" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">planifica y decide el destino del dinero</text>
+        <line x1="330" y1="188" x2="240" y2="238" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m10a)"/>
+        <line x1="430" y1="188" x2="520" y2="238" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m10a)"/>
+        <rect x="60" y="242" width="250" height="70" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="185" y="264" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">GASTOS</text>
+        <text x="185" y="284" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">por necesidades: canasta, luz, colegio</text>
+        <text x="185" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">por deseos: entretenimiento, caprichos</text>
+        <rect x="450" y="242" width="250" height="70" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="575" y="264" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">AHORRO</text>
+        <text x="575" y="284" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">la parte del ingreso que no se gasta</text>
+        <text x="575" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">para metas futuras o imprevistos</text>
+        <text x="380" y="322" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">Balance del mes: ingresos − gastos. Si el resultado es positivo, queda ahorro.</text>
+      </svg>
+    </figure>
+<p>Interpretación económica: el circuito familiar replica el flujo circular de la economía: los ingresos vienen de los factores ofrecidos y los gastos se convierten en ingresos de bodegas, mercados y servicios.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Un presupuesto mensual comparado.</strong> Barras hipotéticas de ingresos (S/1,050), gastos (S/990) y ahorro (S/60). El ahorro es la brecha entre ambas barras: visible y medible. Datos de estudio, no estadística oficial.</figcaption>
+      <svg width="700" height="320" viewBox="0 0 700 320" role="img" aria-label="Presupuesto mensual ilustrativo">
+        <line x1="70" y1="270" x2="640" y2="270" stroke="#20242c" stroke-width="1.6"/>
+        <line x1="70" y1="270" x2="70" y2="40" stroke="#20242c" stroke-width="1.6"/>
+        <text x="340" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" fill="#20242c">Presupuesto mensual de una familia (datos hipotéticos)</text>
+        <text x="26" y="155" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" fill="#20242c" transform="rotate(-90 26 155)">Soles</text>
+        <rect x="120" y="95" width="80" height="175" fill="#3c6e3c"/>
+        <text x="160" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">1,050</text>
+        <text x="160" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Ingresos</text>
+        <rect x="300" y="103" width="80" height="167" fill="#7a1e1e"/>
+        <text x="340" y="96" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">990</text>
+        <text x="340" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Gastos</text>
+        <rect x="480" y="260" width="80" height="10" fill="#5b3d86"/>
+        <text x="520" y="252" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">60</text>
+        <text x="520" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Ahorro</text>
+        <line x1="70" y1="95" x2="640" y2="95" stroke="#8b97a8" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="636" y="90" text-anchor="end" font-family="Segoe UI, Arial" font-size="11" fill="#4a5361">nivel de ingresos</text>
+        <text x="90" y="30" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">Escala ilustrativa: 1 cm ≈ S/60. Datos hipotéticos de estudio.</text>
+      </svg>
+    </figure>
+<p>Interpretación económica: cuando la barra de gastos se acerca a la de ingresos, el margen se estrecha y cualquier imprevisto genera déficit; el presupuesto busca dejar un margen deliberado.</p>
+
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>Las familias peruanas administran ingresos que combinan salarios, ingresos de negocios propios y transferencias públicas. El Estado fija la <strong>remuneración mínima vital</strong>, piso legal del salario, y los programas sociales entregan transferencias a los hogares más vulnerables. Los ingresos se reciben muchas veces en efectivo y sin registro; por eso el hábito de <strong>pedir la boleta</strong> y anotar los gastos es la puerta de entrada a la formalidad y a una mejor planificación. En el ahorro, el sistema financiero ofrece cuentas y depósitos que protegen el dinero y lo hacen disponible; guardarlo sin registro ni planificación es más vulnerable a imprevistos y al gasto impulsivo.</p>
+
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>El verano piurano enseña presupuesto sin pedirlo: los recibos de <strong>luz</strong> suben con los ventiladores y refrigeradoras, y el agua se administra con más cuidado. Las familias del mercado combinan ingresos variables (la venta del día) con gastos fijos (alquiler del puesto, cuota del colegio); por eso conocen la importancia de separar el dinero del negocio del dinero de la casa. El <strong>fiado</strong> del barrio es crédito informal: sirve, pero exige registro para no perder la cuenta. Para el estudiante, la práctica inmediata es el presupuesto semanal de la propina: registrar, comparar precios en la bodega y decidir entre el deseo de hoy y la meta de mañana.</p>
+
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Calcular el balance mensual</div>
+      <p>La familia Ríos recibió en el mes S/700 de sueldo y S/350 de venta en el mercado. Sus gastos fueron: canasta S/500, luz y agua S/120, colegio S/180, transporte S/100 y recreación S/90. Calcula el balance.</p>
+      <ol class="procedimiento">
+        <li>Ingresos totales: 700 + 350 = S/1,050.</li>
+        <li>Gastos totales: 500 + 120 + 180 + 100 + 90 = S/990.</li>
+        <li>Balance: 1,050 − 990 = S/60.</li>
+      </ol>
+      <p>Respuesta: superávit de S/60; esa diferencia puede convertirse en ahorro.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Clasificar los gastos</div>
+      <p>Clasifica por prioridad y estabilidad: (a) la canasta del mes; (b) el alquiler; (c) la medicina imprevista; (d) la salida al cine.</p>
+      <ol class="procedimiento">
+        <li>(a) Necesidad y variable (la cantidad cambia según el mes).</li>
+        <li>(b) Necesidad y fijo (mismo monto cada mes).</li>
+        <li>(c) Necesidad y variable (imprevista).</li>
+        <li>(d) Deseo y variable.</li>
+      </ol>
+      <p>Respuesta: a — necesidad/variable; b — necesidad/fija; c — necesidad/variable; d — deseo/variable.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Frente al déficit</div>
+      <p>Una familia tiene ingresos de S/800 y gastos de S/870, de los cuales S/150 son de deseo. ¿Qué decisiones razonables puede tomar para corregir el déficit?</p>
+      <ol class="procedimiento">
+        <li>Balance: 800 − 870 = −70 (déficit).</li>
+        <li>Recortar gastos de deseo: si reduce S/150 a S/90, el déficit se convierte en equilibrio con margen.</li>
+        <li>No recortar necesidades: la canasta, la salud y el colegio son prioritarios.</li>
+        <li>Opciones adicionales: aumentar ingresos con trabajo adicional o reprogramar compras de deseo.</li>
+      </ol>
+      <p>Respuesta: el déficit evitable se corrige ajustando deseos, nunca las necesidades básicas.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — El presupuesto semanal del estudiante</div>
+      <p>Un estudiante recibe S/30 por semana: gasta S/10 en transporte, S/12 en el recreo y S/8 en golosinas extra. Propón un presupuesto que genere ahorro para un cuaderno de S/20.</p>
+      <ol class="procedimiento">
+        <li>Balance actual: 30 − 30 = 0; no hay ahorro.</li>
+        <li>Las golosinas extra (S/8) son deseo: reducirlas a S/3 libera S/5 semanales.</li>
+        <li>Comparar precios del recreo puede liberar S/2 adicionales.</li>
+        <li>Ahorro previsto: S/7 por semana; en 3 semanas se alcanzan los S/20 del cuaderno.</li>
+      </ol>
+      <p>Respuesta: presupuesto con recorte del deseo y registro semanal; la meta se alcanza en tres semanas.</p>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>Ingresos y gastos son las entradas y salidas de dinero de la familia; su origen conecta con los factores de producción.</li>
+      <li>Los gastos se clasifican por prioridad (necesidad o deseo) y por estabilidad (fijos o variables).</li>
+      <li>El balance se calcula restando: superávit permite ahorrar; el déficit recurrente por deseos es evitable.</li>
+      <li>El presupuesto planifica antes de gastar y se sostiene con hábitos: registrar, comparar precios y pedir boleta.</li>
+      <li>El ahorro convierte la diferencia del balance en metas futuras y protección frente a imprevistos.</li>
+    </ul>
+
+    <h3>10. Glosario de términos importantes</h3>
+<table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+<tr><td>Ingresos</td><td>Dinero que entra a la familia en un periodo: salarios, rentas, intereses, ganancias y transferencias.</td></tr>
+<tr><td>Gastos</td><td>Dinero que sale para comprar bienes y servicios.</td></tr>
+<tr><td>Salario</td><td>Ingreso por ofrecer el factor trabajo.</td></tr>
+<tr><td>Renta</td><td>Ingreso por la tierra o el local alquilado.</td></tr>
+<tr><td>Interés</td><td>Ingreso (o costo) asociado al capital ahorrado o prestado.</td></tr>
+<tr><td>Ganancia</td><td>Ingreso de la actividad empresarial tras cubrir los costos.</td></tr>
+<tr><td>Transferencias</td><td>Ingresos recibidos del Estado u otras familias sin contraprestación directa.</td></tr>
+<tr><td>Gasto de necesidad</td><td>Gasto prioritario que sostiene la vida y el futuro: canasta, salud, educación.</td></tr>
+<tr><td>Gasto de deseo</td><td>Gasto de disfrute que puede esperar o recortarse.</td></tr>
+<tr><td>Gasto fijo</td><td>Gasto de monto estable cada mes, como el alquiler.</td></tr>
+<tr><td>Gasto variable</td><td>Gasto que cambia según el uso o los imprevistos.</td></tr>
+<tr><td>Balance</td><td>Diferencia entre ingresos y gastos del periodo.</td></tr>
+<tr><td>Superávit</td><td>Balance positivo: los ingresos superan a los gastos.</td></tr>
+<tr><td>Déficit</td><td>Balance negativo: los gastos superan a los ingresos.</td></tr>
+<tr><td>Presupuesto</td><td>Plan de ingresos y gastos elaborado antes de gastar.</td></tr>
+<tr><td>Ahorro</td><td>Parte del ingreso que no se gasta y se reserva para metas o imprevistos.</td></tr>
+<tr><td>Gasto impulsivo</td><td>Compra no planificada que responde a un deseo del momento.</td></tr>
+</table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos de decisiones y ahorro personal.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre decisiones racionales y costos.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de consumo y ahorro de las familias.</li>
+      <li>Superintendencia de Banca, Seguros y AFP del Perú (SBS). Material educativo de educación financiera para usuarios (referencia institucional general).</li>
+      <li>Banco Central de Reserva del Perú (BCRP). Publicaciones de educación económica sobre ahorro y estabilidad de precios (referencia institucional general).</li>
+    </ul>
+  </section>
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 10 de 1.º de secundaria: Ingresos y gastos. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
