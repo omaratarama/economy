@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 09: Dinero — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 09 — Dinero (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 09: Dinero</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El pago diferido consiste en:</p>
+      <ul class="alternativas">
+        <li>A) pagar en efectivo de inmediato.</li>
+        <li>B) guardar dinero en la alcancía.</li>
+        <li>C) comparar precios entre bodegas.</li>
+        <li>D) pagar una deuda en el futuro con dinero.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El dinero bancario es:</p>
+      <ul class="alternativas">
+        <li>A) el billete de la billetera.</li>
+        <li>B) la moneda de colección.</li>
+        <li>C) el saldo de las cuentas del sistema financiero.</li>
+        <li>D) el código QR del mercado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> El medio de cambio evita:</p>
+      <ul class="alternativas">
+        <li>A) el pago de impuestos.</li>
+        <li>B) la doble coincidencia de deseos del trueque.</li>
+        <li>C) la escasez de recursos.</li>
+        <li>D) las ferias rurales.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> La característica del buen dinero que protege frente a imitaciones es:</p>
+      <ul class="alternativas">
+        <li>A) ser difícil de falsificar.</li>
+        <li>B) ser portátil.</li>
+        <li>C) ser uniforme.</li>
+        <li>D) ser durable.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> Si todos los precios suben, el poder de compra del dinero:</p>
+      <ul class="alternativas">
+        <li>A) aumenta.</li>
+        <li>B) no se altera.</li>
+        <li>C) se reduce.</li>
+        <li>D) se duplica.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> La función que mide y compara valores es:</p>
+      <ul class="alternativas">
+        <li>A) medio de cambio.</li>
+        <li>B) pago diferido.</li>
+        <li>C) reserva de valor.</li>
+        <li>D) unidad de cuenta.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> El dinero electrónico incluye:</p>
+      <ul class="alternativas">
+        <li>A) los pagos con código QR desde el celular.</li>
+        <li>B) las monedas antiguas.</li>
+        <li>C) el ganado de una chacra.</li>
+        <li>D) la sal de las ferias.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> El buen dinero es escaso porque:</p>
+      <ul class="alternativas">
+        <li>A) el Estado prohíbe fabricarlo.</li>
+        <li>B) si fuera ilimitado, perdería valor.</li>
+        <li>C) los metales son raros.</li>
+        <li>D) las familias no lo gastan.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "El dinero cumple las funciones de medio de cambio, unidad de cuenta, reserva de valor y pago diferido." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El BCRP emite los billetes y monedas de curso legal del Perú." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El dinero bancario son los billetes y monedas que llevamos en la billetera." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Con la inflación, el dinero guardado conserva exactamente su poder de compra." ¿Verdadero o falso? Justifica brevemente.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pt.)</span> Completa: El medio generalmente aceptado para pagar bienes, servicios y deudas es el <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pt.)</span> Completa: La función que permite comprar y vender sin trueque es el <span class="linea-respuesta">&nbsp;</span>.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Reserva de valor ( )</td><td>A. El fiado que se paga el viernes.</td></tr><tr><td>2. Unidad de cuenta ( )</td><td>B. El saldo de la cuenta de ahorros.</td></tr><tr><td>3. Medio de cambio ( )</td><td>C. Comparar S/3 y S/3.50.</td></tr><tr><td>4. Dinero bancario ( )</td><td>D. Guardar soles para mañana.</td></tr><tr><td>5. Pago diferido ( )</td><td>E. Pagar el pan con monedas.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla de la propina semanal de un estudiante y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th>Día</th><th>Movimiento</th><th>Monto (S/)</th></tr>
+        <tr><td>Lunes</td><td>Recibe propina</td><td>5.00</td></tr><tr><td>Martes</td><td>Compra jugo</td><td>2.50</td></tr><tr><td>Miércoles</td><td>Guarda el resto en la alcancía</td><td>2.50</td></tr><tr><td>Viernes</td><td>Paga el fiado del jugo del miércoles</td><td>1.00</td></tr>
+      </table>
+      <p>(a) ¿Qué función del dinero aparece al guardar en la alcancía? (0.5) (b) ¿Qué función aparece en el fiado pagado el viernes? (1) (c) ¿Qué función se usó al comprar el jugo del martes? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Con S/24, una familia compraba 12 panes de S/2. (a) Calcula cuántos panes compra si el precio sube a S/3. (1.5) (b) ¿Cuánto poder de compra perdió? Explica. (1) (c) ¿Cómo se llama el fenómeno y qué función del dinero se debilita? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Una bodega del barrio vende al fiado a sus clientes de confianza y al contado a los demás; algunos clientes pagan con QR y otros con efectivo. (a) Identifica las funciones del dinero que aparecen en la bodega. (1.5) (b) Clasifica las formas de dinero usadas (efectivo, bancario, electrónico). (1) (c) ¿Por qué el fiado requiere confianza? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pt.)</span> Explica por qué el trueque desapareció como forma principal de intercambio, aunque persista en algunas ferias rurales.</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pt.)</span> Un compañero dice que el papel del billete vale por sí mismo. ¿Está correcto? Explica de dónde viene el valor del dinero.</p>
+    </div>
+
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (poder de compra)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (formas del dinero)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>D</td><td>El pago diferido permite pactar una deuda y cancelarla en el futuro con dinero.</td></tr><tr><td>2</td><td>C</td><td>El dinero bancario son los saldos de cuentas; el efectivo son billetes y monedas.</td></tr><tr><td>3</td><td>B</td><td>Al aceptar todos el dinero, desaparece la doble coincidencia de deseos.</td></tr><tr><td>4</td><td>A</td><td>Ser difícil de falsificar protege la confianza en el dinero.</td></tr><tr><td>5</td><td>C</td><td>Con precios al alza, los mismos soles compran menos bienes.</td></tr><tr><td>6</td><td>D</td><td>La unidad de cuenta mide y compara valores mediante precios.</td></tr><tr><td>7</td><td>A</td><td>QR, transferencias y billeteras digitales son dinero electrónico.</td></tr><tr><td>8</td><td>B</td><td>Si el dinero fuera ilimitado, perdería valor y nadie confiaría en él.</td></tr><tr><td>9</td><td>V</td><td>Las cuatro funciones del dinero deben ser nombradas completas.</td></tr><tr><td>10</td><td>V</td><td>El BCRP es el emisor legal del sol.</td></tr><tr><td>11</td><td>F</td><td>Eso es efectivo. Corrección: el dinero bancario es el saldo de las cuentas.</td></tr><tr><td>12</td><td>F</td><td>La reduce. Corrección: con inflación, los mismos soles compran menos.</td></tr><tr><td>13</td><td>dinero</td><td>Medio generalmente aceptado de pago.</td></tr><tr><td>14</td><td>medio de cambio</td><td>Intermedia la compra-venta sin trueque.</td></tr><tr><td>15</td><td>1-D; 2-A; 3-C; 4-B; 5-E</td><td>Reserva de valor (D), dinero bancario (A), medio de cambio (C), unidad de cuenta (B), pago diferido (E). Cada letra se usa una sola vez.</td></tr><tr><td>16</td><td>(a) reserva de valor; (b) pago diferido; (c) medio de cambio</td><td>(a) Guardar para el futuro es reserva de valor. (b) La deuda del fiado se cancela después. (c) La compra se paga con dinero.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) 24 ÷ 3 = 8 panes. (b) Antes 12, ahora 8: pierde 4 panes de poder de compra. (c) Inflación; se debilita la reserva de valor.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) Medio de cambio (pago al contado y QR), reserva de valor (el dinero guardado de la caja), pago diferido (el fiado), unidad de cuenta (los precios de la bodega). (b) Efectivo (billetes y monedas), electrónico (QR); el fiado genera una deuda que se pagará con cualquiera de ellas; el bancario aparecería si se deposita la caja. (c) El fiado pacta una deuda futura: solo funciona si el cliente es de confianza.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>El trueque exigía doble coincidencia, era indivisible y carecía de medida de valor; el dinero resolvió todo y se universalizó. Persiste en ferias pequeñas por costumbre y confianza vecinal.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>El papel vale poco por sí mismo: el valor viene de la confianza colectiva y del respaldo del BCRP como emisor de curso legal. Si la confianza desaparece, el billete es solo papel.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 09 de 1.º de secundaria: Dinero. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
