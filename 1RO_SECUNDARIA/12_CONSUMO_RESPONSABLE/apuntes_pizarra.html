@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 12: Consumo responsable — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 12 — Consumo responsable (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 12: Consumo responsable</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 12: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Qué compraste la última vez que no estaba en tu lista?" Concluir: el impulso decide rápido y se arrepiente después.<br>☐ Conectar con los temas anteriores: el gasto de antojos compite con la meta de ahorro del presupuesto.<br>☐ Anunciar el tema: consumir es decidir; hoy aprendemos a decidir mejor.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Definir consumo y consumidor en la pizarra, con el costo de oportunidad de cada compra.<br>☐ Escribir las tres preguntas del consumidor y aplicarlas a un caso del aula.<br>☐ Subrayar: la pausa convierte el impulso en decisión.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ La publicidad: informar frente a crear deseos; ejemplos de ofertas "solo hoy" de la sección.<br>☐ Distinguir en la pizarra necesidad, deseo y deseo creado con tres ejemplos locales.<br>☐ Cerrar el bloque: el presupuesto funciona como filtro del deseo creado.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Derechos del consumidor: información, boleta, garantía y reclamo (Tabla 4).<br>☐ El Indecopi en la pizarra: qué reclama, dónde y con qué documento.<br>☐ Ejemplo aplicado: la plancha dañada con boleta (separata, ejercicio 3).</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Hábitos sostenibles: agua, luz, reuso y reciclaje (Tabla 5) con casos del verano piurano.<br>☐ Dibujar el gasto de antojos (Figura 2 de este documento) y leer la brecha de S/50.<br>☐ Aplicar a Piura: botella reutilizable, Mercado Modelo y feria de Catacaos.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: del impulso al consumo responsable.</strong> El anuncio y el antojo empujan; la pausa de las tres preguntas abre la decisión; el resultado es un consumo que cuida el bolsillo, los derechos y la economía local. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="400" viewBox="0 0 780 400" role="img" aria-label="Mapa conceptual de consumo responsable">
+        <defs>
+          <marker id="m12c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="270" y="14" width="240" height="42" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#7a1e1e">IMPULSO: anuncio y antojo</text>
+        <line x1="390" y1="56" x2="390" y2="92" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m12c)"/>
+        <rect x="240" y="94" width="300" height="88" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="390" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">LA PAUSA: tres preguntas</text>
+        <text x="390" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">¿Lo necesito?</text>
+        <text x="390" y="156" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">¿Puedo pagarlo sin romper el presupuesto?</text>
+        <text x="390" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">¿Hay mejor opción de precio y calidad?</text>
+        <line x1="300" y1="182" x2="210" y2="222" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m12c)"/>
+        <line x1="480" y1="182" x2="570" y2="222" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m12c)"/>
+        <rect x="30" y="224" width="270" height="72" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="165" y="246" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">DECISIÓN RESPONSABLE</text>
+        <text x="165" y="266" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">comprar con lista · esperar · comparar</text>
+        <text x="165" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">pedir la boleta en cada compra</text>
+        <rect x="480" y="224" width="270" height="72" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="615" y="246" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">RESULTADO</text>
+        <text x="615" y="266" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">bolsillo sano · derechos protegidos</text>
+        <text x="615" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">ahorro para la meta · ambiente cuidado</text>
+        <line x1="165" y1="296" x2="330" y2="330" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m12c)"/>
+        <line x1="615" y1="296" x2="450" y2="330" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m12c)"/>
+        <rect x="230" y="332" width="320" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="352" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">CONSUMO RESPONSABLE</text>
+        <text x="390" y="370" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">decisión informada + presupuesto + derechos + hábitos sostenibles</text>
+        <text x="390" y="394" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#4a5361">La diferencia entre consumir bien y mal está en la pausa, no en el monto.</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar primero la caja del impulso y preguntar qué ofertas vieron esta semana; seguir la flecha hacia la pausa y hacer responder las tres preguntas en voz alta. Encerrar "la pausa convierte el impulso en decisión" en un recuadro doble: es la idea que más se olvida en los casos de examen.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El gasto de antojos, dibujado paso a paso.</strong> Cómo dibujarlo: (1) ejes: soles (vertical) y meses (horizontal); (2) barra del mes impulsivo (S/120) y del mes planificado (S/70); (3) marcar la brecha; (4) leerla: S/50 se convierten en ahorro. Interpretación: la pausa no cuesta dinero, lo libera. Datos de estudio.</figcaption>
+      <svg width="700" height="330" viewBox="0 0 700 330" role="img" aria-label="Gasto de antojos para la pizarra">
+        <defs>
+          <marker id="m12d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="270" x2="640" y2="270" stroke="#20242c" stroke-width="1.6" marker-end="url(#m12d)"/>
+        <line x1="70" y1="270" x2="70" y2="30" stroke="#20242c" stroke-width="1.6" marker-end="url(#m12d)"/>
+        <text x="60" y="46" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">paso 1: ejes</text>
+        <text x="340" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Gasto mensual de antojos (datos de estudio)</text>
+        <rect x="180" y="30" width="90" height="240" fill="#7a1e1e"/>
+        <text x="225" y="23" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#7a1e1e">120</text>
+        <text x="225" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">paso 2: mes impulsivo</text>
+        <rect x="430" y="130" width="90" height="140" fill="#3c6e3c"/>
+        <text x="475" y="123" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">70</text>
+        <text x="475" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">paso 2: mes planificado</text>
+        <line x1="280" y1="100" x2="420" y2="100" stroke="#8b97a8" stroke-width="1.2" stroke-dasharray="4,4"/>
+        <text x="350" y="92" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">paso 3: brecha S/50</text>
+        <text x="90" y="322" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c">paso 4: la brecha es el ahorro — la pausa libera dinero</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: preguntar a la sección cuánto creen que se gasta en antojos sin pausa (anotar estimaciones) y mostrar la barra real del ejemplo; luego preguntar qué harían con los S/50 liberados (destinarlos a la meta de ahorro del tema anterior). Cerrar con la regla: la pausa no cuesta dinero, lo libera.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Las tres preguntas del consumidor (versión corta)</caption>
+<tr><th style="width:36%;">Pregunta</th><th style="width:64%;">¿Qué evita?</th></tr>
+<tr><td>¿Lo necesito o solo lo deseo?</td><td>El deseo creado por la publicidad</td></tr>
+<tr><td>¿Puedo pagarlo sin romper el presupuesto?</td><td>El déficit y el fiado innecesario</td></tr>
+<tr><td>¿Hay mejor opción de precio y calidad?</td><td>Pagar de más por apuro</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 3. Necesidad frente a impulso (versión corta)</caption>
+<tr><th style="width:28%;">Aspecto</th><th style="width:36%;">Consumo por necesidad</th><th style="width:36%;">Consumo impulsivo</th></tr>
+<tr><td>¿Qué lo guía?</td><td>Presupuesto y lista</td><td>Antojo y oferta</td></tr>
+<tr><td>¿Hay pausa?</td><td>Sí</td><td>No</td></tr>
+<tr><td>Ejemplo</td><td>Canasta con lista</td><td>Golosina por la ventana</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 4. Derechos del consumidor (versión corta)</caption>
+<tr><th style="width:26%;">Derecho</th><th style="width:74%;">Ejemplo</th></tr>
+<tr><td>Información clara</td><td>Leer precio, contenido y vencimiento</td></tr>
+<tr><td>Boleta</td><td>Pedirla en cada compra</td></tr>
+<tr><td>Garantía</td><td>Cambio o reparación del producto defectuoso</td></tr>
+<tr><td>Reclamo</td><td>En el establecimiento o ante el Indecopi</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 5. Hábitos sostenibles (versión corta)</caption>
+<tr><th style="width:30%;">Hábito</th><th style="width:70%;">Beneficio</th></tr>
+<tr><td>Ahorrar agua y luz</td><td>Gastos fijos menores y recursos cuidados</td></tr>
+<tr><td>Reusar botellas y cuadernos</td><td>Menos compras evitables y residuos</td></tr>
+<tr><td>Reciclar</td><td>Menos basura y materiales que vuelven al uso</td></tr>
+<tr><td>Comprar local</td><td>Empleo e ingresos del barrio y la región</td></tr>
+</table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Creer que el consumo responsable es no consumir. Corrección: es decidir mejor, con información y presupuesto.</li>
+      <li>☐ Comprar toda oferta. Corrección: la oferta solo conviene si hay necesidad; sin ella es deseo creado.</li>
+      <li>☐ Confundir precio con valor. Corrección: lo barato que se rompe sale caro.</li>
+      <li>☐ Comprar sin boleta. Corrección: la boleta activa garantía y reclamo y ordena el gasto.</li>
+      <li>☐ Fiar el antojo sin registro. Corrección: el fiado es deuda; se registra o se evita.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué anuncio de esta semana creó un deseo que no tenías el lunes?</li>
+      <li>☐ ¿Qué libraría tu presupuesto si aplicaras las tres preguntas durante un mes?</li>
+      <li>☐ La botella reutilizable, ¿es gasto o inversión? ¿En cuántas semanas se recupera?</li>
+      <li>☐ ¿Por qué comprar directo al artesano de Catacaos es consumo local y no impulsivo?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Distinguir consumo por necesidad, consumo impulsivo y deseo creado, con ejemplos propios.</li>
+      <li>☐ Aplicar las tres preguntas del consumidor antes de una compra real o simulada.</li>
+      <li>☐ Explicar la diferencia entre precio y valor con un ejemplo.</li>
+      <li>☐ Mencionar sus derechos de consumidor y el papel del Indecopi, con la boleta como respaldo.</li>
+      <li>☐ Proponer un hábito de consumo sostenible aplicable a su casa esta semana.</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 12 de 1.º de secundaria: Consumo responsable. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

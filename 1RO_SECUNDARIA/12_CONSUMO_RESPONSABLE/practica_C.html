@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 12: Consumo responsable — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 12 — Consumo responsable (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 12: Consumo responsable</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> Consumir es:</p>
+      <ul class="alternativas">
+        <li>A) usar bienes y servicios para satisfacer necesidades y deseos.</li>
+        <li>B) producir para el mercado.</li>
+        <li>C) guardar dinero sin destino.</li>
+        <li>D) cobrar por un servicio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> La pausa del consumidor se compone de:</p>
+      <ul class="alternativas">
+        <li>A) dos descuentos y una oferta.</li>
+        <li>B) tres preguntas sobre necesidad, capacidad y opción.</li>
+        <li>C) cuanto más rápida, mejor.</li>
+        <li>D) la opinión del vendedor.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> El deseo creado:</p>
+      <ul class="alternativas">
+        <li>A) sostiene la vida de la familia.</li>
+        <li>B) se apaga cuando pasa el anuncio, si no se compra.</li>
+        <li>C) es una necesidad básica.</li>
+        <li>D) se paga con la garantía.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> La boleta:</p>
+      <ul class="alternativas">
+        <li>A) sube el precio de la compra.</li>
+        <li>B) es solo para tiendas grandes.</li>
+        <li>C) reemplaza al presupuesto.</li>
+        <li>D) es comprobante y respaldo del reclamo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> El Indecopi:</p>
+      <ul class="alternativas">
+        <li>A) fija los precios del mercado.</li>
+        <li>B) vende productos con garantía.</li>
+        <li>C) es la caja de ahorros del Estado.</li>
+        <li>D) protege al consumidor y atiende reclamos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Reusar cuadernos y botellas:</p>
+      <ul class="alternativas">
+        <li>A) aumenta las compras del mes.</li>
+        <li>B) reduce compras evitables y residuos.</li>
+        <li>C) es un hábito impulsivo.</li>
+        <li>D) es tarea del vendedor.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> El consumo local:</p>
+      <ul class="alternativas">
+        <li>A) sostiene el empleo del barrio y la región.</li>
+        <li>B) debilita a los artesanos.</li>
+        <li>C) exige fiar cada compra.</li>
+        <li>D) es igual al consumo impulsivo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La oferta 'solo hoy':</p>
+      <ul class="alternativas">
+        <li>A) garantiza el mejor precio de la ciudad.</li>
+        <li>B) es información neutral.</li>
+        <li>C) crea urgencia para inducir el impulso.</li>
+        <li>D) protege al consumidor.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "Cada compra tiene un costo de oportunidad en el presupuesto." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El Indecopi es la caja de ahorros del Estado." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "La lista de compras es la versión familiar de la pausa." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "El consumo local debilita la economía del barrio." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: El uso de bienes y servicios para satisfacer necesidades y deseos es el <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: Pedir la <span class="linea-respuesta">&nbsp;</span> en cada compra protege el reclamo y ordena el gasto.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Necesidad ( )</td><td>A. Prioridad que sostiene la vida.</td></tr><tr><td>2. Deseo creado ( )</td><td>B. Nace del anuncio.</td></tr><tr><td>3. Boleta ( )</td><td>C. Respaldo del reclamo.</td></tr><tr><td>4. Indecopi ( )</td><td>D. Protección del consumidor.</td></tr><tr><td>5. Consumo local ( )</td><td>E. Fortalece la economía del barrio.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa el registro semanal de antojos de una estudiante y responde. (Datos hipotéticos.)</p>
+      <table class="datos">
+        <tr><th>Semana</th><th>Antojos sin pausa (S/)</th><th>Antojos con pausa (S/)</th></tr>
+        <tr><td>1</td><td>28</td><td>18</td></tr><tr><td>2</td><td>32</td><td>16</td></tr><tr><td>3</td><td>26</td><td>18</td></tr><tr><td>4</td><td>34</td><td>18</td></tr>
+      </table>
+      <p>(a) Calcula los totales del mes de cada columna. (1) (b) ¿Cuánto ahorró al aplicar la pausa? (0.5) (c) Menciona dos hábitos que explican la columna con pausa. (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Una estudiante compra botellas de agua a S/1.50 por día de clase (15 días al mes). (a) Calcula su gasto mensual. (1) (b) Si usa una botella reutilizable de S/12, ¿cuánto ahorra el primer mes? (1.5) (c) ¿Cuánto ahorra en los meses siguientes? (0.5)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Luis deseaba audífonos 'solo hoy S/45' y decidió esperar. Una semana después encontró audífonos similares de mejor calidad a S/30 en el mercado. Identifica el problema económico y explica qué enseñanza deja la pausa.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué el consumo sostenible reduce también los gastos fijos de la familia?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> Concluye con tus palabras la frase 'consumir bien también es ahorrar'.</p>    </div>
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (decisión del consumidor)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (consumo responsable)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (explicación)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>A</td><td>El consumo es el uso de bienes y servicios para necesidades y deseos; producir y cobrar son otras funciones.</td></tr><tr><td>2</td><td>C</td><td>Las tres preguntas: ¿lo necesito?, ¿puedo pagarlo?, ¿hay mejor opción?</td></tr><tr><td>3</td><td>B</td><td>El deseo creado pierde fuerza cuando pasa el estímulo del anuncio; la necesidad sigue.</td></tr><tr><td>4</td><td>D</td><td>La boleta es el comprobante que activa garantía y reclamo.</td></tr><tr><td>5</td><td>D</td><td>El Indecopi es la institución de protección del consumidor, no fija precios ni ahorra dinero.</td></tr><tr><td>6</td><td>B</td><td>Reusar reduce compras evitables y residuos: es hábito sostenible.</td></tr><tr><td>7</td><td>A</td><td>Cada compra local sostiene el empleo e ingresos de la comunidad.</td></tr><tr><td>8</td><td>C</td><td>La urgencia artificial ('solo hoy') es la técnica clásica del impulso.</td></tr><tr><td>9</td><td>V</td><td>El dinero gastado en una compra ya no está disponible para otra: costo de oportunidad.</td></tr><tr><td>10</td><td>F</td><td>Es una confusión. Corrección: el Indecopi es la institución que protege al consumidor y atiende reclamos.</td></tr><tr><td>11</td><td>V</td><td>La lista escrita aplica la pausa en la compra familiar.</td></tr><tr><td>12</td><td>F</td><td>Es lo contrario. Corrección: el consumo local fortalece la economía del barrio y a sus artesanos.</td></tr><tr><td>13</td><td>consumo</td><td>Uso de bienes y servicios para necesidades y deseos.</td></tr><tr><td>14</td><td>boleta</td><td>Comprobante que respalda reclamos y ordena el gasto.</td></tr><tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Necesidad (A), deseo creado (B), boleta (C), Indecopi (D), consumo local (E). Cada letra se usa una sola vez.</td></tr><tr><td>16</td><td>(a) sin pausa: 120; con pausa: 70; (b) S/50 al mes; (c) la lista de compras y las tres preguntas (u otros hábitos equivalentes)</td><td>(a) 28+32+26+34 = 120 y 18+16+18+18 = 70. (b) La brecha de S/50 es el ahorro. (c) Cualquier par de hábitos equivalentes.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) 15 × 1.50 = S/22.50. (b) 22.50 − 12 = S/10.50 el primer mes. (c) S/22.50 en los meses siguientes.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>Problema: el apuro inducido por la oferta. Al esperar, Luis comparó precio y calidad sin la presión del 'solo hoy' y compró mejor por menos. Enseñanza: la pausa revela opciones que el impulso esconde; se admite cualquier análisis equivalente.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Ahorrar agua y luz baja los recibos del verano: el recibo menor es gasto fijo liberado que puede ir al presupuesto de necesidades o al ahorro.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Consumir con pausa, lista y comparación libera dinero del impulso y lo convierte en ahorro para las metas; consumir bien termina en ahorro, no en arrepentimiento. Se admite cualquier conclusión equivalente.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 12 de 1.º de secundaria: Consumo responsable. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

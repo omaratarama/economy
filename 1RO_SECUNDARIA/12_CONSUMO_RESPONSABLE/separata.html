@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 12: Consumo responsable — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 12 — Consumo responsable (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 12: Consumo responsable</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>Todos los días, al comprar el recreo, recargar el celular o elegir entre dos marcas, el estudiante ejerce una función económica: <strong>consumir</strong>. En los temas anteriores se estudió el circuito del dinero familiar (ingresos, gastos, presupuesto y ahorro); este tema estudia el momento en que el dinero sale: <strong>la decisión de compra</strong>. El consumo responsable no significa no gastar: significa decidir mejor, cuidando el bolsillo, los derechos propios y el entorno.</p>
+    <p>El tema prepara al estudiante para defenderse de las compras impulsivas, leer con ojo crítico la publicidad, conocer sus derechos como consumidor y practicar hábitos que protegen su meta de ahorro y su localidad.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Distinguir el consumo por necesidad del consumo impulsivo y del deseo creado por la publicidad.</li>
+      <li>Aplicar las tres preguntas del consumidor responsable antes de comprar.</li>
+      <li>Reconocer los derechos básicos del consumidor: información, boleta, garantía y reclamo.</li>
+      <li>Practicar hábitos de consumo sostenible que cuidan el bolsillo, el ambiente y la economía local.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 Consumir es decidir</h4>
+    <p>El <strong>consumo</strong> es el uso de bienes y servicios para satisfacer necesidades y deseos; el que decide qué y cuánto consumir es el <strong>consumidor</strong>. Como toda decisión económica, consumir implica elegir: el dinero gastado en un antojo ya no está disponible para otra cosa (el costo de oportunidad de los temas anteriores). Por eso el consumidor <strong>informado</strong> compara, pregunta y planifica, mientras el consumidor <strong>impulsivo</strong> compra sin pensar y luego descubre que su presupuesto no alcanza.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p>Consumo responsable es decidir la compra con información y planificación: satisface la necesidad con el mejor uso del dinero, respeta el presupuesto y sus derechos, y evita el gasto impulsivo.</p>
+    </div>
+    <h4>3.2 Las preguntas del consumidor responsable</h4>
+    <p>Antes de comprar, el consumidor responsable se detiene unos segundos y responde tres preguntas: <strong>¿lo necesito o solo lo deseo?</strong> (prioridad); <strong>¿puedo pagarlo sin romper el presupuesto?</strong> (capacidad); <strong>¿hay una mejor opción de precio y calidad?</strong> (comparación). La pausa convierte el impulso en decisión: si las tres respuestas son favorables, compra con tranquilidad; si no, espera, compara o descarta. La lista de compras escrita es la versión familiar de esta pausa.</p>
+    <div class="caja ejemplo">
+      <div class="rotulo">Ejemplo</div>
+      <p>Un estudiante con S/15 de propina ve un anuncio de bebida helada "solo hoy S/5". Pregunta: ¿la necesito? No; el agua de mi botella sacia lo mismo. ¿Puedo pagarla sin afectar mi semana? Gastaría un tercio de la propina en un deseo. ¿Hay mejor opción? El jugo natural de la juguera del mercado cuesta S/2. La pausa le ahorró S/3 y un arrepentimiento.</p>
+    </div>
+    <h4>3.3 La publicidad y el deseo creado</h4>
+    <p>La <strong>publicidad</strong> es información que busca atraer la atención y persuadir: es útil cuando informa precios y características, pero también <strong>crea deseos</strong> que no existían ("oferta solo hoy", "todos la tienen"). El deseo creado no es necesidad: comprarlo sin pausa produce el <strong>consumo impulsivo</strong> que rompe el presupuesto y abandona la meta de ahorro. El consumidor informado no se opone a la publicidad: la lee con criterio, compara lo anunciado con lo que realmente necesita y decide con su presupuesto en la mano.</p>
+    <h4>3.4 Derechos básicos del consumidor</h4>
+    <p>Consumir también es un acto con derechos: recibir <strong>información clara</strong> del producto (precio, contenido, fecha de vencimiento), <strong>pedir la boleta</strong> como comprobante de la compra, exigir la <strong>garantía</strong> cuando corresponde y presentar un <strong>reclamo</strong> si el producto falla. En el Perú, el <strong>Indecopi</strong> es la institución que protege al consumidor y atiende sus reclamos. La boleta no es un papel de más: es el respaldo del reclamo y, además, alimenta el circuito tributario que financia servicios públicos.</p>
+    <div class="caja formula">
+      <div class="rotulo">Idea central del tema</div>
+      <p>La diferencia entre consumir bien y mal no está en el monto, sino en la decisión: la pausa de las tres preguntas convierte el impulso en elección informada, y la boleta convierte la compra en un derecho protegido.</p>
+    </div>
+    <h4>3.5 Consumo responsable y sostenible</h4>
+    <p>El consumo responsable se extiende a los recursos: <strong>ahorrar agua y luz</strong> (especialmente en el verano), <strong>reusar</strong> botellas, carpetas y cuadernos a medio usar, <strong>reciclar</strong> residuos y <strong>comprar local</strong> (en el mercado y la feria de la comunidad), porque cada compra local sostiene el empleo y los ingresos del barrio. Consumir sostenible es dejar huella en el bolsillo y no en el ambiente: menos residuos, menos gastos evitables y más economía local fortalecida.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Del impulso a la decisión responsable.</strong> El anuncio y el antojo empujan a comprar de inmediato; la pausa de las tres preguntas abre alternativas; la decisión final puede ser comprar, esperar, comparar o no comprar. Esquema ilustrativo elaborado para el tema.</figcaption>
+      <svg width="780" height="340" viewBox="0 0 780 340" role="img" aria-label="Del impulso a la decisión responsable">
+        <defs>
+          <marker id="m12a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="20" y="40" width="190" height="90" rx="10" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="115" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">EL IMPULSO</text>
+        <text x="115" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">el anuncio, la oferta,</text>
+        <text x="115" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">el antojo del momento</text>
+        <line x1="210" y1="85" x2="268" y2="85" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m12a)"/>
+        <rect x="270" y="26" width="240" height="118" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="390" y="52" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">LA PAUSA: tres preguntas</text>
+        <text x="390" y="76" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">¿Lo necesito o solo lo deseo?</text>
+        <text x="390" y="94" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">¿Puedo pagarlo sin romper el presupuesto?</text>
+        <text x="390" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">¿Hay una mejor opción de precio y calidad?</text>
+        <text x="390" y="132" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">segundos que ahorran soles</text>
+        <line x1="510" y1="85" x2="568" y2="85" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m12a)"/>
+        <rect x="570" y="40" width="190" height="90" rx="10" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="665" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">LA DECISIÓN</text>
+        <text x="665" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">comprar · esperar</text>
+        <text x="665" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">comparar · no comprar</text>
+        <line x1="665" y1="130" x2="665" y2="188" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m12a)"/>
+        <rect x="160" y="190" width="460" height="66" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="390" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">CONSUMO RESPONSABLE</text>
+        <text x="390" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">cuida el bolsillo (presupuesto y ahorro), el ambiente (agua, luz, residuos) y la economía local</text>
+        <text x="390" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">pedir la boleta protege el reclamo y ordena el gasto</text>
+        <text x="390" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">El consumo por necesidad sostiene; el consumo impulsivo vacía.</text>
+        <text x="390" y="314" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">La diferencia está en la pausa, no en el monto.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Consumo por necesidad frente a consumo impulsivo</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Consumo por necesidad</th><th style="width:38%;">Consumo impulsivo</th></tr>
+<tr><td>¿Qué lo guía?</td><td>El presupuesto y la lista de compras</td><td>El antojo, la oferta y el "solo hoy"</td></tr>
+<tr><td>¿Hay pausa?</td><td>Sí: las tres preguntas antes de comprar</td><td>No: se decide en el momento</td></tr>
+<tr><td>¿Qué produce?</td><td>Decisión informada y ahorro posible</td><td>Gasto evitable y arrepentimiento</td></tr>
+<tr><td>Ejemplo</td><td>La canasta con lista, el colegio</td><td>La golosina vista por la ventana</td></tr>
+</table>
+
+    <h3>4. Clasificaciones y características</h3>
+<table class="datos">
+      <caption>Cuadro comparativo 2. Las tres preguntas del consumidor antes de comprar</caption>
+<tr><th style="width:34%;">Pregunta</th><th style="width:36%;">¿Qué revisa?</th><th style="width:30%;">¿Qué evita?</th></tr>
+<tr><td>¿Lo necesito o solo lo deseo?</td><td>La prioridad del gasto</td><td>El deseo creado por la publicidad</td></tr>
+<tr><td>¿Puedo pagarlo sin romper el presupuesto?</td><td>La capacidad real del bolsillo</td><td>El déficit y el fiado innecesario</td></tr>
+<tr><td>¿Hay mejor opción de precio y calidad?</td><td>La comparación entre alternativas</td><td>Pagar de más por apuro</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 3. Derechos básicos del consumidor</caption>
+<tr><th style="width:30%;">Derecho</th><th style="width:70%;">Ejemplo de ejercicio</th></tr>
+<tr><td>Información clara</td><td>Leer precio, contenido y vencimiento antes de comprar</td></tr>
+<tr><td>Comprobante (boleta)</td><td>Pedir la boleta en cada compra, grande o pequeña</td></tr>
+<tr><td>Garantía</td><td>Exigir el cambio o la reparación de un producto defectuoso</td></tr>
+<tr><td>Reclamo</td><td>Presentar el reclamo en el establecimiento o ante el Indecopi</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 4. Hábitos de consumo sostenible en casa</caption>
+<tr><th style="width:30%;">Hábito</th><th style="width:70%;">Beneficio económico y ambiental</th></tr>
+<tr><td>Ahorrar agua y luz</td><td>Baja los gastos fijos del verano y cuida recursos</td></tr>
+<tr><td>Reusar botellas y cuadernos</td><td>Reduce compras evitables y residuos</td></tr>
+<tr><td>Reciclar y separar residuos</td><td>Menos basura y materiales que vuelven al uso</td></tr>
+<tr><td>Comprar en el mercado local</td><td>Sostiene el empleo e ingresos del barrio y la región</td></tr>
+</table>
+
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Gasto de antojos del mes: impulsivo frente a planificado.</strong> Barras hipotéticas de un estudiante: con compra impulsiva gastó S/120 en antojos; con lista y pausa de las tres preguntas gastó S/70. La brecha (S/50) se convierte en ahorro para su meta. Datos de estudio, no estadística oficial.</figcaption>
+      <svg width="700" height="320" viewBox="0 0 700 320" role="img" aria-label="Gasto impulsivo frente a gasto planificado">
+        <line x1="70" y1="270" x2="640" y2="270" stroke="#20242c" stroke-width="1.6"/>
+        <line x1="70" y1="270" x2="70" y2="30" stroke="#20242c" stroke-width="1.6"/>
+        <text x="340" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" fill="#20242c">Gasto mensual de antojos de un estudiante (datos hipotéticos)</text>
+        <text x="26" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" fill="#20242c" transform="rotate(-90 26 150)">Soles</text>
+        <rect x="160" y="30" width="100" height="240" fill="#7a1e1e"/>
+        <text x="210" y="23" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#7a1e1e">120</text>
+        <text x="210" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Consumo impulsivo</text>
+        <rect x="420" y="130" width="100" height="140" fill="#3c6e3c"/>
+        <text x="470" y="123" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">70</text>
+        <text x="470" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Consumo planificado</text>
+        <line x1="270" y1="100" x2="410" y2="100" stroke="#8b97a8" stroke-width="1.2" stroke-dasharray="4,4"/>
+        <text x="340" y="92" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">brecha: S/50 = ahorro</text>
+        <text x="90" y="24" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">Escala ilustrativa: 1 cm ≈ S/2.4. Datos de estudio.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la brecha entre ambas barras no la produce el ingreso, sino la decisión: la pausa de las tres preguntas y la lista de compras convierten gasto impulsivo en ahorro para la meta.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>En el Perú, el <strong>Indecopi</strong> protege a los consumidores: atiende reclamos, supervisa precios e información y difunde la Ley de Protección al Consumidor entre la ciudadanía; sus módulos de información y canales de reclamo están disponibles en mercados y plazas. El <strong>etiquetado</strong> de productos informa contenido y vencimientos, y la <strong>boleta</strong> respalda garantías y reclamos. El consumo de energía y agua crece en el verano; las campañas públicas de consumo eficiente muestran que apagar equipos y reparar fugas baja el recibo. Los programas de reciclaje y reuso de envases crecen en colegios y municipios: consumir sostenible se aprende practicando en la escuela.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>El calor piurano pone a prueba el consumo responsable: las bebidas heladas y el agua embotellada se venden más en verano, y una <strong>botella reutilizable</strong> llena en casa cuesta centavos frente a S/1.50 por botella diaria; en un mes escolar, la diferencia paga un cuaderno. En el <strong>Mercado Modelo</strong> y las bodegas del barrio, comparar precios entre puestos es la pausa hecha costumbre; en la <strong>feria de Catacaos</strong>, comprar directo al artesano protege el precio justo y sostiene la filigrana y el chape. El fiado del barrio exige registro para no romper el presupuesto. Y ante un producto dañado, el consumidor piurano reclama: la boleta y el Indecopi están para eso.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Aplicar las tres preguntas</div>
+      <p>Un estudiante con S/20 de propina semanal ve audífonos "en oferta solo hoy" a S/45. Su meta de ahorro es S/30 para los cuadernos del mes. ¿Qué decide un consumidor responsable?</p>
+      <ol class="procedimiento">
+        <li>¿Lo necesito? No: tengo audífonos; es un deseo creado por la oferta.</li>
+        <li>¿Puedo pagarlo sin romper el presupuesto? No: S/45 superan dos semanas de propina y abandonan la meta de S/30.</li>
+        <li>¿Hay mejor opción? Sí: comparar más tarde, sin la presión del "solo hoy".</li>
+      </ol>
+      <p>Respuesta: esperar y comparar; la oferta que apura es la que más se arrepiente.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Calcular el ahorro de un hábito</div>
+      <p>Un estudiante compra una botella de agua de S/1.50 cada día de clase (20 días al mes). Si usa una botella reutilizable que cuesta S/12 una sola vez, ¿cuánto ahorra el primer mes y los siguientes?</p>
+      <ol class="procedimiento">
+        <li>Gasto actual: 20 × 1.50 = S/30 al mes.</li>
+        <li>Primer mes con botella reutilizable: 30 − 12 = S/18 de ahorro.</li>
+        <li>Meses siguientes: el ahorro completo, S/30 al mes.</li>
+      </ol>
+      <p>Respuesta: ahorra S/18 el primer mes y S/30 los siguientes; el hábito también cuida el ambiente (menos botellas desechadas).</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Ejercer los derechos</div>
+      <p>Una familia compró una plancha con boleta; al tercer día dejó de funcionar. ¿Qué pasos corresponde seguir?</p>
+      <ol class="procedimiento">
+        <li>Presentar la boleta: es el respaldo de la compra.</li>
+        <li>Solicitar el cambio o la reparación por garantía en el establecimiento.</li>
+        <li>Si el establecimiento no responde, presentar el reclamo ante el Indecopi.</li>
+      </ol>
+      <p>Respuesta: boleta, garantía y reclamo; los derechos se ejercen con documentos, no con discusiones.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Planificar el gasto de antojos</div>
+      <p>Un estudiante gasta en promedio S/40 al mes en antojos impulsivos. Propone un plan: lista semanal de S/6 (S/24 al mes) y la pausa de las tres preguntas. ¿Cuánto libera y hacia dónde puede ir?</p>
+      <ol class="procedimiento">
+        <li>Gasto planificado: 4 semanas × 6 = S/24.</li>
+        <li>Ahorro liberado: 40 − 24 = S/16 al mes.</li>
+        <li>Destino sugerido: la meta de ahorro del estudiante o el fondo familiar de emergencia.</li>
+      </ol>
+      <p>Respuesta: el plan libera S/16 mensuales; el consumo responsable conecta el presupuesto con la meta de ahorro del tema anterior.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>Consumir es una decisión económica: cada compra tiene un costo de oportunidad en el presupuesto.</li>
+      <li>La pausa de las tres preguntas (¿lo necesito?, ¿puedo pagarlo?, ¿hay mejor opción?) convierte el impulso en decisión informada.</li>
+      <li>La publicidad informa, pero también crea deseos; el consumidor la lee con criterio y decide con su presupuesto.</li>
+      <li>Los derechos del consumidor (información, boleta, garantía, reclamo) se ejercen con documentos; el Indecopi protege al consumidor peruano.</li>
+      <li>El consumo sostenible cuida el bolsillo y el ambiente: agua, luz, reuso, reciclaje y compras locales fortalecen la economía del barrio.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+<table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+<tr><td>Consumo</td><td>Uso de bienes y servicios para satisfacer necesidades y deseos.</td></tr>
+<tr><td>Consumidor</td><td>Persona que compra y utiliza bienes y servicios.</td></tr>
+<tr><td>Consumo responsable</td><td>Decidir la compra con información, planificación y respeto al presupuesto y a los derechos.</td></tr>
+<tr><td>Consumo impulsivo</td><td>Compra no planificada que responde a un deseo del momento.</td></tr>
+<tr><td>Publicidad</td><td>Información persuasiva que atrae la atención y puede crear deseos de compra.</td></tr>
+<tr><td>Deseo creado</td><td>Gusto por un producto que nace del anuncio, no de una necesidad previa.</td></tr>
+<tr><td>Costo de oportunidad</td><td>Lo que se deja de comprar al elegir otra cosa con el mismo dinero.</td></tr>
+<tr><td>Precio</td><td>Cantidad de dinero que se paga por un bien o servicio.</td></tr>
+<tr><td>Calidad</td><td>Capacidad del producto para cumplir su función con duración.</td></tr>
+<tr><td>Comparar precios</td><td>Revisar alternativas antes de comprar para decidir mejor.</td></tr>
+<tr><td>Lista de compras</td><td>Plan escrito de lo que se comprará, que frena el impulso.</td></tr>
+<tr><td>Boleta</td><td>Comprobante de la compra que respalda reclamos y ordena el gasto.</td></tr>
+<tr><td>Garantía</td><td>Compromiso del vendedor de reparar o cambiar un producto defectuoso.</td></tr>
+<tr><td>Reclamo</td><td>Petición formal del consumidor cuando el producto o servicio falla.</td></tr>
+<tr><td>Indecopi</td><td>Institución peruana que protege a los consumidores y atiende sus reclamos.</td></tr>
+<tr><td>Consumo sostenible</td><td>Consumir cuidando los recursos: agua, luz, residuos y economía local.</td></tr>
+<tr><td>Reusar</td><td>Volver a usar un producto o envase en lugar de desechá-lo y comprar otro.</td></tr>
+<tr><td>Consumo local</td><td>Comprar en el mercado y las ferias de la comunidad, fortaleciendo su economía.</td></tr>
+</table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos de la teoría del consumidor y de las decisiones de compra.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre decisiones racionales y costo de oportunidad.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de elección del consumidor y demanda.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de consumo y decisiones familiares.</li>
+      <li>Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (Indecopi). Material educativo sobre los derechos del consumidor (referencia institucional general).</li>
+      <li>Ministerio del Ambiente del Perú (MINAM). Material educativo sobre consumo sostenible y gestión de residuos (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 12 de 1.º de secundaria: Consumo responsable. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

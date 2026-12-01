@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 12: Consumo responsable — cuestionario de estudio, con solucionario del docente</title>
+<!--
+  ================================================================================
+  TEMA 12 — Consumo responsable (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: cuestionario de estudio, con solucionario del docente
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Cuestionario de estudio del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 12: Consumo responsable</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte" id="parte2">
+    <h2 class="parte-titulo">CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la zona docente de este mismo archivo.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B y C), aplicación (bloques C y D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Consumir es:</p>
+      <ul class="alternativas">
+        <li>A) decidir cómo usar el dinero para satisfacer necesidades y deseos.</li>
+        <li>B) producir bienes para la venta.</li>
+        <li>C) guardar dinero sin destino.</li>
+        <li>D) cobrar impuestos a las ventas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> El consumo responsable empieza por:</p>
+      <ul class="alternativas">
+        <li>A) comprar primero y pensar después.</li>
+        <li>B) comprar siempre la marca más cara.</li>
+        <li>C) evitar todas las compras.</li>
+        <li>D) preguntarse si se necesita y si se puede pagar.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> La publicidad busca:</p>
+      <ul class="alternativas">
+        <li>A) atraer la atención y persuadir, incluso creando deseos.</li>
+        <li>B) bajar los impuestos de la bodega.</li>
+        <li>C) reemplazar al presupuesto familiar.</li>
+        <li>D) prohibir las compras impulsivas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> El consumo impulsivo es:</p>
+      <ul class="alternativas">
+        <li>A) comprar con lista de compras.</li>
+        <li>B) comprar sin planificación por un deseo del momento.</li>
+        <li>C) comparar precios entre puestos.</li>
+        <li>D) esperar la oferta del mes siguiente.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> ¿Cuál es un derecho básico del consumidor?</p>
+      <ul class="alternativas">
+        <li>A) Fijar los precios del mercado.</li>
+        <li>B) Recibir información clara y pedir la boleta.</li>
+        <li>C) Comprar sin pagar impuestos.</li>
+        <li>D) Cambiar de opinión sin garantía.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> Ante un producto dañado y con boleta, el consumidor puede:</p>
+      <ul class="alternativas">
+        <li>A) devolverlo sin reclamar nada.</li>
+        <li>B) aceptar la pérdida y ya.</li>
+        <li>C) venderlo a otro.</li>
+        <li>D) pedir el cambio o reparación y reclamar ante el Indecopi.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> Comparar precios antes de comprar permite:</p>
+      <ul class="alternativas">
+        <li>A) decidir mejor y ahorrar.</li>
+        <li>B) gastar más rápido.</li>
+        <li>C) evitar pedir la boleta.</li>
+        <li>D) romper el presupuesto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> Reutilizar botellas y reciclar son hábitos de:</p>
+      <ul class="alternativas">
+        <li>A) consumo impulsivo.</li>
+        <li>B) publicidad.</li>
+        <li>C) consumo sostenible.</li>
+        <li>D) inconformidad.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> Comprar en la feria de Catacaos al artesano fortalece:</p>
+      <ul class="alternativas">
+        <li>A) la publicidad del barrio.</li>
+        <li>B) la economía local.</li>
+        <li>C) la informalidad.</li>
+        <li>D) las ofertas del mes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> ¿Cuál de estas preguntas NO es del consumidor responsable?</p>
+      <ul class="alternativas">
+        <li>A) ¿Lo necesito o solo lo deseo?</li>
+        <li>B) ¿Puedo pagarlo sin romper el presupuesto?</li>
+        <li>C) ¿Hay mejor opción de precio y calidad?</li>
+        <li>D) ¿Lo compro rápido antes de pensarlo?</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> El fiado sin control puede:</p>
+      <ul class="alternativas">
+        <li>A) aumentar el ahorro del mes.</li>
+        <li>B) reemplazar la boleta.</li>
+        <li>C) romper el presupuesto con deudas olvidadas.</li>
+        <li>D) bajar los precios.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> Comprar por 'oferta' algo que no se necesita es:</p>
+      <ul class="alternativas">
+        <li>A) un derecho del consumidor.</li>
+        <li>B) un hábito sostenible.</li>
+        <li>C) un deseo creado por la publicidad.</li>
+        <li>D) una decisión del presupuesto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> La boleta sirve para:</p>
+      <ul class="alternativas">
+        <li>A) subir el precio del producto.</li>
+        <li>B) garantizar el reclamo y ordenar el gasto.</li>
+        <li>C) sustituir al Indecopi.</li>
+        <li>D) registrar la publicidad.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> El consumo sostenible cuida:</p>
+      <ul class="alternativas">
+        <li>A) el bolsillo y el ambiente: agua, luz y residuos.</li>
+        <li>B) solo la marca del producto.</li>
+        <li>C) la oferta del momento.</li>
+        <li>D) la deuda del fiado.</li>
+      </ul>
+    </div>
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>Consumir es una decisión económica como producir o ahorrar.</td><td></td><td></td></tr><tr><td>2</td><td>La publicidad solo informa; nunca busca crear deseos.</td><td></td><td></td></tr><tr><td>3</td><td>El consumo impulsivo rompe el presupuesto y abandona la meta de ahorro.</td><td></td><td></td></tr><tr><td>4</td><td>Comprar por oferta siempre es consumo responsable.</td><td></td><td></td></tr><tr><td>5</td><td>El consumidor puede pedir la boleta en cada compra.</td><td></td><td></td></tr><tr><td>6</td><td>Reusar y reciclar son hábitos de consumo sostenible.</td><td></td><td></td></tr><tr><td>7</td><td>Ante un reclamo, la boleta no sirve de nada.</td><td></td><td></td></tr><tr><td>8</td><td>Comparar precios es parte del consumo responsable.</td><td></td><td></td></tr>
+    </table>
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> La persona que compra y utiliza bienes y servicios es el <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>2.</strong> La compra no planificada que responde a un deseo del momento es el consumo <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>3.</strong> La <span class="linea-respuesta">&nbsp;</span> atrae la atención y puede crear deseos de compra.</p>
+      <p><strong>4.</strong> El documento que respalda el reclamo del consumidor es la <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>5.</strong> La institución peruana que protege al consumidor es el <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>6.</strong> El consumo que cuida el bolsillo y el ambiente se llama consumo <span class="linea-respuesta">&nbsp;</span>.</p>
+      
+    </div>
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Consumo impulsivo ( )</td><td>A. Comprar sin planificación.</td></tr><tr><td>2. Boleta ( )</td><td>B. Respaldo del reclamo.</td></tr><tr><td>3. Indecopi ( )</td><td>C. Protección del consumidor.</td></tr><tr><td>4. Comparar precios ( )</td><td>D. Decisión informada y ahorro.</td></tr><tr><td>5. Reusar ( )</td><td>E. Hábito sostenible.</td></tr><tr><td>6. Consumo local ( )</td><td>F. Fortalece la economía del barrio.</td></tr>
+    </table>
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos hipotéticos.)</p>
+    <table class="datos">
+      <caption>Tabla 2. Registro de consumo de antojos de un estudiante (datos hipotéticos, en soles)</caption>
+<tr><th>Semana</th><th>Gasto impulsivo</th><th>Gasto planificado</th><th>Ahorro logrado</th></tr>
+<tr><td>1</td><td>30</td><td>20</td><td>10</td></tr>
+<tr><td>2</td><td>35</td><td>15</td><td>20</td></tr>
+<tr><td>3</td><td>25</td><td>20</td><td>5</td></tr>
+<tr><td>4</td><td>30</td><td>15</td><td>15</td></tr>
+<tr><td>Suma del mes</td><td>120</td><td>70</td><td>50</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> ¿Cuánto gastó el estudiante de forma impulsiva y cuánto de forma planificada en el mes?</p>
+      <p><strong>2.</strong> ¿Cuánto ahorró con el plan frente a su consumo impulsivo habitual?</p>
+      <p><strong>3.</strong> ¿Qué semana muestra el mejor control y qué diferencia tuvo?</p>
+      <p><strong>4.</strong> ¿Qué hábito explica la diferencia entre ambas columnas? Propón la regla que lo sostiene.</p>
+      
+    </div>
+    <h3>Bloque F. Ejercicios numéricos, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica el problema económico, las alternativas y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> (Numérico) Un estudiante compra agua embotellada a S/1.50 cada día de clase (20 días). Calcula el gasto mensual, el ahorro del primer mes si usa una botella reutilizable de S/12 y el ahorro de los meses siguientes.</p>
+      <p><strong>2.</strong> (Clasificar) Clasifica cada caso en consumo impulsivo, consumo responsable, ejercicio de un derecho o hábito sostenible: (a) comprar un juguete en oferta sin necesidad; (b) comprar la canasta con lista; (c) pedir la boleta; (d) reclamar por un producto dañado; (e) reutilizar los cuadernos del año; (f) comprar golosinas por antojo.</p>
+      <p><strong>3.</strong> (Caso) María ve audífonos "solo hoy S/45"; tiene ahorrados S/50 para los útiles del año (meta S/60). Aplica las tres preguntas del consumidor y decide con razones.</p>
+      <p><strong>4.</strong> (Razonar) ¿Por qué la publicidad "crea deseos" y cómo defiende el presupuesto al consumidor? Razona la diferencia entre deseo creado y necesidad.</p>
+      <p><strong>5.</strong> (Diferenciar) Diferencia precio y valor con el dicho "lo barato que se rompe sale caro" y un ejemplo de tu casa.</p>
+      <p><strong>6.</strong> (Concluir) Redacta una conclusión de tres a cuatro líneas sobre cómo el consumo responsable conecta el presupuesto y el ahorro de los temas anteriores, con un ejemplo de tu semana.</p>
+      
+    </div>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario del cuestionario de estudio, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. Incluye además el registro global de distribución de claves y observaciones para el docente sobre la aplicación de las prácticas calificadas del tema (practica_A.html, practica_B.html y practica_C.html). No se presenta únicamente una lista de letras.
+
+    <h3>A. Solucionario del cuestionario de estudio</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>A</td><td>Consumir es: La respuesta correcta es «decidir cómo usar el dinero para satisfacer necesidades y deseos.». Consumo es el uso de bienes y servicios para necesidades y deseos: una decisión económica.</td></tr><tr><td>A-2</td><td>D</td><td>El consumo responsable empieza por: La respuesta correcta es «preguntarse si se necesita y si se puede pagar.». Las tres preguntas del consumidor abren la decisión; comprar sin pensar, evitar toda compra o mirar la marca no lo definen.</td></tr><tr><td>A-3</td><td>A</td><td>La publicidad busca: La respuesta correcta es «atraer la atención y persuadir, incluso creando deseos.». El resto de opciones le asigna funciones que no tiene.</td></tr><tr><td>A-4</td><td>B</td><td>El consumo impulsivo es: La respuesta correcta es «comprar sin planificación por un deseo del momento.». Con lista, comparación y espera se actúa de forma responsable, no impulsiva.</td></tr><tr><td>A-5</td><td>B</td><td>¿Cuál es un derecho básico del consumidor? La respuesta correcta es «Recibir información clara y pedir la boleta.». Fijar precios, evadir comprobantes o comprar sin garantía no son derechos.</td></tr><tr><td>A-6</td><td>D</td><td>Ante un producto dañado y con boleta, el consumidor puede: La respuesta correcta es «pedir el cambio o reparación y reclamar ante el Indecopi.». La boleta es el respaldo que activa la garantía y el reclamo.</td></tr><tr><td>A-7</td><td>A</td><td>Comparar precios antes de comprar permite: La respuesta correcta es «decidir mejor y ahorrar.». Comparación es pausa y criterio, no gasto rápido ni evasión de comprobantes.</td></tr><tr><td>A-8</td><td>C</td><td>Reutilizar botellas y reciclar son hábitos de: La respuesta correcta es «consumo sostenible.». Cuidan recursos y reducen compras evitables; no son impulso ni publicidad.</td></tr><tr><td>A-9</td><td>B</td><td>Comprar en la feria de Catacaos al artesano fortalece: La respuesta correcta es «la economía local.». El dinero queda en la comunidad y sostiene el empleo del barrio.</td></tr><tr><td>A-10</td><td>D</td><td>¿Cuál de estas preguntas NO es del consumidor responsable? La respuesta correcta es «¿Lo compro rápido antes de pensarlo?». Las otras tres son la pausa que estudia el tema.</td></tr><tr><td>A-11</td><td>C</td><td>El fiado sin control puede: La respuesta correcta es «romper el presupuesto con deudas olvidadas.». Sin registro, el mes siguiente empieza gastado.</td></tr><tr><td>A-12</td><td>C</td><td>Comprar por 'oferta' algo que no se necesita es: La respuesta correcta es «un deseo creado por la publicidad.». La oferta no convierte el deseo en necesidad.</td></tr><tr><td>A-13</td><td>C</td><td>La boleta sirve para: La respuesta correcta es «sustituir al Indecopi.». No sube precios ni sustituye al Indecopi ni registra publicidad.</td></tr><tr><td>A-14</td><td>A</td><td>El consumo sostenible cuida: La respuesta correcta es «el bolsillo y el ambiente: agua, luz y residuos.». No depende de la marca ni de la oferta.</td></tr><tr><td>B-1</td><td>V</td><td>Consumir decide el uso de recursos escasos: es decisión económica.</td></tr><tr><td>B-2</td><td>F</td><td>La publicidad persigue y persuade. Corrección: la publicidad busca atraer la atención y puede crear deseos de compra.</td></tr><tr><td>B-3</td><td>V</td><td>El impulso gasta sin plan y abandona metas: verdadero.</td></tr><tr><td>B-4</td><td>F</td><td>La oferta solo es responsable si hay necesidad. Corrección: comprar por oferta sin necesidad es deseo creado.</td></tr><tr><td>B-5</td><td>V</td><td>Pedir la boleta es derecho del consumidor: verdadero.</td></tr><tr><td>B-6</td><td>V</td><td>Reuso y reciclaje son sostenibles: verdadero.</td></tr><tr><td>B-7</td><td>F</td><td>La boleta es el respaldo del reclamo. Corrección: sin boleta, reclamar es más difícil; con ella, la garantía se activa.</td></tr><tr><td>B-8</td><td>V</td><td>Comparar precios es pausa y criterio: parte del consumo responsable.</td></tr><tr><td>C-1</td><td>consumidor</td><td>Quien compra y utiliza bienes y servicios.</td></tr><tr><td>C-2</td><td>impulsivo</td><td>Compra no planificada por un deseo del momento.</td></tr><tr><td>C-3</td><td>publicidad</td><td>Información persuasiva que atrae y puede crear deseos.</td></tr><tr><td>C-4</td><td>boleta</td><td>Comprobante que respalda reclamos y garantías.</td></tr><tr><td>C-5</td><td>Indecopi</td><td>Institución de protección del consumidor en el Perú.</td></tr><tr><td>C-6</td><td>sostenible</td><td>Cuida el bolsillo y el ambiente.</td></tr><tr><td>D</td><td>1-A; 2-B; 3-C; 4-D; 5-E; 6-F</td><td>Clave completa: impulso (A), boleta (B), Indecopi (C), comparar (D), reusar (E), consumo local (F). Cada letra se usa una sola vez.</td></tr><tr><td>E-1</td><td>Impulsivo: S/120; planificado: S/70.</td><td>Se suman las cuatro semanas de cada columna: 30+35+25+30 = 120 y 20+15+20+15 = 70.</td></tr><tr><td>E-2</td><td>S/50 de ahorro frente a su patrón impulsivo.</td><td>120 − 70 = 50; la brecha del mes es el ahorro logrado.</td></tr><tr><td>E-3</td><td>La semana 2: gasto planificado de S/15 y ahorro de S/20.</td><td>Es la semana con menor gasto planificado y mayor ahorro; el control fue más firme.</td></tr><tr><td>E-4</td><td>La lista de compras y la pausa de las tres preguntas.</td><td>El plan escrito y la pausa convierten el antojo en decisión; se admite cualquier regla equivalente que se revise cada semana.</td></tr><tr><td>F-1</td><td>Gasto mensual: S/30; primer mes: ahorro de S/18; meses siguientes: S/30.</td><td>20 × 1.50 = 30; primer mes: 30 − 12 = 18; después la botella ya está pagada y el ahorro completo es S/30.</td></tr><tr><td>F-2</td><td>Respuesta esperada</td><td>(a) consumo impulsivo (deseo creado); (b) consumo responsable (lista y plan); (c) ejercicio de un derecho (boleta); (d) ejercicio de un derecho (reclamo y garantía); (e) hábito sostenible (reusar); (f) consumo impulsivo (antojo). Cada ítem debe justificarse.</td></tr><tr><td>F-3</td><td>Respuesta esperada</td><td>¿Lo necesita? No, su meta es la de los útiles. ¿Puede pagarlo sin romper el presupuesto? Comprarlo dejaría la meta incompleta. ¿Hay mejor opción? Comparar después, sin la presión del 'solo hoy'. Decisión razonada: esperar y comparar; si tras la pausa sigue deseándolo y el presupuesto lo permite, lo planifica, no lo improvisa.</td></tr><tr><td>F-4</td><td>Respuesta esperada</td><td>La publicidad trabaja con emociones y urgencias ('solo hoy') que crean deseos que no existían; el presupuesto funciona como filtro: si el gasto no está planificado, el deseo creado no pasa. La necesidad nace antes del anuncio; el deseo creado, después.</td></tr><tr><td>F-5</td><td>Respuesta esperada</td><td>El precio es lo que se paga hoy; el valor es la utilidad y duración del producto. Lo barato que se rompe obliga a comprar dos veces: sale caro. Ejemplo: un cuaderno de S/2 con hojas flojas frente a uno de S/4 que dura el año.</td></tr><tr><td>F-6</td><td>Respuesta esperada</td><td>El consumo responsable ejecuta lo que el presupuesto planifica: al pausar y comparar, el gasto de antojos baja y el ahorro de la meta sube; pedir boleta protege ese consumo. Se admite cualquier conclusión equivalente con ejemplo propio.</td></tr>
+    </table>
+
+    <h3>B. Registro de distribución de claves (control de patrones)</h3>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>4</td><td>3</td><td>4</td><td>3</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>C. Observaciones para el docente</h3>
+    <p>Las tres prácticas evalúan los mismos aprendizajes (distinción entre consumo por necesidad, consumo impulsivo y deseo creado; aplicación de las tres preguntas del consumidor; derechos del consumidor con boleta, garantía y reclamo; y hábitos de consumo sostenible en casa y en la localidad) con estructura y ponderación idénticas: 8 preguntas de opción múltiple (4 puntos), 4 de verdadero o falso con justificación (2), 2 de completar (2), 1 de relacionar (2), 1 de interpretación de tabla (2), 1 ejercicio aplicado (3), 1 caso (3) y 2 de razonamiento (2). En las preguntas de justificación y en los casos se admite cualquier explicación equivalente y correcta. Los casos de compra y los montos son hipotéticos y sirven para practicar la decisión del consumidor; no representan estadísticas oficiales. Se sugiere aplicar el cuestionario de estudio antes de la práctica elegida y revisar los errores frecuentes: creer que toda oferta es conveniente, confundir precio con valor, comprar sin boleta y pensar que el consumo responsable es no consumir.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 12 de 1.º de secundaria: Consumo responsable. Documento: cuestionario de estudio, con solucionario del docente.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
