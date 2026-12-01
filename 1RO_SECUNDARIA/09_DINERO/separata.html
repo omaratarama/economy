@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 09: Dinero — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 09 — Dinero (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 09: Dinero</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema anterior terminó con el trueque y sus tres problemas: la doble coincidencia de deseos, la indivisibilidad y la falta de una medida de valor. La solución que la humanidad encontró hace milenios fue el <strong>dinero</strong>: un medio que todos aceptan a cambio de cualquier bien o servicio. Este tema estudia qué es el dinero, qué funciones cumple, qué formas ha tomado a lo largo de la historia y por qué su valor depende de la confianza.</p>
+    <p>El dinero está presente en cada boleta, cada recibo y cada transferencia del celular; comprenderlo es comprender cómo funciona el intercambio moderno que se estudió en el tema anterior.</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar por qué el dinero surgió y qué limitaciones del trueque resuelve.</li>
+      <li>Describir las cuatro funciones del dinero con ejemplos de la vida diaria.</li>
+      <li>Reconocer las características del buen dinero y las formas que ha tomado (mercancía, metálico, billetes, bancario y electrónico).</li>
+      <li>Explicar el papel del BCRP como emisor legal y el efecto de la inflación sobre el valor del dinero.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+
+    <h4>3.1 ¿Por qué aparece el dinero?</h4>
+    <p>El <strong>dinero</strong> es todo medio <strong>generalmente aceptado</strong> para pagar bienes, servicios y deudas. Apareció precisamente porque el trueque funcionaba mal: exigía que ambas partes quisieran lo del otro, no permitía dividir muchos bienes y no ofrecía una medida común de valor. Un medio aceptado por todos resuelve los tres problemas a la vez: cualquiera lo acepta (se elimina la doble coincidencia), se divide en unidades pequeñas (se elimina la indivisibilidad) y expresa valores en precios (se crea la medida de valor).</p>
+<div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p>El dinero es el medio generalmente aceptado de cambio, medida de valor y pago. Su valor no está en el papel ni en el metal, sino en la confianza: todos lo aceptan porque todos esperan que los demás también lo acepten.</p>
+    </div>
+    <h4>3.2 Las funciones del dinero</h4>
+    <p>El dinero cumple cuatro funciones:</p>
+    <ul>
+      <li><strong>Medio de cambio:</strong> permite comprar y vender sin recurrir al trueque. Con soles en la mano, el agricultor compra útiles sin buscar a alguien que quiera exactamente su maíz.</li>
+      <li><strong>Unidad de cuenta (medida de valor):</strong> los precios se expresan en soles, lo que permite comparar: el pan cuesta S/0.50 y el queso S/12; se puede decidir con números.</li>
+      <li><strong>Reserva de valor:</strong> el dinero guardado conserva poder de compra para el futuro; se ahorra hoy para gastar mañana.</li>
+      <li><strong>Medio de pago diferido:</strong> permite pagar deudas en el futuro: el crédito del mercado se cancela el viernes con dinero.</li>
+    </ul>
+<div class="caja">
+      <div class="rotulo">Ejemplo</div>
+      <p>Un día de compras muestra las cuatro funciones: la familia paga el pan con monedas (medio de cambio); compara el precio de dos marcas (unidad de cuenta); guarda S/10 en una lata para la compra semanal (reserva de valor); y el quiosquero le fió los huevos del lunes, que paga el sábado (pago diferido).</p>
+    </div>
+    <h4>3.3 Características del buen dinero</h4>
+    <p>No cualquier cosa sirve como dinero. El buen dinero es <strong>aceptado</strong> por todos; <strong>durable</strong> (resiste el uso); <strong>portátil</strong> (fácil de llevar); <strong>divisible</strong> (permite pagos pequeños y grandes); <strong>uniforme</strong> (dos billetes del mismo valor valen lo mismo); <strong>difícil de falsificar</strong> (protege la confianza) y <strong>escaso</strong> (si hubiera cantidades ilimitadas, perdería valor). Las monedas y billetes peruanos cumplen estas condiciones, y los billetes de mayor denominación incluyen medidas de seguridad que los hacen difíciles de imitar.</p>
+    <h4>3.4 Formas y evolución del dinero</h4>
+    <p>El dinero ha cambiado de forma sin cambiar de función. Primero fue <strong>dinero mercancía</strong>: sal, cacao, ganado o telas, útiles pero perecibles o pesados. Luego vinieron los <strong>metales y las monedas</strong>, durables y divisibles. Más tarde el <strong>papel moneda</strong> (billetes), ligero y respaldado por la autoridad que lo emite. Hoy conviven el <strong>dinero bancario</strong> (los saldos de las cuentas de ahorro y corriente) y el <strong>dinero electrónico</strong> (transferencias, tarjetas y billeteras digitales como las aplicaciones de pago con celular), que mueve valor en segundos. En algunas ferias rurales del país aún se observa trueque: la historia del dinero sigue viva.</p>
+<table class="datos">
+      <caption>Cuadro comparativo 1. El trueque frente al dinero</caption>
+<tr><th style="width:26%;">Aspecto</th><th style="width:37%;">Trueque</th><th style="width:37%;">Dinero</th></tr>
+<tr><td>¿Qué se entrega?</td><td>Un bien por otro bien</td><td>Dinero por el bien o servicio</td></tr>
+<tr><td>¿Coincidencia de deseos?</td><td>Exigida y difícil</td><td>No se exige: todos lo aceptan</td></tr>
+<tr><td>¿Medida de valor?</td><td>No hay medida común</td><td>Los precios miden y comparan</td></tr>
+<tr><td>¿Pago futuro?</td><td>Muy difícil de pactar</td><td>El crédito se paga con dinero</td></tr>
+</table>
+
+    <h3>4. Clasificaciones y características</h3>
+<table class="datos">
+      <caption>Cuadro comparativo 2. Las cuatro funciones del dinero</caption>
+<tr><th style="width:26%;">Función</th><th style="width:36%;">¿Qué hace?</th><th style="width:38%;">Ejemplo</th></tr>
+<tr><td>Medio de cambio</td><td>Intermediario de la compra-venta</td><td>Pagar el pan con S/0.50</td></tr>
+<tr><td>Unidad de cuenta</td><td>Medir y comparar valores</td><td>Comparar S/3 y S/3.50 en dos jugos</td></tr>
+<tr><td>Reserva de valor</td><td>Conservar poder de compra</td><td>Guardar S/10 para la semana</td></tr>
+<tr><td>Pago diferido</td><td>Cancelar deudas futuras</td><td>Pagar el fiado el sábado</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 3. Formas del dinero</caption>
+<tr><th style="width:26%;">Forma</th><th style="width:40%;">¿Qué es?</th><th style="width:34%;">Ejemplo</th></tr>
+<tr><td>Efectivo</td><td>Billetes y monedas de curso legal</td><td>El S/5 de la billetera</td></tr>
+<tr><td>Dinero bancario</td><td>Saldos de cuentas en el sistema financiero</td><td>El saldo de la cuenta de ahorros</td></tr>
+<tr><td>Dinero electrónico</td><td>Transferencias y pagos digitales</td><td>La transferencia por la app del celular</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 4. Características del buen dinero</caption>
+<tr><th style="width:30%;">Característica</th><th style="width:35%;">¿Por qué importa?</th><th style="width:35%;">Qué pasaría sin ella</th></tr>
+<tr><td>Aceptado por todos</td><td>Todos confían en recibirlo</td><td>Volveríamos a regatear con trueques</td></tr>
+<tr><td>Durable y portátil</td><td>Resiste y se traslada con facilidad</td><td>El dinero mercancía se dañaba o pesaba</td></tr>
+<tr><td>Divisible y uniforme</td><td>Permite pagos de cualquier tamaño</td><td>No se podría pagar S/0.50</td></tr>
+<tr><td>Difícil de falsificar y escaso</td><td>Protege la confianza y el valor</td><td>Con imitaciones abundantes, nadie lo aceptaría</td></tr>
+</table>
+
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La evolución del dinero.</strong> Del trueque al dinero mercancía, a las monedas, a los billetes y al dinero electrónico: cada forma resolvió una limitación de la anterior. Esquema ilustrativo elaborado para el tema.</figcaption>
+      <svg width="780" height="270" viewBox="0 0 780 270" role="img" aria-label="Evolución del dinero">
+        <defs>
+          <marker id="m09a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <line x1="40" y1="150" x2="740" y2="150" stroke="#1f3a5f" stroke-width="2.2" marker-end="url(#m09a)"/>
+        <circle cx="90" cy="150" r="9" fill="#5b3d86"/>
+        <circle cx="250" cy="150" r="9" fill="#5b3d86"/>
+        <circle cx="410" cy="150" r="9" fill="#5b3d86"/>
+        <circle cx="570" cy="150" r="9" fill="#5b3d86"/>
+        <circle cx="700" cy="150" r="9" fill="#5b3d86"/>
+        <text x="90" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">TRUEQUE</text>
+        <text x="90" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">bien por bien</text>
+        <text x="90" y="186" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">limitado y difícil</text>
+        <text x="250" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">DINERO MERCANCÍA</text>
+        <text x="250" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">sal, cacao, ganado</text>
+        <text x="250" y="186" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">útiles pero perecibles o pesados</text>
+        <text x="410" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">METALES Y MONEDAS</text>
+        <text x="410" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">durables y divisibles</text>
+        <text x="410" y="186" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">el metal precioso garantiza valor</text>
+        <text x="570" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">BILLETES</text>
+        <text x="570" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">ligeros y con respaldo legal</text>
+        <text x="570" y="186" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">confianza en quien los emite</text>
+        <text x="700" y="110" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">ELECTRÓNICO</text>
+        <text x="700" y="128" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">cuentas y apps</text>
+        <text x="700" y="186" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">se mueve en segundos</text>
+        <text x="390" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">Cada forma resolvió una limitación de la anterior: divisibilidad, durabilidad, portabilidad y velocidad</text>
+      </svg>
+    </figure>
+<p>Interpretación económica: la forma cambia, la función permanece. Lo que evolucionó es la facilidad de uso: durabilidad, divisibilidad, portabilidad y velocidad de transferencia.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Las cuatro funciones del dinero alrededor de nuestra moneda.</strong> El sol (S/) cumple las cuatro funciones porque todos confían en él: medio de cambio, unidad de cuenta, reserva de valor y medio de pago diferido. Esquema ilustrativo elaborado para el tema.</figcaption>
+      <svg width="700" height="360" viewBox="0 0 700 360" role="img" aria-label="Las cuatro funciones del dinero">
+        <defs>
+          <marker id="m09b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <circle cx="350" cy="180" r="78" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2.4"/>
+        <circle cx="350" cy="180" r="60" fill="#ffffff" stroke="#1f3a5f" stroke-width="1.4"/>
+        <text x="350" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="bold" fill="#1f3a5f">EL SOL</text>
+        <text x="350" y="194" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">S/</text>
+        <text x="350" y="214" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">dinero legal del Perú</text>
+        <rect x="20" y="30" width="200" height="66" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="120" y="56" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">1. MEDIO DE CAMBIO</text>
+        <text x="120" y="76" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">comprar y vender sin trueque</text>
+        <rect x="480" y="30" width="200" height="66" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="580" y="56" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">2. UNIDAD DE CUENTA</text>
+        <text x="580" y="76" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">medir y comparar valores</text>
+        <rect x="20" y="270" width="200" height="66" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="120" y="296" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">3. RESERVA DE VALOR</text>
+        <text x="120" y="316" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">guardar poder de compra</text>
+        <rect x="480" y="270" width="200" height="66" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="580" y="296" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">4. PAGO DIFERIDO</text>
+        <text x="580" y="316" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">pagar deudas después</text>
+        <line x1="222" y1="72" x2="286" y2="132" stroke="#3c6e3c" stroke-width="1.5" marker-end="url(#m09b)"/>
+        <line x1="478" y1="72" x2="414" y2="132" stroke="#5b3d86" stroke-width="1.5" marker-end="url(#m09b)"/>
+        <line x1="222" y1="288" x2="286" y2="228" stroke="#7a1e1e" stroke-width="1.5" marker-end="url(#m09b)"/>
+        <line x1="478" y1="288" x2="414" y2="228" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#m09b)"/>
+        <text x="350" y="352" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">El dinero cumple las cuatro funciones porque todos confían en él</text>
+      </svg>
+    </figure>
+<p>Interpretación económica: si la confianza desapareciera (por ejemplo, con una inflación descontrolada), las funciones se romperían y la gente volvería a negociar con bienes. El valor del dinero es, en el fondo, un acuerdo social.</p>
+
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>La moneda oficial del Perú es el <strong>sol</strong> (S/). Los <strong>billetes y monedas</strong> son emitidos por el <strong>Banco Central de Reserva del Perú (BCRP)</strong>, que además cuida la estabilidad de los precios: su meta de mantener una inflación baja protege la función de reserva de valor del dinero. Los billetes peruanos incorporan medidas de seguridad (marcas de agua, hilos de seguridad y otros elementos) que los hacen difíciles de falsificar. En los últimos años se expandió el <strong>dinero electrónico</strong>: transferencias entre cuentas y pagos con código QR en bodegas, taxis y mercados, que acercan el sistema financiero a miles de familias. La lección peruana: el dinero cumple mejor sus funciones cuando es estable, confiable y accesible.</p>
+
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>En Piura conviven todas las formas del dinero. En los <strong>mercados y bodegas</strong> circula el efectivo; los <strong>transportistas y comerciantes</strong> aceptan pagos por QR; los <strong>banco y cajas</strong> guardan el dinero bancario de las familias; y en algunas <strong>ferias rurales de la sierra piurana</strong> aún se ve el trueque de frutas por papas o sal, herencia viva del pasado. Para el estudiante piurano, el tema es cotidiano: la propina, el fiado del quiosco, la transferencia de la abuela y el billete de S/10 del recreo muestran, en una sola semana, las cuatro funciones del dinero.</p>
+
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — El dinero resuelve el trueque</div>
+      <p>El agricultor tiene maíz y quiere cal; el calcero no quiere maíz. Muestra cómo el dinero resuelve la situación que el trueque no podía.</p>
+      <ol class="procedimiento">
+        <li>Con trueque: el intercambio falla, porque no hay doble coincidencia de deseos.</li>
+        <li>Con dinero: el agricultor vende su maíz a cualquier comprador y recibe soles.</li>
+        <li>Con esos soles compra la cal: dos operaciones simples en lugar de una cadena difícil.</li>
+      </ol>
+      <p>Respuesta: el dinero como medio de cambio elimina la exigencia de coincidir en deseos.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Identificar las funciones</div>
+      <p>Identifica la función del dinero en cada caso: (a) pagar S/2 por el jugo; (b) comparar que la marca A cuesta S/3 y la B S/3.50; (c) guardar S/10 para la compra de la semana; (d) pagar el viernes el fiado del lunes.</p>
+      <ol class="procedimiento">
+        <li>(a) Medio de cambio: se compra con dinero.</li>
+        <li>(b) Unidad de cuenta: los precios permiten comparar.</li>
+        <li>(c) Reserva de valor: el dinero guardado conserva poder de compra.</li>
+        <li>(d) Pago diferido: la deuda se cancela en el futuro con dinero.</li>
+      </ol>
+      <p>Respuesta: a — medio de cambio; b — unidad de cuenta; c — reserva de valor; d — pago diferido.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — El poder de compra y la inflación</div>
+      <p>Con S/20 se compran 10 panes de S/2. Si el precio sube a S/2.50, ¿cuántos panes se compran con los mismos S/20? ¿Qué función del dinero se debilita?</p>
+      <ol class="procedimiento">
+        <li>Antes: 20 ÷ 2 = 10 panes.</li>
+        <li>Después: 20 ÷ 2.50 = 8 panes.</li>
+        <li>Con los mismos soles se obtienen menos bienes: el poder de compra cayó.</li>
+      </ol>
+      <p>Respuesta: 8 panes. La inflación debilita la reserva de valor: el dinero guardado compra menos.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — La unidad de cuenta en acción</div>
+      <p>Un estudiante tiene S/5 y debe elegir entre un jugo (S/3), una empanada (S/4) y un cuaderno (S/5). ¿Qué función del dinero le permite comparar y decidir? ¿Qué haría sin precios?</p>
+      <ol class="procedimiento">
+        <li>La unidad de cuenta expresa todos los valores en soles: 3, 4 y 5.</li>
+        <li>Con esa medida compara y decide, por ejemplo, entre la empanada y el jugo más el cambio.</li>
+        <li>Sin precios debería negociar con trueques: cuántos jugos valen una empanada, sin medida común.</li>
+      </ol>
+      <p>Respuesta: la unidad de cuenta convierte la elección en una comparación de números; sin ella, decidir sería mucho más lento y confuso.</p>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>El dinero es el medio generalmente aceptado de cambio, medida de valor y pago; su base es la confianza.</li>
+      <li>Cumple cuatro funciones: medio de cambio, unidad de cuenta, reserva de valor y pago diferido.</li>
+      <li>El buen dinero es aceptado, durable, portátil, divisible, uniforme, difícil de falsificar y escaso.</li>
+      <li>Sus formas evolucionaron: mercancía, monedas, billetes, dinero bancario y electrónico; la función permanece.</li>
+      <li>En el Perú, el BCRP emite los billetes y monedas y cuida la estabilidad de precios; la inflación reduce el poder de compra del dinero.</li>
+    </ul>
+
+    <h3>10. Glosario de términos importantes</h3>
+<table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:26%;">Término</th><th style="width:74%;">Definición</th></tr>
+<tr><td>Dinero</td><td>Medio generalmente aceptado para pagar bienes, servicios y deudas.</td></tr>
+<tr><td>Medio de cambio</td><td>Función que permite comprar y vender sin trueque.</td></tr>
+<tr><td>Unidad de cuenta</td><td>Función que mide y compara el valor de los bienes mediante precios.</td></tr>
+<tr><td>Reserva de valor</td><td>Función que permite conservar poder de compra para el futuro.</td></tr>
+<tr><td>Pago diferido</td><td>Función que permite cancelar deudas en el futuro.</td></tr>
+<tr><td>Poder de compra</td><td>Cantidad de bienes y servicios que puede adquirirse con una suma de dinero.</td></tr>
+<tr><td>Inflación</td><td>Aumento general y sostenido de los precios, que reduce el poder de compra del dinero.</td></tr>
+<tr><td>Curso legal</td><td>Carácter obligatorio de los billetes y monedas emitidos por la autoridad para pagar deudas.</td></tr>
+<tr><td>BCRP</td><td>Banco Central de Reserva del Perú: emite el dinero legal y cuida la estabilidad de precios.</td></tr>
+<tr><td>Dinero mercancía</td><td>Bienes con valor propio (sal, cacao, ganado) usados como dinero en el pasado.</td></tr>
+<tr><td>Dinero bancario</td><td>Saldos de cuentas mantenidos en el sistema financiero.</td></tr>
+<tr><td>Dinero electrónico</td><td>Transferencias y pagos digitales mediante tarjetas, apps o códigos QR.</td></tr>
+<tr><td>Falsificación</td><td>Imitación ilegal de billetes o monedas; atenta contra la confianza en el dinero.</td></tr>
+</table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos sobre el sistema monetario y los bancos centrales.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de dinero, banca y banco central.</li>
+      <li>Krugman, R. y Wells, R. (2017). <em>Introducción a la economía</em>. Revertés. Capítulo sobre el dinero y la inflación.</li>
+      <li>Banco Central de Reserva del Perú (BCRP). Información institucional sobre los billetes y monedas y sobre la estabilidad de precios, en el portal del BCRP (referencia general).</li>
+      <li>Samuelson, P. y Nordhaus, W. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos sobre dinero y política monetaria.</li>
+    </ul>
+  </section>
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 09 de 1.º de secundaria: Dinero. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
