@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 04: Costos, ingresos y beneficios empresariales — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 04 — Costos, ingresos y beneficios empresariales (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 04: Costos, ingresos y beneficios empresariales</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>En 1.º de secundaria se estudiaron los ingresos y los gastos del hogar y, más adelante, el presupuesto y el ahorro. En este grado ya se conocen la producción y los factores productivos, así como la empresa y el empresario. Falta la pregunta que todo dueño de negocio se hace cada mes: <strong>¿gano o pierdo?</strong> Para responderla, la economía organiza las cuentas de la empresa en tres medidas: los <strong>costos</strong>, los <strong>ingresos</strong> y el <strong>beneficio</strong>.</p>
+    <p>El tema usa ejemplos cercanos: un puesto de emolientes, un taller de cerámica de Chulucanas, una bodega de barrio y una agroexportadora de mango. Todos, del más pequeño al más grande, trabajan con la misma lógica: pagan costos fijos y variables, cobran un precio, registran sus ventas y comparan. Esa comparación —y el cálculo del <strong>punto de equilibrio</strong>— es la base de toda decisión empresarial seria.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Clasificar los costos de una empresa en fijos y variables y calcular el costo total y el costo medio.</li>
+      <li>Calcular el ingreso total a partir del precio y de la cantidad vendida, con el registro de las boletas.</li>
+      <li>Determinar el beneficio o la pérdida comparando el ingreso total con el costo total, y calcular el punto de equilibrio.</li>
+      <li>Aplicar estos cálculos a casos de empresas peruanas y piuranas y valorar el registro ordenado de cada operación.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 El resultado económico de la empresa</h4>
+    <p>Una empresa produce para vender y cada venta deja un <strong>ingreso</strong>: el dinero que entra. Para producir asume <strong>costos</strong>: el dinero que sale en alquileres, insumos, sueldos y materiales. El <strong>beneficio</strong> (o utilidad) es la diferencia entre el ingreso total y el costo total; si la diferencia es negativa, la empresa registra una <strong>pérdida</strong>; si es exactamente cero, la empresa está en su <strong>punto de equilibrio</strong>: no gana ni pierde, solo cubre sus costos.</p>
+    <p>Esta comparación es simple, pero exige orden: saber exactamente cuánto entra, cuánto sale y por qué concepto. Por eso las boletas, los recibos y los registros de ventas no son un trámite: son la materia prima de la decisión empresarial. Un negocio que no registra no puede saber si gana, ni cuánto puede bajar su precio, ni si le conviene ampliarse.</p>
+    <h4>3.2 Los costos: fijos, variables, totales y medios</h4>
+    <p>Los <strong>costos fijos</strong> no cambian con la cantidad producida: se pagan aunque la empresa no produzca nada, como el alquiler del local, el permiso municipal, el sueldo mensual del administrador o el seguro anual. Los <strong>costos variables</strong> suben o bajan con la producción: la materia prima, los insumos, las cajas y empaques de cada pedido o la comisión que se paga por cada venta. El <strong>costo total</strong> es la suma de ambos: CT = CF + CV.</p>
+    <p>El <strong>costo medio</strong> (o unitario) se obtiene dividiendo el costo total entre la cantidad producida: CMe = CT ÷ Q. Al producir más, el costo fijo se reparte entre más unidades y el costo medio tiende a bajar; por eso las plantas procesadoras grandes producen más barato por unidad que un taller pequeño. El <strong>costo marginal</strong>, que se estudia en cursos avanzados, mide lo que cuesta producir una unidad adicional; aquí basta entender que, mientras el precio cubra el costo variable de cada unidad y contribuya a los fijos, producir más acerca a la empresa a su punto de equilibrio.</p>
+    <h4>3.3 Los ingresos de la empresa</h4>
+    <p>El <strong>ingreso total</strong> se calcula multiplicando el precio por la cantidad vendida: IT = P × Q. Si el puesto de emolientes vende 500 vasos a S/1.60, su ingreso total es S/800. El <strong>ingreso medio</strong> es el ingreso por unidad vendida y coincide con el precio. El <strong>ingreso marginal</strong> es lo que se gana al vender una unidad adicional; en este nivel, coincide con el precio cuando todos los vasos se venden al mismo valor.</p>
+    <p>Los ingresos dependen de los clientes: si la demanda del producto es alta, la empresa puede vender más o a mejor precio; si baja, debe ajustar. Esa relación entre precio y cantidad vendida se estudiará a detalle en los temas de mercado y demanda; por ahora basta entender que el ingreso no lo decide solo el empresario: lo determina el mercado.</p>
+    <h4>3.4 El beneficio y el punto de equilibrio</h4>
+    <p>El <strong>beneficio</strong> se obtiene restando: B = IT − CT. Con las cifras del puesto de emolientes (costo fijo S/300, costo variable S/0.80 por vaso, precio S/1.60), si se venden 500 vasos el ingreso es S/800 y el costo total S/700: hay un beneficio de S/100. Si se venden 300 vasos, el ingreso S/480 no cubre el costo total S/540: hay una pérdida de S/60.</p>
+    <p>El <strong>margen de contribución</strong> es lo que aporta cada unidad vendida para cubrir los costos fijos: precio menos costo variable unitario (S/1.60 − S/0.80 = S/0.80). El <strong>punto de equilibrio</strong> en unidades se calcula dividiendo los costos fijos entre ese margen: 300 ÷ 0.80 = 375 vasos. Vendidos 375 vasos, el ingreso (S/600) iguala al costo total (S/600). Si el precio fuera menor que el costo variable unitario, el margen sería negativo: cada venta aumentaría la pérdida y no existiría punto de equilibrio alcanzable.</p>
+    <h4>3.5 Decidir con números: la lección del tema</h4>
+    <p>Con estas medidas el empresario piurano puede decidir: cuánto debe vender como mínimo para no perder, si le conviene bajar el precio (el punto de equilibrio sube), si puede asumir un alquiler mayor o cuántas unidades adicionales necesita para pagar un nuevo sueldo. La agroexportadora que planea cosechar 2 000 cajas con costo fijo de S/24 000, precio de S/22 y costo variable de S/10 por caja verifica con la misma fórmula: margen S/12, punto de equilibrio 2 000 cajas; cada caja adicional deja S/12.</p>
+    <p>La lección es doble. Primero, el beneficio no es «lo que queda en la caja»: es la diferencia calculada entre ingreso total y costo total, con todos los costos registrados. Segundo, el punto de equilibrio convierte la meta de vender en una meta concreta: transforma el deseo de «no perder» en un número que se puede perseguir cada mes con el registro de las boletas.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. El resultado económico de la empresa.</strong> Toda empresa compara dos flujos: el dinero que sale para producir (costos) y el dinero que entra por las ventas (ingresos). La diferencia entre ambos determina el beneficio o la pérdida, y el punto exacto en el que se igualan se llama punto de equilibrio. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="310" viewBox="0 0 780 310" role="img" aria-label="Esquema del resultado económico de la empresa">
+        <defs>
+          <marker id="m04a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="290" y="14" width="200" height="42" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">EMPRESA</text>
+        <line x1="330" y1="56" x2="220" y2="92" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m04a)"/>
+        <line x1="450" y1="56" x2="560" y2="92" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m04a)"/>
+        <rect x="50" y="94" width="310" height="96" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="205" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">COSTOS (dinero que sale)</text>
+        <text x="205" y="138" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Costo fijo: no cambia con la producción</text>
+        <text x="205" y="156" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Costo variable: sube o baja con la producción</text>
+        <text x="205" y="178" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">Costo total = CF + CV · Costo medio = CT ÷ Q</text>
+        <rect x="420" y="94" width="310" height="96" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="575" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">INGRESOS (dinero que entra)</text>
+        <text x="575" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Ingreso total = precio × cantidad vendida</text>
+        <text x="575" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Ingreso medio = precio de cada unidad</text>
+        <text x="575" y="178" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Cada boleta registrada mide el ingreso</text>
+        <line x1="205" y1="190" x2="300" y2="226" stroke="#7a1e1e" stroke-width="1.6" marker-end="url(#m04a)"/>
+        <line x1="575" y1="190" x2="480" y2="226" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#m04a)"/>
+        <rect x="220" y="228" width="340" height="46" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="390" y="248" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#8a5a13">RESULTADO: BENEFICIO = IT − CT</text>
+        <text x="390" y="266" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">positivo: beneficio · negativo: pérdida · cero: punto de equilibrio</text>
+        <text x="390" y="296" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">Con margen de contribución = P − costo variable unitario: punto de equilibrio = CF ÷ margen</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Costos fijos y costos variables</caption>
+<tr><th style="width:22%;">Aspecto</th><th style="width:38%;">Costo fijo</th><th style="width:40%;">Costo variable</th></tr>
+      <tr><td>Definición</td><td>No cambia con la cantidad producida.</td><td>Sube o baja según la cantidad producida.</td></tr>
+<tr><td>Ejemplos</td><td>Alquiler, permiso municipal, sueldo del administrador, seguro anual.</td><td>Materia prima, insumos, empaques, comisión por venta.</td></tr>
+<tr><td>Si se produce cero</td><td>Se paga igual.</td><td>No se paga, porque no hay producción.</td></tr>
+<tr><td>Si se produce más</td><td>Sigue siendo el mismo monto.</td><td>Crece junto con la producción.</td></tr>
+<tr><td>En la fórmula</td><td>CF del costo total (CT = CF + CV).</td><td>CV del costo total (CT = CF + CV).</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Medidas de costos e ingresos (puesto de emolientes, datos de estudio)</caption>
+<tr><th style="width:24%;">Medida</th><th style="width:36%;">Cómo se calcula</th><th style="width:40%;">Ejemplo del puesto de emolientes</th></tr>
+      <tr><td>Costo fijo</td><td>El que no cambia con la producción.</td><td>S/300 al mes (espacio y permiso).</td></tr>
+<tr><td>Costo variable</td><td>Costo variable unitario × cantidad.</td><td>S/0.80 × 500 vasos = S/400.</td></tr>
+<tr><td>Costo total</td><td>CF + CV.</td><td>S/300 + S/400 = S/700.</td></tr>
+<tr><td>Costo medio</td><td>CT ÷ Q.</td><td>S/700 ÷ 500 = S/1.40 por vaso.</td></tr>
+<tr><td>Ingreso total</td><td>P × Q.</td><td>S/1.60 × 500 = S/800.</td></tr>
+<tr><td>Beneficio</td><td>IT − CT.</td><td>S/800 − S/700 = S/100.</td></tr>
+<tr><td>Margen de contribución</td><td>P − costo variable unitario.</td><td>S/1.60 − S/0.80 = S/0.80.</td></tr>
+<tr><td>Punto de equilibrio</td><td>CF ÷ margen de contribución.</td><td>S/300 ÷ S/0.80 = 375 vasos.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Tres resultados posibles de la empresa (datos de estudio)</caption>
+<tr><th style="width:22%;">Resultado</th><th style="width:38%;">Cuándo ocurre</th><th style="width:40%;">Ejemplo del puesto de emolientes</th></tr>
+      <tr><td>Beneficio</td><td>IT mayor que CT.</td><td>Con 500 vasos: S/800 − S/700 = +S/100.</td></tr>
+<tr><td>Punto de equilibrio</td><td>IT igual a CT.</td><td>Con 375 vasos: S/600 − S/600 = 0.</td></tr>
+<tr><td>Pérdida</td><td>IT menor que CT.</td><td>Con 300 vasos: S/480 − S/540 = −S/60.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Piura: tres negocios y su estructura de costos (datos de estudio)</caption>
+<tr><th style="width:30%;">Negocio</th><th style="width:35%;">Costo fijo típico</th><th style="width:35%;">Costo variable típico</th></tr>
+      <tr><td>Puesto de emolientes</td><td>Espacio y permiso mensuales.</td><td>Vaso, insumos y azúcar de cada venta.</td></tr>
+<tr><td>Taller de cerámica de Chulucanas</td><td>Alquiler del taller y horno.</td><td>Arcilla, pigmentos y empaques por pieza.</td></tr>
+<tr><td>Agroexportadora de mango</td><td>Almacén, frío y administrativos.</td><td>Cajas, cosecha y transporte por tonelada.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Costos, ingreso y punto de equilibrio de un puesto de emolientes (datos de estudio).</strong> El costo fijo (S/300 al mes) no cambia; el costo variable crece con cada vaso (S/0.80); el costo total los suma. La línea de ingreso total (S/1.60 por vaso) cruza a la del costo total en el punto de equilibrio: 375 vasos, S/600. Antes de ese cruce hay pérdida; después, beneficio. Esquema didáctico con cifras de estudio, no estadística oficial.</figcaption>
+      <svg width="700" height="370" viewBox="0 0 700 370" role="img" aria-label="Costos, ingreso y punto de equilibrio">
+        <defs>
+          <marker id="m04b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="300" x2="655" y2="300" stroke="#20242c" stroke-width="1.6" marker-end="url(#m04b)"/>
+        <line x1="70" y1="300" x2="70" y2="45" stroke="#20242c" stroke-width="1.6" marker-end="url(#m04b)"/>
+        <text x="650" y="318" text-anchor="end" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">vasos vendidos por mes →</text>
+        <text x="52" y="52" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">S/ ↑</text>
+        <line x1="70" y1="210" x2="640" y2="210" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="90" y="204" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#1f3a5f">Costo fijo: S/300 (no cambia)</text>
+        <line x1="70" y1="300" x2="640" y2="156" stroke="#3c6e3c" stroke-width="2"/>
+        <text x="500" y="205" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#3c6e3c">Costo variable: S/0.80 × Q</text>
+        <line x1="70" y1="210" x2="640" y2="66" stroke="#7a1e1e" stroke-width="2"/>
+        <text x="380" y="82" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#7a1e1e">Costo total = CF + CV</text>
+        <line x1="70" y1="300" x2="640" y2="12" stroke="#5b3d86" stroke-width="2"/>
+        <text x="560" y="40" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#5b3d86">Ingreso total: S/1.60 × Q</text>
+        <line x1="426" y1="120" x2="426" y2="300" stroke="#8a5a13" stroke-width="1.2" stroke-dasharray="5,4"/>
+        <line x1="70" y1="120" x2="426" y2="120" stroke="#8a5a13" stroke-width="1.2" stroke-dasharray="5,4"/>
+        <circle cx="426" cy="120" r="5" fill="#8a5a13"/>
+        <text x="440" y="112" text-anchor="start" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">Punto de equilibrio: 375 vasos, S/600</text>
+        <text x="356" y="252" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#7a1e1e">zona de pérdida (IT &lt; CT)</text>
+        <text x="470" y="160" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#3c6e3c">zona de beneficio (IT &gt; CT)</text>
+        <text x="150" y="318" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">0</text>
+        <text x="426" y="318" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">375</text>
+        <text x="640" y="318" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">600</text>
+        <text x="60" y="214" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">300</text>
+        <text x="60" y="124" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">600</text>
+        <text x="360" y="346" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Después del cruce, cada vaso adicional deja un margen de S/0.80 de beneficio.</text>
+        <text x="360" y="362" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: las líneas del gráfico cuentan la historia del mes del puesto de emolientes. Al inicio (pocas ventas), el costo total está por encima del ingreso: zona de pérdida. En el cruce —375 vasos— se cubren todos los costos. Después de ese punto, cada vaso aporta S/0.80 al beneficio. Por eso el empresario no pregunta solo «¿cuánto vendí?», sino «¿vendí lo suficiente para pasar el cruce?».</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>En el Perú, la mayoría de empresas son <strong>mipymes</strong> (micro y pequeñas empresas): bodegas, pollerías, talleres y servicios. Para todas, el cálculo de costos, ingresos y beneficio es la herramienta básica de supervivencia. El Ministerio de la Producción y el Banco Central de Reserva del Perú difunden estudios sobre la competitividad de las empresas peruanas que muestran, entre otros factores, la importancia de registrar operaciones y conocer la estructura de costos. Cuando una empresa formaliza sus ventas con boletas y comprobantes, obtiene la información exacta que exigen las fórmulas de este tema.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura ofrece ejemplos de todos los tamaños. El puesto de emolientes del mercado compara cada mes sus vasos vendidos con su alquiler; el taller de cerámica de <strong>Chulucanas</strong> calcula cuántas piezas necesita vender para cubrir el horno y la arcilla; la cevichería de Máncora ajusta su menú según el ingreso por mesa; y la <strong>agroexportadora de mango</strong> planifica sus cajas de cosecha con el mismo punto de equilibrio que el puesto pequeño. El estudiante puede preguntar en un negocio cercano cuál es su costo fijo más pesado y cuál su costo variable: descubrirá que este tema es la contabilidad mínima de la vida económica real, y que sin boletas ni registros ese cálculo es imposible.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Ingreso, costo y beneficio del taller de cerámica</div>
+      <p>El taller de Chulucanas paga S/800 de costos fijos al mes; cada pieza le cuesta S/12 de insumos y la vende a S/20. En un mes vende 120 piezas. Calcula el ingreso total, el costo total y el beneficio.</p>
+      <ol class="procedimiento">
+        <li>Ingreso total: IT = P × Q = S/20 × 120 = S/2 400.</li>
+        <li>Costo variable: S/12 × 120 = S/1 440; costo total: CT = S/800 + S/1 440 = S/2 240.</li>
+        <li>Beneficio: B = IT − CT = S/2 400 − S/2 240 = S/160.</li>
+      </ol>
+      <p>Respuesta: IT S/2 400; CT S/2 240; beneficio S/160. El taller vendió más que su punto de equilibrio de 100 piezas.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Punto de equilibrio del puesto de emolientes</div>
+      <p>El puesto tiene costo fijo de S/300 al mes, costo variable de S/0.80 por vaso y precio de S/1.60. ¿Cuántos vasos debe vender al mes para no perder?</p>
+      <ol class="procedimiento">
+        <li>Margen de contribución: P − cvu = S/1.60 − S/0.80 = S/0.80 por vaso.</li>
+        <li>Punto de equilibrio: CF ÷ margen = S/300 ÷ S/0.80 = 375 vasos.</li>
+        <li>Comprobación: ingreso S/1.60 × 375 = S/600; costo total S/300 + S/0.80 × 375 = S/600.</li>
+      </ol>
+      <p>Respuesta: 375 vasos al mes: en ese nivel el ingreso total iguala al costo total (S/600) y el beneficio es cero.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Clasificar los costos de una agroexportadora</div>
+      <p>Clasifica cada costo de una agroexportadora de mango como fijo (F) o variable (V): (a) alquiler del almacén; (b) pago por caja cosechada; (c) sueldo mensual del administrador; (d) combustible de los camiones según los viajes; (e) seguro anual; (f) cajas y empaques de cada pedido.</p>
+      <ol class="procedimiento">
+        <li>(a) F: se paga aunque la cosecha varíe.</li>
+        <li>(b) V: depende de cuántas cajas se cosechen.</li>
+        <li>(c) F: sueldo mensual fijo del personal administrativo.</li>
+        <li>(d) V: crece con el número de viajes y toneladas.</li>
+        <li>(e) F: monto pactado por todo el año.</li>
+        <li>(f) V: solo se compra si hay pedidos que empacar.</li>
+      </ol>
+      <p>Respuesta: (a) F; (b) V; (c) F; (d) V; (e) F; (f) V. El criterio es siempre el mismo: ¿cambia con la cantidad producida o vendida?</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Qué pasa con el punto de equilibrio si baja el precio</div>
+      <p>El taller de cerámica del ejercicio 1 rebaja su precio de S/20 a S/18 para vender más, con los mismos costos (CF S/800; cvu S/12). ¿Cuál es su nuevo punto de equilibrio?</p>
+      <ol class="procedimiento">
+        <li>Nuevo margen de contribución: S/18 − S/12 = S/6 por pieza.</li>
+        <li>Nuevo punto de equilibrio: S/800 ÷ S/6 = 133.33; como no se vende una fracción, se redondea a 134 piezas.</li>
+        <li>Comparación: antes necesitaba 100 piezas; ahora necesita 134.</li>
+      </ol>
+      <p>Respuesta: 134 piezas: al bajar el precio el margen se reduce y el punto de equilibrio sube. Bajar precios exige revisar costos antes de decidir.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>Los costos fijos no cambian con la producción; los variables sí; el costo total es su suma y el costo medio se obtiene al dividir entre las unidades.</li>
+      <li>El ingreso total es el precio por la cantidad vendida; su registro con boletas es la base de todo cálculo serio.</li>
+      <li>El beneficio es la diferencia entre ingreso total y costo total; negativo significa pérdida; cero, punto de equilibrio.</li>
+      <li>El margen de contribución (precio − costo variable unitario) permite calcular el punto de equilibrio: costos fijos ÷ margen.</li>
+      <li>Las empresas piuranas —del puesto de emolientes a la agroexportadora— usan la misma lógica para decidir precios, metas de venta y gastos.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Empresa</td><td>Organización que combina factores productivos para producir y vender bienes o servicios.</td></tr>
+<tr><td>Costo de producción</td><td>Dinero que la empresa destina a producir sus bienes o servicios.</td></tr>
+<tr><td>Costo fijo</td><td>Costo que no cambia con la cantidad producida: alquiler, permiso, sueldos administrativos.</td></tr>
+<tr><td>Costo variable</td><td>Costo que sube o baja con la cantidad producida: insumos, materia prima, empaques.</td></tr>
+<tr><td>Costo total</td><td>Suma del costo fijo y el costo variable (CT = CF + CV).</td></tr>
+<tr><td>Costo medio</td><td>Costo total dividido entre la cantidad producida (CMe = CT ÷ Q).</td></tr>
+<tr><td>Costo marginal</td><td>Costo de producir una unidad adicional; se estudia a detalle en cursos avanzados.</td></tr>
+<tr><td>Ingreso</td><td>Dinero que entra a la empresa por sus ventas.</td></tr>
+<tr><td>Ingreso total</td><td>Precio multiplicado por la cantidad vendida (IT = P × Q).</td></tr>
+<tr><td>Ingreso medio</td><td>Ingreso por unidad vendida; coincide con el precio.</td></tr>
+<tr><td>Ingreso marginal</td><td>Ingreso que aporta la venta de una unidad adicional.</td></tr>
+<tr><td>Beneficio o utilidad</td><td>Diferencia entre el ingreso total y el costo total cuando el ingreso es mayor.</td></tr>
+<tr><td>Pérdida</td><td>Resultado negativo: el costo total supera al ingreso total.</td></tr>
+<tr><td>Punto de equilibrio</td><td>Cantidad en la que el ingreso total iguala al costo total: beneficio cero.</td></tr>
+<tr><td>Margen de contribución</td><td>Precio menos costo variable unitario: lo que aporta cada venta a cubrir los costos fijos.</td></tr>
+<tr><td>Mipyme</td><td>Micro y pequeña empresa; la mayoría de las empresas peruanas.</td></tr>
+<tr><td>Registro de operaciones</td><td>Anotación ordenada de ventas y costos con boletas y comprobantes.</td></tr>
+<tr><td>Rentabilidad</td><td>Capacidad de una empresa de generar beneficio respecto a lo invertido.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulo sobre los costos de producción.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre costos y decisiones de producción.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de costos, ingresos y resultados de la empresa.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de análisis de costos.</li>
+      <li>Ministerio de la Producción del Perú (PRODUCE). Material sobre las mipymes y su competitividad (referencia institucional general).</li>
+      <li>Banco Central de Reserva del Perú (BCRP). Informes sobre el desempeño de las empresas peruanas (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 04 de 2.º de secundaria: Costos, ingresos y beneficios empresariales. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
