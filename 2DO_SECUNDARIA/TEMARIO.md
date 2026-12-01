@@ -17,9 +17,9 @@ Cada tema dispone de una carpeta propia. El material del tema se divide en seis 
 | 01 | Evolución histórica del intercambio y las actividades económicas | `01_EVOLUCION_HISTORICA_DEL_INTERCAMBIO_Y_LAS_ACTIVIDADES_ECONOMICAS` | seis archivos creados y verificados (2026-12-01) |
 | 02 | Producción y factores productivos | `02_PRODUCCION_Y_FACTORES_PRODUCTIVOS` | seis archivos creados y verificados (2026-12-01) |
 | 03 | Empresa y empresario | `03_EMPRESA_Y_EMPRESARIO` | seis archivos creados y verificados (2026-12-01) |
-| 04 | Costos, ingresos y beneficios empresariales | `04_COSTOS_INGRESOS_Y_BENEFICIOS_EMPRESARIALES` | seis archivos (por crear) |
-| 05 | Mercado y sus elementos | `05_MERCADO_Y_SUS_ELEMENTOS` | seis archivos (por crear) |
-| 06 | Demanda | `06_DEMANDA` | seis archivos (por crear) |
+| 04 | Costos, ingresos y beneficios empresariales | `04_COSTOS_INGRESOS_Y_BENEFICIOS_EMPRESARIALES` | seis archivos creados y verificados (2026-12-01) |
+| 05 | Mercado y sus elementos | `05_MERCADO_Y_SUS_ELEMENTOS` | seis archivos creados y verificados (2026-12-01) |
+| 06 | Demanda | `06_DEMANDA` | seis archivos creados y verificados (2026-12-01) |
 | 07 | Oferta | `07_OFERTA` | seis archivos (por crear) |
 | 08 | Equilibrio de mercado | `08_EQUILIBRIO_DE_MERCADO` | seis archivos (por crear) |
 | 09 | Elasticidad de oferta y demanda | `09_ELASTICIDAD_DE_OFERTA_Y_DEMANDA` | seis archivos (por crear) |
@@ -30,4 +30,4 @@ Cada tema dispone de una carpeta propia. El material del tema se divide en seis 
 
 ## Observaciones del grado
 
-- Sin observaciones específicas de este grado al 2026-12-01. Los temas 01 a 03 cuentan con la estructura de seis archivos elaborada y verificada. Las observaciones generales sobre el temario están registradas en `docs/registro_de_avances.md` y requieren autorización del propietario antes de cualquier cambio.
+- Sin observaciones específicas de este grado al 2026-12-01. Los temas 01 a 06 cuentan con la estructura de seis archivos elaborada y verificada. Las observaciones generales sobre el temario están registradas en `docs/registro_de_avances.md` y requieren autorización del propietario antes de cualquier cambio.
