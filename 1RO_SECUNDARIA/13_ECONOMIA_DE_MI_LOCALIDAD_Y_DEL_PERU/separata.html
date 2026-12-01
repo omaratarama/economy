@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 13: Economía de mi localidad y del Perú — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 13 — Economía de mi localidad y del Perú (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 13: Economía de mi localidad y del Perú</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>Durante el año, la economía apareció en conceptos: necesidades, bienes, escasez, factores, agentes, proceso, intercambio, dinero, presupuesto y consumo. Este tema cierra el ciclo mostrando que todo eso ocurre en un lugar concreto: en la bodega de la esquina, en el Mercado Modelo, en la chacra del valle del Chira y en los puertos y ferias que conectan Piura con el Perú y con el mundo.</p>
+    <p>El estudiante aprenderá a leer su localidad con las herramientas del economista: reconocer las actividades económicas, ordenarlas por sectores, seguir la cadena que va de su barrio al país y entender por qué comprar local, formal y con boleta fortalece la economía de todos.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Reconocer las actividades económicas de su localidad y clasificarlas en los tres sectores.</li>
+      <li>Explicar la conexión entre la localidad y el país: mercado interno y exportaciones.</li>
+      <li>Comprender el PBI como la foto del valor de lo producido en el país en un año.</li>
+      <li>Valorar la formalidad, la boleta y el consumo local como prácticas que fortalecen la economía.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 La economía se ve en el barrio</h4>
+    <p>La economía no vive solo en los libros: está en la <strong>bodega</strong> que abre al alba, en la vendedora del <strong>mercado</strong> que pesa el mango, en el <strong>taller</strong> que repara bicicletas, en el <strong>transporte</strong> que mueve productos y personas, en la <strong>caja municipal</strong> que guarda el ahorro. Allí están los agentes económicos del tema 06 en acción: familias que consumen, empresas y comercios que producen y venden, y el Estado que construye pistas, vigila precios y recibe impuestos. Todo lo estudiado este año se puede observar caminando tres cuadras.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p>Las actividades económicas se agrupan en tres sectores: el <strong>primario</strong> obtiene recursos de la naturaleza (campo y mar); el <strong>secundario</strong> transforma materias primas en productos (industria, construcción, artesanía); el <strong>terciario</strong> presta servicios (comercio, transporte, banca, educación, salud).</p>
+    </div>
+    <h4>3.2 Los sectores económicos con ejemplos de Piura</h4>
+    <p>En el <strong>sector primario</strong> trabajan el agricultor del Bajo Piura que cosecha mango, el productor de limón del valle del Chira, el pescador de Paita y el ganadero de la sierra piurana. En el <strong>sector secundario</strong> está la planta que convierte el mango en nectarina y pulpa, la fábrica de sombreros, la construcción y los artesanos de Catacaos y Chulucanas que transforman plata, cuero y barro. En el <strong>terciario</strong> están la vendedora del Mercado Modelo, el transportista, el banco, la bodega, el hotel de Máncora y el propio colegio. Ningún sector vive solo: la nectarina necesita el mango (primario), la planta (secundario) y el mercado y el camión (terciario).</p>
+    <div class="caja ejemplo">
+      <div class="rotulo">Ejemplo</div>
+      <p>El mango piurano inicia su viaje en la chacra del Bajo Piura (primario), se procesa como pulpa y nectarina en la planta (secundario), viaja por el puerto de Paita y llega a mercados de Europa y América (exportación). Un producto de la chacra local termina en la mesa de otro país.</p>
+    </div>
+    <h4>3.3 De mi localidad al país: mercado interno y exportaciones</h4>
+    <p>El <strong>mercado interno</strong> es el intercambio dentro del Perú: la canasta que compra la familia, el fiado del barrio, la feria de la ciudad. Las <strong>exportaciones</strong> son las ventas al exterior; las <strong>importaciones</strong>, las compras al exterior. El Perú exporta cobre y otros minerales, café, espárragos y, desde Piura, mango, limón y fosfatos de Sechura que sirven de materia prima para fertilizantes. Exportar trae <strong>divisas</strong> (moneda extranjera) que pagan las compras del país y sostienen el empleo regional; el mercado interno mantiene el día a día de los comercios. Ambos se necesitan: el campo que exporta también vende al mercado local.</p>
+    <h4>3.4 El PBI en una línea</h4>
+    <p>El <strong>Producto Bruto Interno (PBI)</strong> es la "foto" del valor de lo que el país produce en un año: suma el valor de los bienes y servicios producidos por los tres sectores. Se estudia a fondo en 3.º de secundaria; aquí basta la idea central: cuando la producción crece, hay más empleo, más ingresos y más recursos para el presupuesto público; cuando cae, las familias lo sienten en el bolsillo. El PBI lo mide y publica el INEI, y sus movimientos los explica el BCRP.</p>
+    <div class="caja formula">
+      <div class="rotulo">Idea central del tema</div>
+      <p>La economía de mi localidad es una pieza de la economía del país: producir y vender más —en el mercado local o en la exportación— crea empleo e ingresos; comprar local, formal y con boleta mantiene la cadena activa.</p>
+    </div>
+    <h4>3.5 Participar en la economía local</h4>
+    <p>Cada compra es un voto económico: comprar en la <strong>bodega y el mercado del barrio</strong> sostiene el empleo vecinal; pedir la <strong>boleta</strong> formaliza el comercio y alimenta el presupuesto público; comprar en la <strong>feria de Catacaos</strong> protege el precio justo del artesano; exigir <strong>formalidad</strong> (registro, comprobantes) abre a los negocios el acceso al crédito y a los contratos. La <strong>informalidad</strong> parece más fácil, pero deja al negocio sin crédito ni protección y al Estado sin recursos para servicios. Participar en la economía local es, también, una decisión de consumo responsable como las del tema anterior.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. De mi barrio al Perú.</strong> La economía es una cadena: la familia compra en la bodega y el mercado del barrio; estos comercios se abastecen en la ciudad (Piura); la región produce en el campo, la fábrica y el servicio; y el país conecta el mercado interno con las exportaciones al mundo. Esquema ilustrativo elaborado para el tema.</figcaption>
+      <svg width="780" height="330" viewBox="0 0 780 330" role="img" aria-label="De mi barrio al Perú">
+        <defs>
+          <marker id="m13a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="18" y="40" width="165" height="92" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="100" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">MI BARRIO</text>
+        <text x="100" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">bodega, mercado,</text>
+        <text x="100" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">talleres y transporte</text>
+        <line x1="183" y1="86" x2="238" y2="86" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m13a)"/>
+        <rect x="240" y="40" width="165" height="92" rx="10" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="322" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">MI CIUDAD</text>
+        <text x="322" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Piura: comercios,</text>
+        <text x="322" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">bancos y servicios</text>
+        <line x1="405" y1="86" x2="460" y2="86" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m13a)"/>
+        <rect x="462" y="40" width="165" height="92" rx="10" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="544" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">MI REGIÓN</text>
+        <text x="544" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">campo, fábrica y</text>
+        <text x="544" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">servicios (sectores)</text>
+        <line x1="627" y1="86" x2="682" y2="86" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m13a)"/>
+        <rect x="640" y="122" width="128" height="0" fill="none"/>
+        <rect x="600" y="30" width="168" height="0" fill="none"/>
+        <rect x="620" y="40" width="148" height="92" rx="10" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="694" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">EL PERÚ</text>
+        <text x="694" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">mercado interno y</text>
+        <text x="694" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">exportaciones</text>
+        <rect x="60" y="180" width="660" height="70" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">El dinero y los productos recorren esta cadena todos los días</text>
+        <text x="390" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">la propina se gasta en la bodega; la bodega compra en el mercado; el mercado recibe del campo y de la fábrica; parte de esa producción viaja al mundo</text>
+        <text x="390" y="276" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">Cuando la economía local produce y vende más, suben el empleo y los ingresos de las familias.</text>
+        <text x="390" y="298" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">Comprar local y pedir la boleta mantiene la cadena activa y formal.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Los tres sectores económicos con ejemplos de Piura y del Perú</caption>
+<tr><th style="width:16%;">Sector</th><th style="width:28%;">Actividad</th><th style="width:28%;">Ejemplo de Piura</th><th style="width:28%;">Ejemplo del Perú</th></tr>
+<tr><td>Primario</td><td>Obtener recursos de la naturaleza</td><td>Mango del Bajo Piura, limón del Chira, pesca de Paita</td><td>Cobre de las minas, café de los valles</td></tr>
+<tr><td>Secundario</td><td>Transformar materias primas</td><td>Planta de nectarina, chape y filigrana de Catacaos, cerámica de Chulucanas</td><td>Fábrica de conservas, construcción</td></tr>
+<tr><td>Terciario</td><td>Prestar servicios</td><td>Mercado Modelo, transporte, caja municipal, turismo de Máncora</td><td>Banca, comercio, educación</td></tr>
+</table>
+
+    <h3>4. Clasificaciones y características</h3>
+<table class="datos">
+      <caption>Cuadro comparativo 2. Mercado interno y exportación</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Mercado interno</th><th style="width:38%;">Exportación</th></tr>
+<tr><td>¿A quién se vende?</td><td>A los peruanos, en el barrio y el país</td><td>A compradores de otros países</td></tr>
+<tr><td>Ejemplo regional</td><td>El mango vendido en el Mercado Modelo</td><td>La pulpa de mango que sale por Paita</td></tr>
+<tr><td>Moneda</td><td>Soles</td><td>Divisas (dólares, euros)</td></tr>
+<tr><td>¿Qué sostiene?</td><td>El día a día de los comercios locales</td><td>El ingreso de divisas y el empleo regional</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 3. Negocio formal y negocio informal</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Formal</th><th style="width:38%;">Informal</th></tr>
+<tr><td>Registro</td><td>Registrado ante las autoridades</td><td>Sin registro</td></tr>
+<tr><td>Comprobante</td><td>Emite boleta y factura</td><td>Rara vez emite comprobantes</td></tr>
+<tr><td>Acceso</td><td>Accede a crédito y contratos</td><td>Sin crédito ni protección legal</td></tr>
+<tr><td>Aporte</td><td>Impuestos que financian servicios</td><td>Sin aporte al presupuesto público</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 4. Lo que mi localidad da y recibe del país</caption>
+<tr><th style="width:30%;">Sentido</th><th style="width:70%;">Ejemplos</th></tr>
+<tr><td>La localidad aporta al país</td><td>Alimentos (mango, limón), fosfatos para la agricultura, artesanía con valor cultural, turismo, energía del subsuelo</td></tr>
+<tr><td>El país apoya a la localidad</td><td>Carreteras y puertos para salir al mercado, moneda única, presupuesto público para colegios y salud, protección del consumidor</td></tr>
+</table>
+
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Los tres sectores en una región como Piura.</strong> Barras ilustrativas de la participación en el empleo: primario (campo y mar) 35%, secundario (industria y construcción) 15% y terciario (comercio y servicios) 50%. Estructura de estudio para aprender a leer la economía regional; no es estadística oficial.</figcaption>
+      <svg width="700" height="320" viewBox="0 0 700 320" role="img" aria-label="Empleo por sectores económicos">
+        <line x1="70" y1="270" x2="640" y2="270" stroke="#20242c" stroke-width="1.6"/>
+        <line x1="70" y1="270" x2="70" y2="40" stroke="#20242c" stroke-width="1.6"/>
+        <text x="340" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" fill="#20242c">Participación en el empleo por sector (estructura ilustrativa de estudio)</text>
+        <text x="26" y="155" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" fill="#20242c" transform="rotate(-90 26 155)">Porcentaje</text>
+        <rect x="120" y="165" width="100" height="105" fill="#3c6e3c"/>
+        <text x="170" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">35%</text>
+        <text x="170" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Primario</text>
+        <rect x="300" y="225" width="100" height="45" fill="#7a1e1e"/>
+        <text x="350" y="218" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#7a1e1e">15%</text>
+        <text x="350" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Secundario</text>
+        <rect x="480" y="120" width="100" height="150" fill="#5b3d86"/>
+        <text x="530" y="113" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#5b3d86">50%</text>
+        <text x="530" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Terciario</text>
+        <text x="90" y="24" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">Escala ilustrativa: 1 cm ≈ 5%. Datos de estudio.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la estructura por sectores muestra dónde trabaja la gente de la región; en regiones como Piura, el campo y los servicios pesan mucho, y cada exportación del primario sostiene empleos del terciario como el transporte y el comercio.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El <strong>INEI</strong> mide y publica el PBI y las estadísticas por región; el <strong>BCRP</strong> explica su evolución y cuida la moneda única del país. El Perú exporta minerales, productos agrícolas y pesqueros a más de un centenar de destinos, y tiene acuerdos comerciales que abren mercados: por eso el mango piurano puede llegar a Europa. El presupuesto público —que estudiamos en el tema 10— se financia con los impuestos que recogen las ventas formales, y regresa a las regiones como colegios, pistas y salud. La economía peruana es la suma de economías locales como la de Piura: cada feria, chacra y taller del barrio son su base.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura es un aula de economía abierta: el <strong>mango</strong> del Bajo Piura y del valle del Chira y el <strong>limón piurano</strong> viajan frescos a los mercados internos y al exterior; los <strong>fosfatos de Sechura</strong> son materia prima para fertilizantes que siembran el campo del país; el subsuelo del noroeste aporta recursos energéticos; el <strong>turismo</strong> de Máncora y Cabo Blanco mueve hoteles, restaurantes y transporte; la <strong>filigrana y el chape de Catacaos</strong> y la <strong>cerámica de Chulucanas</strong> convierten la tradición en producto con valor; el <strong>Mercado Modelo</strong> y las bodegas del barrio muestran el terciario en su versión diaria. Y la <strong>Caja Piura</strong>, caja municipal nacida aquí, recuerda que la economía local también ahorrar. Cuando el estudiante compra local y pide boleta, sostiene esta cadena.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Clasificar actividades por sector</div>
+      <p>Clasifica por sector: (a) el pescador de Paita; (b) la planta procesadora de mango; (c) la vendedora del Mercado Modelo.</p>
+      <ol class="procedimiento">
+        <li>(a) Primario: obtiene el recurso del mar.</li>
+        <li>(b) Secundario: transforma la fruta en pulpa y nectarina.</li>
+        <li>(c) Terciario: presta el servicio de comercio.</li>
+      </ol>
+      <p>Respuesta: a — primario; b — secundario; c — terciario. La cadena necesita los tres.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — La cadena del mango</div>
+      <p>Ordena la cadena del mango e identifica el sector de cada eslabón: el consumidor extranjero, el productor, el exportador, la procesadora.</p>
+      <ol class="procedimiento">
+        <li>Productor (primario) → procesadora (secundario) → exportador (terciario: comercio exterior) → consumidor extranjero.</li>
+        <li>El valor del producto crece en cada paso: la fruta se convierte en pulpa y la pulpa viaja embalada.</li>
+        <li>El puerto de Paita es el punto de salida; las divisas regresan al país.</li>
+      </ol>
+      <p>Respuesta: productor → procesadora → exportador → consumidor extranjero; primario, secundario y terciario trabajando juntos.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Porcentaje en la feria escolar</div>
+      <p>En la feria económica del colegio hay 12 puestos; 3 venden productos del campo (fruta y hortalizas). ¿Qué porcentaje de los puestos representa al sector primario?</p>
+      <ol class="procedimiento">
+        <li>Fracción: 3 de 12 = 3/12.</li>
+        <li>Porcentaje: 3/12 × 100 = 25%.</li>
+      </ol>
+      <p>Respuesta: 25% de los puestos es primario; el resto reparte secundario (artesanías, preparaciones) y terciario (venta).</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Comprar local</div>
+      <p>Un estudiante puede comprar el mismo cuaderno en la bodega del barrio o caminar dos cuadras más hasta un gran establecimiento. ¿Qué ocurre en la economía local en cada caso?</p>
+      <ol class="procedimiento">
+        <li>En la bodega: el dinero queda en el barrio; la bodega reabastece su mercadería y mantiene empleo vecinal.</li>
+        <li>Pedir boleta en ambos casos: registra el gasto y alimenta el circuito tributario.</li>
+        <li>Comparar precio y calidad es consumo responsable: comprar local no significa pagar de más.</li>
+      </ol>
+      <p>Respuesta: comprar local mantiene el dinero circulando en la comunidad; la decisión responsable combina precio, calidad y efecto local.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La economía de cada día —bodega, mercado, taller, transporte— es la economía real de la localidad.</li>
+      <li>Las actividades se agrupan en tres sectores: primario (campo y mar), secundario (transformación) y terciario (servicios).</li>
+      <li>La localidad se conecta con el país por el mercado interno y con el mundo por las exportaciones, que traen divisas.</li>
+      <li>El PBI es la foto del valor de lo producido en el país en un año; crece cuando producen y venden más las localidades.</li>
+      <li>Comprar local, exigir formalidad y pedir boleta fortalecen la economía de la comunidad y del Perú.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+<table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+<tr><td>Sector primario</td><td>Actividades que obtienen recursos de la naturaleza: agricultura, ganadería, pesca, minería.</td></tr>
+<tr><td>Sector secundario</td><td>Actividades que transforman materias primas: industria, construcción, artesanía.</td></tr>
+<tr><td>Sector terciario</td><td>Actividades que prestan servicios: comercio, transporte, banca, educación, salud.</td></tr>
+<tr><td>Economía local</td><td>Las actividades económicas de la comunidad: barrio, distrito o región.</td></tr>
+<tr><td>Mercado interno</td><td>El intercambio de bienes y servicios dentro del país.</td></tr>
+<tr><td>Exportación</td><td>Venta de productos del país a compradores del exterior.</td></tr>
+<tr><td>Importación</td><td>Compra de productos del exterior por el país.</td></tr>
+<tr><td>Divisa</td><td>Moneda extranjera que ingresa al país por las exportaciones.</td></tr>
+<tr><td>PBI</td><td>Producto Bruto Interno: valor de los bienes y servicios producidos en el país en un año.</td></tr>
+<tr><td>INEI</td><td>Instituto Nacional de Estadística e Informática: mide y publica las estadísticas del Perú.</td></tr>
+<tr><td>BCRP</td><td>Banco Central de Reserva del Perú: cuida la estabilidad de la moneda.</td></tr>
+<tr><td>Cadena productiva</td><td>Los pasos que unen al productor con el consumidor final.</td></tr>
+<tr><td>Formalidad</td><td>Registrarse y emitir comprobantes conforme a las reglas.</td></tr>
+<tr><td>Informalidad</td><td>Operar sin registro ni comprobantes, sin acceso pleno a crédito y protección.</td></tr>
+<tr><td>Boleta</td><td>Comprobante de venta que respalda la compra y alimenta el circuito tributario.</td></tr>
+<tr><td>Consumo local</td><td>Comprar en el mercado y las ferias de la comunidad.</td></tr>
+<tr><td>Feria</td><td>Espacio de venta directa de productores y artesanos.</td></tr>
+<tr><td>Puerto</td><td>Punto de salida y llegada del comercio exterior, como Paita.</td></tr>
+</table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos de producción, sectores y comercio.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre especialización e intercambio.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de producción y crecimiento.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de cuentas nacionales y comercio exterior.</li>
+      <li>Instituto Nacional de Estadística e Informática (INEI). Publicaciones estadísticas del Perú y de la región Piura (referencia institucional general).</li>
+      <li>Banco Central de Reserva del Perú (BCRP). Informes de la economía regional Piura y material de educación económica (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 13 de 1.º de secundaria: Economía de mi localidad y del Perú. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
