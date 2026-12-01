@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 11: Presupuesto y ahorro — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 11 — Presupuesto y ahorro (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 11: Presupuesto y ahorro</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 11: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Qué harías con S/10 extra cada semana?" Concluir: gastarlos todos o reservar una parte es una decisión económica.<br>☐ Conectar con el tema anterior: ingresos − gastos = balance; hoy el balance positivo se convierte en ahorro.<br>☐ Anunciar el tema: presupuesto, ahorro y metas con monto, plazo y destino.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Pasos del presupuesto en la pizarra: ingresos, gastos por prioridad, balance previsto y ajuste.<br>☐ Dibujar la regla orientativa (separata, Figura 1): la mitad necesidades, un tercio deseos, una quinta parte ahorro.<br>☐ Subrayar: el presupuesto se revisa cada periodo comparándolo con el gasto real.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Definir el ahorro: la parte del ingreso que no se gasta; regla de oro: ahorrar primero.<br>☐ Metas de ahorro: monto, plazo y destino; ejemplos de corto, mediano y largo plazo de la sección.<br>☐ Calcular juntos: ahorro semanal S/6, meta S/48 → 8 semanas.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Alcancía frente a cuenta de ahorros: protección, interés y freno al impulso (Tabla 4).<br>☐ Interés simple en la pizarra: 200 × 0.02 × 4 = S/16; total S/216.<br>☐ Fondo de emergencia: reserva separada que solo se toca ante urgencias.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Obstáculos: gasto impulsivo, fiado sin registro, "ahorrar lo que sobra".<br>☐ Dibujar el ahorro acumulado (Figura 2 de este documento) y leer el cruce de la meta.<br>☐ Aplicar a Piura: Caja Piura, la caja escolar de enero y el ahorro de los artesanos de Catacaos.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: del plan a la meta.</strong> El presupuesto ordena los ingresos; los gastos se atienden por prioridad (primero necesidad, después deseo); la parte reservada se convierte en ahorro y el ahorro, con constancia, alcanza la meta definida con monto, plazo y destino. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="400" viewBox="0 0 780 400" role="img" aria-label="Mapa conceptual de presupuesto y ahorro">
+        <defs>
+          <marker id="m11c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="270" y="14" width="240" height="42" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="bold" fill="#3c6e3c">INGRESOS DEL PERIODO</text>
+        <line x1="390" y1="56" x2="390" y2="92" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m11c)"/>
+        <rect x="250" y="94" width="280" height="64" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="390" y="122" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#1f3a5f">PRESUPUESTO</text>
+        <text x="390" y="144" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">plan antes de gastar, revisado cada periodo</text>
+        <line x1="330" y1="158" x2="240" y2="196" stroke="#7a1e1e" stroke-width="1.8" marker-end="url(#m11c)"/>
+        <line x1="450" y1="158" x2="540" y2="196" stroke="#5b3d86" stroke-width="1.8" marker-end="url(#m11c)"/>
+        <rect x="40" y="198" width="280" height="86" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="180" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">GASTOS (por prioridad)</text>
+        <text x="180" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">primero: necesidad (canasta, luz, colegio)</text>
+        <text x="180" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">después: deseo (recreo, fiestas)</text>
+        <text x="180" y="272" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">fijos se reservan; variables se vigilan</text>
+        <rect x="460" y="198" width="280" height="56" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="600" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">AHORRO (se reserva primero)</text>
+        <text x="600" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">alcancía para empezar; cuenta para proteger</text>
+        <line x1="600" y1="254" x2="600" y2="286" stroke="#5b3d86" stroke-width="1.8" marker-end="url(#m11c)"/>
+        <rect x="470" y="288" width="260" height="50" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="600" y="308" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">META: monto · plazo · destino</text>
+        <text x="600" y="326" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">ahorro periódico × periodos = meta</text>
+        <line x1="180" y1="284" x2="300" y2="330" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m11c)"/>
+        <line x1="470" y1="340" x2="330" y2="340" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m11c)"/>
+        <rect x="100" y="316" width="230" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="215" y="336" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">BALANCE = ingresos − gastos</text>
+        <text x="215" y="354" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">positivo permite ahorrar; déficit se corrige con deseos</text>
+        <text x="390" y="388" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#4a5361">Interés simple = depósito × tasa × tiempo (para el ahorro en cuenta)</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar primero la caja del presupuesto y preguntar de dónde vienen los ingresos y a dónde deben ir primero; completar las ramas con participación de la sección. Encerrar "ahorro periódico × periodos" en un recuadro doble: es la operación que más se olvida al definir metas.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El ahorro acumulado, dibujado paso a paso.</strong> Cómo dibujarlo: (1) ejes: soles (vertical) y semanas (horizontal); (2) barras del acumulado: 7, 14, 21, 28, 35 y 42; (3) línea punteada de la meta (S/40); (4) leer el cruce: la meta se alcanza en la semana 6. Interpretación: la constancia vence al impulso. Datos de estudio.</figcaption>
+      <svg width="700" height="330" viewBox="0 0 700 330" role="img" aria-label="Ahorro acumulado para la pizarra">
+        <defs>
+          <marker id="m11d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="270" x2="640" y2="270" stroke="#20242c" stroke-width="1.6" marker-end="url(#m11d)"/>
+        <line x1="70" y1="270" x2="70" y2="40" stroke="#20242c" stroke-width="1.6" marker-end="url(#m11d)"/>
+        <text x="60" y="46" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">paso 1: ejes</text>
+        <text x="340" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Ahorro acumulado semana a semana (datos de estudio)</text>
+        <rect x="100" y="235" width="52" height="35" fill="#5b3d86"/>
+        <rect x="180" y="200" width="52" height="70" fill="#5b3d86"/>
+        <rect x="260" y="165" width="52" height="105" fill="#5b3d86"/>
+        <rect x="340" y="130" width="52" height="140" fill="#5b3d86"/>
+        <rect x="420" y="95" width="52" height="175" fill="#5b3d86"/>
+        <rect x="500" y="60" width="52" height="210" fill="#5b3d86"/>
+        <text x="126" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">7</text>
+        <text x="206" y="193" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">14</text>
+        <text x="286" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">21</text>
+        <text x="366" y="123" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">28</text>
+        <text x="446" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">35</text>
+        <text x="526" y="53" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">42</text>
+        <text x="126" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">paso 2: S1</text>
+        <text x="206" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">S2</text>
+        <text x="286" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">S3</text>
+        <text x="366" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">S4</text>
+        <text x="446" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">S5</text>
+        <text x="526" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">S6</text>
+        <line x1="70" y1="70" x2="640" y2="70" stroke="#8b97a8" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="640" y="65" text-anchor="end" font-family="Segoe UI, Arial" font-size="11" fill="#4a5361">paso 3: meta S/40</text>
+        <text x="90" y="322" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c">paso 4: el cruce ocurre en la semana 6 — leer la lección: constancia alcanza metas</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: hacer participar a la sección en cada suma (7, 14, 21…) y preguntar qué pasaría si el estudiante abandona el ahorro en la semana 2 (la línea de la meta nunca se cruza). Cerrar preguntando qué deseo recortarían para asegurar la semana siguiente.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Pasos del presupuesto (versión corta)</caption>
+<tr><th style="width:14%;">Paso</th><th style="width:86%;">Qué hacer</th></tr>
+<tr><td>1</td><td>Registrar los ingresos esperados del periodo.</td></tr>
+<tr><td>2</td><td>Listar los gastos: primero necesidades, después deseos.</td></tr>
+<tr><td>3</td><td>Calcular el balance previsto: ingresos − gastos.</td></tr>
+<tr><td>4</td><td>Separar el ahorro de la meta: ahorrar primero.</td></tr>
+<tr><td>5</td><td>Registrar y revisar cada periodo, y ajustar.</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 3. Metas de ahorro por horizonte (versión corta)</caption>
+<tr><th style="width:22%;">Horizonte</th><th style="width:30%;">Plazo</th><th style="width:48%;">Ejemplo</th></tr>
+<tr><td>Corto plazo</td><td>Días o semanas</td><td>Un cuaderno, un regalo</td></tr>
+<tr><td>Mediano plazo</td><td>Meses</td><td>La campaña escolar, un pasaje</td></tr>
+<tr><td>Largo plazo</td><td>Años</td><td>Los estudios superiores, un negocio</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 4. Alcancía y cuenta de ahorros (versión corta)</caption>
+<tr><th style="width:28%;">Aspecto</th><th style="width:36%;">Alcancía</th><th style="width:36%;">Cuenta de ahorros</th></tr>
+<tr><td>¿Protege?</td><td>Poco</td><td>Sí</td></tr>
+<tr><td>¿Genera interés?</td><td>No</td><td>Puede generarlo</td></tr>
+<tr><td>Uso</td><td>Iniciar el hábito</td><td>Metas medianas y largas, fondo de emergencia</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 5. La regla orientativa (versión corta)</caption>
+<tr><th style="width:26%;">Parte del ingreso</th><th style="width:22%;">Proporción</th><th style="width:52%;">Destino</th></tr>
+<tr><td>Necesidades</td><td>Cerca de la mitad</td><td>Canasta, luz y agua, colegio, salud</td></tr>
+<tr><td>Deseos</td><td>Un tercio</td><td>Recreo, fiestas, caprichos</td></tr>
+<tr><td>Ahorro</td><td>Una quinta parte</td><td>Metas e imprevistos: se separa primero</td></tr>
+</table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir la alcancía con la cuenta de ahorros. Corrección: la alcancía inicia el hábito; la cuenta protege y puede generar interés.</li>
+      <li>☐ Ahorrar lo que sobra. Corrección: ahorrar primero, al recibir el ingreso.</li>
+      <li>☐ Usar el fondo de emergencia para deseos. Corrección: el fondo solo se toca ante imprevistos reales.</li>
+      <li>☐ Definir metas sin plazo ni destino. Corrección: monto, plazo y destino permiten calcular el ahorro periódico.</li>
+      <li>☐ Olvidar registrar el fiado. Corrección: cada fiado es una deuda pendiente que compromete el presupuesto siguiente.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué meta de mediano plazo tendrías tú y cuánto necesitas ahorrar por semana?</li>
+      <li>☐ ¿Por qué el ahorro de S/6 semanal cruza la meta aunque parezca pequeño?</li>
+      <li>☐ ¿Qué conviene a una familia de vendedores del mercado: alcancía o cuenta? ¿Por qué?</li>
+      <li>☐ La caja para la campaña escolar de enero, ¿es fondo de emergencia o meta de ahorro? ¿Por qué?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Elaborar un presupuesto simple ordenado por prioridades y revisarlo cada periodo.</li>
+      <li>☐ Definir una meta de ahorro con monto, plazo y destino, y calcular el ahorro periódico.</li>
+      <li>☐ Calcular el ahorro acumulado y el interés simple básico: depósito × tasa × tiempo.</li>
+      <li>☐ Comparar la alcancía y la cuenta de ahorros y elegir según el plazo de la meta.</li>
+      <li>☐ Explicar el hábito de ahorrar primero y el uso correcto del fondo de emergencia.</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 11 de 1.º de secundaria: Presupuesto y ahorro. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

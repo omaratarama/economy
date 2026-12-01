@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 11: Presupuesto y ahorro — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 11 — Presupuesto y ahorro (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 11: Presupuesto y ahorro</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>En el tema anterior la familia aprendió a mirar su dinero: los ingresos que entran y los gastos que salen, con el balance como resultado. Este tema da el paso siguiente: <strong>planificar antes de gastar con el presupuesto</strong> y convertir el balance positivo en <strong>ahorro</strong>, es decir, en dinero reservado con un destino concreto. El ahorro no es lujo de gente con dinero sobrante: es una decisión que se practica desde la propina semanal hasta el presupuesto de la familia.</p>
+    <p>El tema cierra el ciclo del dinero personal que comenzó con los ingresos y gastos: registrar, planificar, ahorrar y alcanzar metas. Estas habilidades, unidas a los hábitos de consumo que se estudiarán después, forman la base de la educación financiera del estudiante preuniversitario.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Elaborar un presupuesto simple ordenado por prioridades y revisarlo cada periodo.</li>
+      <li>Definir metas de ahorro con monto, plazo y destino, y calcular el ahorro acumulado.</li>
+      <li>Comparar la alcancía y la cuenta de ahorros, y explicar qué es el interés simple.</li>
+      <li>Reconocer los obstáculos del ahorro y practicar el hábito de ahorrar primero.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 El presupuesto paso a paso</h4>
+    <p>El <strong>presupuesto</strong> es el plan de ingresos y gastos de un periodo (semana o mes), elaborado <strong>antes</strong> de gastar. Sus pasos son: registrar los ingresos esperados; listar los gastos de <strong>necesidad</strong> primero y los de <strong>deseo</strong> después; calcular el balance previsto (ingresos − gastos); y ajustar el plan hasta que sea viable. El presupuesto no termina al escribirlo: se compara cada semana con el registro real de gastos y se corrige. Un presupuesto que nunca se revisa es solo una promesa.</p>
+    <div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p>El presupuesto es el plan previo del dinero; el ahorro es la parte del ingreso que no se gasta y se reserva con un destino. Ambos se sostienen con el mismo registro: saber cuánto entra, cuánto sale y en qué se va.</p>
+    </div>
+    <h4>3.2 El ahorro: la parte que se reserva</h4>
+    <p><strong>Ahorrar</strong> es separar una parte del ingreso en lugar de gastarla. Sirve para tres fines: alcanzar <strong>metas</strong> (los útiles escolares, una bicicleta, los estudios), enfrentar <strong>imprevistos</strong> (una medicina, una reparación) y reunir <strong>capital</strong> para el futuro (empezar un pequeño negocio). Por eso el ahorro no es "lo que sobra": si se espera a ver qué sobra al final del mes, normalmente no sobra nada. La regla práctica es <strong>ahorrar primero</strong>: en cuanto entra el ingreso, se separa la parte del ahorro y se gasta el resto.</p>
+    <div class="caja ejemplo">
+      <div class="rotulo">Ejemplo</div>
+      <p>En una casa de Piura, la familia decide ahorrar S/20 cada mes desde septiembre para la campaña escolar de enero: la meta es S/100, con plazo de cinco meses y destino claro. Cuando llega enero, la caja de útiles está lista sin deudas y sin apuros.</p>
+    </div>
+    <h4>3.3 Metas de ahorro: monto, plazo y destino</h4>
+    <p>Una <strong>meta de ahorro</strong> completa responde tres preguntas: <strong>¿cuánto?</strong> (el monto total), <strong>¿para cuándo?</strong> (el plazo) y <strong>¿para qué?</strong> (el destino). Con esas tres respuestas se calcula el ahorro periódico: se divide el monto entre el número de semanas o meses del plazo. Las metas de <strong>corto plazo</strong> se cumplen en pocas semanas (un cuaderno, un regalo); las de <strong>mediano plazo</strong> toman algunos meses (la campaña escolar, un pasaje); las de <strong>largo plazo</strong> toman años (los estudios superiores), y enseñan que las metas grandes se construyen con pequeños depósitos constantes.</p>
+    <div class="caja formula">
+      <div class="rotulo">Fórmula del tema</div>
+      <p>Ahorro del periodo = ingresos − gastos. Ahorro acumulado = ahorro periódico × número de periodos. Interés simple = depósito × tasa × tiempo. Con estas tres operaciones se planifica el ahorro de la familia y del estudiante.</p>
+    </div>
+    <h4>3.4 ¿Dónde guardar el ahorro? Alcancía y cuenta de ahorros</h4>
+    <p>La <strong>alcancía</strong> enseña el hábito: es fácil, está a la vista y funciona para metas cortas; pero no protege el dinero, no genera interés y tienta a retirarlo. La <strong>cuenta de ahorros</strong> en una entidad financiera protege el dinero, puede generar <strong>interés</strong> (la ganancia que paga por los depósitos) y crea el hábito de los comprobantes; su retiro exige un esfuerzo mayor, lo que ayuda a no gastar por impulso. Para los imprevistos conviene un <strong>fondo de emergencia</strong>: un ahorro separado, solo para necesidades urgentes, que no se toca para deseos.</p>
+    <h4>3.5 Obstáculos del ahorro y hábitos que lo sostienen</h4>
+    <p>Los obstáculos más comunes son el <strong>gasto impulsivo</strong> (comprar sin planificación), el <strong>fiado sin registro</strong> (deudas que se olvidan) y la creencia de que el ahorro necesita montos grandes. Los hábitos que lo sostienen: ahorrar primero al recibir el ingreso; registrar cada gasto, incluso los pequeños; comparar precios antes de comprar; definir metas con monto, plazo y destino; y dejar el fondo de emergencia intacto mientras no haya emergencia. El ahorro es una rutina, no un acto de fuerza de voluntad.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La regla orientativa del presupuesto.</strong> Barras apiladas sobre un ingreso de S/1,000: cerca de la mitad para necesidades (S/500), un tercio para deseos (S/300) y una quinta parte para ahorro (S/200). La regla ayuda a empezar; cada familia la adapta a su realidad. Datos de estudio, no estadística oficial.</figcaption>
+      <svg width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="Regla orientativa del presupuesto">
+        <rect x="80" y="120" width="300" height="70" fill="#3c6e3c"/>
+        <rect x="380" y="120" width="180" height="70" fill="#7a1e1e"/>
+        <rect x="560" y="120" width="120" height="70" fill="#5b3d86"/>
+        <text x="230" y="105" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">Necesidades — S/500</text>
+        <text x="470" y="105" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">Deseos — S/300</text>
+        <text x="620" y="105" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">Ahorro — S/200</text>
+        <text x="230" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#ffffff">50%</text>
+        <text x="470" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#ffffff">30%</text>
+        <text x="620" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#ffffff">20%</text>
+        <text x="230" y="176" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#ffffff">canasta, luz, colegio</text>
+        <text x="470" y="176" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#ffffff">recreo, fiestas, caprichos</text>
+        <text x="620" y="176" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#ffffff">para metas e imprevistos</text>
+        <line x1="80" y1="205" x2="680" y2="205" stroke="#8b97a8" stroke-width="1.2"/>
+        <text x="80" y="225" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">Ingreso del periodo: S/1,000 (dato hipotético de estudio).</text>
+        <text x="380" y="248" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">La barra verde se atiende primero; la violeta se separa antes de gastar los deseos.</text>
+        <text x="380" y="270" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Si el ingreso cambia, los porcentajes se adaptan; el orden no.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Horizontes de las metas de ahorro</caption>
+<tr><th style="width:22%;">Horizonte</th><th style="width:24%;">Plazo típico</th><th style="width:28%;">Ejemplo del estudiante</th><th style="width:26%;">Qué exige</th></tr>
+<tr><td>Corto plazo</td><td>Días o semanas</td><td>Un cuaderno, un regalo de cumpleaños</td><td>Constancia inmediata y montos pequeños</td></tr>
+<tr><td>Mediano plazo</td><td>Meses</td><td>La campaña escolar de enero, un pasaje</td><td>Ahorro periódico y revisión mensual</td></tr>
+<tr><td>Largo plazo</td><td>Años</td><td>Los estudios superiores, un negocio propio</td><td>Paciencia, depósitos constantes e interés a favor</td></tr>
+</table>
+
+    <h3>4. Clasificaciones y características</h3>
+<table class="datos">
+      <caption>Cuadro comparativo 2. Alcancía y cuenta de ahorros</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Alcancía</th><th style="width:38%;">Cuenta de ahorros</th></tr>
+<tr><td>¿Protege el dinero?</td><td>Poco: está a la vista y se rompe fácil</td><td>Sí: la entidad financiera lo custodia</td></tr>
+<tr><td>¿Genera interés?</td><td>No</td><td>Puede generar interés sobre los depósitos</td></tr>
+<tr><td>¿Ayuda contra el impulso?</td><td>No: retirar es fácil y tentador</td><td>Sí: el retiro exige trámite y tiempo</td></tr>
+<tr><td>Uso recomendado</td><td>Iniciar el hábito y metas muy cortas</td><td>Metas de mediano y largo plazo, fondo de emergencia</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 3. Fuentes del ahorro familiar</caption>
+<tr><th style="width:24%;">Fuente</th><th style="width:40%;">¿Cómo funciona?</th><th style="width:36%;">Ejemplo</th></tr>
+<tr><td>Recortar deseos</td><td>Reducir gastos de deseo sin tocar las necesidades</td><td>Bajar las salidas de S/60 a S/40 al mes</td></tr>
+<tr><td>Comparar precios</td><td>Comprar igual por menos, liberando dinero</td><td>La canasta del mercado en lugar de otra opción</td></tr>
+<tr><td>Ingresos extra</td><td>Ventas o trabajos adicionales destinados al ahorro</td><td>La venta de repostería del fin de semana</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 4. Errores frecuentes al ahorrar y su corrección</caption>
+<tr><th style="width:30%;">Error</th><th style="width:32%;">Consecuencia</th><th style="width:38%;">Práctica correcta</th></tr>
+<tr><td>Ahorrar lo que sobra</td><td>Casi nunca sobra: el ahorro no ocurre</td><td>Ahorrar primero, al recibir el ingreso</td></tr>
+<tr><td>Meta sin plazo ni destino</td><td>El ahorro se dispersa y se abandona</td><td>Definir monto, plazo y destino</td></tr>
+<tr><td>Usar el fondo de emergencia en deseos</td><td>No hay reserva cuando llega la urgencia</td><td>Separar el fondo y tocarlo solo en emergencias</td></tr>
+<tr><td>Fiado sin registro</td><td>Deudas olvidadas que rompen el presupuesto</td><td>Anotar cada fiado con fecha y monto</td></tr>
+</table>
+
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El ahorro acumulado semana a semana.</strong> Un estudiante ahorra S/7 por semana; las barras muestran el acumulado (7, 14, 21, 28, 35 y 42) y la línea punteada marca la meta de S/40. La meta se cruza en la semana 6: la constancia alcanza objetivos que el impulso abandonaría. Datos de estudio, no estadística oficial.</figcaption>
+      <svg width="700" height="320" viewBox="0 0 700 320" role="img" aria-label="Ahorro acumulado semanal">
+        <line x1="70" y1="270" x2="640" y2="270" stroke="#20242c" stroke-width="1.6"/>
+        <line x1="70" y1="270" x2="70" y2="40" stroke="#20242c" stroke-width="1.6"/>
+        <text x="340" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" fill="#20242c">Ahorro acumulado del estudiante (datos hipotéticos)</text>
+        <text x="26" y="155" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" fill="#20242c" transform="rotate(-90 26 155)">Soles</text>
+        <rect x="100" y="235" width="60" height="35" fill="#5b3d86"/>
+        <rect x="180" y="200" width="60" height="70" fill="#5b3d86"/>
+        <rect x="260" y="165" width="60" height="105" fill="#5b3d86"/>
+        <rect x="340" y="130" width="60" height="140" fill="#5b3d86"/>
+        <rect x="420" y="95" width="60" height="175" fill="#5b3d86"/>
+        <rect x="500" y="60" width="60" height="210" fill="#5b3d86"/>
+        <text x="130" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">7</text>
+        <text x="210" y="193" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">14</text>
+        <text x="290" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">21</text>
+        <text x="370" y="123" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">28</text>
+        <text x="450" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">35</text>
+        <text x="530" y="53" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">42</text>
+        <text x="130" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Semana 1</text>
+        <text x="210" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Semana 2</text>
+        <text x="290" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Semana 3</text>
+        <text x="370" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Semana 4</text>
+        <text x="450" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Semana 5</text>
+        <text x="530" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Semana 6</text>
+        <line x1="70" y1="70" x2="640" y2="70" stroke="#8b97a8" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="636" y="65" text-anchor="end" font-family="Segoe UI, Arial" font-size="11" fill="#4a5361">meta: S/40</text>
+        <text x="90" y="30" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">Escala ilustrativa: 1 cm ≈ S/7. Datos de estudio.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: el ahorro acumulado crece por decisión constante, no por montos grandes; cada barra es pequeña, pero la serie completa cruza la meta. Esa es la lógica de las metas de largo plazo y también del fondo de emergencia.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>En el Perú, la educación financiera del BCRP y de la SBS enseña desde el colegio el hábito de planificar y ahorrar. Las cuentas de ahorro del sistema financiero protegen el dinero y pueden generar interés, y los depósitos cuentan con mecanismos de protección para los usuarios; guardar el dinero sin registro ni protección es más vulnerable a imprevistos y al gasto impulsivo. Las <strong>cajas municipales y rurales</strong> acercan el servicio a distritos donde los bancos llegan menos, y muchas familias usan el ahorro como <strong>capital</strong> para su pequeño negocio: el dinero guardado se convierte en mercadería, herramientas o mejoras del puesto. La regla de ahorrar primero funciona igual en el hogar, en el negocio y en el Estado, que también presupuesta antes de gastar.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura conoce el valor del ahorro con nombre propio: la <strong>Caja Piura</strong>, caja municipal nacida en esta región, sirve desde hace décadas a familias y pequeños comerciantes que guardan y hacen crecer su dinero. En los mercados de la ciudad, las vendedoras separan cada día una parte de la venta para la campaña escolar de enero; en Catacaos, los artesanos de la filigrana y del chape ahorran para comprar materiales y capital de trabajo. La temporada de lluvias recuerda la importancia del <strong>fondo de emergencia</strong>: una casa que guarda un pequeño reserve afronta mejor una reparación o un traslado. Para el estudiante, la práctica inmediata es la meta de la propina: definir monto, plazo y destino, y separar el ahorro el mismo día en que recibe el dinero.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Calcular el ahorro acumulado y el plazo</div>
+      <p>Un estudiante recibe S/20 de propina por semana y gasta S/14. Quiere reunir S/48 para un par de cuadernos especiales. ¿Cuánto ahorra por semana y en cuántas semanas alcanza la meta?</p>
+      <ol class="procedimiento">
+        <li>Ahorro semanal: 20 − 14 = S/6.</li>
+        <li>Plazo: 48 ÷ 6 = 8 semanas.</li>
+        <li>Comprobación: 6 × 8 = S/48.</li>
+      </ol>
+      <p>Respuesta: ahorra S/6 por semana y alcanza la meta en 8 semanas.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Aplicar la regla orientativa</div>
+      <p>Una familia tiene un ingreso mensual de S/900. Reparte con la regla orientativa: la mitad para necesidades, un tercio para deseos y una quinta parte para ahorro. Calcula cada parte.</p>
+      <ol class="procedimiento">
+        <li>Necesidades: 900 × 0.5 = S/450.</li>
+        <li>Deseos: 900 × 0.3 = S/270.</li>
+        <li>Ahorro: 900 × 0.2 = S/180.</li>
+        <li>Comprobación: 450 + 270 + 180 = S/900.</li>
+      </ol>
+      <p>Respuesta: S/450 de necesidades, S/270 de deseos y S/180 de ahorro; cada familia ajusta los porcentajes a su realidad.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Decidir dónde guardar</div>
+      <p>Un estudiante recibió S/120 de regalo y lo guardará durante seis meses para comprar una bicicleta usada. Su abuela le ofrece una alcancía; su tía le recomienda abrir una cuenta de ahorros. ¿Qué conviene y por qué?</p>
+      <ol class="procedimiento">
+        <li>Plazo de seis meses = mediano plazo: el dinero debe protegerse.</li>
+        <li>La alcancía está a la vista: tienta a gastar por impulso y no genera interés.</li>
+        <li>La cuenta protege el dinero, puede generar interés y el retiro exige tiempo: frena el impulso.</li>
+        <li>Complemento razonable: dejar una pequeña parte en casa para gastos menores.</li>
+      </ol>
+      <p>Respuesta: para un plazo de seis meses, la cuenta de ahorros protege la meta; la alcancía sirve para iniciar el hábito, no para cuidar metas de mediano plazo.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Calcular el interés simple</div>
+      <p>Una familia deposita S/200 en una cuenta que paga 2% de interés simple cada mes. Si no retira nada, ¿cuánto interés gana en 4 meses y cuánto tendrá?</p>
+      <ol class="procedimiento">
+        <li>Interés mensual: 200 × 0.02 = S/4.</li>
+        <li>Interés de 4 meses: 4 × 4 = S/16.</li>
+        <li>Total en la cuenta: 200 + 16 = S/216.</li>
+      </ol>
+      <p>Respuesta: gana S/16 de interés y termina con S/216; el interés premia la constancia del ahorro.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>El presupuesto planifica antes de gastar: registra ingresos, ordena gastos por prioridad y calcula el balance previsto.</li>
+      <li>El ahorro es la parte del ingreso que no se gasta; se practica ahorrando primero, no esperando lo que sobra.</li>
+      <li>Una meta de ahorro completa indica monto, plazo y destino; el acumulado se calcula multiplicando el ahorro periódico por el número de periodos.</li>
+      <li>La alcancía inicia el hábito; la cuenta de ahorros protege el dinero y puede generar interés simple: depósito × tasa × tiempo.</li>
+      <li>El fondo de emergencia, el registro de gastos y la comparación de precios sostienen el hábito frente al impulso y al fiado.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+<table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+<tr><td>Presupuesto</td><td>Plan de ingresos y gastos de un periodo, elaborado antes de gastar y revisado después.</td></tr>
+<tr><td>Ahorro</td><td>Parte del ingreso que no se gasta y se reserva con un destino.</td></tr>
+<tr><td>Ahorrar primero</td><td>Separar la parte del ahorro en cuanto entra el ingreso, antes de gastar el resto.</td></tr>
+<tr><td>Meta de ahorro</td><td>Objetivo definido con monto, plazo y destino.</td></tr>
+<tr><td>Horizonte de plazo</td><td>Tiempo previsto para alcanzar la meta: corto, mediano o largo plazo.</td></tr>
+<tr><td>Ahorro acumulado</td><td>Suma del ahorro periódico a lo largo de los periodos.</td></tr>
+<tr><td>Alcancía</td><td>Recipiente para guardar dinero en casa; inicia el hábito, pero no protege ni genera interés.</td></tr>
+<tr><td>Cuenta de ahorros</td><td>Depósito en una entidad financiera que protege el dinero y puede generar interés.</td></tr>
+<tr><td>Depósito</td><td>Dinero que se ingresa a una cuenta para guardarlo.</td></tr>
+<tr><td>Retiro</td><td>Salida de dinero de una cuenta.</td></tr>
+<tr><td>Interés</td><td>Ganancia que paga la entidad financiera por los depósitos guardados.</td></tr>
+<tr><td>Tasa de interés</td><td>Porcentaje que se aplica al depósito para calcular el interés.</td></tr>
+<tr><td>Interés simple</td><td>Interés que se calcula sobre el depósito inicial: depósito × tasa × tiempo.</td></tr>
+<tr><td>Fondo de emergencia</td><td>Ahorro separado y reservado solo para necesidades urgentes e imprevistas.</td></tr>
+<tr><td>Gasto impulsivo</td><td>Compra no planificada que responde a un deseo del momento.</td></tr>
+<tr><td>Fiado</td><td>Crédito informal del barrio o la bodega; exige registro para no olvidar la deuda.</td></tr>
+<tr><td>Capital</td><td>Dinero ahorrado que se destina a producir más ingresos, como un negocio.</td></tr>
+</table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos de ahorro e inversión y de decisiones intertemporales.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre ahorro, capital y decisiones racionales.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de decisiones de consumo y ahorro de las familias.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de consumo, ahorro e inversión.</li>
+      <li>Superintendencia de Banca, Seguros y AFP del Perú (SBS). Material educativo de educación financiera sobre cuentas de ahorro y protección del usuario (referencia institucional general).</li>
+      <li>Banco Central de Reserva del Perú (BCRP). Publicaciones de educación económica sobre presupuesto y ahorro (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 11 de 1.º de secundaria: Presupuesto y ahorro. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
