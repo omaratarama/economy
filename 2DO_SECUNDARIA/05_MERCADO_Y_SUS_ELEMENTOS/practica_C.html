@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 05: Mercado y sus elementos — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 05 — Mercado y sus elementos (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 05: Mercado y sus elementos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El precio es:</p>
+      <ul class="alternativas">
+        <li>A) la expresión monetaria del valor de un bien o servicio.</li>
+        <li>B) el nombre del vendedor del puesto.</li>
+        <li>C) el impuesto municipal de la feria.</li>
+        <li>D) la mercadería que queda al final del día.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> Un ejemplo de mercado de servicios es:</p>
+      <ul class="alternativas">
+        <li>A) la compra de mango al por mayor.</li>
+        <li>B) el corte de pelo en la peluquería.</li>
+        <li>C) el depósito a plazo fijo.</li>
+        <li>D) la cosecha almacenada en el almacén.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> El mercado donde se pagan sueldos a cambio del trabajo es el mercado de:</p>
+      <ul class="alternativas">
+        <li>A) bienes durables.</li>
+        <li>B) servicios municipales.</li>
+        <li>C) factores de producción.</li>
+        <li>D) monopolios regulados.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> Muchos vendedores que compiten con productos diferenciados describen:</p>
+      <ul class="alternativas">
+        <li>A) competencia monopolística.</li>
+        <li>B) competencia perfecta.</li>
+        <li>C) un mercado bursátil.</li>
+        <li>D) un monopolio regulado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> Que pocas empresas grandes compartan la telefonía móvil es:</p>
+      <ul class="alternativas">
+        <li>A) un oligopolio.</li>
+        <li>B) una competencia perfecta.</li>
+        <li>C) un mercado local.</li>
+        <li>D) un mercado virtual.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Un ejemplo de mercado local de Piura es:</p>
+      <ul class="alternativas">
+        <li>A) la venta de arándanos a Asia.</li>
+        <li>B) la emisión de la moneda nacional.</li>
+        <li>C) la feria dominical del distrito.</li>
+        <li>D) la bolsa de valores.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> La compra de pan en la panadería es una operación del mercado de:</p>
+      <ul class="alternativas">
+        <li>A) factores de producción.</li>
+        <li>B) seguros y créditos.</li>
+        <li>C) tarifas reguladas.</li>
+        <li>D) bienes y servicios.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La información de precios permite al comprador:</p>
+      <ul class="alternativas">
+        <li>A) fijar las tarifas del agua.</li>
+        <li>B) emitir billetes y monedas.</li>
+        <li>C) acuerdo con otros compradores para presionar.</li>
+        <li>D) comparar opciones y decidir mejor.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "Los oferentes entregan bienes y servicios a cambio de dinero." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "La compra de acciones pertenece al mercado de factores de producción." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El mercado internacional incluye la venta de productos a otros países." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Un monopolio regulado puede fijar cualquier precio sin vigilancia del Estado." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: La expresión monetaria del valor de un bien o servicio es el <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: El mercado donde se intercambian productos con otros países se llama mercado <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Demandante ( ) ( )</td><td>A. Depósitos y créditos.</td></tr><tr><td>2. Oferente ( ) ( )</td><td>B. Venta de productos al exterior.</td></tr><tr><td>3. Mercado financiero ( ) ( )</td><td>C. Quien compra y puede pagar.</td></tr><tr><td>4. Mercado de trabajo ( ) ( )</td><td>D. Contratación de trabajadores.</td></tr><tr><td>5. Mercado internacional ( ) ( )</td><td>E. Quien vende el bien o servicio.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa el mercado del queso fresco en tres distritos de Piura y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Distrito</th><th>Vendedores de queso fresco</th><th>Precio (S/ por kg)</th></tr>
+        <tr><td>Castilla</td><td>15 puestos</td><td>12.00</td></tr><tr><td>Catacaos</td><td>8 puestos</td><td>12.50</td></tr><tr><td>La Arena</td><td>4 puestos</td><td>13.00</td></tr>
+      </table>
+      <p>(a) ¿Dónde el precio es menor? (0.5) (b) ¿Qué relación notas entre el número de vendedores y el precio? (0.5) (c) ¿Por qué conviene que el comprador compare precios entre distritos? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Clasifica cada operación según lo que se intercambia y el espacio del mercado: (a) compra de chicha en la feria del distrito; (b) venta de espárragos a otro continente; (c) contratación de cosechadores para la campaña de mango; (d) crédito para ampliar un taller; (e) pedido de filigrana por internet; (f) alquiler de un puesto en el mercado central.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Frente a frente hay dos panaderías: una vende el mismo pan de siempre y compite por precio; la otra ofrece pan artesanal distinto y compite por diferenciación. (a) ¿A qué estructuras se acercan cada una? (1) (b) ¿Qué estrategias usa cada una para atraer clientes? (1) (c) ¿Quién gana con esta competencia y por qué? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Qué pasaría en el mercado del limón si todos los vendedores se pusieran de acuerdo para subir el precio?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué se dice que el mercado es una «conversación» entre compradores y vendedores?</p>    </div>
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (elementos y clasificación del mercado)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (precio e información)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (comprador informado)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>A</td><td>El precio es la expresión monetaria del valor de cada unidad.</td></tr><tr><td>2</td><td>B</td><td>El corte de pelo es un servicio; el mango es un bien y el depósito pertenece al mercado financiero.</td></tr><tr><td>3</td><td>C</td><td>El trabajo se contrata en el mercado de factores de producción.</td></tr><tr><td>4</td><td>A</td><td>Competencia monopolística: muchos vendedores, producto diferenciado.</td></tr><tr><td>5</td><td>B</td><td>Oligopolio: pocas empresas grandes comparten el mercado.</td></tr><tr><td>6</td><td>C</td><td>La feria dominical es un mercado local; la venta a Asia es internacional.</td></tr><tr><td>7</td><td>D</td><td>El pan es un bien: mercado de bienes y servicios.</td></tr><tr><td>8</td><td>D</td><td>Comparar precios y condiciones permite decidir mejor; fijar tarifas o emitir moneda no son funciones del comprador.</td></tr><tr><td>9</td><td>V</td><td>Los dos flujos del mercado: bienes hacia los demandantes, dinero hacia los oferentes.</td></tr><tr><td>10</td><td>F</td><td>Corrección: las acciones se compran y venden en el mercado financiero.</td></tr><tr><td>11</td><td>V</td><td>Mercado internacional: intercambio con otros países.</td></tr><tr><td>12</td><td>F</td><td>Corrección: la regulación existe precisamente para vigilar las tarifas y proteger al usuario.</td></tr><tr><td>13</td><td>precio</td><td>Expresión monetaria del valor.</td></tr><tr><td>14</td><td>internacional</td><td>Mercado internacional: intercambio con otros países.</td></tr><tr><td>15</td><td>1-C; 2-E; 3-A; 4-D; 5-B</td><td>Demandante (C), oferente (E), mercado financiero (A), mercado de trabajo (D), mercado internacional (B). Cada letra se usa una sola vez.</td></tr><tr><td>16</td><td>(a) Castilla, con S/12.00; (b) a más vendedores corresponde un precio menor; (c) porque la comparación revela dónde obtiene más valor por su dinero y presiona a los vendedores a ofrecer precios justos</td><td>(a) Primera fila. (b) Relación inversa entre vendedores y precio en la tabla. (c) La información permite decidir mejor; se admite cualquier explicación equivalente.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) mercado local de bienes; (b) mercado internacional de bienes; (c) mercado de factores (trabajo); (d) mercado financiero; (e) mercado virtual; (f) mercado de factores (capital e inmuebles). Cada clasificación vale 0.5.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) La primera se acerca a la competencia perfecta (producto igual, competencia por precio); la segunda, a la competencia monopolística (producto diferenciado). (b) La primera ajusta su precio y su costo; la segunda innova en recetas, presentación y atención. (c) El comprador gana: recibe opciones, precios razonables y mejor calidad; las panaderías que atienden bien también ganan clientes.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>El comprador perdería: pagaría más por el mismo producto sin poder comparar. Ese acuerdo contra la libre competencia es sancionado por INDECOPI; por eso se dice que la información, la comparación y las autoridades de competencia protegen el bolsillo del consumidor.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Porque en él las partes se comunican con precios, calidad y preferencias: el vendedor muestra y ajusta su oferta; el comprador compara, pregunta y decide. La «conversación» termina en precios y cantidades que cambian cada día según la escasez y la abundancia.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 05 de 2.º de secundaria: Mercado y sus elementos. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

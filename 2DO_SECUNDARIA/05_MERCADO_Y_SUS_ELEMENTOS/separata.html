@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 05: Mercado y sus elementos — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 05 — Mercado y sus elementos (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 05: Mercado y sus elementos</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema anterior terminó con una pregunta: ¿cuánto debe vender la empresa para superar su punto de equilibrio? Pero toda venta necesita algo más que un producto: necesita un <strong>mercado</strong> donde haya compradores. En 1.º de secundaria se visitó el mercado como el lugar donde la familia compra; en este tema se estudia el mercado como concepto económico: la organización que une a compradores y vendedores, y el espacio donde se forman los precios.</p>
+    <p>El mercado está en todas partes: en la plaza central de Piura, en la feria dominical, en la pollería de la esquina, en la contratación de un cosechador de mango, en el depósito que una familia abre en un banco y en el pedido que se hace por internet. Estudiar sus elementos y sus tipos permite entender cómo se coordinan millones de decisiones diarias sin que nadie las ordene.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar qué es el mercado desde la economía y identificar sus elementos: demandantes, oferentes, el bien o servicio y el precio.</li>
+      <li>Clasificar los mercados según lo que se intercambia, según la competencia y según el espacio en que operan.</li>
+      <li>Reconocer ejemplos de cada tipo de mercado en el Perú y en Piura, incluidos el mercado de trabajo y el mercado financiero.</li>
+      <li>Valorar la libre competencia, la comparación de precios y los cuidados al comprar en el mercado virtual.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 Qué es el mercado</h4>
+    <p>Desde la economía, el <strong>mercado</strong> es el conjunto de compradores y vendedores de un bien o servicio, y el proceso mediante el cual ambos intercambian libremente. La palabra no designa solo un lugar: la plaza central es un mercado, pero también lo son el mercado del limón que se anuncia por teléfono, el mercado de trabajo que se organiza en las entrevistas de empleo y el mercado virtual que funciona por internet. Lo que define al mercado no es el edificio, sino el <strong>intercambio</strong>: alguien ofrece, alguien demanda y ambos acuerdan un precio.</p>
+    <p>El mercado opera sin que una autoridad diga a cada puesto cuánto vender: cada vendedor observa lo que compran sus vecinos, cada comprador compara precios y el conjunto «descubre» precios que cambian con la escasez y la abundancia. Cuando el limón escasea, su precio sube y comunica a todos que conviene traer más limón; cuando abunda, el precio baja. Esa función de comunicación es la clave del tema.</p>
+    <h4>3.2 Los elementos del mercado</h4>
+    <p>El primer elemento son los <strong>demandantes</strong>: las personas, familias o empresas que desean comprar un bien o servicio y tienen capacidad de pago. El segundo son los <strong>oferentes</strong>: quienes producen o venden ese bien o servicio. El tercero es el <strong>bien o servicio</strong>: lo que se intercambia, sea un producto material (pan, limón, filigrana) o una actividad (un corte de pelo, un pasaje, una hora de trabajo). El cuarto es el <strong>precio</strong>: la expresión monetaria del valor, la cantidad de soles que se entrega por cada unidad.</p>
+    <p>Los dos flujos del mercado son opuestos: el dinero va de los demandantes a los oferentes, y los bienes y servicios van de los oferentes a los demandantes. Además del precio, el intercambio necesita <strong>información</strong> (saber qué se ofrece y a cuánto) y <strong>reglas</strong> (comprobantes de pago, garantías, leyes que protegen la competencia y al consumidor). Sin información ni reglas, el mercado pierde eficiencia y confianza.</p>
+    <h4>3.3 Tipos de mercado según lo que se intercambia</h4>
+    <p>El <strong>mercado de bienes y servicios</strong> es el más visible: allí se compran alimentos, ropa, transporte, entretenimiento y todos los productos que la familia usa a diario. El <strong>mercado de factores de producción</strong> es donde se contratan los recursos que la empresa necesita: el trabajo (que se paga con sueldos), la tierra o los locales (que se pagan con alquileres) y el capital (que se remunera con intereses). Cuando una agroexportadora contrata cosechadores para la campaña de mango, está operando en el mercado de trabajo, no en el de bienes.</p>
+    <p>El <strong>mercado financiero</strong> organiza el intercambio de dinero en el tiempo: allí se realizan los depósitos, los créditos, los seguros y la compra de acciones; en el Perú, la Bolsa de Valores de Lima es la referencia del mercado bursátil. Las tres clases conviven: la familia compra pan (bienes y servicios), trabaja y cobra sueldo (factores) y ahorra o pide crédito (financiero).</p>
+    <h4>3.4 Tipos de mercado según la competencia</h4>
+    <p>En la <strong>competencia perfecta</strong> participan muchos vendedores y compradores con un producto muy parecido: los precios entre puestos del mercado central casi no difieren, porque cualquier comprador puede comparar con el puesto de al lado. En la <strong>competencia monopolística</strong> también hay muchos vendedores, pero cada uno <strong>diferencia</strong> su producto: las pollerías, las bodegas y las cafeterías compiten con recetas, ambiente y marcas, y por eso cada una fija su propio precio.</p>
+    <p>En el <strong>oligopolio</strong> pocas empresas grandes comparten el mercado, como en la telefonía móvil o el gas doméstico en botellas: sus decisiones de precio y publicidad se vigilan mutuamente. En el <strong>monopolio</strong> hay un solo vendedor: es el caso de servicios como el agua potable o la distribución eléctrica de una ciudad, que se otorgan como concesión y se <strong>regulan</strong> para proteger al usuario. También se habla de monopolio estatal cuando solo el Estado puede realizar una actividad, como la emisión de la moneda nacional, que corresponde al Banco Central de Reserva del Perú.</p>
+    <h4>3.5 Tipos de mercado según el espacio</h4>
+    <p>Según el alcance geográfico, el mercado puede ser <strong>local</strong> (la feria dominical del distrito), <strong>regional</strong> (el comercio entre las provincias de Piura), <strong>nacional</strong> (una marca que vende en todo el país) o <strong>internacional</strong> (la agroexportación de mango y banano hacia otros continentes). A ellos se suma el <strong>mercado virtual o electrónico</strong>, que funciona por internet y que puede reunir compradores de cualquier lugar con oferentes locales.</p>
+    <p>El espacio amplía las oportunidades y también los riesgos: vender a otros países exige calidad y cumplimiento; comprar por internet exige verificar al vendedor, comparar precios, revisar garantías y guardar el comprobante. El mercado no desaparece porque no se vea al vendedor: solo cambia de forma, y el comprador informado sigue siendo el mejor protector de su propio bolsillo.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. El mercado y sus elementos.</strong> El mercado es el conjunto de compradores y vendedores que intercambian un bien o servicio; sus elementos son los demandantes, los oferentes, el bien o servicio y el precio, unidos por dos flujos opuestos: el dinero va de los demandantes a los oferentes y los bienes y servicios van en sentido contrario. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="310" viewBox="0 0 780 310" role="img" aria-label="El mercado y sus elementos">
+        <defs>
+          <marker id="m05a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="280" y="16" width="220" height="44" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="43" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">EL MERCADO</text>
+        <line x1="150" y1="60" x2="125" y2="106" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#m05a)"/>
+        <line x1="260" y1="60" x2="295" y2="106" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#m05a)"/>
+        <line x1="520" y1="60" x2="485" y2="106" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#m05a)"/>
+        <line x1="630" y1="60" x2="655" y2="106" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#m05a)"/>
+        <rect x="40" y="110" width="170" height="72" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="125" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">DEMANDANTES</text>
+        <text x="125" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">quienes desean comprar</text>
+        <text x="125" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">y pueden pagar</text>
+        <rect x="220" y="110" width="170" height="72" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="305" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#7a1e1e">OFERENTES</text>
+        <text x="305" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">quienes ofrecen el bien</text>
+        <text x="305" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">o servicio a la venta</text>
+        <rect x="400" y="110" width="170" height="72" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="485" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">BIEN O SERVICIO</text>
+        <text x="485" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">lo que se intercambia:</text>
+        <text x="485" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">pan, corte de pelo, trabajo</text>
+        <rect x="580" y="110" width="160" height="72" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="660" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#8a5a13">PRECIO</text>
+        <text x="660" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">expresión monetaria</text>
+        <text x="660" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">del valor</text>
+        <rect x="120" y="206" width="230" height="44" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.5"/>
+        <text x="235" y="226" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">DINERO →</text>
+        <text x="235" y="242" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">va de los demandantes a los oferentes</text>
+        <rect x="430" y="206" width="230" height="44" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.5"/>
+        <text x="545" y="226" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">← BIENES Y SERVICIOS</text>
+        <text x="545" y="242" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">van de los oferentes a los demandantes</text>
+        <text x="390" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">El precio comunica y coordina las decisiones de compradores y vendedores.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. El mercado como lugar y como proceso económico</caption>
+<tr><th style="width:22%;">Aspecto</th><th style="width:38%;">Mercado como lugar físico</th><th style="width:40%;">Mercado como proceso económico</th></tr>
+      <tr><td>Qué es</td><td>Espacio donde compradores y vendedores se encuentran: plaza, galería, feria.</td><td>Conjunto de compradores y vendedores que intercambian, estén donde estén.</td></tr>
+<tr><td>Ejemplo</td><td>El mercado central de Piura.</td><td>El pedido de filigrana que una artesana recibe por internet.</td></tr>
+<tr><td>Qué necesita</td><td>Un espacio y horarios.</td><td>Demandantes, oferentes, bien o servicio, precio, información y reglas.</td></tr>
+<tr><td>Cómo se mide</td><td>Por los puestos y las visitas.</td><td>Por las operaciones y los precios acordados.</td></tr>
+<tr><td>Alcance</td><td>Local, del barrio o del distrito.</td><td>Puede ser local, nacional o internacional, incluso virtual.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Elementos del mercado con ejemplos de Piura</caption>
+<tr><th style="width:20%;">Elemento</th><th style="width:40%;">Quién o qué es</th><th style="width:40%;">Ejemplo de Piura</th></tr>
+      <tr><td>Demandante</td><td>Persona, familia o empresa que desea comprar y puede pagar.</td><td>La familia que compra limón para el ceviche del domingo.</td></tr>
+<tr><td>Oferente</td><td>Quien produce o vende el bien o servicio.</td><td>La señora que vende limón en el mercado central.</td></tr>
+<tr><td>Bien o servicio</td><td>Lo que se intercambia: producto material o actividad.</td><td>Limón, filigrana de Catacaos, pasaje a Máncora.</td></tr>
+<tr><td>Precio</td><td>Expresión monetaria del valor de cada unidad.</td><td>«El limón está a S/4.50 el kilo».</td></tr>
+<tr><td>Dinero</td><td>Medio de cambio que permite el intercambio.</td><td>Efectivo, transferencia o billetera móvil.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Tipos de mercado según la competencia</caption>
+<tr><th style="width:24%;">Tipo</th><th style="width:40%;">Características</th><th style="width:36%;">Ejemplo peruano</th></tr>
+      <tr><td>Competencia perfecta</td><td>Muchos vendedores y compradores; producto parecido; precios parecidos.</td><td>Frutas y verduras del mercado central.</td></tr>
+<tr><td>Competencia monopolística</td><td>Muchos vendedores con producto diferenciado; cada uno fija su precio.</td><td>Pollerías, bodegas y cafeterías de la ciudad.</td></tr>
+<tr><td>Oligopolio</td><td>Pocas empresas grandes; publicidad intensa; se vigilan entre sí.</td><td>Telefonía móvil y gas doméstico en botellas.</td></tr>
+<tr><td>Monopolio</td><td>Un solo vendedor; suele regularse para proteger al usuario.</td><td>Agua potable y distribución eléctrica de una ciudad.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Tipos de mercado según lo que se intercambia y el espacio</caption>
+<tr><th style="width:26%;">Criterio</th><th style="width:28%;">Tipo</th><th style="width:46%;">Ejemplo</th></tr>
+      <tr><td>Por lo que se intercambia</td><td>Bienes y servicios</td><td>Compra de pan, corte de pelo, pasaje de bus.</td></tr>
+<tr><td>Por lo que se intercambia</td><td>Factores de producción</td><td>Sueldo del cosechador; alquiler de un local.</td></tr>
+<tr><td>Por lo que se intercambia</td><td>Financiero</td><td>Depósito a plazo; crédito; acciones en la Bolsa de Valores de Lima.</td></tr>
+<tr><td>Por el espacio</td><td>Local o regional</td><td>Feria dominical; comercio entre provincias de Piura.</td></tr>
+<tr><td>Por el espacio</td><td>Nacional</td><td>Marca de galletas que vende en todo el Perú.</td></tr>
+<tr><td>Por el espacio</td><td>Internacional</td><td>Agroexportación de mango y banano piuranos.</td></tr>
+<tr><td>Por el espacio</td><td>Virtual o electrónico</td><td>Pedido de artesanía por internet con entrega a domicilio.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Tipos de mercado según la competencia.</strong> La cantidad de vendedores y la diferencia entre sus productos determinan la estructura del mercado: desde la competencia perfecta, con muchos puestos que venden lo mismo, hasta el monopolio, con un solo proveedor regulado. Los dos tipos intermedios son los más comunes en las ciudades peruanas. Esquema didáctico con ejemplos de estudio, no estadística oficial.</figcaption>
+      <svg width="700" height="350" viewBox="0 0 700 350" role="img" aria-label="Tipos de mercado según la competencia">
+        <rect x="40" y="40" width="300" height="130" rx="9" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="190" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">COMPETENCIA PERFECTA</text>
+        <text x="190" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Muchos vendedores y compradores.</text>
+        <text x="190" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Producto parecido; precios parecidos.</text>
+        <text x="190" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">Ejemplo: frutas y verduras</text>
+        <text x="190" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">del mercado central</text>
+        <rect x="360" y="40" width="300" height="130" rx="9" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="510" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">COMPETENCIA MONOPOLÍSTICA</text>
+        <text x="510" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Muchos vendedores; producto diferenciado.</text>
+        <text x="510" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Cada uno fija su precio y su estilo.</text>
+        <text x="510" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#1f3a5f">Ejemplo: pollerías, bodegas,</text>
+        <text x="510" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#1f3a5f">peluquerías y cafeterías</text>
+        <rect x="40" y="190" width="300" height="130" rx="9" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="190" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#8a5a13">OLIGOPOLIO</text>
+        <text x="190" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Pocas empresas grandes comparten el mercado.</text>
+        <text x="190" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Promociones y publicidad intensa.</text>
+        <text x="190" y="280" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#8a5a13">Ejemplo: telefonía móvil</text>
+        <text x="190" y="298" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#8a5a13">y gas doméstico en botellas</text>
+        <rect x="360" y="190" width="300" height="130" rx="9" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="510" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">MONOPOLIO</text>
+        <text x="510" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Un solo vendedor, sin competencia directa.</text>
+        <text x="510" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Suele ser regulado por el Estado.</text>
+        <text x="510" y="280" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">Ejemplo: agua potable y distribución</text>
+        <text x="510" y="298" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">eléctrica de una ciudad (regulados)</text>
+        <text x="350" y="340" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Ejemplos de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: en la Figura 2, la diferencia entre los cuatro cuadros no está en el tamaño de los negocios sino en el <strong>número de vendedores</strong> y en la <strong>semejanza de sus productos</strong>. Con muchos puestos y productos parecidos, el comprador compara y los precios se igualan; con productos diferenciados, cada vendedor construye su propio precio; con pocas empresas, las decisiones de una afectan a las demás; y con un solo proveedor, la regulación del Estado es la que protege al usuario. Esta idea prepara el estudio de la demanda y de la oferta en los próximos temas.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El Perú muestra todos los tipos de mercado. El mercado central de Lima y los mercados de provincia se acercan a la competencia perfecta; la telefonía móvil opera como oligopolio; el agua potable y la distribución eléctrica se prestan como concesiones reguladas; la Bolsa de Valores de Lima organiza el mercado financiero y las agroexportadoras participan del mercado internacional. El <strong>INDECOPI</strong> protege la libre competencia y a los consumidores: sanciona los acuerdos entre empresas para subir precios y atiende reclamos cuando la información es engañosa. Conocer los tipos de mercado permite al consumidor entender qué esperar de cada uno: comparar en los mercados competitivos y revisar tarifas reguladas en los monopolios.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura ofrece un laboratorio completo. El <strong>mercado central</strong> y las ferias dominicales reúnen cientos de oferentes con productos parecidos; las <strong>pollerías y cafeterías</strong> compiten diferenciando sus menús; la <strong>filigrana de Catacaos</strong> se vende en el mercado local y, gracias a internet, en el mercado virtual e internacional; las <strong>agroexportadoras</strong> contratan cosechadores cada campaña (mercado de trabajo) y financian su operación con créditos (mercado financiero). El estudiante puede observar su distrito y clasificar cinco operaciones de la semana pasada según el tipo de mercado: la clasificación deja de ser teoría cuando aparece en la vida diaria, y cada operación comparada con boleta es una decisión mejor informada.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Identificar los elementos del mercado en una escena</div>
+      <p>Por la mañana, Rosa compra tamales en el puesto de la esquina: paga S/2.50 cada uno y el vendedor le entrega el pedido con boleta. Identifica los cuatro elementos del mercado presentes en la escena.</p>
+      <ol class="procedimiento">
+        <li>Demandante: Rosa y las demás personas que compran tamales y pueden pagarlos.</li>
+        <li>Oferente: la señora que prepara y vende los tamales.</li>
+        <li>Bien o servicio: el tamal, un bien material.</li>
+        <li>Precio: S/2.50 por unidad, acordado y registrado con boleta.</li>
+      </ol>
+      <p>Respuesta: Los cuatro elementos están presentes: demandante, oferente, bien y precio; la boleta añade la regla del registro.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Clasificar mercados según la competencia</div>
+      <p>Clasifica cada caso según la estructura de mercado: (a) los puestos de frutas del mercado central; (b) la telefonía móvil; (c) el agua potable de una ciudad; (d) las pollerías de la avenida principal.</p>
+      <ol class="procedimiento">
+        <li>(a) Muchos puestos con producto parecido y precios comparables: competencia perfecta.</li>
+        <li>(b) Pocas empresas grandes con publicidad intensa: oligopolio.</li>
+        <li>(c) Un único proveedor regulado: monopolio.</li>
+        <li>(d) Muchas pollerías que diferencian sus menús: competencia monopolística.</li>
+      </ol>
+      <p>Respuesta: (a) competencia perfecta; (b) oligopolio; (c) monopolio; (d) competencia monopolística.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Clasificar operaciones por lo que se intercambia</div>
+      <p>Clasifica cada operación: (a) compra de pan; (b) contratación de un cocinero; (c) depósito a plazo fijo; (d) alquiler de un local; (e) corte de pelo; (f) compra de acciones en la Bolsa de Valores de Lima.</p>
+      <ol class="procedimiento">
+        <li>(a) Mercado de bienes y servicios.</li>
+        <li>(b) Mercado de factores: trabajo.</li>
+        <li>(c) Mercado financiero.</li>
+        <li>(d) Mercado de factores: capital e inmuebles.</li>
+        <li>(e) Mercado de servicios.</li>
+        <li>(f) Mercado financiero.</li>
+      </ol>
+      <p>Respuesta: (a) bienes y servicios; (b) y (d) factores de producción; (c) y (f) financiero; (e) servicios. La clasificación depende de qué se intercambia, no del tamaño de la operación.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Razonar sobre precios parecidos y distintos</div>
+      <p>¿Por qué en el mercado de frutas los precios entre puestos son casi iguales y en la telefonía móvil cada empresa ofrece planes y promociones distintas?</p>
+      <ol class="procedimiento">
+        <li>En las frutas hay muchos vendedores con el mismo producto: el comprador compara al instante y el puesto más caro pierde clientes.</li>
+        <li>En la telefonía hay pocas empresas (oligopolio) que además diferencian sus planes: minutos, datos, redes.</li>
+        <li>Por eso en la fruta el precio se «iguala» y en la telefonía se diferencian ofertas y promociones.</li>
+      </ol>
+      <p>Respuesta: La estructura del mercado decide: producto homogéneo y muchos vendedores llevan a precios parecidos; pocos vendedores y producto diferenciado llevan a ofertas distintas.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>El mercado es el conjunto de compradores y vendedores que intercambian; no exige un edificio, exige intercambio.</li>
+      <li>Sus elementos son los demandantes, los oferentes, el bien o servicio y el precio, unidos por los flujos de dinero y de bienes.</li>
+      <li>Según lo que se intercambia, hay mercados de bienes y servicios, de factores de producción y financieros.</li>
+      <li>Según la competencia, hay competencia perfecta, competencia monopolística, oligopolio y monopolio (con frecuencia regulado).</li>
+      <li>Según el espacio, el mercado puede ser local, regional, nacional, internacional o virtual; Piura muestra ejemplos de todos.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Mercado</td><td>Conjunto de compradores y vendedores que intercambian un bien o servicio.</td></tr>
+<tr><td>Demandante</td><td>Persona, familia o empresa que desea comprar y tiene capacidad de pago.</td></tr>
+<tr><td>Oferente</td><td>Persona o empresa que ofrece un bien o servicio a la venta.</td></tr>
+<tr><td>Bien</td><td>Producto material que se intercambia: pan, limón, filigrana.</td></tr>
+<tr><td>Servicio</td><td>Actividad que atiende necesidades sin producir bienes materiales.</td></tr>
+<tr><td>Precio</td><td>Expresión monetaria del valor de un bien o servicio.</td></tr>
+<tr><td>Dinero</td><td>Medio de cambio aceptado por todos: moneda, billete, transferencia.</td></tr>
+<tr><td>Mercado de bienes y servicios</td><td>Mercado donde se compran productos y actividades de uso diario.</td></tr>
+<tr><td>Mercado de factores</td><td>Mercado donde se contratan el trabajo, la tierra y el capital.</td></tr>
+<tr><td>Mercado financiero</td><td>Mercado donde se intercambian depósitos, créditos, seguros y acciones.</td></tr>
+<tr><td>Competencia perfecta</td><td>Muchos vendedores con producto parecido y precios comparables.</td></tr>
+<tr><td>Competencia monopolística</td><td>Muchos vendedores que diferencian su producto y fijan su precio.</td></tr>
+<tr><td>Oligopolio</td><td>Pocas empresas grandes comparten el mercado.</td></tr>
+<tr><td>Monopolio</td><td>Un solo vendedor; con frecuencia es una concesión regulada por el Estado.</td></tr>
+<tr><td>Mercado local</td><td>Mercado del barrio, distrito o provincia.</td></tr>
+<tr><td>Mercado internacional</td><td>Intercambio de bienes y servicios con otros países.</td></tr>
+<tr><td>Mercado virtual</td><td>Mercado que opera por internet.</td></tr>
+<tr><td>INDECOPI</td><td>Entidad peruana que protege la libre competencia y a los consumidores.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos sobre las fuerzas del mercado y la organización de la industria.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre mercados, precios y competencia.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de demanda y oferta y de estructuras de mercado.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos sobre el mercado y la competencia.</li>
+      <li>INDECOPI. Material educativo sobre libre competencia y protección al consumidor (referencia institucional general).</li>
+      <li>Banco Central de Reserva del Perú (BCRP). Publicaciones sobre el funcionamiento de la economía peruana (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 05 de 2.º de secundaria: Mercado y sus elementos. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
