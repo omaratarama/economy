@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 06: Demanda — cuestionario de estudio, con solucionario del docente</title>
+<!--
+  ================================================================================
+  TEMA 06 — Demanda (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: cuestionario de estudio, con solucionario del docente
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Cuestionario de estudio del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Demanda</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte" id="parte2">
+    <h2 class="parte-titulo">CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la zona docente de este mismo archivo.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B y C), aplicación (bloques C y D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> La demanda es:</p>
+      <ul class="alternativas">
+        <li>A) el dinero que la empresa gasta en insumos.</li>
+        <li>B) la cantidad de bienes disponibles en el mercado.</li>
+        <li>C) la cantidad que los consumidores están dispuestos y en capacidad de comprar a los distintos precios.</li>
+        <li>D) el precio que fija el vendedor cada día.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> Según la ley de la demanda, si el precio de un bien sube y lo demás se mantiene, la cantidad demandada:</p>
+      <ul class="alternativas">
+        <li>A) aumenta.</li>
+        <li>B) disminuye.</li>
+        <li>C) no cambia nunca.</li>
+        <li>D) se duplica siempre.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> La curva de demanda se dibuja con pendiente:</p>
+      <ul class="alternativas">
+        <li>A) positiva: sube de izquierda a derecha.</li>
+        <li>B) horizontal: siempre igual.</li>
+        <li>C) variable según la moda.</li>
+        <li>D) negativa: baja de izquierda a derecha.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> «Cantidad demandada» se refiere a:</p>
+      <ul class="alternativas">
+        <li>A) la cantidad que se compraría a un precio determinado.</li>
+        <li>B) el dinero total del bolsillo.</li>
+        <li>C) la producción total de la empresa.</li>
+        <li>D) la suma de todos los precios.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> Un bien sustituto del café es:</p>
+      <ul class="alternativas">
+        <li>A) la cocina a gas.</li>
+        <li>B) el plan de datos del celular.</li>
+        <li>C) el té.</li>
+        <li>D) la taza de cerámica.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> Un bien complementario del gas doméstico es:</p>
+      <ul class="alternativas">
+        <li>A) la cocina a gas.</li>
+        <li>B) el balón de fútbol.</li>
+        <li>C) la margarina.</li>
+        <li>D) el abrigo de la sierra.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> Si al subir el ingreso la familia compra más fruta a cualquier precio, la fruta es:</p>
+      <ul class="alternativas">
+        <li>A) un bien inferior.</li>
+        <li>B) un bien normal.</li>
+        <li>C) un bien de lujo prohibido.</li>
+        <li>D) un bien no demandado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> La moda y la publicidad influyen sobre:</p>
+      <ul class="alternativas">
+        <li>A) el costo fijo de la empresa.</li>
+        <li>B) la emisión de la moneda.</li>
+        <li>C) las tarifas reguladas.</li>
+        <li>D) los gustos y preferencias de los consumidores.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> Si la familia espera que el precio del arroz suba la próxima semana:</p>
+      <ul class="alternativas">
+        <li>A) deja de comer arroz para siempre.</li>
+        <li>B) fija el precio oficial del arroz.</li>
+        <li>C) puede comprar más hoy: actúan las expectativas.</li>
+        <li>D) es indiferente al precio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> La llegada de turistas a Máncora en vacaciones:</p>
+      <ul class="alternativas">
+        <li>A) reduce la demanda de helados.</li>
+        <li>B) aumenta la demanda de helados: hay más consumidores.</li>
+        <li>C) no afecta la demanda de nada.</li>
+        <li>D) fija los precios de la playa.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> Que el precio del helado pase de S/3.00 a S/4.00 y se compren menos vasos es:</p>
+      <ul class="alternativas">
+        <li>A) un movimiento a lo largo de la curva.</li>
+        <li>B) un desplazamiento de toda la curva.</li>
+        <li>C) un cambio de determinante.</li>
+        <li>D) una nueva demanda de mercado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> Que suba el ingreso y se compre más jugo a cualquier precio es:</p>
+      <ul class="alternativas">
+        <li>A) un movimiento sobre la curva.</li>
+        <li>B) un cambio de cantidad demandada.</li>
+        <li>C) una modificación del precio del jugo.</li>
+        <li>D) un desplazamiento de toda la curva hacia la derecha.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> La suma de las demandas de todos los consumidores se llama:</p>
+      <ul class="alternativas">
+        <li>A) demanda individual.</li>
+        <li>B) escala de demanda.</li>
+        <li>C) demanda de mercado.</li>
+        <li>D) oferta agregada.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> Las dos condiciones de la demanda real son:</p>
+      <ul class="alternativas">
+        <li>A) crédito y descuento.</li>
+        <li>B) deseo del bien y capacidad de pago.</li>
+        <li>C) publicidad y moda.</li>
+        <li>D) precio bajo y garantía.</li>
+      </ul>
+    </div>
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>La demanda exige desear el bien y, además, poder pagarlo.</td><td></td><td></td></tr><tr><td>2</td><td>Según la ley de la demanda, si el precio sube la cantidad demandada aumenta.</td><td></td><td></td></tr><tr><td>3</td><td>La curva de demanda tiene pendiente negativa.</td><td></td><td></td></tr><tr><td>4</td><td>La mantequilla y la margarina son bienes complementarios.</td><td></td><td></td></tr><tr><td>5</td><td>Si sube el precio del celular, la demanda de planes de datos puede disminuir.</td><td></td><td></td></tr><tr><td>6</td><td>Los gustos y preferencias son un determinante de la demanda.</td><td></td><td></td></tr><tr><td>7</td><td>Un cambio del precio del bien desplaza toda la curva de demanda.</td><td></td><td></td></tr><tr><td>8</td><td>La demanda de mercado es la suma de las demandas individuales.</td><td></td><td></td></tr>
+    </table>
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> La relación inversa entre el precio y la cantidad demandada se llama ley de la <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>2.</strong> La cantidad que se compraría a un precio determinado es la cantidad <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>3.</strong> El bien que se usa en lugar de otro cuando su precio sube es un bien <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>4.</strong> El bien que se consume junto con otro es un bien <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>5.</strong> La expresión que indica «todo lo demás se mantiene constante» es <span class="linea-respuesta">&nbsp;</span> paribus.</p>
+      <p><strong>6.</strong> La suma de las demandas individuales se llama demanda de <span class="linea-respuesta">&nbsp;</span>.</p>
+      
+    </div>
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Ley de la demanda ( ) ( )</td><td>A. Relación inversa entre precio y cantidad demandada.</td></tr><tr><td>2. Bien sustituto ( ) ( )</td><td>B. Se consume junto con otro bien.</td></tr><tr><td>3. Bien complementario ( ) ( )</td><td>C. Anticipación del precio futuro.</td></tr><tr><td>4. Bien normal ( ) ( )</td><td>D. Se usa en lugar de otro bien.</td></tr><tr><td>5. Expectativas ( ) ( )</td><td>E. Suma de las demandas individuales.</td></tr><tr><td>6. Demanda de mercado ( ) ( )</td><td>F. Su demanda sube cuando sube el ingreso.</td></tr>
+    </table>
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos de estudio.)</p>
+    <table class="datos">
+      <caption>Tabla 1. Ventas semanales de un quiosco de helados en Máncora (datos de estudio)</caption>
+<tr><th>Temporada</th><th>Precio (S/ por vaso)</th><th>Vasos vendidos por semana</th></tr>
+      <tr><td>Verano</td><td>3.00</td><td>300</td></tr>
+<tr><td>Invierno</td><td>3.00</td><td>120</td></tr>
+<tr><td>Verano</td><td>4.00</td><td>180</td></tr>
+<tr><td>Invierno</td><td>4.00</td><td>60</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Con el mismo precio de S/3.00, ¿qué temporada vende más y qué determinante explica la diferencia?</p>
+
+      <p><strong>2.</strong> En verano, el paso de S/3.00 a S/4.00 reduce las ventas de 300 a 180 vasos. ¿Qué muestra ese cambio?</p>
+
+      <p><strong>3.</strong> ¿Qué comparación de la tabla representa un desplazamiento de la curva y por qué?</p>
+
+      <p><strong>4.</strong> Si se espera la llegada de más turistas la próxima semana, ¿qué se espera de la demanda?</p>
+      
+    </div>
+    <h3>Bloque F. Ejercicios, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica el problema económico, las alternativas y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> (Leer) Con la escala del limón de la separata (S/3.00→2 kg; S/2.50→4; S/2.00→6; S/1.50→8; S/1.00→10), ¿cuántos kilos se demandan a S/2.50 y a S/1.50? ¿Qué ley se confirma?</p>
+
+      <p><strong>2.</strong> (Clasificar) Clasifica cada hecho como movimiento a lo largo de la curva o desplazamiento: (a) el precio del jugo sube y se compran menos vasos; (b) sube el ingreso y se compra más fruta a cualquier precio; (c) una moda aumenta el gusto por los gorros; (d) se espera que el gas suba y se compran más balones hoy.</p>
+
+      <p><strong>3.</strong> (Caso) El vendedor de emolientes de la esquina baja su precio de S/1.60 a S/1.20 en invierno. ¿Qué muestra la ley de la demanda?, ¿cambia la cantidad demandada o la demanda?, ¿qué determinante podría además aumentar sus ventas?</p>
+
+      <p><strong>4.</strong> (Razonar) ¿Por qué el efecto del ingreso ayuda a explicar la ley de la demanda?</p>
+
+      <p><strong>5.</strong> (Diferenciar) Diferencia bien sustituto y bien complementario con ejemplos peruanos y explica qué le pasa a la demanda de cada uno cuando sube el precio del bien relacionado.</p>
+
+      <p><strong>6.</strong> (Concluir) Redacta una conclusión de tres a cuatro líneas sobre por qué entender la demanda ayuda a las familias y a los negocios a decidir mejor.</p>
+      
+    </div>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario del cuestionario de estudio, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. Incluye además el registro global de distribución de claves y observaciones para el docente sobre la aplicación de las prácticas calificadas del tema (practica_A.html, practica_B.html y practica_C.html). No se presenta únicamente una lista de letras.
+
+    <h3>A. Solucionario del cuestionario de estudio</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>C</td><td>La demanda es: La respuesta correcta es «la cantidad que los consumidores están dispuestos y en capacidad de comprar a los distintos precios.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-2</td><td>B</td><td>Según la ley de la demanda, si el precio de un bien sube y lo demás se mantiene, la cantidad demandada: La respuesta correcta es «disminuye.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-3</td><td>D</td><td>La curva de demanda se dibuja con pendiente: La respuesta correcta es «negativa: baja de izquierda a derecha.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-4</td><td>A</td><td>«Cantidad demandada» se refiere a: La respuesta correcta es «la cantidad que se compraría a un precio determinado.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-5</td><td>C</td><td>Un bien sustituto del café es: La respuesta correcta es «el té.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-6</td><td>A</td><td>Un bien complementario del gas doméstico es: La respuesta correcta es «la cocina a gas.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-7</td><td>B</td><td>Si al subir el ingreso la familia compra más fruta a cualquier precio, la fruta es: La respuesta correcta es «un bien normal.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-8</td><td>D</td><td>La moda y la publicidad influyen sobre: La respuesta correcta es «los gustos y preferencias de los consumidores.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-9</td><td>C</td><td>Si la familia espera que el precio del arroz suba la próxima semana: La respuesta correcta es «puede comprar más hoy: actúan las expectativas.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-10</td><td>B</td><td>La llegada de turistas a Máncora en vacaciones: La respuesta correcta es «aumenta la demanda de helados: hay más consumidores.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-11</td><td>A</td><td>Que el precio del helado pase de S/3.00 a S/4.00 y se compren menos vasos es: La respuesta correcta es «un movimiento a lo largo de la curva.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-12</td><td>D</td><td>Que suba el ingreso y se compre más jugo a cualquier precio es: La respuesta correcta es «un desplazamiento de toda la curva hacia la derecha.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-13</td><td>C</td><td>La suma de las demandas de todos los consumidores se llama: La respuesta correcta es «demanda de mercado.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-14</td><td>B</td><td>Las dos condiciones de la demanda real son: La respuesta correcta es «deseo del bien y capacidad de pago.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>B-1</td><td>V</td><td>Las dos condiciones de la demanda: deseo y capacidad de pago.</td></tr><tr><td>B-2</td><td>F</td><td>La relación es inversa. Corrección: si el precio sube, la cantidad demandada disminuye.</td></tr><tr><td>B-3</td><td>V</td><td>La curva de demanda baja de izquierda a derecha: relación inversa.</td></tr><tr><td>B-4</td><td>F</td><td>Cumplen la misma función. Corrección: mantequilla y margarina son bienes sustitutos.</td></tr><tr><td>B-5</td><td>V</td><td>Son complementarios: si el precio del celular sube, se demandan menos planes.</td></tr><tr><td>B-6</td><td>V</td><td>La moda, la publicidad y las costumbres mueven la demanda completa.</td></tr><tr><td>B-7</td><td>F</td><td>El precio mueve a lo largo de la curva. Corrección: solo los determinantes desplazan la curva.</td></tr><tr><td>B-8</td><td>V</td><td>Demanda de mercado = suma de las demandas individuales.</td></tr><tr><td>C-1</td><td>demanda</td><td>Ley de la demanda: relación inversa.</td></tr><tr><td>C-2</td><td>demandada</td><td>Cantidad demandada: un punto a un precio dado.</td></tr><tr><td>C-3</td><td>sustituto</td><td>Bien sustituto: se usa en lugar de otro.</td></tr><tr><td>C-4</td><td>complementario</td><td>Bien complementario: se consume junto con otro.</td></tr><tr><td>C-5</td><td>ceteris</td><td>Ceteris paribus: todo lo demás constante.</td></tr><tr><td>C-6</td><td>mercado</td><td>Demanda de mercado: suma de las demandas individuales.</td></tr><tr><td>D</td><td>1-A; 2-D; 3-B; 4-F; 5-C; 6-E</td><td>Clave completa: ley de la demanda (A), bien sustituto (D), bien complementario (B), bien normal (F), expectativas (C), demanda de mercado (E). Cada letra se usa una sola vez.</td></tr><tr><td>E-1</td><td>El verano: 300 vasos; la estación y el número de visitantes (gustos y número de consumidores) explican la diferencia.</td><td>Con el mismo precio, la demanda del verano es mayor: un determinante desplazó su curva a la derecha.</td></tr><tr><td>E-2</td><td>La ley de la demanda: a precio mayor, cantidad demandada menor; es un movimiento a lo largo de la curva del verano.</td><td>El precio del propio bien cambió, así que se mueve el punto sobre la misma curva: de 300 a 180 vasos.</td></tr><tr><td>E-3</td><td>Comparar verano e invierno con el mismo precio: la demanda completa cambió.</td><td>Al mantener el precio y cambiar la estación, la curva entera se desplaza: 300 frente a 120 vasos a S/3.00.</td></tr><tr><td>E-4</td><td>Se espera que la demanda aumente: más consumidores desplazan la curva a la derecha.</td><td>El número de consumidores es un determinante; con más turistas, a cualquier precio se venderían más vasos.</td></tr><tr><td>F-1</td><td>A S/2.50 se demandan 4 kg y a S/1.50, 8 kg; se confirma la ley de la demanda (relación inversa).</td><td>Al bajar el precio el doble, la cantidad demandada de la escala sube; con todo lo demás constante.</td></tr><tr><td>F-2</td><td>Respuesta esperada</td><td>(a) movimiento a lo largo de la curva; (b) desplazamiento a la derecha; (c) desplazamiento a la derecha; (d) desplazamiento a la derecha. La regla: el precio mueve sobre la curva; los determinantes mueven la curva.</td></tr><tr><td>F-3</td><td>Respuesta esperada</td><td>La ley de la demanda: a precio menor, más vasos vendidos. Cambia la cantidad demandada (movimiento a lo largo de la curva del invierno), no la demanda entera. Un determinante que además aumentaría sus ventas: una preferencia estacional (más frío, bebidas calientes) o más consumidores en la calle.</td></tr><tr><td>F-4</td><td>Respuesta esperada</td><td>Con el mismo ingreso, un precio mayor deja menos capacidad de compra para otras cosas: el consumidor restringe la cantidad o busca sustitutos. Por eso, cuando el precio baja, con el mismo bolsillo alcanza para más unidades.</td></tr><tr><td>F-5</td><td>Respuesta esperada</td><td>Sustituto: se usa en lugar de otro (café y té; margarina y mantequilla): si sube el precio de uno, la demanda del otro aumenta. Complementario: se consume junto con otro (gas y cocina; celular y plan de datos): si sube el precio de uno, la demanda del otro disminuye.</td></tr><tr><td>F-6</td><td>Respuesta esperada</td><td>Las familias planifican compras esperando precios y aprovechando bajadas; los negocios fijan precios sabiendo que un precio menor atrae más compradores y un alza reduce las ventas. Entender la demanda convierte la observación diaria del mercado en decisiones razonadas. Se admite cualquier conclusión equivalente.</td></tr>
+    </table>
+
+    <h3>B. Registro de distribución de claves (control de patrones)</h3>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>3</td><td>4</td><td>4</td><td>3</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>C. Observaciones para el docente</h3>
+    <p>Las tres prácticas evalúan los mismos aprendizajes (definición de la demanda y sus dos condiciones, ley de la demanda y lectura de escalas y curvas, determinantes de la demanda, y distinción entre movimiento y desplazamiento con casos peruanos y piuranos) con estructura y ponderación idénticas: 8 preguntas de opción múltiple (4 puntos), 4 de verdadero o falso con justificación (2), 2 de completar (2), 1 de relacionar (2), 1 de interpretación de tabla (2), 1 ejercicio aplicado (3), 1 caso (3) y 2 de razonamiento (2). En las preguntas de justificación y en los casos se admite cualquier explicación equivalente y correcta. Los ejemplos (limón del mercado central, helados de Máncora, gorros de la sierra, gas doméstico) son datos de estudio para la clase, no estadísticas. Se sugiere aplicar el cuestionario de estudio antes de la práctica elegida y revisar los errores frecuentes: confundir demanda con cantidad demandada, dibujar la curva con pendiente positiva, olvidar que la demanda exige capacidad de pago, confundir sustitutos con complementarios y no distinguir el movimiento a lo largo de la curva del desplazamiento de la curva.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 2.º de secundaria: Demanda. Documento: cuestionario de estudio, con solucionario del docente.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

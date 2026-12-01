@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 06: Demanda — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 06 — Demanda (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Demanda</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema anterior estudió el mercado y sus elementos; entre ellos, el precio es el que más se mueve: el limón sube en una semana y baja en la siguiente. ¿Por qué? La primera mitad de la respuesta está en el lado de los compradores: la <strong>demanda</strong>. Este tema explica qué es, por qué sube cuando el precio baja y qué otros factores —además del precio— la mueven.</p>
+    <p>La demanda está en la vida diaria de Piura: los helados de Máncora se agotan en el verano; los gorros de la sierra se venden más en las fiestas patronales; el limón se compra más cuando su precio baja; y la agroexportadora planea sus cajas pensando en la demanda internacional de mango. Comprender la ley de la demanda convierte esas observaciones en conocimiento económico útil para decidir, comprar y vender.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar qué es la demanda y diferenciar la cantidad demandada de la demanda.</li>
+      <li>Enunciar la ley de la demanda y leer una escala y una curva de demanda.</li>
+      <li>Identificar los determinantes de la demanda: el ingreso, los precios de bienes relacionados, los gustos y preferencias, las expectativas y el número de consumidores.</li>
+      <li>Distinguir el movimiento a lo largo de la curva del desplazamiento de la curva, con ejemplos del Perú y de Piura.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 Qué es la demanda</h4>
+    <p>La <strong>demanda</strong> es la cantidad de un bien o servicio que los consumidores están dispuestos y en capacidad de comprar a los distintos precios, en un periodo determinado. La definición exige dos condiciones a la vez: <strong>deseo</strong> (querer el bien) y <strong>capacidad de pago</strong> (tener con qué comprarlo). Un estudiante que desea un teléfono pero no puede pagarlo admira el producto; no lo demanda en sentido económico.</p>
+    <p>Conviene distinguir dos ideas desde el inicio. La <strong>cantidad demandada</strong> es la cantidad que se compraría a un precio determinado: un solo punto de la relación. La <strong>demanda</strong> es la relación completa entre precios y cantidades: toda la lista, toda la curva. Esta distinción, que parece menor, es la que permite entender el final del tema: por qué el precio mueve a los compradores a lo largo de la curva y por qué otros factores mueven la curva entera.</p>
+    <h4>3.2 La ley de la demanda</h4>
+    <p>La <strong>ley de la demanda</strong> enuncia: manteniendo constante todo lo demás (en latín: <strong>ceteris paribus</strong>), cuando el precio de un bien sube, la cantidad demandada baja; y cuando el precio baja, la cantidad demandada sube. Precio y cantidad se mueven en direcciones opuestas: la relación es <strong>inversa</strong>.</p>
+    <p>Dos razones explican esa ley. El <strong>efecto sustitución</strong>: si el precio del café sube, parte de los consumidores pasa al té, que cumple la misma función; con precio mayor, se busca un reemplazo. El <strong>efecto ingreso</strong>: con el mismo bolsillo, un precio mayor deja menos capacidad de compra, y el consumidor restringe sus cantidades. La tabla de precios y cantidades se llama <strong>escala de demanda</strong>, y su dibujo es la <strong>curva de demanda</strong>: una línea con pendiente negativa, que baja de izquierda a derecha.</p>
+    <h4>3.3 Los determinantes de la demanda</h4>
+    <p>Además del precio del propio bien, varios factores mueven la demanda completa. El <strong>ingreso</strong>: si la familia gana más, compra más de los llamados <strong>bienes normales</strong> (fruta fresca, ropa de temporada); en cambio, compra menos de los <strong>bienes inferiores</strong>, que se sustituyen por mejores al aumentar el ingreso. Los <strong>precios de bienes relacionados</strong>: los <strong>sustitutos</strong> se usan en lugar de otro (café y té), y si sube el precio de uno, la demanda del otro aumenta; los <strong>complementarios</strong> se consumen juntos (gas doméstico y cocina a gas; celular y plan de datos), y si sube el precio de uno, la demanda del otro baja.</p>
+    <p>Los <strong>gustos y preferencias</strong> —la moda, la publicidad, las costumbres— también mueven la demanda: cuando un producto se pone de moda, se compra más a cualquier precio. Las <strong>expectativas</strong>: si se espera que el precio del gas suba la próxima semana, muchas familias compran hoy. Y el <strong>número de consumidores</strong>: cuando los turistas llegan a Máncora en vacaciones, la demanda de helados de la playa aumenta porque hay más gente deseando y pudiendo comprar.</p>
+    <h4>3.4 Movimiento a lo largo de la curva y desplazamiento</h4>
+    <p>Con la distinción del apartado 3.1, la regla queda clara. Si cambia el <strong>precio del propio bien</strong>, nos <strong>movemos a lo largo de la misma curva</strong>: cambia la cantidad demandada. Si cambia <strong>cualquier determinante</strong> —ingreso, bienes relacionados, gustos, expectativas o número de consumidores—, la <strong>curva entera se desplaza</strong>: a la derecha cuando aumenta la demanda, a la izquierda cuando disminuye.</p>
+    <p>El error más frecuente del tema es confundir ambos cambios. «El jugo subió de precio y se compraron menos vasos» es un movimiento a lo largo de la curva. «Llegó el verano y se compran más vasos a cualquier precio» es un desplazamiento. En los gráficos, el movimiento se dibuja cambiando de punto sobre la misma línea; el desplazamiento, dibujando una nueva línea paralela a la original.</p>
+    <h4>3.5 La demanda en el Perú y en Piura</h4>
+    <p>La demanda peruana muestra sus determinantes con claridad: el consumo de arroz y de pollo responde a precios y a ingresos de los hogares; las campañas comerciales mueven preferencias en fechas festivas; y el BCRP sigue de cerca el consumo privado porque la demanda de las familias impulsa la actividad económica. En los mercados internacionales, la demanda de los compradores de otros continentes decide la fortuna de la agroexportación peruana.</p>
+    <p>En Piura, la estación es un determinante visible: los helados y los jugos suben con el calor de la costa; los gorros y el abrigo suben en la sierra piurana durante la temporada fría y las fiestas patronales. El limón, base del ceviche, es el ejemplo escolar perfecto: cuando su precio baja, la cantidad demandada sube; cuando la región recibe más visitantes, la demanda completa aumenta. Observar estos casos en la propia zona es la mejor manera de fijar los conceptos.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La curva de demanda del limón (datos de estudio).</strong> Cada punto de la curva indica cuántos kilos por semana comprarían los consumidores a cada precio: a S/3.00, 2 kilos; a S/1.00, 10 kilos. La curva baja de izquierda a derecha porque el precio y la cantidad demandada se relacionan en forma inversa: es la ley de la demanda. Esquema didáctico con cifras de estudio, no estadística oficial.</figcaption>
+      <svg width="700" height="370" viewBox="0 0 700 370" role="img" aria-label="Curva de demanda del limón">
+        <defs>
+          <marker id="m06a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="300" x2="640" y2="300" stroke="#20242c" stroke-width="1.6" marker-end="url(#m06a)"/>
+        <line x1="70" y1="300" x2="70" y2="50" stroke="#20242c" stroke-width="1.6" marker-end="url(#m06a)"/>
+        <text x="645" y="318" text-anchor="end" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">kilos demandados por semana →</text>
+        <text x="52" y="52" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">S/ ↑</text>
+        <line x1="160" y1="60" x2="520" y2="220" stroke="#7a1e1e" stroke-width="2.2"/>
+        <circle cx="160" cy="60" r="5" fill="#7a1e1e"/>
+        <circle cx="250" cy="100" r="5" fill="#7a1e1e"/>
+        <circle cx="340" cy="140" r="5" fill="#7a1e1e"/>
+        <circle cx="430" cy="180" r="5" fill="#7a1e1e"/>
+        <circle cx="520" cy="220" r="5" fill="#7a1e1e"/>
+        <text x="174" y="56" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">A: S/3.00 → 2 kg</text>
+        <text x="264" y="96" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">B: S/2.50 → 4 kg</text>
+        <text x="354" y="136" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">C: S/2.00 → 6 kg</text>
+        <text x="444" y="176" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">D: S/1.50 → 8 kg</text>
+        <text x="534" y="216" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">E: S/1.00 → 10 kg</text>
+        <text x="160" y="318" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">2</text>
+        <text x="250" y="318" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">4</text>
+        <text x="340" y="318" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">6</text>
+        <text x="430" y="318" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">8</text>
+        <text x="520" y="318" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">10</text>
+        <text x="60" y="64" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">3.00</text>
+        <text x="60" y="104" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">2.50</text>
+        <text x="60" y="144" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">2.00</text>
+        <text x="60" y="184" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">1.50</text>
+        <text x="60" y="224" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">1.00</text>
+        <text x="380" y="286" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">Relación inversa: cuando el precio baja, la cantidad demandada sube</text>
+        <text x="380" y="348" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Cantidad demandada y demanda</caption>
+<tr><th style="width:22%;">Aspecto</th><th style="width:38%;">Cantidad demandada</th><th style="width:40%;">Demanda</th></tr>
+      <tr><td>Qué es</td><td>La cantidad que se compraría a un precio determinado.</td><td>La relación completa entre precios y cantidades.</td></tr>
+<tr><td>Qué la cambia</td><td>El precio del propio bien.</td><td>Los determinantes: ingreso, bienes relacionados, gustos, expectativas, número de consumidores.</td></tr>
+<tr><td>En el gráfico</td><td>Un punto sobre la curva.</td><td>Toda la curva (que puede desplazarse).</td></tr>
+<tr><td>Cómo se representa</td><td>Movimiento a lo largo de la curva.</td><td>Desplazamiento de toda la curva.</td></tr>
+<tr><td>Ejemplo</td><td>El limón pasa de S/2.00 a S/3.00 y compro 4 kg en vez de 6.</td><td>Sube el ingreso y compro más limón a cualquier precio.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Los determinantes de la demanda</caption>
+<tr><th style="width:24%;">Determinante</th><th style="width:40%;">Cómo afecta</th><th style="width:36%;">Ejemplo</th></tr>
+      <tr><td>Ingreso</td><td>Con mayor ingreso sube la demanda de bienes normales y baja la de bienes inferiores.</td><td>Con más ingresos, la familia compra más fruta fresca.</td></tr>
+<tr><td>Precio de sustitutos</td><td>Si sube el precio del sustituto, la demanda del bien aumenta.</td><td>Sube el café; la demanda del té aumenta.</td></tr>
+<tr><td>Precio de complementarios</td><td>Si sube el precio del complementario, la demanda del bien disminuye.</td><td>Sube el celular; la demanda del plan de datos baja.</td></tr>
+<tr><td>Gustos y preferencias</td><td>La moda y la publicidad aumentan o reducen la demanda.</td><td>La moda de los gorros en las fiestas patronales.</td></tr>
+<tr><td>Expectativas</td><td>Si se espera un precio mayor, se compra más hoy.</td><td>Se anuncia que el gas subirá; se compra el balón hoy.</td></tr>
+<tr><td>Número de consumidores</td><td>Más consumidores desplazan la demanda a la derecha.</td><td>Turistas en Máncora: más demanda de helados.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Bienes sustitutos y complementarios</caption>
+<tr><th style="width:24%;">Tipo</th><th style="width:40%;">Definición</th><th style="width:36%;">Ejemplo peruano</th></tr>
+      <tr><td>Bien sustituto</td><td>Se usa en lugar de otro cuando su precio sube o no está disponible.</td><td>Café y té; margarina y mantequilla.</td></tr>
+<tr><td>Bien complementario</td><td>Se consume junto con otro; uno sin el otro pierde utilidad.</td><td>Gas doméstico y cocina a gas; celular y plan de datos.</td></tr>
+<tr><td>Efecto de un precio al alza</td><td>Sube el precio del sustituto: aumenta la demanda del otro.</td><td>Sube el precio del café: se demanda más té.</td></tr>
+<tr><td>Efecto de un precio al alza</td><td>Sube el precio del complementario: disminuye la demanda del otro.</td><td>Sube el precio del celular: se demandan menos planes de datos.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Escala de demanda del limón (datos de estudio)</caption>
+<tr><th style="width:50%;">Precio (S/ por kg)</th><th style="width:50%;">Cantidad demandada por semana (kg)</th></tr>
+      <tr><td>3.00</td><td>2</td></tr>
+<tr><td>2.50</td><td>4</td></tr>
+<tr><td>2.00</td><td>6</td></tr>
+<tr><td>1.50</td><td>8</td></tr>
+<tr><td>1.00</td><td>10</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Movimiento a lo largo de la curva y desplazamiento de la curva.</strong> Cuando cambia el precio del propio bien, nos movemos a lo largo de la misma curva (izquierda): cambia la cantidad demandada. Cuando cambia un determinante —el ingreso, los bienes relacionados, los gustos, las expectativas o el número de consumidores— la curva entera se desplaza (derecha): aumenta o disminuye la demanda. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="700" height="350" viewBox="0 0 700 350" role="img" aria-label="Movimiento y desplazamiento de la demanda">
+        <defs>
+          <marker id="m06b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <rect x="40" y="36" width="300" height="252" rx="9" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="190" y="60" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">MOVIMIENTO A LO LARGO</text>
+        <text x="190" y="76" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">cambia el precio del propio bien</text>
+        <line x1="90" y1="100" x2="300" y2="240" stroke="#1f3a5f" stroke-width="2"/>
+        <circle cx="130" cy="127" r="5" fill="#1f3a5f"/>
+        <circle cx="260" cy="214" r="5" fill="#1f3a5f"/>
+        <text x="145" y="120" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">A: precio alto, compro poco</text>
+        <text x="275" y="230" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">B: precio bajo, compro más</text>
+        <line x1="150" y1="160" x2="200" y2="190" stroke="#20242c" stroke-width="1.4" marker-end="url(#m06b)"/>
+        <text x="190" y="266" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">Cambia la CANTIDAD demandada</text>
+        <rect x="360" y="36" width="300" height="252" rx="9" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="510" y="60" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">DESPLAZAMIENTO</text>
+        <text x="510" y="76" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">cambia un determinante</text>
+        <line x1="430" y1="150" x2="610" y2="250" stroke="#5b3d86" stroke-width="2"/>
+        <text x="618" y="252" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#5b3d86">D</text>
+        <line x1="480" y1="110" x2="645" y2="205" stroke="#3c6e3c" stroke-width="2"/>
+        <text x="645" y="222" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#3c6e3c">D1: demanda aumenta</text>
+        <line x1="395" y1="190" x2="570" y2="282" stroke="#7a1e1e" stroke-width="2"/>
+        <text x="575" y="288" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#7a1e1e">D2: demanda disminuye</text>
+        <text x="510" y="316" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">Cambia la DEMANDA: la curva entera</text>
+        <text x="350" y="340" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Regla para recordar: el precio mueve sobre la curva; los determinantes mueven la curva.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la escala del limón resume la ley de la demanda en cinco números: cada sol menos en el precio trae más compradores a la lista. La curva no dice «el limón es bueno», ni «los consumidores son caprichosos»: dice que, con el mismo ingreso y los mismos gustos, a precio bajo se compra más. Esa regularidad —comprobada en mercados de todos los países— es la que permite a las familias planificar y a los negocios fijar precios.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>En el Perú, la demanda de los hogares impulsa la actividad económica: el consumo privado es el mayor componente del gasto, y por eso el BCRP lo monitorea en sus informes. Los mercados de abastos responden cada semana a precios e ingresos; las campañas comerciales (Día de la Madre, Fiestas Patrias, Navidad) desplazan la demanda de regalos y productos tradicionales; y la agroexportación vive pendiente de la demanda internacional, que sube cuando el mango o el arándano peruano ganan preferencia en el exterior. INDECOPI vigila además que la publicidad no engañe al consumidor, porque las preferencias también pueden manipularse.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura ofrece ejemplos de todos los determinantes. El <strong>limón</strong> del mercado central muestra la ley básica; los <strong>helados de Máncora</strong> muestran la estación y el número de turistas; los <strong>gorros y abrigos de la sierra piurana</strong> muestran el clima y las fiestas patronales como determinantes de preferencias; y el anuncio de un alza del <strong>gas doméstico</strong> hace que las familias llenen su balón hoy: expectativas. El estudiante puede preguntar a un vendedor conocido qué días vende más y por qué: descubrirá un determinante de la demanda en cada respuesta, y comprenderá que la curva de demanda no es un dibujo abstracto, sino el resumen de millones de decisiones de compra reales.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Leer la escala de demanda del limón</div>
+      <p>Con la escala del cuadro comparativo 4, responde: ¿cuántos kilos por semana se demandan a S/2.50? ¿Y a S/1.00? ¿Qué muestra la comparación?</p>
+      <ol class="procedimiento">
+        <li>A S/2.50 la escala registra 4 kilos por semana.</li>
+        <li>A S/1.00 la escala registra 10 kilos por semana.</li>
+        <li>Al bajar el precio de S/2.50 a S/1.00, la cantidad demandada sube de 4 a 10 kilos.</li>
+      </ol>
+      <p>Respuesta: 4 kg y 10 kg respectivamente: la relación inversa de la ley de la demanda, con todo lo demás constante.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Movimiento o desplazamiento</div>
+      <p>Clasifica cada hecho como movimiento a lo largo de la curva o desplazamiento: (a) el precio del helado sube y se compran menos vasos; (b) sube el ingreso de la familia y se compra más fruta a cualquier precio; (c) una moda aumenta el gusto por los gorros; (d) se espera que el gas suba y se compran más balones hoy.</p>
+      <ol class="procedimiento">
+        <li>(a) Movimiento a lo largo de la curva: cambió el precio del propio bien.</li>
+        <li>(b) Desplazamiento a la derecha: cambió el ingreso, un determinante.</li>
+        <li>(c) Desplazamiento a la derecha: cambiaron los gustos y preferencias.</li>
+        <li>(d) Desplazamiento a la derecha: cambiaron las expectativas.</li>
+      </ol>
+      <p>Respuesta: (a) movimiento; (b), (c) y (d) desplazamientos. La regla: el precio mueve sobre la curva; los determinantes mueven la curva.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Sustitutos y complementarios en acción</div>
+      <p>Si sube el precio del café, ¿qué pasa con la cantidad demandada de café y con la demanda del té? Y si sube el precio del celular, ¿qué pasa con la demanda de los planes de datos?</p>
+      <ol class="procedimiento">
+        <li>Café: por la ley de la demanda, su cantidad demandada disminuye (movimiento sobre su curva).</li>
+        <li>Té: como es sustituto del café, su demanda aumenta (desplazamiento a la derecha).</li>
+        <li>Planes de datos: son complementarios del celular, así que su demanda disminuye (desplazamiento a la izquierda).</li>
+      </ol>
+      <p>Respuesta: Menos café comprado, más demanda de té y menos demanda de planes de datos: sustitutos y complementarios mueven curvas distintas.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Leer la tabla de helados de Máncora</div>
+      <p>El quiosco de la playa registró: verano, S/3.00, 300 vasos; invierno, S/3.00, 120 vasos; verano, S/4.00, 180 vasos; invierno, S/4.00, 60 vasos. ¿Qué muestra cada comparación?</p>
+      <ol class="procedimiento">
+        <li>Con el mismo precio de S/3.00, el verano vende 300 y el invierno 120: la estación y el número de visitantes desplazan la demanda.</li>
+        <li>Dentro del verano, pasar de S/3.00 a S/4.00 reduce las ventas de 300 a 180: ley de la demanda (movimiento).</li>
+        <li>El invierno repite el patrón: de 120 a 60 vasos al subir el precio.</li>
+      </ol>
+      <p>Respuesta: Las comparaciones entre temporadas son desplazamientos de la curva; las comparaciones entre precios dentro de una temporada son movimientos a lo largo de la curva.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La demanda exige deseo y capacidad de pago; la cantidad demandada es un punto a un precio dado, y la demanda es toda la relación.</li>
+      <li>La ley de la demanda es inversa: a precio mayor, cantidad demandada menor, con todo lo demás constante (ceteris paribus).</li>
+      <li>La curva de demanda baja de izquierda a derecha y se lee junto a su escala de demanda.</li>
+      <li>Los determinantes de la demanda son el ingreso, los precios de sustitutos y complementarios, los gustos, las expectativas y el número de consumidores.</li>
+      <li>El precio del bien mueve a lo largo de la curva; los determinantes desplazan la curva entera: Piura lo muestra con el limón, los helados y los gorros.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Demanda</td><td>Cantidad de un bien que los consumidores están dispuestos y en capacidad de comprar a los distintos precios.</td></tr>
+<tr><td>Cantidad demandada</td><td>Cantidad que se compraría a un precio determinado: un punto de la curva.</td></tr>
+<tr><td>Ley de la demanda</td><td>Relación inversa entre el precio y la cantidad demandada, con todo lo demás constante.</td></tr>
+<tr><td>Curva de demanda</td><td>Dibujo de la escala de demanda; tiene pendiente negativa.</td></tr>
+<tr><td>Escala de demanda</td><td>Tabla que lista precios y cantidades demandadas.</td></tr>
+<tr><td>Ceteris paribus</td><td>Expresión latina: «todo lo demás se mantiene constante».</td></tr>
+<tr><td>Determinantes de la demanda</td><td>Factores distintos del precio que mueven la demanda completa.</td></tr>
+<tr><td>Ingreso</td><td>Dinero disponible del consumidor para comprar.</td></tr>
+<tr><td>Bien normal</td><td>Bien cuya demanda sube cuando sube el ingreso.</td></tr>
+<tr><td>Bien inferior</td><td>Bien cuya demanda baja cuando sube el ingreso.</td></tr>
+<tr><td>Bien sustituto</td><td>Bien que se usa en lugar de otro: café y té.</td></tr>
+<tr><td>Bien complementario</td><td>Bien que se consume junto con otro: gas y cocina a gas.</td></tr>
+<tr><td>Gustos y preferencias</td><td>Determinante de la demanda ligado a la moda, la publicidad y las costumbres.</td></tr>
+<tr><td>Expectativas</td><td>Anticipación del precio o ingreso futuro que cambia la compra de hoy.</td></tr>
+<tr><td>Número de consumidores</td><td>Cantidad de compradores del mercado; más consumidores, más demanda.</td></tr>
+<tr><td>Demanda individual</td><td>Demanda de un solo consumidor.</td></tr>
+<tr><td>Demanda de mercado</td><td>Suma de las demandas individuales de todos los consumidores.</td></tr>
+<tr><td>Movimiento a lo largo de la curva</td><td>Cambio de la cantidad demandada por un cambio del precio del bien.</td></tr>
+<tr><td>Desplazamiento de la curva</td><td>Cambio de la demanda completa por un cambio de un determinante.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulo sobre la oferta y la demanda: las fuerzas del mercado.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre demanda, curvas y determinantes.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulo de la demanda y sus factores.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de demanda y consumo.</li>
+      <li>INDECOPI. Material educativo sobre publicidad y protección al consumidor (referencia institucional general).</li>
+      <li>Banco Central de Reserva del Perú (BCRP). Informes sobre el consumo privado de los hogares peruanos (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 2.º de secundaria: Demanda. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
