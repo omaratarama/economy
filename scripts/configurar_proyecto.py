@@ -105,7 +105,7 @@ PLANTILLA_TEMARIO = """# TEMARIO PROVISIONAL — {eje}
 
 ## Estructura por tema
 
-Cada tema dispone de una carpeta propia. El material del tema se divide en seis archivos, conforme a `docs/estandares_html.md` y a las plantillas de `docs/plantillas/`: `separata.html` (separata teórica), `cuestionario.html` (cuestionario de estudio con su solucionario en la zona docente), `practica_A.html`, `practica_B.html` y `practica_C.html` (cada una con su solucionario) y `apuntes_pizarra.html` (material de apoyo docente con mapas conceptuales, gráficos, tablas cortas y apuntes por checks). Cambio de estructura autorizado por el propietario el 2026-12-01. Los archivos se crean cuando el tema se desarrolla; la existencia previa de la carpeta no implica que el tema esté terminado.
+Cada tema dispone de una carpeta propia. Todo el material del tema (separata teórica, cuestionario de estudio, prácticas calificadas A/B/C y solucionarios) se desarrolla en un único archivo `index.html`, conforme a `docs/estandares_html.md` y a la plantilla estándar `docs/plantilla_index.html`. El archivo `index.html` se crea cuando el tema se desarrolla; la existencia previa de la carpeta no implica que el tema esté terminado.
 
 ## Temas del grado
 
@@ -145,7 +145,7 @@ def main():
         carpetas += 1
 
         filas = "\n".join(
-            f"| {num} | {titulo} | `{carpeta}` | separata.html, cuestionario.html, practica_A/B/C.html y apuntes_pizarra.html (por crear) |"
+            f"| {num} | {titulo} | `{carpeta}` | index.html (por crear) |"
             for carpeta, num, titulo in temas
         )
         (gdir / "TEMARIO.md").write_text(

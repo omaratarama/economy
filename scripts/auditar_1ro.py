@@ -14,7 +14,7 @@ import re
 import subprocess
 import sys
 
-BASE = os.path.join(os.path.dirname(__file__), "..")
+BASE = os.path.join(os.path.dirname(__file__), "..", "download", "ECONOMIA_SECUNDARIA")
 GRADO = os.path.join(BASE, "1RO_SECUNDARIA")
 V2 = os.path.join(os.path.dirname(__file__), "verificar_tema_v2.py")
 

@@ -1,21 +1,17 @@
 #!/usr/bin/env python3
-"""Verificación integral de un tema en la estructura de seis archivos (v2).
-Uso: python3 verificar_tema_v2.py ruta_de_la_carpeta_del_tema
-Comprueba, para separata.html, cuestionario.html, practica_A/B/C.html y
-apuntes_pizarra.html: estructura, bloques del cuestionario, listas OM de 4
-alternativas A-D, balance de claves contra el registro, suma exacta de la
-ponderación (20 puntos), solucionarios completos, ausencia de recursos externos
-y de marcadores de plantilla, y balance básico de etiquetas HTML.
+"""Verificación integral de un index.html de tema (QA evaluativo y técnico).
+Uso: python3 verificar_tema.py ruta/index.html
+Comprueba: estructura de 5 partes + zona docente, bloques del cuestionario,
+listas OM de 4 alternativas A-D, balance de claves contra la tabla de claves,
+suma exacta de la ponderación (20 puntos), ausencia de recursos externos y de
+marcadores de plantilla, y balance básico de etiquetas HTML.
 """
-import os
-import re
-import sys
+import re, sys
 from html.parser import HTMLParser
 
 def fail(msgs, m): msgs.append(m)
 
-SKIP = ("meta", "br", "img", "hr", "input", "polygon", "line", "path", "rect",
-        "circle", "text", "use", "marker", "tspan")
+SKIP = ("meta","br","img","hr","input","polygon","line","path","rect","circle","text","use")
 
 class P(HTMLParser):
     def __init__(self):
@@ -36,144 +32,117 @@ class P(HTMLParser):
         else:
             self.errors.append("cierre sin apertura: " + t)
 
-PROHIBIDOS = ["TODO", "XXX", "【", "undefined", "NaN", "por crear", "aviso de plantilla",
-              "«NN»", "«Nombre del tema»", "«Título»", "«Enunciado"]
+def main(path):
+    msgs = []
+    html = open(path, encoding="utf-8").read()
+    sec = {}
+    for i in range(1, 6):
+        m = re.search(r'<section class="parte[^"]*" id="parte%d">(.*?)</section>' % i, html, re.S)
+        if not m: fail(msgs, f"FALTA sección id=parte{i}")
+        else: sec[i] = m.group(1)
+    m = re.search(r'<section class="parte zona-docente" id="docente">(.*?)</section>', html, re.S)
+    if not m: fail(msgs, "FALTA zona docente id=docente"); sec[6] = ""
+    else: sec[6] = m.group(1)
 
-def checks_tecnicos(path, html, msgs):
-    nombre = os.path.basename(path)
-    if 'lang="es"' not in html: fail(msgs, f"{nombre}: falta lang=es")
-    if 'charset="UTF-8"' not in html: fail(msgs, f"{nombre}: falta charset UTF-8")
-    if re.search(r"<script", html, re.I): fail(msgs, f"{nombre}: contiene <script>")
-    if re.search(r"<link", html, re.I): fail(msgs, f"{nombre}: contiene <link>")
+    # --- técnicos básicos
+    if 'lang="es"' not in html: fail(msgs, "Falta lang=es")
+    if 'charset="UTF-8"' not in html: fail(msgs, "Falta charset UTF-8")
+    if re.search(r'<script', html, re.I): fail(msgs, "Contiene <script>")
+    if re.search(r'<link', html, re.I): fail(msgs, "Contiene <link>")
     for tag in re.findall(r'(?:src|href)\s*=\s*"[^"]*"', html, re.I):
         if "http" in tag.lower() or tag.lower().startswith(('src="/', 'href="/')):
-            fail(msgs, f"{nombre}: recurso externo o ruta: {tag}")
-    for bad in PROHIBIDOS:
-        if bad in html: fail(msgs, f"{nombre}: marcador prohibido presente: {bad!r}")
+            fail(msgs, "Recurso externo o ruta: " + tag)
+    for bad in ["«", "TODO", "XXX", "【", "undefined", "NaN", "por crear", "? no;", "aviso de plantilla"]:
+        if bad in html: fail(msgs, f"Marcador prohibido presente: {bad!r}")
+    if "MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE" not in html:
+        fail(msgs, "Falta banner docente")
+
+    # --- balance de etiquetas estructurales
     p = P(); p.feed(html)
     for t in p.stack: p.errors.append("sin cerrar al final: " + t)
-    for e in p.errors: fail(msgs, f"{nombre}: HTML: " + e)
+    for e in p.errors: fail(msgs, "HTML: " + e)
 
-def keys_of(fragment, first_re):
-    rows = re.findall(r"<tr><td>([^<]*)</td><td>([^<]*)</td>", fragment)
-    return [(a, b) for a, b in rows if re.match(first_re, a) and re.match(r"^[A-D]$", b)]
+    # --- alternativas OM: 4 opciones A-D
+    om_lists = re.findall(r'<ul class="alternativas">(.*?)</ul>', html, re.S)
+    for k, lst in enumerate(om_lists, 1):
+        items_ = re.findall(r'<li>(.*?)</li>', lst, re.S)
+        letters = [re.match(r'\s*([A-D])\)', it) for it in items_]
+        if len(items_) != 4 or not all(letters) or [l.group(1) for l in letters] != list("ABCD"):
+            fail(msgs, f"Lista OM #{k}: {len(items_)} opciones o letras incorrectas")
 
-def check_docente(html, nombre, msgs):
-    m = re.search(r'<section class="parte zona-docente" id="docente">(.*?)</section>', html, re.S)
-    if not m:
-        fail(msgs, f"{nombre}: falta zona docente")
-        return ""
-    frag = m.group(1)
-    if "MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE" not in frag:
-        fail(msgs, f"{nombre}: falta banner docente")
-    return frag
+    # --- solucionarios y claves OM
+    def keys_of(fragment, first_re):
+        rows = re.findall(r'<tr><td>([^<]*)</td><td>([^<]*)</td>', fragment)
+        return [(a, b) for a, b in rows if re.match(first_re, a) and re.match(r'^[A-D]$', b)]
+    kc = keys_of(sec[6], r'^A-\d+$')
+    if len(kc) != 14: fail(msgs, f"Solucionario cuestionario OM: {len(kc)} filas (esperado 14)")
+    dist_c = {L: 0 for L in "ABCD"}
+    for _, b in kc: dist_c[b] += 1
+    sols = {}
+    for name in ("A", "B", "C"):
+        mtab = re.search(r'id="sol-%s".*?</table>' % name, sec[6], re.S)
+        if not mtab: fail(msgs, f"Falta tabla sol-{name} en zona docente"); sols[name] = []; continue
+        sols[name] = keys_of(mtab.group(0), r'^[1-8]$')
+        if len(sols[name]) != 8: fail(msgs, f"Solucionario práctica {name}: {len(sols[name])} filas OM (esperado 8)")
+    dist_p = {n: {L: 0 for L in "ABCD"} for n in sols}
+    for n, rows in sols.items():
+        for _, b in rows: dist_p[n][b] += 1
 
-def main(ruta):
-    msgs = []
-    archivos = ("separata.html", "cuestionario.html", "practica_A.html",
-                "practica_B.html", "practica_C.html", "apuntes_pizarra.html")
-    contenido = {}
-    for a in archivos:
-        p = os.path.join(ruta, a)
-        if not os.path.isfile(p):
-            fail(msgs, "FALTA archivo: " + a); contenido[a] = ""
-            continue
-        contenido[a] = open(p, encoding="utf-8").read()
-        checks_tecnicos(p, contenido[a], msgs)
-    if os.path.isfile(os.path.join(ruta, "index.html")):
-        fail(msgs, "Existe index.html residual (la estructura nueva no lo usa)")
+    mclaves = re.search(r'id="claves".*?</table>', html, re.S)
+    if not mclaves: fail(msgs, "Falta tabla de claves")
+    else:
+        rows = re.findall(r'<tr><td>([^<]*)</td>((?:<td>[^<]*</td>)+)</tr>', mclaves.group(0))
+        for name, rest in rows:
+            vals = re.findall(r'<td>([^<]*)</td>', rest)
+            expect = dist_c if "Cuestionario" in name else dist_p.get(name.replace("Práctica ", "").strip())
+            if expect is None: fail(msgs, "Fila de claves no reconocida: " + name); continue
+            got = {L: int(vals[i]) for i, L in enumerate("ABCD")}
+            if got != expect:
+                fail(msgs, f"Tabla de claves '{name}': declara {got} pero real es {expect}")
+            if int(vals[4]) != sum(got.values()):
+                fail(msgs, f"Tabla de claves '{name}': total declarado no coincide")
 
-    # ---------- separata ----------
-    s = contenido["separata.html"]
-    if s:
-        if 'class="item-pregunta"' in s: fail(msgs, "separata: contiene item-pregunta")
-        if "zona-docente" in s.replace(".zona-docente", "").replace(".zona-docente ", ""):
-            pass  # el CSS menciona zona-docente; se ignora
-        if not re.search(r"<figure", s): fail(msgs, "separata: sin figuras/gráficos")
-        if not re.search(r"Glosario del tema", s): fail(msgs, "separata: sin glosario")
-        if not re.search(r"Bibliografía y fuentes consultadas", s): fail(msgs, "separata: sin bibliografía")
-        for cuadro in re.findall(r"<caption>(Cuadro comparativo [^<]+)</caption>", s):
-            pass
+    # --- conteo de preguntas
+    def items_of(s): return len(re.findall(r'class="item-pregunta"', s))
+    if items_of(sec[1]) != 0: fail(msgs, "Parte I no debe contener item-pregunta")
+    om_parte2 = len(re.findall(r'<ul class="alternativas">', sec[2]))
+    if om_parte2 != 14: fail(msgs, f"Parte II: {om_parte2} listas OM (esperado 14)")
+    for i in (3, 4, 5):
+        if items_of(sec[i]) != 20: fail(msgs, f"Práctica {chr(64+i-2)}: {items_of(sec[i])} item-pregunta (esperado 20)")
+    if items_of(sec[6]) != 0: fail(msgs, "Zona docente no debe contener item-pregunta")
 
-    # ---------- cuestionario ----------
-    c = contenido["cuestionario.html"]
-    dist_c = {}
-    if c:
-        om2 = len(re.findall(r'<ul class="alternativas">', c))
-        if om2 != 14: fail(msgs, f"cuestionario: {om2} listas OM (esperado 14)")
-        for pat in (r"Bloque A.*?\(14 preguntas\)", r"Bloque B.*?\(8 preguntas\)",
-                    r"Bloque C.*?\(6 preguntas\)", r"Bloque D.*?\(6 correspondencias\)",
-                    r"Bloque E.*?\(4 preguntas\)", r"Bloque F.*?\(6 preguntas\)"):
-            if not re.search(pat, c, re.S): fail(msgs, "cuestionario: bloque ausente: " + pat[:10])
-        if re.search(r'class="item-pregunta"', c.split('class="zona-docente"')[0].split('id="docente"')[0]) is None:
-            fail(msgs, "cuestionario: sin item-pregunta en el bloque del estudiante")
-        frag = check_docente(c, "cuestionario", msgs)
-        msc = re.search(r'id="sol-cuest".*?</table>', frag, re.S) if frag else None
-        if not msc: fail(msgs, "cuestionario: falta tabla sol-cuest")
-        else:
-            kc = keys_of(msc.group(0), r"^A-\d+$")
-            if len(kc) != 14: fail(msgs, f"cuestionario: sol-cuest OM {len(kc)} filas (esperado 14)")
-            dist_c = {L: 0 for L in "ABCD"}
-            for _, b in kc: dist_c[b] += 1
-            nfilas = len(re.findall(r"<tr><td>([^<]*)</td>", msc.group(0)))
-            if nfilas != 39: fail(msgs, f"cuestionario: sol-cuest {nfilas} filas (esperado 39)")
-        mclaves = re.search(r'id="claves".*?</table>', c, re.S)
-        if not mclaves: fail(msgs, "cuestionario: falta tabla de claves")
-        else:
-            rows = re.findall(r"<tr><td>([^<]*)</td>((?:<td>[^<]*</td>)+)</tr>", mclaves.group(0))
-            if len(rows) != 4: fail(msgs, f"cuestionario: tabla claves {len(rows)} filas (esperado 4)")
-            for name, rest in rows:
-                vals = re.findall(r"<td>([^<]*)</td>", rest)
-                expect = dist_c if "Cuestionario" in name else {"A": 2, "B": 2, "C": 2, "D": 2}
-                got = {L: int(vals[i]) for i, L in enumerate("ABCD")}
-                if got != expect:
-                    fail(msgs, f"cuestionario: claves '{name}' declara {got} (esperado {expect})")
+    # --- bloques del cuestionario y solucionario completo (39 filas)
+    for pat in ("Bloque A.*?\\(14 preguntas\\)", "Bloque B.*?\\(8 preguntas\\)",
+                "Bloque C.*?\\(6 preguntas\\)", "Bloque D.*?\\(6 correspondencias\\)",
+                "Bloque E.*?\\(4 preguntas\\)", "Bloque F.*?\\(6 preguntas\\)"):
+        if not re.search(pat, sec[2], re.S): fail(msgs, "Bloque ausente o mal rotulado: " + pat.split(".*?")[0])
+    msc = re.search(r'id="sol-cuest".*?</table>', sec[6], re.S)
+    if not msc: fail(msgs, "Falta tabla sol-cuest")
+    else:
+        nfilas = len(re.findall(r'<tr><td>([^<]*)</td>', msc.group(0)))  # solo filas de datos (el encabezado usa <th>)
+        if nfilas != 39: fail(msgs, f"sol-cuest: {nfilas} filas de solución (esperado 39 = 14 OM + 8 VF + 6 completar + 1 D + 4 E + 6 F)")
 
-    # ---------- prácticas ----------
-    for letra in ("A", "B", "C"):
-        p = contenido[f"practica_{letra}.html"]
-        if not p: continue
-        m = re.search(r'<section class="parte" id="parte%d">(.*?)</section>' % ({"A": 3, "B": 4, "C": 5}[letra]), p, re.S)
-        if not m:
-            fail(msgs, f"practica_{letra}: falta sección de la práctica"); continue
-        sec = m.group(1)
-        items = len(re.findall(r'class="item-pregunta"', sec))
-        if items != 20: fail(msgs, f"practica_{letra}: {items} item-pregunta (esperado 20)")
-        nums = [int(n) for n in re.findall(r"<p><strong>(\d+)\.</strong> <span class=\"puntaje\">", sec)]
-        if nums != list(range(1, 21)): fail(msgs, f"practica_{letra}: numeración incorrecta")
-        mpond = re.search(r'id="pond-%s".*?</table>' % letra, p, re.S)
-        if not mpond: fail(msgs, f"practica_{letra}: falta ponderación")
-        else:
-            vals = re.findall(r"<tr><td>(\d+)</td><td>([^<]*)</td><td>([\d.]+)</td></tr>", mpond.group(0))
-            if len(vals) != 20: fail(msgs, f"practica_{letra}: {len(vals)} filas de ponderación (esperado 20)")
-            sm = sum(float(v[2]) for v in vals)
-            if abs(sm - 20) > 1e-9: fail(msgs, f"practica_{letra}: suma ponderación = {sm}")
-            mtot = re.search(r'<tr class="total"><td colspan="2">Total</td><td>([^<]*)</td></tr>', mpond.group(0))
-            if not mtot or abs(float(mtot.group(1)) - 20) > 1e-9:
-                fail(msgs, f"practica_{letra}: fila Total incorrecta")
-        frag = check_docente(p, f"practica_{letra}", msgs)
-        msol = re.search(r'id="sol-%s".*?</table>' % letra, frag, re.S) if frag else None
-        if not msol: fail(msgs, f"practica_{letra}: falta tabla sol")
-        else:
-            kp = keys_of(msol.group(0), r"^[1-8]$")
-            if len(kp) != 8: fail(msgs, f"practica_{letra}: sol OM {len(kp)} filas (esperado 8)")
-            dist = {L: 0 for L in "ABCD"}
-            for _, b in kp: dist[b] += 1
-            if dist != {"A": 2, "B": 2, "C": 2, "D": 2}:
-                fail(msgs, f"practica_{letra}: claves OM desbalanceadas: {dist}")
+    # --- numeración secuencial en prácticas
+    for pid, name in ((3, "A"), (4, "B"), (5, "C")):
+        nums = [int(n) for n in re.findall(r'<p><strong>(\d+)\.</strong> <span class="puntaje">', sec[pid])]
+        if nums != list(range(1, 21)):
+            fail(msgs, f"Práctica {name}: numeración incorrecta {nums}")
 
-    # ---------- apuntes ----------
-    a = contenido["apuntes_pizarra.html"]
-    if a:
-        if not re.search(r"<figure", a): fail(msgs, "apuntes: sin figuras/mapas")
-        if not re.search(r"Apuntes por checks|apuntes por checks|checks", a, re.I):
-            fail(msgs, "apuntes: sin sección de checks")
-        if a.count("☐") < 15: fail(msgs, "apuntes: pocas casillas de checks")
-        if not re.search(r'<table class="datos">', a): fail(msgs, "apuntes: sin tablas cortas")
-        if re.search(r'class="item-pregunta"', a): fail(msgs, "apuntes: contiene item-pregunta")
+    # --- ponderación: 20 filas, suma exacta 20
+    for name in ("A", "B", "C"):
+        mpond = re.search(r'id="pond-%s".*?</table>' % name, html, re.S)
+        if not mpond: fail(msgs, f"Falta ponderación práctica {name}"); continue
+        vals = re.findall(r'<tr><td>(\d+)</td><td>([^<]*)</td><td>([\d.]+)</td></tr>', mpond.group(0))
+        if len(vals) != 20: fail(msgs, f"Práctica {name}: {len(vals)} filas de ponderación (esperado 20)")
+        s = sum(float(v[2]) for v in vals)
+        if abs(s - 20) > 1e-9: fail(msgs, f"Práctica {name}: suma de ponderación = {s} (esperado 20)")
+        mtot = re.search(r'<tr class="total"><td colspan="2">Total</td><td>([^<]*)</td></tr>', mpond.group(0))
+        if not mtot or abs(float(mtot.group(1)) - 20) > 1e-9:
+            fail(msgs, f"Práctica {name}: fila Total incorrecta")
 
-    om_total = sum(len(re.findall(r'<ul class="alternativas">', h)) for h in contenido.values())
-    print(f"Listas OM totales: {om_total}")
+    # --- resumen OM
+    print(f"Listas OM encontradas: {len(om_lists)}")
+    print("Claves cuestionario:", dist_c, "| Prácticas:", dist_p)
     if msgs:
         print("\n== RESULTADO: " + str(len(msgs)) + " problema(s) ==")
         for m in msgs: print(" -", m)
