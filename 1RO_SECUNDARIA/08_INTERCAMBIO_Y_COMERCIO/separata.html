@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 1.º de secundaria — Tema 08: Intercambio y comercio — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 08 — Intercambio y comercio (1.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>1.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 08: Intercambio y comercio</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>Nadie produce todo lo que necesita. La familia compra pan porque no amasa; la panadería compra harina porque no cultiva trigo; el país importa celulares porque no los fabrica y exporta mango porque lo produce con calidad. Este tema estudia el <strong>intercambio</strong>: la operación que une la producción con el consumo, primero entre personas (el trueque), luego mediante el dinero (la compra y venta) y finalmente entre países (el comercio exterior).</p>
+    <p>Comprender el intercambio explica por qué existe el mercado, por qué la especialización nos hace producir mejor y por qué el comercio con otros países trae variedad, divisas y también desafíos.</p>
+
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar por qué las personas y los países intercambian, y qué limitaciones tenía el trueque.</li>
+      <li>Describir los elementos del mercado: demandantes, oferentes, bienes y precios.</li>
+      <li>Diferenciar el comercio interno del comercio exterior, y las exportaciones de las importaciones.</li>
+      <li>Calcular una balanza comercial simple y valorar los beneficios del intercambio.</li>
+    </ul>
+
+    <h3>3. Desarrollo teórico del tema</h3>
+
+    <h4>3.1 ¿Por qué intercambiamos?</h4>
+    <p>Cada persona, región y país es más eficiente produciendo ciertas cosas. Cuando cada quien se <strong>especializa</strong> en lo que produce mejor y luego <strong>intercambia</strong>, todos terminan con más variedad y mejores productos que si cada uno intentara autoabastecerse. El agricultor del valle cultiva mango, el artesano de Chulucanas modela cerámica y el panadero hornea: el intercambio permite que cada uno disfrute del trabajo de los demás.</p>
+<div class="caja">
+      <div class="rotulo">Concepto importante</div>
+      <p>El intercambio es la entrega mutua de bienes, servicios o dinero entre agentes. La especialización hace necesaria la elección; el intercambio hace posible que la producción de cada quien llegue a todos.</p>
+    </div>
+    <h4>3.2 El trueque y sus limitaciones</h4>
+    <p>La forma más antigua de intercambio es el <strong>trueque</strong>: entregar un bien a cambio de otro (maíz por sal, cerámica por fruta). El trueque funciona en comunidades pequeñas, pero tiene tres limitaciones serias: exige la <strong>doble coincidencia de deseos</strong> (yo quiero lo que tú tienes y tú, a la vez, quieres lo que yo tengo); muchos bienes son <strong>indivisibles</strong> (no se puede cambiar media vaca); y <strong>no ofrece una medida de valor</strong> (¿cuántas ollas vale un saco de maíz?). Estas limitaciones explican la aparición del dinero, que se estudiará en el siguiente tema.</p>
+<div class="caja">
+      <div class="rotulo">Ejemplo</div>
+      <p>Un agricultor tiene maíz y quiere una olla. El alfarero tiene ollas pero no quiere maíz, quiere sal. Sin una tercera persona que acepte el maíz, el trueque no se completa: falla la doble coincidencia de deseos. Con dinero, el agricultor vende su maíz a cualquiera y compra la olla: el problema desaparece.</p>
+    </div>
+    <h4>3.3 El mercado: dónde ocurre el intercambio</h4>
+    <p>El <strong>mercado</strong> es el espacio —físico o no— donde compradores y vendedores se encuentran para intercambiar. Sus elementos son: los <strong>demandantes</strong> (quienes quieren comprar), los <strong>oferentes</strong> (quienes ofrecen vender), el <strong>bien o servicio</strong> y el <strong>precio</strong>, que expresa cuánto dinero se entrega por cada unidad. Un mercado puede ser un lugar concreto (el mercado de Piura, la feria de Catacaos) o un espacio amplio (el mercado internacional del cobre, que se maneja por computadoras sin que comprador y vendedor se vean).</p>
+    <h4>3.4 El comercio interno</h4>
+    <p>El <strong>comercio interno</strong> une a los agentes dentro del país: mercados de abastos, bodegas, ferias, tiendas y el comercio electrónico local. Distribuye la producción de las regiones (el limón de Tambogrande llega a Cusco; la chirimoya de Chulucanas a Lima), crea empleo (comerciantes, transportistas, almacenistas) y conecta los eslabones de la cadena de valor estudiada en el tema anterior.</p>
+    <h4>3.5 El comercio exterior: exportar e importar</h4>
+    <p>El <strong>comercio exterior</strong> une al país con el resto del mundo. <strong>Exportar</strong> es vender producción nacional al exterior (cobre, café, mango, espárragos); <strong>importar</strong> es comprar bienes producidos en el exterior (celulares, trigo, maquinaria). Un país exporta lo que produce con ventaja —calidad, clima, costos— e importa lo que le resulta más caro o imposible fabricar. La <strong>balanza comercial</strong> compara ambas corrientes: si las exportaciones superan a las importaciones hay superávit; si no, déficit.</p>
+<table class="datos">
+      <caption>Cuadro comparativo 1. El trueque frente a la compra-venta con dinero</caption>
+<tr><th style="width:26%;">Aspecto</th><th style="width:37%;">Trueque</th><th style="width:37%;">Compra-venta con dinero</th></tr>
+<tr><td>¿Qué se entrega?</td><td>Un bien por otro bien</td><td>Dinero por el bien o servicio</td></tr>
+<tr><td>¿Exige coincidencia de deseos?</td><td>Sí: ambos deben querer lo del otro</td><td>No: el dinero lo acepta cualquiera</td></tr>
+<tr><td>¿Permite dividir el valor?</td><td>Difícil: los bienes no se parten</td><td>Sí: el precio y los billetes se dividen</td></tr>
+<tr><td>¿Mide el valor?</td><td>No hay medida común</td><td>Sí: el precio es la medida de valor</td></tr>
+</table>
+
+    <h3>4. Clasificaciones y características</h3>
+<table class="datos">
+      <caption>Cuadro comparativo 2. Comercio interno y comercio exterior</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Comercio interno</th><th style="width:38%;">Comercio exterior</th></tr>
+<tr><td>¿Quién participa?</td><td>Agentes del país</td><td>Agentes del país y del exterior</td></tr>
+<tr><td>¿Qué se intercambia?</td><td>Producción nacional entre regiones</td><td>Exportaciones e importaciones</td></tr>
+<tr><td>¿Qué moneda?</td><td>Soles</td><td>Soles y divisas (dólares)</td></tr>
+<tr><td>Ejemplo</td><td>El limón de Tambogrande vendido en Cusco</td><td>El mango piurano comprado por Europa</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 3. Exportación e importación</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:40%;">Exportación</th><th style="width:36%;">Importación</th></tr>
+<tr><td>¿Qué ocurre?</td><td>Se vende producción nacional al exterior</td><td>Se compran bienes producidos en el exterior</td></tr>
+<tr><td>¿Qué entra o sale?</td><td>Salen bienes; entran divisas</td><td>Entran bienes; salen divisas</td></tr>
+<tr><td>Ejemplo del Perú</td><td>Mango de Piura, cobre, café</td><td>Celulares, trigo, maquinaria</td></tr>
+</table>
+<table class="datos">
+      <caption>Cuadro comparativo 4. Beneficios del intercambio</caption>
+<tr><th style="width:24%;">Beneficio</th><th style="width:40%;">¿Por qué ocurre?</th><th style="width:36%;">Ejemplo</th></tr>
+<tr><td>Más variedad</td><td>Nadie produce todo</td><td>En Piura se come trigo importado y mango local</td></tr>
+<tr><td>Precios más bajos</td><td>Cada quien produce donde es más eficiente</td><td>El producto especializado abastece a muchos</td></tr>
+<tr><td>Mejor calidad</td><td>La competencia y los estándares premian</td><td>El mango de exportación cumple normas exigentes</td></tr>
+<tr><td>Mercados más grandes</td><td>Se vende más allá del pueblo o del país</td><td>La fruta del valle llega a continentes</td></tr>
+</table>
+
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. El intercambio simple: bien contra dinero.</strong> El vendedor entrega el bien o servicio; el comprador entrega el dinero; ambos operan en el mercado y ambos mejoran: cada uno valora más lo que recibe que lo que entrega. Esquema ilustrativo elaborado para el tema.</figcaption>
+      <svg width="760" height="280" viewBox="0 0 760 280" role="img" aria-label="El intercambio simple entre vendedor y comprador">
+        <defs>
+          <marker id="m08a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="40" y="80" width="200" height="90" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="140" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#1f3a5f">VENDEDOR</text>
+        <text x="140" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">ofrece el bien o servicio</text>
+        <text x="140" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">(mercado, bodega, feria)</text>
+        <rect x="520" y="80" width="200" height="90" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="620" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="bold" fill="#1f3a5f">COMPRADOR</text>
+        <text x="620" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">demanda el bien o servicio</text>
+        <text x="620" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">(familias, empresas, Estado)</text>
+        <path d="M 244 105 C 350 55, 420 55, 516 102" fill="none" stroke="#3c6e3c" stroke-width="2" marker-end="url(#m08a)"/>
+        <text x="380" y="52" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">BIEN O SERVICIO →</text>
+        <path d="M 516 145 C 420 195, 350 195, 246 148" fill="none" stroke="#5b3d86" stroke-width="2" marker-end="url(#m08a)"/>
+        <text x="380" y="212" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">← PAGO (DINERO)</text>
+        <rect x="270" y="80" width="220" height="60" rx="10" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="380" y="104" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">EL MERCADO</text>
+        <text x="380" y="124" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">espacio de encuentro de oferta y demanda</text>
+        <rect x="120" y="236" width="520" height="30" rx="6" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.2"/>
+        <text x="380" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c">Ambos salen ganando: el comprador valora el bien más que el dinero; el vendedor, al revés</text>
+      </svg>
+    </figure>
+<p>Interpretación económica: si el intercambio no beneficiara a ambos, no ocurriría. Esta idea —la ganancia mutua— explica por qué el comercio es tan antiguo y tan universal.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El comercio exterior del Perú.</strong> El país exporta lo que produce con ventaja (cobre, café, mango, espárragos) e importa lo que le conviene traer (celulares, trigo, maquinaria). La balanza comercial compara ambas corrientes. Esquema ilustrativo elaborado para el tema.</figcaption>
+      <svg width="780" height="330" viewBox="0 0 780 330" role="img" aria-label="Comercio exterior del Perú">
+        <defs>
+          <marker id="m08b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#7a1e1e"/>
+          </marker>
+        </defs>
+        <rect x="290" y="110" width="200" height="110" rx="10" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="390" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="bold" fill="#1f3a5f">PERÚ</text>
+        <text x="390" y="166" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">produce y comercia</text>
+        <text x="390" y="186" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">con el resto del mundo</text>
+        <rect x="40" y="30" width="180" height="64" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="130" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">EXPORTACIONES</text>
+        <text x="130" y="72" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">cobre, café, mango,</text>
+        <text x="130" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">espárragos, uvas</text>
+        <rect x="560" y="30" width="180" height="64" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="650" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">IMPORTACIONES</text>
+        <text x="650" y="72" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">celulares, trigo,</text>
+        <text x="650" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">maquinaria</text>
+        <rect x="40" y="240" width="180" height="60" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="130" y="264" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">RESTO DEL MUNDO</text>
+        <text x="130" y="284" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">países compradores y vendedores</text>
+        <rect x="560" y="240" width="180" height="60" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="650" y="264" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">DIVISAS</text>
+        <text x="650" y="284" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">dólares que entran y salen</text>
+        <line x1="222" y1="70" x2="286" y2="110" stroke="#3c6e3c" stroke-width="2" marker-end="url(#m08b)"/>
+        <line x1="558" y1="110" x2="568" y2="80" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m08b)"/>
+        <line x1="130" y1="238" x2="130" y2="98" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#m08b)"/>
+        <line x1="650" y1="98" x2="650" y2="238" stroke="#1f3a5f" stroke-width="1.5" marker-end="url(#m08b)"/>
+        <text x="390" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#4a5361">El país vende lo que produce bien y compra lo que le conviene traer del exterior</text>
+        <rect x="280" y="266" width="220" height="40" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.4"/>
+        <text x="390" y="284" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">BALANZA COMERCIAL</text>
+        <text x="390" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">exportaciones − importaciones</text>
+      </svg>
+    </figure>
+<p>Interpretación económica: exportar trae divisas y empleo a las regiones productoras; importar trae variedad y bienes que el país no fabrica. El equilibrio entre ambas es un tema permanente de la política económica.</p>
+
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El Perú es un país comerciante. Exporta <strong>minerales</strong> (cobre, oro), <strong>agroexportaciones</strong> de la costa (espárragos, uvas, mangos, paltas), <strong>café</strong> de la sierra y <strong>textiles y pesca</strong> con estándares internacionales; por estas ventas entran las divisas con que el país paga sus importaciones de bienes de capital, combustibles, trigo y tecnología. Los acuerdos comerciales y la diversificación de productos han ampliado el número de mercados donde llegan los productos peruanos. En la balanza comercial, los años de precios altos de los minerales muestran superávit y los años de compras intensas pueden mostrar déficit: leerla exige mirar ambos lados.</p>
+
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura comercia dentro y fuera. El <strong>mercado de abastos</strong> de Piura y las <strong>ferias</strong> de los distritos mueven la producción local diaria; la <strong>feria artesanal de Catacaos</strong> convierte el sombrero de paja toquilla y la filigrana en productos que viajan por todo el país. En el comercio exterior, el <strong>mango</strong> y la <strong>uva</strong> de los valles salen por el puerto de Paita hacia Europa, Estados Unidos y Asia, y los <strong>fosfatos</strong> de Sechura abastecen la industria agrícola. Cuando una campaña exportadora es buena, se activa la cadena completa: jornales en la chacra, empleo en las plantas de empaque, fletes y divisas para el país.</p>
+
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — El trueque imposible</div>
+      <p>La señora Juana tiene maíz y quiere cal; el calcero quiere mangos; el manglero quiere cerámica; el alfarero quiere maíz. ¿Se completa el trueque entre Juana y el calcero? ¿Cómo lo resolvería el dinero?</p>
+      <ol class="procedimiento">
+        <li>Entre Juana y el calcero el trueque falla: ella quiere cal y él no quiere maíz (no hay doble coincidencia de deseos).</li>
+        <li>Con dinero: Juana vende su maíz al alfarero, recibe soles y compra la cal.</li>
+        <li>El dinero acepta el intercambio sin exigir que el otro quiera exactamente lo que yo tengo.</li>
+      </ol>
+      <p>Respuesta: el trueque directo no se completa; el dinero rompe la cadena y permite que todos intercambien con cualquiera.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — ¿Exportación o importación?</div>
+      <p>Clasifica: (a) un contenedor de mango sale por Paita a Europa; (b) una bodega vende pan al barrio; (c) el país compra trigo para la harina; (d) una empresa vende cobre a China.</p>
+      <ol class="procedimiento">
+        <li>(a) Exportación: producción nacional vendida al exterior.</li>
+        <li>(b) Comercio interno: comprador y vendedor del país.</li>
+        <li>(c) Importación: se compra un bien del exterior.</li>
+        <li>(d) Exportación: venta de mineral al exterior.</li>
+      </ol>
+      <p>Respuesta: exportaciones — a y d; comercio interno — b; importación — c.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Balanza comercial simple</div>
+      <p>Durante un trimestre (datos hipotéticos), una región exportó por S/120 millones e importó por S/100 millones. Calcula la balanza comercial y su resultado. ¿Y si las importaciones hubieran sido de S/130?</p>
+      <ol class="procedimiento">
+        <li>Balanza = exportaciones − importaciones = 120 − 100 = +20.</li>
+        <li>Resultado: superávit de S/20 millones; entran más divisas de las que salen.</li>
+        <li>Con importaciones de S/130: 120 − 130 = −10; déficit de S/10 millones.</li>
+      </ol>
+      <p>Respuesta: superávit de 20; en el segundo caso, déficit de 10. La balanza se mide restando, como cualquier saldo.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Los beneficios de especializarse</div>
+      <p>Un productor intenta hacer de todo: sembrar, moler, hornear y vender; produce poco y caro. Otro se especializa en sembrar mango de calidad y compra el resto. ¿Por qué el segundo gana?</p>
+      <ol class="procedimiento">
+        <li>La especialización permite dominar una actividad: mejor técnica, menos errores, más volumen.</li>
+        <li>El intercambio le entrega los demás bienes (harina, pan) producidos por especialistas.</li>
+        <li>Resultado: más producción, mejor calidad y más variedad de lo que consume.</li>
+      </ol>
+      <p>Respuesta: especializarse e intercambiar produce más y mejor que intentar autoabastecerse; es la lógica del comercio.</p>
+    </div>
+
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La especialización exige intercambiar: nadie produce todo lo que consume.</li>
+      <li>El trueque fue el primer intercambio, pero chocó con la doble coincidencia de deseos, la indivisibilidad y la falta de medida de valor.</li>
+      <li>El mercado es el espacio donde demandantes y oferentes se encuentran; el precio expresa el intercambio en dinero.</li>
+      <li>El comercio interno conecta regiones y eslabones; el comercio exterior añade exportaciones e importaciones y divisas.</li>
+      <li>La balanza comercial compara exportaciones e importaciones; los beneficios del intercambio son variedad, precios y calidad.</li>
+    </ul>
+
+    <h3>10. Glosario de términos importantes</h3>
+<table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:30%;">Término</th><th style="width:70%;">Definición</th></tr>
+<tr><td>Intercambio</td><td>Entrega mutua de bienes, servicios o dinero entre agentes económicos.</td></tr>
+<tr><td>Trueque</td><td>Intercambio de un bien por otro bien, sin dinero.</td></tr>
+<tr><td>Doble coincidencia de deseos</td><td>Exigencia del trueque de que cada parte quiera exactamente lo que la otra ofrece.</td></tr>
+<tr><td>Mercado</td><td>Espacio físico o no, donde compradores y vendedores se encuentran para intercambiar.</td></tr>
+<tr><td>Demandante</td><td>Agente que desea comprar un bien o servicio.</td></tr>
+<tr><td>Oferente</td><td>Agente que ofrece vender un bien o servicio.</td></tr>
+<tr><td>Precio</td><td>Cantidad de dinero que se entrega por cada unidad de un bien o servicio.</td></tr>
+<tr><td>Comercio interno</td><td>Intercambio de bienes y servicios entre agentes del propio país.</td></tr>
+<tr><td>Comercio exterior</td><td>Intercambio del país con el resto del mundo.</td></tr>
+<tr><td>Exportación</td><td>Venta de producción nacional a agentes de otros países.</td></tr>
+<tr><td>Importación</td><td>Compra de bienes o servicios producidos en otros países.</td></tr>
+<tr><td>Balanza comercial</td><td>Diferencia entre el valor de las exportaciones y el de las importaciones.</td></tr>
+<tr><td>Divisas</td><td>Monedas extranjeras que se reciben o se pagan en el comercio exterior.</td></tr>
+</table>
+
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos 1 y 3: interdependencia y ganancias del comercio.</li>
+      <li>Krugman, R. y Wells, R. (2017). <em>Introducción a la economía</em>. Revertés. Capítulos sobre intercambio y mercados.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de comercio y mercados globales.</li>
+      <li>Samuelson, P. y Nordhaus, W. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de comercio internacional.</li>
+      <li>Ministerio de Desarrollo Agrario y Riego e instituciones de promoción de exportaciones del Perú: información general sobre la oferta exportable agraria (referencia institucional, sin datos específicos).</li>
+    </ul>
+  </section>
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 08 de 1.º de secundaria: Intercambio y comercio. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
