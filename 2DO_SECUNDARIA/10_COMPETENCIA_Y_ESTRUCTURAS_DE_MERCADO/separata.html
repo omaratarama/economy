@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 10: Competencia y estructuras de mercado — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 10 — Competencia y estructuras de mercado (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 10: Competencia y estructuras de mercado</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>Los temas anteriores estudiaron cómo se fija el precio en un mercado con demanda y oferta. Pero los mercados no son todos iguales: en el mercado central del limón compiten más de veinte puestos; en la avenida hay cuatro gasolineras; y el agua de la ciudad la lleva una sola empresa. ¿Cambian las reglas cuando hay muchos, pocos o un solo vendedor? Sí: cambia quién decide el precio y qué tan bien se trata al comprador. Ese es el asunto de este tema: la <strong>competencia</strong> y las <strong>estructuras de mercado</strong>.</p>
+    <p>La competencia está en la vida diaria de Piura: los restaurantes de la misma cuadra compiten con el menú y el sazón; las gasolineras vigilan el precio de la de al lado; el puesto de limones sabe que si cobra de más, el comprador camina tres pasos. Comprender las estructuras de mercado explica por qué unos precios se mantienen bajos, por qué otros se vigilan y quién protege al consumidor cuando un vendedor es demasiado grande.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar qué es la competencia y por qué beneficia al consumidor.</li>
+      <li>Identificar las cuatro estructuras de mercado: competencia perfecta, competencia monopolística, oligopolio y monopolio.</li>
+      <li>Comparar las estructuras por número de vendedores, tipo de producto y control del precio.</li>
+      <li>Explicar el papel del Estado y del INDECOPI en la protección de la libre competencia y del consumidor.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 Qué es la competencia y qué aporta</h4>
+    <p>La <strong>competencia</strong> es la rivalidad entre vendedores por atraer a los mismos compradores. El puesto que ofrece mejor precio, mejor calidad o mejor servicio gana clientes; el que descuida su producto los pierde. Esta presión diaria tiene un efecto conocido: <strong>precios menores, mejor calidad y más variedad</strong> para el consumidor. Nadie necesita ordenarlo: el interés de cada vendedor por no perder clientes mantiene el mercado disciplinado.</p>
+    <p>La competencia también actúa como información. Cuando muchos puestos venden lo mismo a precios parecidos, el comprador sabe de inmediato cuál es el precio razonable del producto; cuando un solo vendedor fija su precio sin rivales, esa referencia desaparece y aparece la duda. Por eso las estructuras de mercado importan: cada una trata distinto al comprador.</p>
+    <h4>3.2 Las cuatro estructuras de mercado</h4>
+    <p>La <strong>competencia perfecta</strong> reúne tres condiciones: muchísimos vendedores, un producto <strong>homogéneo</strong> (el de un puesto es igual al del otro) y <strong>libre entrada</strong> (cualquiera puede instalarse). Nadie fija el precio: todos lo aceptan del mercado. El ejemplo escolar es el mercado de frutas y granos: el limón es el limón en cualquier caseta.</p>
+    <p>La <strong>competencia monopolística</strong> tiene también muchos vendedores, pero cada uno ofrece un producto <strong>diferenciado</strong> por marca, sazón o servicio: los restaurantes, las barberías, las juguerías. Como su producto no es idéntico al del vecino, cada uno tiene un pequeño control sobre su precio: puede cobrar un poco más si su sazón lo vale. El <strong>oligopolio</strong> tiene pocos vendedores grandes —gasolineras, telecomunicaciones, aerolíneas domésticas—; cada decisión de precio o promoción obliga a los demás a responder, y las <strong>barreras de entrada</strong> (capital, redes, permisos) mantienen el número bajo. El <strong>monopolio</strong> es el caso de un único vendedor sin sustitutos cercanos: fija el precio sin rivales y por eso el Estado lo regula cuando es un servicio público.</p>
+    <h4>3.3 El vendedor que acepta el precio: la competencia perfecta</h4>
+    <p>En la competencia perfecta, cada vendedor es un <strong>tomador de precios</strong>: no puede cobrar más porque su producto es idéntico al del vecino y el comprador se iría; tampoco tiene sentido cobrar mucho menos, porque vende todo al precio del mercado. El precio lo determina la demanda y la oferta de todo el mercado, como estudió el tema 08, y cada puesto simplemente lo acepta.</p>
+    <p>Esta estructura muestra con claridad el beneficio de la competencia: si un puesto intenta cobrar S/3.00 por un limón que se vende en S/2.00 en las otras casetas, pierde sus clientes el mismo día. Sin acuerdo ni vigilancia, el precio de mercado disciplina a todos. Por eso se dice que la competencia perfecta es el mejor escenario para el consumidor: nadie tiene poder para cobrar de más.</p>
+    <h4>3.4 El poder de mercado: oligopolio y monopolio regulados</h4>
+    <p>Cuando el número de vendedores baja, aparece el <strong>poder de mercado</strong>: la capacidad de influir en el precio. En el oligopolio, unos pocos grandes pueden mantener los precios altos si se entienden; en el monopolio, el vendedor único puede fijar el precio que convenga, porque el comprador no tiene adónde ir. Ese poder daña al consumidor: precios mayores, menos variedad y menos presión para mejorar el servicio.</p>
+    <p>Por eso el Estado interviene de dos maneras. <strong>Regula</strong> los servicios de un solo proveedor: la Superintendencia Nacional de Servicios de Saneamiento (SUNASS) revisa las tarifas del agua de cada ciudad, y el Osinergmin supervisa la electricidad y los combustibles. Y <strong>protege la libre competencia</strong>: el INDECOPI investiga y sanciona las <strong>colusiones</strong>, es decir, los acuerdos secretos entre competidores para fijar precios (los llamados <strong>carteles</strong>), y los abusos de una empresa con <strong>posición de dominio</strong> en el mercado.</p>
+    <h4>3.5 La competencia en el Perú y en Piura</h4>
+    <p>En el Perú, la estructura de mercado se observa a simple vista: los mercados de abastos y las ferias son ejemplos de competencia intensiva; los restaurantes y bodegas muestran la diferenciación; la telefonía móvil y el transporte aéreo doméstico se citan a menudo como oligopolios por su número reducido de operadores grandes; y los servicios de agua potable operan como monopolios naturales regulados por la SUNASS. El INDECOPI, por su parte, vigila que las empresas compitan por mérito y no mediante acuerdos que dañen al consumidor.</p>
+    <p>En Piura, la comparación está a la vuelta de la esquina: el mercado del limón muestra el precio que nace de la competencia entre decenas de puestos; las juguerías del centro muestran la diferenciación —mismo jugo, distinta sazón y precio—; las gasolineras de una misma avenida muestran un oligopolio con precios que se vigilan mutuamente; y la empresa de agua de la ciudad (EPS Grau) muestra el monopolio regulado, con tarifas revisadas por la SUNASS. Identificar la estructura de cada mercado es el paso previo para entender su precio.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. El espectro de las estructuras de mercado.</strong> De izquierda a derecha disminuye el número de vendedores y aumenta el control sobre el precio: competencia perfecta (muchísimos), competencia monopolística (muchos, con producto diferenciado), oligopolio (pocos grandes) y monopolio (uno solo). Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="700" height="330" viewBox="0 0 700 330" role="img" aria-label="Espectro de estructuras de mercado">
+        <defs>
+          <marker id="m10a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="60" y1="60" x2="640" y2="60" stroke="#20242c" stroke-width="1.8" marker-end="url(#m10a)"/>
+        <text x="70" y="48" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">muchos vendedores</text>
+        <text x="630" y="48" text-anchor="end" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">uno solo</text>
+        <text x="350" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">el control del precio aumenta →</text>
+        <rect x="50" y="110" width="150" height="150" rx="9" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="125" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">COMPETENCIA</text>
+        <text x="125" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">PERFECTA</text>
+        <text x="125" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">muchísimos vendedores</text>
+        <text x="125" y="188" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">producto homogéneo</text>
+        <text x="125" y="204" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">precio aceptado</text>
+        <text x="125" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#3c6e3c">mercado de frutas</text>
+        <rect x="200" y="110" width="150" height="150" rx="9" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="275" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#8a5a13">COMPETENCIA</text>
+        <text x="275" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#8a5a13">MONOPOLÍSTICA</text>
+        <text x="275" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">muchos vendedores</text>
+        <text x="275" y="188" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">producto diferenciado</text>
+        <text x="275" y="204" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">cierto control por marca</text>
+        <text x="275" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">restaurantes, barberías</text>
+        <rect x="350" y="110" width="150" height="150" rx="9" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="425" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#1f3a5f">OLIGOPOLIO</text>
+        <text x="425" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">pocos vendedores grandes</text>
+        <text x="425" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">cada uno vigila a los demás</text>
+        <text x="425" y="190" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">barreras de entrada</text>
+        <text x="425" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#1f3a5f">gasolineras, telefonía</text>
+        <rect x="500" y="110" width="150" height="150" rx="9" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="575" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#7a1e1e">MONOPOLIO</text>
+        <text x="575" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">un único vendedor</text>
+        <text x="575" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">sin sustitutos cercanos</text>
+        <text x="575" y="190" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">fija el precio (regulado)</text>
+        <text x="575" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#7a1e1e">agua de la ciudad</text>
+        <text x="350" y="296" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Regla para recordar: a más vendedores y más parecido el producto, menos control sobre el precio.</text>
+        <text x="350" y="314" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Ejemplos ilustrativos para la clase; las cifras de mercado varían cada año.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Las cuatro estructuras de mercado</caption>
+<tr><th style="width:22%;">Estructura</th><th style="width:16%;">Vendedores</th><th style="width:22%;">Producto</th><th style="width:20%;">Control del precio</th><th style="width:20%;">Ejemplo peruano</th></tr>
+      <tr><td>Competencia perfecta</td><td>Muchísimos</td><td>Homogéneo</td><td>Ninguno: acepta el precio del mercado</td><td>Mercado de frutas y granos</td></tr>
+<tr><td>Competencia monopolística</td><td>Muchos</td><td>Diferenciado</td><td>Pequeño: por marca o sazón</td><td>Restaurantes, barberías</td></tr>
+<tr><td>Oligopolio</td><td>Pocos grandes</td><td>Igual o diferenciado</td><td>Compartido: cada uno vigila al otro</td><td>Gasolineras, telefonía</td></tr>
+<tr><td>Monopolio</td><td>Uno</td><td>Único, sin sustitutos</td><td>Alto: lo fija el vendedor (regulado)</td><td>Agua potable de la ciudad</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Competencia perfecta frente a monopolio</caption>
+<tr><th style="width:22%;">Aspecto</th><th style="width:39%;">Competencia perfecta</th><th style="width:39%;">Monopolio</th></tr>
+      <tr><td>Número de vendedores</td><td>Muchísimos puestos y productores.</td><td>Un único proveedor.</td></tr>
+<tr><td>Sustitutos para el comprador</td><td>El producto es igual en todas partes.</td><td>No hay sustitutos cercanos.</td></tr>
+<tr><td>Quién fija el precio</td><td>La demanda y la oferta de todo el mercado.</td><td>El proveedor, bajo regulación del Estado.</td></tr>
+<tr><td>Riesgo para el consumidor</td><td>Bajo: puede irse al puesto vecino.</td><td>Alto si no hay regulación: precios y falta de servicio.</td></tr>
+<tr><td>Presión para mejorar</td><td>Constante: la fila se va al vecino.</td><td>Exige vigilancia y metas de servicio.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. ¿Quién fija el precio en cada estructura?</caption>
+<tr><th style="width:26%;">Estructura</th><th style="width:32%;">Quién fija el precio</th><th style="width:42%;">Por qué</th></tr>
+      <tr><td>Competencia perfecta</td><td>El mercado (demanda y oferta).</td><td>El producto es homogéneo: cobrar de más pierde al cliente.</td></tr>
+<tr><td>Competencia monopolística</td><td>Cada vendedor, dentro de un margen.</td><td>La diferenciación le da un pequeño poder.</td></tr>
+<tr><td>Oligopolio</td><td>Los pocos grandes, con vigilancia mutua.</td><td>Cada alza o rebaja obliga a los demás a responder.</td></tr>
+<tr><td>Monopolio</td><td>El proveedor, con el precio regulado.</td><td>Sin rivales, su precio sin control dañaría al usuario.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Mercados observados en Piura (datos de estudio)</caption>
+<tr><th style="width:26%;">Mercado</th><th style="width:22%;">Vendedores observados</th><th style="width:26%;">Rango de precios</th><th style="width:26%;">Estructura probable</th></tr>
+      <tr><td>Limón en el mercado central</td><td>24 puestos</td><td>S/2.00 – S/2.20</td><td>Competencia perfecta</td></tr>
+<tr><td>Juguerías del centro</td><td>15 locales</td><td>S/4.00 – S/6.00</td><td>Competencia monopolística</td></tr>
+<tr><td>Gasolineras de la avenida</td><td>4 estaciones</td><td>S/15.90 – S/15.95</td><td>Oligopolio</td></tr>
+<tr><td>Agua potable de la ciudad</td><td>1 empresa</td><td>Tarifa única regulada</td><td>Monopolio regulado</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Dos mercados frente a frente (observación de estudio).</strong> Izquierda: el mercado del limón con muchos puestos y precios casi iguales: el comprador elige, el vendedor acepta el precio. Derecha: un único proveedor sin competidores: decide el precio, y por eso el Estado lo regula. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="700" height="350" viewBox="0 0 700 350" role="img" aria-label="Muchos vendedores frente a un único proveedor">
+        <defs>
+          <marker id="m10b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <rect x="40" y="36" width="300" height="252" rx="9" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="190" y="60" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">MUCHOS VENDEDORES</text>
+        <text x="190" y="76" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">mercado del limón</text>
+        <rect x="60" y="92" width="50" height="40" rx="5" fill="#e5efe5" stroke="#3c6e3c" stroke-width="1.2"/>
+        <rect x="118" y="92" width="50" height="40" rx="5" fill="#e5efe5" stroke="#3c6e3c" stroke-width="1.2"/>
+        <rect x="176" y="92" width="50" height="40" rx="5" fill="#e5efe5" stroke="#3c6e3c" stroke-width="1.2"/>
+        <rect x="234" y="92" width="50" height="40" rx="5" fill="#e5efe5" stroke="#3c6e3c" stroke-width="1.2"/>
+        <rect x="60" y="140" width="50" height="40" rx="5" fill="#e5efe5" stroke="#3c6e3c" stroke-width="1.2"/>
+        <rect x="118" y="140" width="50" height="40" rx="5" fill="#e5efe5" stroke="#3c6e3c" stroke-width="1.2"/>
+        <rect x="176" y="140" width="50" height="40" rx="5" fill="#e5efe5" stroke="#3c6e3c" stroke-width="1.2"/>
+        <rect x="234" y="140" width="50" height="40" rx="5" fill="#e5efe5" stroke="#3c6e3c" stroke-width="1.2"/>
+        <text x="85" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#3c6e3c">S/2.00</text>
+        <text x="143" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#3c6e3c">S/2.10</text>
+        <text x="201" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#3c6e3c">S/2.00</text>
+        <text x="259" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#3c6e3c">S/2.20</text>
+        <text x="190" y="206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">24 puestos · precios casi iguales</text>
+        <text x="190" y="230" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">el precio lo fija el mercado, no un puesto</text>
+        <text x="190" y="268" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#7a1e1e">si uno cobra S/3.00, la fila se va al vecino</text>
+        <rect x="360" y="36" width="300" height="252" rx="9" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="510" y="60" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">UN ÚNICO PROVEEDOR</text>
+        <text x="510" y="76" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">agua de la ciudad</text>
+        <rect x="450" y="92" width="120" height="64" rx="8" fill="#f7e5e5" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="510" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">una empresa</text>
+        <text x="510" y="136" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">sin competidores</text>
+        <text x="510" y="186" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">no hay fila del vecino adonde irse</text>
+        <text x="510" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">por eso el Estado regula su precio</text>
+        <text x="510" y="268" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#3c6e3c">el usuario merece un servicio justo</text>
+        <text x="350" y="340" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">La competencia disciplina; donde no hay competencia, regula el Estado.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: el cuadro 4 ordena cuatro mercados piuranos por su estructura. Donde el producto es idéntico y los vendedores abundan (limón), los precios casi no varían: la competencia ya los igualó. Donde la marca diferencia (juguerías), el margen se abre. Donde hay pocos grandes (gasolineras), los precios son muy parecidos porque se vigilan entre ellos. Y donde hay un solo proveedor, el precio se fija por regulación, no por rivalidad. Una misma observación —el precio de un producto en varios puestos— permite identificar la estructura del mercado en que uno se encuentra.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>En el Perú, la defensa de la competencia tiene institución y reglas: el INDECOPI investiga las colusiones y los acuerdos de precios que perjudican a los consumidores, sanciona los abusos de posición de dominio y protege al consumidor frente a prácticas engañosas. Los servicios de un solo proveedor operan bajo regulación: la SUNASS revisa las tarifas del agua de cada ciudad y el Osinergmin supervisa la electricidad y los combustibles. La lógica es la misma en todos los casos: donde la competencia disciplina el precio, se la protege; donde no la hay, se regula en favor del usuario.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura permite recorrer todas las estructuras en una sola mañana. En el mercado central, decenas de puestos de limón compiten con precios casi iguales: competencia perfecta en acción. En el centro, cada juguería defiende su sazón y su precio: diferenciación. En la avenida, las gasolineras se vigilan entre sí: oligopolio. Y el agua que llega a la casa la lleva una sola empresa (EPS Grau), con tarifas revisadas por la SUNASS: monopolio regulado. El estudiante puede elegir un producto, anotar cuántos vendedores lo ofrecen y qué precios cobran: con esos dos datos, ya habrá identificado la estructura del mercado.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Clasificar mercados con la tabla</div>
+      <p>Con el cuadro comparativo 1, clasifica: (a) el mercado de arroz de una feria con cientos de sacos iguales; (b) las barberías de un barrio; (c) las tres operadoras grandes de telefonía móvil; (d) el agua potable de una ciudad.</p>
+      <ol class="procedimiento">
+        <li>(a) Competencia perfecta: producto homogéneo y muchísimos vendedores.</li>
+        <li>(b) Competencia monopolística: muchos locales con servicio diferenciado.</li>
+        <li>(c) Oligopolio: pocos operadores grandes con barreras de entrada.</li>
+        <li>(d) Monopolio regulado: un único proveedor con tarifa revisada por el Estado.</li>
+      </ol>
+      <p>Respuesta: (a) perfecta; (b) monopolística; (c) oligopolio; (d) monopolio regulado: las cuatro estructuras en cuatro mercados.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — El tomador de precios</div>
+      <p>El puesto de limones de Rosa intenta cobrar S/3.00 cuando todos cobran S/2.00. ¿Qué le pasará y por qué? ¿Podría ganar cobrando S/1.50?</p>
+      <ol class="procedimiento">
+        <li>Su producto es idéntico al del vecino: los compradores se irían a las casetas con S/2.00.</li>
+        <li>Es un tomador de precios: acepta el precio que fija el mercado.</li>
+        <li>Cobrar S/1.50 no tiene sentido: vendería todo igual pero con menos ganancia.</li>
+      </ol>
+      <p>Respuesta: En competencia perfecta el mercado fija el precio y cada puesto lo acepta; la estrategia está en el servicio, no en el precio.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Un único proveedor sin rival</div>
+      <p>¿Por qué la tarifa del agua de la ciudad la revisa la SUNASS y no la fija libremente la empresa? ¿Qué pasaría sin regulación?</p>
+      <ol class="procedimiento">
+        <li>Es un monopolio: no hay competidor que presione el precio.</li>
+        <li>Sin regulación, la empresa podría fijar tarifas altas sin mejorar el servicio.</li>
+        <li>La SUNASS revisa las tarifas y pone metas de servicio en favor del usuario.</li>
+      </ol>
+      <p>Respuesta: Donde no hay competencia, regula el Estado: la tarifa revisada protege al usuario.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — El acuerdo prohibido</div>
+      <p>Tres gasolineras de la misma avenida acuerdan en secreto cobrar todas S/17.00. ¿Cómo se llama esa práctica, quién la sanciona y qué efecto tiene sobre el consumidor?</p>
+      <ol class="procedimiento">
+        <li>Es una colusión: un acuerdo entre competidores para fijar precios (un cartel).</li>
+        <li>El INDECOPI investiga y sanciona esas prácticas de libre competencia.</li>
+        <li>El consumidor pierde: paga precios de monopolio sin que exista uno.</li>
+      </ol>
+      <p>Respuesta: La colusión sustituye la competencia por un acuerdo dañino: el Estado la sanciona en favor del consumidor.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La competencia es la rivalidad entre vendedores por los mismos compradores: trae precios menores, calidad y variedad.</li>
+      <li>Las cuatro estructuras son competencia perfecta, competencia monopolística, oligopolio y monopolio; se comparan por vendedores, producto y control del precio.</li>
+      <li>En competencia perfecta el vendedor es tomador de precios: el mercado fija el precio y él lo acepta.</li>
+      <li>Con pocos o un solo vendedor aparece el poder de mercado; los servicios públicos de un solo proveedor se regulan (SUNASS, Osinergmin).</li>
+      <li>El INDECOPI protege la libre competencia y sanciona las colusiones y los abusos; Piura muestra las cuatro estructuras en su mercado central, sus juguerías, sus gasolineras y su agua.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Competencia</td><td>Rivalidad entre vendedores por atraer a los mismos compradores.</td></tr>
+<tr><td>Estructura de mercado</td><td>Organización de un mercado según número de vendedores, producto y control del precio.</td></tr>
+<tr><td>Competencia perfecta</td><td>Muchísimos vendedores, producto homogéneo y libre entrada: nadie fija el precio.</td></tr>
+<tr><td>Producto homogéneo</td><td>Idéntico en cualquier vendedor: el limón de una caseta es el de la otra.</td></tr>
+<tr><td>Tomador de precios</td><td>Vendedor que acepta el precio del mercado porque no puede modificarlo.</td></tr>
+<tr><td>Libre entrada y salida</td><td>Cualquiera puede instalarse o retirarse del mercado sin barreras.</td></tr>
+<tr><td>Competencia monopolística</td><td>Muchos vendedores con producto diferenciado: cierto control por marca.</td></tr>
+<tr><td>Producto diferenciado</td><td>Se distingue por marca, sazón o servicio aunque cumpla la misma función.</td></tr>
+<tr><td>Oligopolio</td><td>Pocos vendedores grandes que vigilan mutuamente sus precios.</td></tr>
+<tr><td>Monopolio</td><td>Un único vendedor sin sustitutos cercanos: fija el precio.</td></tr>
+<tr><td>Monopolio natural</td><td>Servicio que por su estructura tiene un solo proveedor: agua de la ciudad.</td></tr>
+<tr><td>Barreras de entrada</td><td>Obstáculos (capital, redes, permisos) que impiden entrar a un mercado.</td></tr>
+<tr><td>Poder de mercado</td><td>Capacidad de un vendedor de influir en el precio.</td></tr>
+<tr><td>Regulación</td><td>Vigilancia del Estado sobre tarifas y servicio de los mercados sin competencia.</td></tr>
+<tr><td>Colusión</td><td>Acuerdo entre competidores para fijar precios o repartirse el mercado.</td></tr>
+<tr><td>Cartel</td><td>Grupo de empresas que coluden: actúan como si fueran un monopolio.</td></tr>
+<tr><td>Posición de dominio</td><td>Poder de una empresa que puede actuar sin atender a sus competidores.</td></tr>
+<tr><td>INDECOPI</td><td>Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual.</td></tr>
+<tr><td>SUNASS</td><td>Superintendencia Nacional de Servicios de Saneamiento: revisa las tarifas del agua.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos sobre las estructuras de mercado: competencia y monopolio.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre competencia y poder de mercado.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de competencia perfecta, monopolio y regulación.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de análisis de mercados.</li>
+      <li>INDECOPI. Material educativo sobre libre competencia y protección al consumidor (referencia institucional general).</li>
+      <li>Superintendencia Nacional de Servicios de Saneamiento (SUNASS). Información sobre tarifas de los servicios de agua potable (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 10 de 2.º de secundaria: Competencia y estructuras de mercado. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

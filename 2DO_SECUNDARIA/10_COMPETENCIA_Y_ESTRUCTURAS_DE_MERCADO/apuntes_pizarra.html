@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 10: Competencia y estructuras de mercado — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 10 — Competencia y estructuras de mercado (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 10: Competencia y estructuras de mercado</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 10: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Por qué en la feria casi todos cobran lo mismo y el agua lo fija una empresa?"<br>☐ Conectar: el tema 08 explicó el precio del mercado; hoy se estudia quién puede fijarlo.<br>☐ Anunciar el tema: competencia, estructuras y el papel del Estado.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Competencia y beneficios: precios menores, calidad, variedad.<br>☐ Producto homogéneo frente a producto diferenciado, con ejemplos del barrio.<br>☐ Tomador de precios: por qué el puesto de limones no cobra de más.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Las cuatro estructuras: perfecta, monopolística, oligopolio, monopolio.<br>☐ Dibujar el espectro paso a paso (Figura 2 de este documento).<br>☐ Primer check: clasificar dos mercados dictados por la sección.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Leer la tabla de mercados de Piura (Tabla 3 de este documento) y clasificar.<br>☐ ¿Quién fija el precio en cada estructura? Completar la tabla con la sección.<br>☐ Verificar: cada estudiante clasifica un mercado propio.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Poder de mercado y colusión: el cartel encubierto y el INDECOPI.<br>☐ Regulación de los servicios de un solo proveedor: SUNASS y Osinergmin.<br>☐ Errores frecuentes: confundir oligopolio con monopolio y olvidar la regulación.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: competencia y estructuras de mercado.</strong> De la competencia y sus beneficios a las cuatro estructuras, el poder de mercado y el papel del Estado y del INDECOPI, con los ejemplos del Perú y de Piura. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="410" viewBox="0 0 780 410" role="img" aria-label="Mapa conceptual del tema">
+        <defs>
+          <marker id="m10c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="280" y="14" width="220" height="42" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">COMPETENCIA</text>
+        <line x1="390" y1="56" x2="390" y2="74" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m10c)"/>
+        <rect x="170" y="76" width="440" height="50" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="390" y="96" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">BENEFICIOS PARA EL CONSUMIDOR</text>
+        <text x="390" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">precios menores · mejor calidad · más variedad</text>
+        <line x1="390" y1="126" x2="120" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m10c)"/>
+        <line x1="390" y1="126" x2="390" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m10c)"/>
+        <line x1="390" y1="126" x2="660" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m10c)"/>
+        <rect x="40" y="154" width="250" height="104" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="165" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">COMPETENCIA PERFECTA</text>
+        <text x="165" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">muchísimos · homogéneo · libre entrada</text>
+        <text x="165" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">tomador de precios</text>
+        <text x="165" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#3c6e3c">mercado de frutas</text>
+        <rect x="265" y="154" width="250" height="104" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="390" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">COMPETENCIA MONOPOLÍSTICA</text>
+        <text x="390" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">muchos · producto diferenciado</text>
+        <text x="390" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">cierto control por marca</text>
+        <text x="390" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">restaurantes, barberías</text>
+        <rect x="490" y="154" width="250" height="104" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="615" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">OLIGOPOLIO Y MONOPOLIO</text>
+        <text x="615" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">pocos grandes · un solo vendedor</text>
+        <text x="615" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">poder de mercado · barreras</text>
+        <text x="615" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#1f3a5f">gasolineras · agua regulada</text>
+        <line x1="165" y1="258" x2="330" y2="288" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#m10c)"/>
+        <line x1="615" y1="258" x2="450" y2="288" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m10c)"/>
+        <rect x="210" y="290" width="360" height="62" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="390" y="310" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#7a1e1e">EL ESTADO PROTEGE</text>
+        <text x="390" y="328" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">INDECOPI: sanciona colusiones y abusos · SUNASS y Osinergmin: regulan tarifas</text>
+        <text x="390" y="346" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">donde no hay competencia, regula el Estado</text>
+        <rect x="150" y="360" width="480" height="40" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="378" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">PERÚ Y PIURA HOY</text>
+        <text x="390" y="394" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">mercado central · juguerías · gasolineras · EPS Grau (agua, regulada)</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar la flecha del espectro primero y completar las cuatro casillas con ejemplos propuestos por la sección; cerrar el recuadro «donde no hay competencia, regula el Estado» con doble marco: es la idea que más se olvida.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El espectro de estructuras, dibujado paso a paso.</strong> Cómo dibujarlo en la pizarra: (1) línea con flecha de muchos a uno; (2) casilla de competencia perfecta; (3) casillas de competencia monopolística y oligopolio; (4) casilla de monopolio y la flecha del control del precio. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="700" height="340" viewBox="0 0 700 340" role="img" aria-label="Espectro de estructuras para la pizarra">
+        <defs>
+          <marker id="m10d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="60" y1="90" x2="640" y2="90" stroke="#20242c" stroke-width="1.8" marker-end="url(#m10d)"/>
+        <text x="70" y="78" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">paso 1: flecha de muchos vendedores a uno</text>
+        <rect x="70" y="110" width="120" height="70" rx="7" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="130" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" font-weight="bold" fill="#3c6e3c">paso 2</text>
+        <text x="130" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">perfecta: muchísimos</text>
+        <text x="130" y="166" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">homogéneo</text>
+        <rect x="210" y="110" width="120" height="70" rx="7" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="270" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" font-weight="bold" fill="#8a5a13">paso 3</text>
+        <text x="270" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">monopolística:</text>
+        <text x="270" y="166" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">diferenciado</text>
+        <rect x="350" y="110" width="120" height="70" rx="7" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="410" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" font-weight="bold" fill="#1f3a5f">paso 3</text>
+        <text x="410" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">oligopolio:</text>
+        <text x="410" y="166" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">pocos grandes</text>
+        <rect x="490" y="110" width="120" height="70" rx="7" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="550" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" font-weight="bold" fill="#7a1e1e">paso 4</text>
+        <text x="550" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">monopolio:</text>
+        <text x="550" y="166" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">uno solo</text>
+        <text x="350" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">el control del precio aumenta de izquierda a derecha →</text>
+        <text x="80" y="302" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Pregunta a la sección: ¿en qué casilla pondrían la feria, las juguerías, las gasolineras y el agua?</text>
+        <text x="80" y="320" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Ejemplos ilustrativos para la clase.</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que ubique cuatro mercados del barrio en las casillas antes de mostrar la tabla. Cerrar preguntando qué pasaría si una sola empresa comprara todas las gasolineras de la ciudad.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Las cuatro estructuras (versión corta)</caption>
+<tr><th style="width:28%;">Estructura</th><th style="width:22%;">Vendedores</th><th style="width:26%;">Producto</th><th style="width:24%;">Precio</th></tr>
+      <tr><td>Perfecta</td><td>Muchísimos</td><td>Homogéneo</td><td>Lo fija el mercado</td></tr>
+<tr><td>Monopolística</td><td>Muchos</td><td>Diferenciado</td><td>Margen por marca</td></tr>
+<tr><td>Oligopolio</td><td>Pocos grandes</td><td>Igual o diferenciado</td><td>Vigilancia mutua</td></tr>
+<tr><td>Monopolio</td><td>Uno</td><td>Sin sustitutos</td><td>Lo fija el vendedor (regulado)</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Mercados de Piura (versión corta, datos de estudio)</caption>
+<tr><th style="width:34%;">Mercado</th><th style="width:26%;">Vendedores</th><th style="width:40%;">Estructura probable</th></tr>
+      <tr><td>Limón del mercado central</td><td>24 puestos</td><td>Competencia perfecta</td></tr>
+<tr><td>Juguerías del centro</td><td>15 locales</td><td>Competencia monopolística</td></tr>
+<tr><td>Gasolineras de la avenida</td><td>4 estaciones</td><td>Oligopolio</td></tr>
+<tr><td>Agua potable</td><td>1 empresa</td><td>Monopolio regulado</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Beneficios de la competencia (versión corta)</caption>
+<tr><th style="width:28%;">Beneficio</th><th style="width:40%;">Por qué ocurre</th><th style="width:32%;">Ejemplo</th></tr>
+      <tr><td>Precios menores</td><td>Cada puesto teme perder la fila</td><td>Frutas de temporada</td></tr>
+<tr><td>Mejor calidad</td><td>El cliente compara</td><td>Sazón de las juguerías</td></tr>
+<tr><td>Más variedad</td><td>Cada vendedor se diferencia</td><td>Menús y promociones</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. El Estado y la competencia (versión corta)</caption>
+<tr><th style="width:26%;">Institución</th><th style="width:42%;">Función</th><th style="width:32%;">Ejemplo</th></tr>
+      <tr><td>INDECOPI</td><td>Sanciona colusiones y abusos de dominio</td><td>Acuerdos secretos de precios</td></tr>
+<tr><td>SUNASS</td><td>Revisa tarifas del agua</td><td>Tarifa de la ciudad</td></tr>
+<tr><td>Osinergmin</td><td>Supervisa electricidad y combustibles</td><td>Estaciones de servicio</td></tr>
+    </table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir oligopolio con monopolio. Corrección: oligopolio son pocos grandes; monopolio, un solo vendedor.</li>
+      <li>☐ Creer que en competencia perfecta cada puesto fija su precio. Corrección: es tomador de precios; el mercado fija.</li>
+      <li>☐ Olvidar la regulación de los servicios de un solo proveedor. Corrección: el agua se revisa con la SUNASS; electricidad y combustibles, con el Osinergmin.</li>
+      <li>☐ Ver la colusión como práctica aceptable. Corrección: el cartel encarece los precios y el INDECOPI lo sanciona.</li>
+      <li>☐ Confundir producto homogéneo con diferenciado. Corrección: homogéneo es idéntico; diferenciado distingue por marca o sazón.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué mercado de tu zona tiene tantos vendedores que nadie puede cobrar de más?</li>
+      <li>☐ ¿Qué diferencia a las juguerías de una cuadra entre sí?</li>
+      <li>☐ ¿Por qué las gasolineras de la avenida cobran casi lo mismo?</li>
+      <li>☐ ¿Quién protege al comprador cuando un proveedor no tiene rivales?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Explicar la competencia y sus beneficios para el consumidor.</li>
+      <li>☐ Clasificar un mercado en una de las cuatro estructuras.</li>
+      <li>☐ Distinguir el tomador de precios del vendedor con poder de mercado.</li>
+      <li>☐ Explicar por qué se regulan los servicios de un solo proveedor.</li>
+      <li>☐ Identificar la colusión como práctica sancionada por el INDECOPI.</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 10 de 2.º de secundaria: Competencia y estructuras de mercado. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
