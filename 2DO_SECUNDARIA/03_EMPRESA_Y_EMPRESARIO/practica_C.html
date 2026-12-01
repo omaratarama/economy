@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 03: Empresa y empresario — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 03 — Empresa y empresario (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 03: Empresa y empresario</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El empresario que abre un negocio asume:</p>
+      <ul class="alternativas">
+        <li>A) el riesgo de pérdida.</li>
+        <li>B) la garantía de ganancia.</li>
+        <li>C) la obligación del Estado de pagarle.</li>
+        <li>D) la certeza del éxito.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> La clasificación por tamaño del DL n.º 1086 usa principalmente:</p>
+      <ul class="alternativas">
+        <li>A) el color del local.</li>
+        <li>B) las ventas anuales en UIT.</li>
+        <li>C) la edad del dueño.</li>
+        <li>D) el nombre del negocio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> Una fábrica de champú es una empresa:</p>
+      <ul class="alternativas">
+        <li>A) de servicios.</li>
+        <li>B) comercial.</li>
+        <li>C) productora.</li>
+        <li>D) pública.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> De cada 100 empresas formales del Perú, la gran mayoría son:</p>
+      <ul class="alternativas">
+        <li>A) grandes.</li>
+        <li>B) estatales.</li>
+        <li>C) multinacionales.</li>
+        <li>D) micro y pequeñas (MYPE).</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> El comprobante que permite reclamar ante el Indecopi es:</p>
+      <ul class="alternativas">
+        <li>A) el recuerdo de la compra.</li>
+        <li>B) la boleta o factura.</li>
+        <li>C) la palabra del vendedor.</li>
+        <li>D) el fiado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Una caja municipal como la Caja Piura apoya a la MYPE con:</p>
+      <ul class="alternativas">
+        <li>A) trabajadores gratuitos.</li>
+        <li>B) la cancelación de impuestos.</li>
+        <li>C) créditos y servicios financieros.</li>
+        <li>D) ventas garantizadas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> Si las ventas de un negocio son menores que sus gastos, el resultado se llama:</p>
+      <ul class="alternativas">
+        <li>A) beneficio.</li>
+        <li>B) renta.</li>
+        <li>C) interés.</li>
+        <li>D) pérdida.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La función de organizar consiste en:</p>
+      <ul class="alternativas">
+        <li>A) combinar trabajo, capital e insumos en el proceso.</li>
+        <li>B) esperar la temporada alta.</li>
+        <li>C) firmar la boleta.</li>
+        <li>D) pagar la licencia.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "La empresa formal declara sus ingresos y paga sus impuestos." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El RUC y la licencia de funcionamiento son lo mismo." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El capital de trabajo financia insumos y gastos diarios." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Las MYPE no aportan al empleo del Perú." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: La empresa cuyas ventas anuales superan las 4300 UIT se llama <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: La empresa propiedad del Estado se llama empresa <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Microempresa ( )</td><td>A. Hasta 150 UIT y 10 trabajadores.</td></tr><tr><td>2. Pequeña empresa ( )</td><td>B. De 150 a 1700 UIT.</td></tr><tr><td>3. Mediana empresa ( )</td><td>C. De 1700 a 4300 UIT.</td></tr><tr><td>4. Gran empresa ( )</td><td>D. Más de 4300 UIT.</td></tr><tr><td>5. SUNAT ( )</td><td>E. Otorga el RUC.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa los canales de venta de un distrito de Piura y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Canal de venta</th><th>Ventas del mes (S/)</th><th>¿Emiten comprobante?</th></tr>
+        <tr><td>Puesto informal</td><td>4,000</td><td>No</td></tr><tr><td>Bodega formal</td><td>6,000</td><td>Sí</td></tr><tr><td>Taller formal con pedidos</td><td>9,500</td><td>Sí</td></tr><tr><td>Venta online formal</td><td>3,500</td><td>Sí</td></tr>
+      </table>
+      <p>(a) ¿Qué canal tiene mayores ventas y qué condición formal cumple? (1) (b) ¿Qué canal no emite comprobante y qué consecuencia tiene para sus clientes? (0.5) (c) ¿Qué señal indica que la formalización acompaña a mayores ventas? (0.5)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Suponiendo una UIT de S/5,000 (dato de estudio): (a) ¿Cuántas UIT vende al año una pollería con S/520,000? (1) (b) ¿Y una distribuidora con S/8,000,000? (1) (c) Clasifica ambas por tamaño y menciona una diferencia de gestión entre ellas. (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> La familia Vega produce chicha en su casa y vende en el mercado; su vecino abrió una empresa de bebidas con RUC, licencia y personal. (a) ¿Qué factores productivos comparten? (1) (b) ¿Qué obligaciones solo tiene el vecino? (1) (c) ¿Qué ventaja obtiene el vecino al estar formalizado? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué decir que «las empresas grandes son las que mantienen el empleo del país» ignora el papel de las MYPE?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Qué función del empresario se practica al elaborar el presupuesto mensual del negocio y por qué?</p>    </div>
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (tamaño de empresa)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (riesgo y beneficio)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (funciones del empresario)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>A</td><td>Abrir un negocio implica aceptar la posibilidad de pérdida; nada está garantizado.</td></tr><tr><td>2</td><td>B</td><td>La norma clasifica principalmente por ventas anuales en UIT.</td></tr><tr><td>3</td><td>C</td><td>La fábrica transforma materia prima: empresa productora.</td></tr><tr><td>4</td><td>D</td><td>Más de 90 de cada 100 empresas formales son MYPE.</td></tr><tr><td>5</td><td>B</td><td>La boleta o factura respalda la compra ante el Indecopi.</td></tr><tr><td>6</td><td>C</td><td>Las cajas municipales dan crédito y servicios financieros a la MYPE.</td></tr><tr><td>7</td><td>D</td><td>Cuando las ventas no cubren los gastos hay pérdida.</td></tr><tr><td>8</td><td>A</td><td>Organizar es combinar los factores en el proceso productivo.</td></tr><tr><td>9</td><td>V</td><td>La empresa formal declara ingresos y paga impuestos.</td></tr><tr><td>10</td><td>F</td><td>Son distintos. Corrección: el RUC identifica a la empresa ante la SUNAT; la licencia municipal autoriza a operar.</td></tr><tr><td>11</td><td>V</td><td>El capital de trabajo financia insumos y gastos del día a día.</td></tr><tr><td>12</td><td>F</td><td>Aportan mucho. Corrección: las MYPE son la mayoría de las empresas formales y una fuente principal de empleo.</td></tr><tr><td>13</td><td>gran empresa</td><td>Ventas superiores a 4300 UIT.</td></tr><tr><td>14</td><td>pública</td><td>Empresa propiedad del Estado.</td></tr><tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Micro (A), pequeña (B), mediana (C), grande (D), SUNAT (E). Cada letra se usa una sola vez.</td></tr><tr><td>16</td><td>(a) el taller formal con pedidos: S/9,500, emite comprobantes; (b) el puesto informal, y sus clientes no tienen documento para reclamar; (c) los canales formales muestran ventas mayores o estables junto con comprobantes</td><td>(a) El canal mayor emite comprobante. (b) El informal no emite; sin boleta no hay respaldo. (c) Cualquier lectura equivalente.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) 520,000 ÷ 5,000 = 104 UIT. (b) 8,000,000 ÷ 5,000 = 1,600 UIT. (c) La pollería (104 UIT, 1 a 10 trabajadores) es microempresa; la distribuidora (1,600 UIT) es pequeña empresa (más de 150 y hasta 1700 UIT). Diferencia de gestión: la distribuidora requiere gerencias, inventarios mayores y personal especializado; se admite cualquier diferencia razonable.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) Ambas combinan tierra o local, trabajo (la familia o el personal), capital (implementos) y organización. (b) El vecino: RUC, licencia municipal, comprobantes y declaración de impuestos. (c) Acceso a crédito formal, venta a instituciones y respaldo documentado; además su empresa puede crecer sin limitaciones.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Las MYPE son la mayoría de las empresas formales del país y una fuente principal de empleo de los barrios; las grandes aportan empleo y ventas, pero la base del empleo cotidiano está en las micro y pequeñas empresas.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Es la función de planificar: el presupuesto decide con anticipación qué comprar, cuánto gastar y qué esperar de ventas; sin él, el negocio reacciona tarde ante los imprevistos.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 03 de 2.º de secundaria: Empresa y empresario. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

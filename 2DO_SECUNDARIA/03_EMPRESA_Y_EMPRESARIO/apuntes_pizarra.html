@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 03: Empresa y empresario — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 03 — Empresa y empresario (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 03: Empresa y empresario</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 03: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Quién decide qué produce la pollería de la esquina?" Concluir: detrás de cada negocio hay decisiones.<br>☐ Conectar con el tema anterior: la producción combina factores; hoy se estudia quién los combina.<br>☐ Anunciar el tema: empresa, empresario, tipos de empresa y formalización.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Definir empresa con el esquema entradas → proceso → salidas (separata, Figura 1).<br>☐ Funciones del empresario: planificar, organizar, dirigir, innovar, asumir riesgo.<br>☐ Subrayar: la recompensa es el beneficio, y la pérdida es posible.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Clasificar por actividad: productora, comercial y de servicios con ejemplos del distrito.<br>☐ Clasificar por propiedad: privada y pública.<br>☐ Tamaño según el DL n.º 1086: micro (hasta 150 UIT), pequeña, mediana y grande.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Formalización en la pizarra: RUC (SUNAT), licencia municipal, boleta o factura.<br>☐ Ventajas: crédito de bancos y cajas, clientes institucionales, respaldo al consumidor (Indecopi).<br>☐ Calcular juntos: ventas en UIT con una UIT de S/5,000 (dato de estudio).</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Dibujar el resultado mensual (Figura 2 de este documento) y leer beneficio y pérdida.<br>☐ Aplicar a Piura: Caja Piura, filigrana de Catacaos, cerámica de Chulucanas, pollerías y bodegas.<br>☐ Recordar: las MYPE son la mayoría de las empresas formales del Perú.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: empresa y empresario.</strong> La definición de empresa, las funciones del empresario, las tres clasificaciones (actividad, propiedad, tamaño) y la formalización; todo termina en la realidad piurana con la Caja Piura y las MYPE. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="400" viewBox="0 0 780 400" role="img" aria-label="Mapa conceptual de empresa y empresario">
+        <defs>
+          <marker id="m23c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="270" y="14" width="240" height="42" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">EMPRESA Y EMPRESARIO</text>
+        <line x1="330" y1="56" x2="220" y2="92" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m23c)"/>
+        <line x1="390" y1="56" x2="390" y2="92" stroke="#7a1e1e" stroke-width="1.8" marker-end="url(#m23c)"/>
+        <line x1="450" y1="56" x2="560" y2="92" stroke="#5b3d86" stroke-width="1.8" marker-end="url(#m23c)"/>
+        <rect x="40" y="94" width="220" height="120" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="150" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">¿QUÉ ES?</text>
+        <text x="150" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">organización que combina factores</text>
+        <text x="150" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">para producir bienes o servicios</text>
+        <text x="150" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">entradas → proceso → salidas</text>
+        <text x="150" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">con fin: beneficio o servicio</text>
+        <rect x="280" y="94" width="220" height="120" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="390" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">FUNCIONES DEL EMPRESARIO</text>
+        <text x="390" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">planificar · organizar · dirigir</text>
+        <text x="390" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">innovar · asumir riesgo</text>
+        <text x="390" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">recompensa: beneficio</text>
+        <text x="390" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">posible resultado: pérdida</text>
+        <rect x="520" y="94" width="220" height="120" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="630" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">CLASIFICACIONES</text>
+        <text x="630" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">actividad: productora, comercial,</text>
+        <text x="630" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">servicios · propiedad: privada/pública</text>
+        <text x="630" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">tamaño (DL 1086): micro, pequeña,</text>
+        <text x="630" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">mediana, grande (por ventas en UIT)</text>
+        <line x1="150" y1="214" x2="330" y2="252" stroke="#1f3a5f" stroke-width="1.6" marker-end="url(#m23c)"/>
+        <line x1="630" y1="214" x2="450" y2="252" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m23c)"/>
+        <rect x="230" y="254" width="320" height="56" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="274" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">FORMALIZACIÓN</text>
+        <text x="390" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">RUC (SUNAT) · licencia municipal · boleta o factura · declaración de impuestos</text>
+        <line x1="390" y1="310" x2="390" y2="338" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m23c)"/>
+        <rect x="220" y="340" width="340" height="44" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="390" y="358" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">PIURA: MYPE y Caja Piura</text>
+        <text x="390" y="374" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">bodegas · pollerías · filigrana de Catacaos · cerámica de Chulucanas</text>
+        <text x="390" y="394" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">Indecopi protege al consumidor; PRODUCE promueve la MYPE</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar la caja central y pedir a la sección ejemplos de empresas del distrito antes de mostrar las tres clasificaciones; completar la rama de formalización paso a paso. Encerrar «beneficio o pérdida» en un recuadro doble: el riesgo es la idea que más cuesta aceptar.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El resultado mensual del negocio, dibujado paso a paso.</strong> Cómo dibujarlo en la pizarra: (1) ejes: soles (vertical) y meses (horizontal); (2) barras de ventas y línea de gastos; (3) marcar la diferencia como beneficio o pérdida; (4) leer: cuando la línea de gastos queda sobre la barra, hay pérdida. Datos de estudio.</figcaption>
+      <svg width="700" height="330" viewBox="0 0 700 330" role="img" aria-label="Resultado mensual para la pizarra">
+        <defs>
+          <marker id="m23d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="270" x2="640" y2="270" stroke="#20242c" stroke-width="1.6" marker-end="url(#m23d)"/>
+        <line x1="70" y1="270" x2="70" y2="40" stroke="#20242c" stroke-width="1.6" marker-end="url(#m23d)"/>
+        <text x="62" y="46" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">paso 1: ejes</text>
+        <text x="350" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#20242c">Ventas (barras) y gastos (línea) de una pollería en cuatro meses (datos de estudio)</text>
+        <rect x="110" y="196" width="46" height="74" fill="#3c6e3c"/>
+        <rect x="220" y="182" width="46" height="88" fill="#3c6e3c"/>
+        <rect x="330" y="210" width="46" height="60" fill="#3c6e3c"/>
+        <rect x="440" y="168" width="46" height="102" fill="#3c6e3c"/>
+        <polyline points="133,210 243,196 353,224 463,182" fill="none" stroke="#7a1e1e" stroke-width="2.2" stroke-dasharray="6,3"/>
+        <text x="133" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">mes 1</text>
+        <text x="243" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">mes 2</text>
+        <text x="353" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">mes 3</text>
+        <text x="463" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">mes 4</text>
+        <text x="560" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#7a1e1e">línea de gastos</text>
+        <text x="560" y="242" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#3c6e3c">barras de ventas</text>
+        <text x="380" y="120" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#4a5361">paso 2 y 3: barrar ventas, trazar gastos, marcar la diferencia (beneficio o pérdida)</text>
+        <text x="90" y="322" text-anchor="start" font-family="Segoe UI, Arial" font-size="11.5" fill="#3c6e3c">paso 4: leer — en el mes 3 la línea de gastos quedó sobre la barra: ese mes hubo pérdida</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que calcule la diferencia ventas − gastos de cada mes antes de marcar el resultado; preguntar qué decisiones tomaría en el mes de pérdida. Cerrar conectando con el presupuesto familiar de 1.º: mismo cálculo, distinta escala.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Funciones del empresario (versión corta)</caption>
+<tr><th style="width:28%;">Función</th><th style="width:72%;">En qué consiste</th></tr>
+<tr><td>Planificar</td><td>Decidir qué producir, cuánto y a qué precio</td></tr>
+<tr><td>Organizar</td><td>Combinar trabajo, capital e insumos</td></tr>
+<tr><td>Dirigir</td><td>Coordinar al equipo y corregir el rumbo</td></tr>
+<tr><td>Innovar</td><td>Crear productos, métodos o mercados nuevos</td></tr>
+<tr><td>Asumir riesgo</td><td>Aceptar que puede haber pérdida</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 3. Tamaños de empresa según el DL n.º 1086 (versión corta)</caption>
+<tr><th style="width:28%;">Tamaño</th><th style="width:36%;">Trabajadores</th><th style="width:36%;">Ventas (UIT)</th></tr>
+<tr><td>Microempresa</td><td>1 a 10</td><td>Hasta 150</td></tr>
+<tr><td>Pequeña</td><td>Hasta 100</td><td>150 a 1700</td></tr>
+<tr><td>Mediana</td><td>Hasta 500</td><td>1700 a 4300</td></tr>
+<tr><td>Grande</td><td>Según escala</td><td>Más de 4300</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 4. Tipos por actividad (versión corta)</caption>
+<tr><th style="width:24%;">Tipo</th><th style="width:40%;">Qué hace</th><th style="width:36%;">Ejemplo de Piura</th></tr>
+<tr><td>Productora</td><td>Transforma materia prima</td><td>Planta de pulpa de mango</td></tr>
+<tr><td>Comercial</td><td>Compra y vende</td><td>Bodega, distribuidora</td></tr>
+<tr><td>Servicios</td><td>Atiende necesidades</td><td>Hotel, banco, agencia</td></tr>
+</table>
+    <table class="datos">
+      <caption>Tabla 5. Formalización paso a paso (versión corta)</caption>
+<tr><th style="width:30%;">Paso</th><th style="width:36%;">Dónde</th><th style="width:34%;">Para qué</th></tr>
+<tr><td>Obtener el RUC</td><td>SUNAT</td><td>Identificar la empresa ante el Estado</td></tr>
+<tr><td>Licencia de funcionamiento</td><td>Municipalidad</td><td>Autorizar la operación del local</td></tr>
+<tr><td>Comprobantes</td><td>SUNAT</td><td>Boleta o factura en cada venta</td></tr>
+<tr><td>Declaración de ingresos</td><td>SUNAT</td><td>Pagar impuestos y acceder a crédito</td></tr>
+</table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir el RUC con la licencia municipal. Corrección: el RUC lo da la SUNAT; la licencia, el municipio.</li>
+      <li>☐ Creer que el beneficio está garantizado. Corrección: el empresario asume riesgo; puede haber pérdida.</li>
+      <li>☐ Clasificar empresas solo por número de trabajadores. Corrección: la norma peruana usa principalmente las ventas en UIT.</li>
+      <li>☐ Pensar que solo las grandes empresas importan. Corrección: las MYPE son la mayoría y sostienen el empleo de barrio.</li>
+      <li>☐ Olvidar la boleta al comprar. Corrección: el comprobante protege al cliente y ordena al negocio.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué tipo de empresa es el negocio de tu familia y por qué?</li>
+      <li>☐ ¿Qué le ganaría una pollería formal a una informal con el mismo menú?</li>
+      <li>☐ ¿Por qué una caja municipal presta a negocios que un banco no atiende?</li>
+      <li>☐ ¿Qué innovación harías en un negocio de tu distrito y qué riesgo implicaría?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Definir la empresa y esquematizar entradas, proceso y salidas.</li>
+      <li>☐ Nombrar las funciones del empresario y explicar el riesgo y el beneficio.</li>
+      <li>☐ Clasificar empresas por actividad, propiedad y tamaño (DL n.º 1086).</li>
+      <li>☐ Explicar los pasos de la formalización y sus ventajas para empresa y consumidor.</li>
+      <li>☐ Reconocer el papel de las MYPE y de las cajas municipales en Piura y el Perú.</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 03 de 2.º de secundaria: Empresa y empresario. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

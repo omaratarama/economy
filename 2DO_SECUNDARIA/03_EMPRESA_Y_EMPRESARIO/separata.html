@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 03: Empresa y empresario — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 03 — Empresa y empresario (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 03: Empresa y empresario</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema anterior estudió la producción y sus factores. Este tema mira quién combina esos factores y toma las decisiones: la <strong>empresa</strong> y el <strong>empresario</strong>. En cada distrito del Perú conviven bodegas, pollerías, talleres de cerámica, ferreterías y, en las ciudades, industrias y bancos: todas son empresas que producen, emplean y pagan impuestos. Saber qué es una empresa, cómo se clasifica y qué exige formalizarse es una herramienta práctica para la vida económica del estudiante y de su familia.</p>
+    <p>La mayoría de las empresas formales del Perú son <strong>micro y pequeñas empresas (MYPE)</strong>: negocios de barrio que crecen con esfuerzo, crédito y registro. Este tema presenta sus características, las funciones del empresario y el camino de la formalización, con ejemplos de la región de Piura.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Definir la empresa como organización que combina factores para producir bienes o servicios.</li>
+      <li>Describir las funciones del empresario y el papel del riesgo y la innovación.</li>
+      <li>Clasificar empresas por tamaño (según la norma peruana), por actividad y por propiedad.</li>
+      <li>Explicar la formalización (RUC, licencias, comprobantes) y sus ventajas para la empresa y el consumidor.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 Qué es una empresa</h4>
+    <p>Una <strong>empresa</strong> es una organización que combina factores productivos —tierra, trabajo, capital y organización— para producir bienes o servicios con un fin determinado, normalmente obtener un beneficio. La panadería del barrio, el banco de la esquina y la planta procesadora de mango son empresas: difieren en tamaño, recursos y producto, pero comparten la estructura: entradas (factores e insumos), proceso organizado y salidas (bienes, servicios, empleo e ingresos).</p>
+    <p>La empresa no es solo un local: es un conjunto organizado de decisiones. Dos panaderías con el mismo equipo pueden tener resultados distintos si una planifica mejor sus compras, controla la calidad y atiende a sus clientes. Esa diferencia de gestión es parte del tema.</p>
+    <h4>3.2 El empresario y sus funciones</h4>
+    <p>El <strong>empresario</strong> o empresaria es la persona que organiza la empresa, toma sus decisiones y asume el riesgo. Sus funciones principales son: <strong>planificar</strong> (decidir qué producir, cuánto y a qué precio), <strong>organizar</strong> (combinar trabajo, capital e insumos), <strong>dirigir</strong> (coordinar al equipo y corregir el rumbo), <strong>innovar</strong> (buscar nuevos productos, métodos o mercados) y <strong>asumir el riesgo</strong>: el negocio puede dar beneficio, pero también pérdida. La recompensa del empresario es el <strong>beneficio</strong>, y su capital de trabajo —el dinero destinado a insumos y gastos diarios— es una decisión que protege la operación del negocio.</p>
+    <h4>3.3 Tipos de empresa</h4>
+    <p>Las empresas se clasifican de varias formas. <strong>Por actividad:</strong> productoras (transforman materia prima, como una planta de pulpa de mango), comerciales (compran y venden productos, como una bodega o distribuidora) y de servicios (atenden necesidades, como un banco, un hotel o un colegio privado). <strong>Por propiedad:</strong> privadas (de personas o socios) y públicas (del Estado, como una empresa de agua potable). <strong>Por tamaño</strong>, la norma peruana (Decreto Legislativo n.º 1086, Ley MYPE) clasifica principalmente por ventas anuales medidas en UIT (la Unidad Impositiva Tributaria, cuyo valor en soles fija cada año el Ministerio de Economía y Finanzas): la <strong>microempresa</strong> vende hasta 150 UIT y tiene de 1 a 10 trabajadores; la <strong>pequeña empresa</strong> vende más de 150 y hasta 1700 UIT; la <strong>mediana empresa</strong> vende más de 1700 y hasta 4300 UIT; la <strong>gran empresa</strong> supera ese límite.</p>
+    <p>De cada 100 empresas formales del Perú, más de 90 son micro y pequeñas: las MYPE son la base del empleo y del comercio de barrio. Las cifras oficiales las publican el INEI y el Ministerio de la Producción.</p>
+    <h4>3.4 La formalización: RUC, licencias y comprobantes</h4>
+    <p>Una empresa se formaliza cuando se registra y cumple sus obligaciones. Los pasos básicos son: obtener el <strong>RUC</strong> (Registro Único de Contribuyentes) en la <strong>SUNAT</strong>, que identifica a la empresa ante el Estado; tramitar la <strong>licencia municipal</strong> de funcionamiento; y entregar <strong>comprobantes de pago</strong> (boleta o factura) en cada venta. La empresa formal declara sus ingresos y paga sus impuestos.</p>
+    <p>La formalización conviene a ambas partes. Para el <strong>empresario</strong>: puede recibir créditos de bancos y cajas, vender a otras empresas y al Estado, participar en licitaciones y crecer con tranquilidad. Para el <strong>consumidor</strong>: la boleta o factura respalda la compra, permite reclamos ante el <strong>Indecopi</strong> y respeta los derechos del consumidor estudiados en 1.º de secundaria. Un negocio informal, en cambio, no puede acceder a crédito formal y sus clientes no tienen respaldo documentado.</p>
+    <h4>3.5 El empresario peruano y piurano</h4>
+    <p>El empresario peruano típico no es una figura lejana: es la dueña de la bodega que madruga a surtir mercadería, el taller de la familia que produce en casa, el joven que abre una pollería con un crédito de su caja municipal. Las <strong>cajas municipales y rurales</strong>, como la <strong>Caja Piura</strong> en la región, existen justamente para financiar a esas micro y pequeñas empresas que los bancos tradicionales atendían menos. Su apoyo combina crédito, ahorro y capacitación.</p>
+    <p>En Piura, los talleres de filigrana de Catacaos y los ceramistas de Chulucanas son empresas familiares que innovan sin perder tradición: amplían su catálogo, venden por encargo a otras ciudades y participan en ferias. Las pollerías, panaderías y bodegas de la región muestran la microempresa cotidiana; las empresas agroexportadoras del mango muestran cómo un negocio puede crecer de la chacra al mundo exterior con inversión, registro y calidad.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La empresa como sistema.</strong> La empresa toma los factores productivos (izquierda), los transforma en su proceso organizado (centro) y entrega bienes y servicios (derecha). El beneficio no es el final de la cadena: reinvertirlo permite comprar más insumos, mejorar equipos y crecer. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="300" viewBox="0 0 780 300" role="img" aria-label="La empresa como sistema">
+        <defs>
+          <marker id="m23a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="14" y="46" width="180" height="130" rx="9" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="104" y="68" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">ENTRADAS</text>
+        <text x="104" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">factores productivos:</text>
+        <text x="104" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">tierra, trabajo, capital,</text>
+        <text x="104" y="122" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">organización</text>
+        <text x="104" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">e insumos comprados</text>
+        <line x1="196" y1="111" x2="238" y2="111" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m23a)"/>
+        <rect x="240" y="46" width="280" height="130" rx="9" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="2"/>
+        <text x="380" y="68" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">LA EMPRESA (PROCESO)</text>
+        <text x="380" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">el empresario planifica, organiza,</text>
+        <text x="380" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">dirige, innova y asume el riesgo</text>
+        <text x="380" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">transforma insumos con trabajo y capital</text>
+        <text x="380" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">controla costos y calidad</text>
+        <line x1="522" y1="111" x2="564" y2="111" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m23a)"/>
+        <rect x="566" y="46" width="200" height="130" rx="9" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="2"/>
+        <text x="666" y="68" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">SALIDAS</text>
+        <text x="666" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">bienes y servicios</text>
+        <text x="666" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">con boleta o factura</text>
+        <text x="666" y="122" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">empleo para el distrito</text>
+        <text x="666" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">ingresos (ventas)</text>
+        <line x1="666" y1="178" x2="666" y2="222" stroke="#5b3d86" stroke-width="1.8" marker-end="url(#m23a)"/>
+        <rect x="500" y="224" width="266" height="46" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="633" y="242" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">BENEFICIO (o pérdida)</text>
+        <text x="633" y="259" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">recompensa del empresario por su riesgo</text>
+        <line x1="500" y1="247" x2="380" y2="247" stroke="#5b3d86" stroke-width="1.6" stroke-dasharray="5,4"/>
+        <text x="240" y="251" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#5b3d86">reinversión: crecer y mejorar</text>
+        <text x="390" y="288" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Esquema didáctico elaborado para la clase.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. La empresa por su actividad</caption>
+<tr><th style="width:20%;">Tipo</th><th style="width:40%;">Qué hace</th><th style="width:40%;">Ejemplo</th></tr>
+<tr><td>Productora</td><td>Transforma materia prima en bienes.</td><td>Planta de pulpa de mango, fábrica de champú.</td></tr>
+<tr><td>Comercial</td><td>Compra y vende productos sin transformarlos.</td><td>Bodega, distribuidora de arroz.</td></tr>
+<tr><td>De servicios</td><td>Atiende necesidades sin producir bienes materiales.</td><td>Banco, hotel, agencia de viajes.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Tamaño de la empresa según la norma peruana (DL n.º 1086)</caption>
+<tr><th style="width:22%;">Tamaño</th><th style="width:26%;">Trabajadores</th><th style="width:28%;">Ventas anuales (UIT)</th><th style="width:24%;">Ejemplo típico</th></tr>
+<tr><td>Microempresa</td><td>1 a 10</td><td>Hasta 150</td><td>Bodega, pollería, taller familiar.</td></tr>
+<tr><td>Pequeña empresa</td><td>Hasta 100</td><td>Más de 150 y hasta 1700</td><td>Restaurant en crecimiento, taller con operarios.</td></tr>
+<tr><td>Mediana empresa</td><td>Hasta 500</td><td>Más de 1700 y hasta 4300</td><td>Industria regional consolidada.</td></tr>
+<tr><td>Gran empresa</td><td>Según su escala</td><td>Más de 4300</td><td>Bancos e industrias nacionales.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Funciones del empresario</caption>
+<tr><th style="width:22%;">Función</th><th style="width:44%;">En qué consiste</th><th style="width:34%;">Ejemplo</th></tr>
+<tr><td>Planificar</td><td>Decidir qué producir, cuánto y a qué precio.</td><td>Elaborar el presupuesto mensual del negocio.</td></tr>
+<tr><td>Organizar</td><td>Combinar trabajo, capital e insumos.</td><td>Asignar horarios y comprar materia prima.</td></tr>
+<tr><td>Dirigir</td><td>Coordinar al equipo y corregir el rumbo.</td><td>Supervisar la calidad y atender reclamos.</td></tr>
+<tr><td>Innovar</td><td>Crear productos, métodos o mercados nuevos.</td><td>Vender por catálogo digital desde Catacaos.</td></tr>
+<tr><td>Asumir riesgo</td><td>Aceptar que puede haber pérdida.</td><td>Invertir en un producto nuevo sin garantía de venta.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Negocio informal y empresa formal</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Negocio informal</th><th style="width:38%;">Empresa formal</th></tr>
+<tr><td>Registro</td><td>Sin RUC ni licencia.</td><td>RUC en la SUNAT y licencia municipal.</td></tr>
+<tr><td>Comprobantes</td><td>No entrega boleta ni factura.</td><td>Entrega boleta o factura en cada venta.</td></tr>
+<tr><td>Crédito</td><td>Acceso limitado al sistema financiero.</td><td>Puede recibir créditos de bancos y cajas.</td></tr>
+<tr><td>Respaldo al cliente</td><td>Sin documento para reclamar.</td><td>Comprobante y protección del Indecopi.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El tamaño de las empresas peruanas.</strong> De cada 100 empresas formales del Perú, más de 90 son micro y pequeñas empresas (MYPE): pollerías, bodegas, talleres y servicios de barrio; las medianas y grandes son pocas pero emplean a mucha gente. Proporción aproximada de estudio; el INEI y el PRODUCE publican las cifras oficiales.</figcaption>
+      <svg width="700" height="320" viewBox="0 0 700 320" role="img" aria-label="Tamaño de las empresas peruanas">
+        <text x="40" y="96" text-anchor="start" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">Microempresa</text>
+        <rect x="190" y="80" width="440" height="30" rx="6" fill="#1f3a5f"/>
+        <text x="620" y="100" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#ffffff">la mayoría de las empresas formales</text>
+        <text x="40" y="156" text-anchor="start" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">Pequeña empresa</text>
+        <rect x="190" y="140" width="250" height="30" rx="6" fill="#3c6e3c"/>
+        <text x="450" y="160" text-anchor="start" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">miles de talleres y comercios en crecimiento</text>
+        <text x="40" y="216" text-anchor="start" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#8a5a13">Mediana empresa</text>
+        <rect x="190" y="200" width="110" height="30" rx="6" fill="#8a5a13"/>
+        <text x="310" y="220" text-anchor="start" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">menos numerosas</text>
+        <text x="40" y="276" text-anchor="start" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#5b3d86">Gran empresa</text>
+        <rect x="190" y="260" width="70" height="30" rx="6" fill="#5b3d86"/>
+        <text x="270" y="280" text-anchor="start" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">pocas, con gran empleo y ventas</text>
+        <text x="350" y="312" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Datos de estudio, proporciones aproximadas con fines didácticos; no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la pirámide empresarial peruana tiene una base amplia de MYPE. Cuidar esa base —con formalización, crédito y capacitación— fortalece el empleo de los barrios; permitir que una microempresa crezca hasta pequeña, mediana o grande es parte del desarrollo del país.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El Ministerio de la Producción (PRODUCE) es la entidad que promueve a las MYPE con la Ley MYPE (Decreto Legislativo n.º 1086), y la SUNAT administra el RUC y los comprobantes de pago. Las MYPE concentran la mayoría de las empresas formales del país y una parte importante del empleo. La formalización avanza paso a paso: RUC, licencia municipal, comprobantes y registro de ventas. Cuando una microempresa accede a crédito, capacita a su personal y trabaja con calidad, puede crecer de tamaño y generar más empleo; esa escalera —de la bodega a la empresa— es una historia económica peruana que se repite cada año.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>La <strong>Caja Piura</strong>, caja municipal nacida en la región, financia a miles de microempresarios que usan el crédito para comprar mercadería, mejorar su local o ampliar su taller. En Catacaos, los talleres de filigrana funcionan como empresas familiares registradas que venden a visitantes y por encargo a otras ciudades; en Chulucanas, los ceramistas combinan tradición y diseño para vender en ferias nacionales. En la ciudad de Piura, pollerías y panaderías muestran el funcionamiento diario de la microempresa: presupuesto, insumos, personal y comprobantes. Y en los valles del mango, las empresas agroexportadoras ilustran el camino completo: de taller familiar a empresa que vende al exterior con registro, calidad y volumen.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Clasificar por tamaño (con datos de estudio)</div>
+      <p>Suponiendo una UIT de S/5,000 (dato de estudio; su valor real lo fija cada año el MEF), un taller vende S/120,000 al año y tiene 8 trabajadores. ¿Qué tamaño tiene según ventas?</p>
+      <ol class="procedimiento">
+        <li>Ventas en UIT: 120,000 ÷ 5,000 = 24 UIT.</li>
+        <li>24 UIT ≤ 150 UIT y tiene entre 1 y 10 trabajadores.</li>
+        <li>Clasificación: microempresa.</li>
+      </ol>
+      <p>Respuesta: con 24 UIT anuales y 8 trabajadores, el taller es una microempresa.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Identificar las funciones del empresario</div>
+      <p>La dueña de una pollería planifica el menú y los precios de la semana, organiza los turnos del personal, supervisa la calidad, incorporó un menú para niños y decidió abrir pese a la competencia de la zona. ¿Qué funciones del empresario identificas?</p>
+      <ol class="procedimiento">
+        <li>Planificar: menú, precios y presupuesto semanal.</li>
+        <li>Organizar: turnos y tareas del personal.</li>
+        <li>Dirigir: supervisión y control de calidad.</li>
+        <li>Innovar: nuevo menú para niños.</li>
+        <li>Asumir riesgo: abrir pese a la competencia.</li>
+      </ol>
+      <p>Respuesta: las cinco funciones están presentes; ninguna empresaria las ejecuta todas en un día, pero las combina con el tiempo.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Beneficio o pérdida del mes</div>
+      <p>Una pollería vende S/8,000 al mes y gasta S/4,500 en insumos, S/1,500 en salarios, S/600 en servicios y S/300 en licencia e impuestos. ¿Cuál es su beneficio?</p>
+      <ol class="procedimiento">
+        <li>Gastos totales: 4,500 + 1,500 + 600 + 300 = S/6,900.</li>
+        <li>Beneficio: 8,000 − 6,900 = S/1,100.</li>
+        <li>Lectura económica: el beneficio es la recompensa del empresario; si las ventas cayeran a S/6,500, el resultado sería una pérdida de S/400.</li>
+      </ol>
+      <p>Respuesta: beneficio de S/1,100 al mes; el riesgo significa que el resultado puede ser negativo.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — ¿Formalizarse o no?</div>
+      <p>Una vendedora de jugos informal quiere vender sus productos a un colegio particular, que exige factura y comprobantes. ¿Qué le conviene?</p>
+      <ol class="procedimiento">
+        <li>El colegio exige factura: solo una empresa formal puede emitirla.</li>
+        <li>La formalización requiere RUC (SUNAT) y licencia municipal; entrega boletas y facturas.</li>
+        <li>Con RUC y comprobantes, además puede acceder a crédito de una caja municipal y participar en ferias.</li>
+        <li>Costo: pagar licencia e impuestos; beneficio: nuevos clientes y acceso al sistema financiero.</li>
+      </ol>
+      <p>Respuesta: le conviene formalizarse; el nuevo mercado compensa el costo de las obligaciones.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La empresa es una organización que combina factores productivos para producir bienes o servicios.</li>
+      <li>El empresario planifica, organiza, dirige, innova y asume el riesgo; su recompensa es el beneficio, y la pérdida es posible.</li>
+      <li>Las empresas se clasifican por actividad (productora, comercial, de servicios), por propiedad (privada o pública) y por tamaño (micro, pequeña, mediana y grande según el DL n.º 1086).</li>
+      <li>La formalización —RUC, licencia, comprobantes— abre crédito, mercados y respaldo al consumidor.</li>
+      <li>En el Perú y en Piura, las MYPE son la base del empleo; el crédito de las cajas y la innovación permiten que crezcan.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+<table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+<tr><td>Empresa</td><td>Organización que combina factores productivos para producir bienes o servicios.</td></tr>
+<tr><td>Empresario</td><td>Persona que organiza la empresa, decide y asume su riesgo.</td></tr>
+<tr><td>Planificar</td><td>Decidir con anticipación qué producir, cuánto y a qué precio.</td></tr>
+<tr><td>Organizar</td><td>Combinar trabajo, capital e insumos en el proceso productivo.</td></tr>
+<tr><td>Dirigir</td><td>Coordinar al equipo y corregir el rumbo del negocio.</td></tr>
+<tr><td>Innovar</td><td>Crear nuevos productos, métodos o mercados.</td></tr>
+<tr><td>Riesgo empresarial</td><td>Posibilidad de que el negocio dé pérdida y no beneficio.</td></tr>
+<tr><td>Beneficio</td><td>Ganancia del empresario después de cubrir los costos; puede ser también pérdida.</td></tr>
+<tr><td>Capital de trabajo</td><td>Dinero destinado a comprar insumos y pagar los gastos del día a día.</td></tr>
+<tr><td>MYPE</td><td>Micro y pequeña empresa: la mayoría de las empresas formales del Perú.</td></tr>
+<tr><td>Microempresa</td><td>Empresa con 1 a 10 trabajadores y ventas anuales de hasta 150 UIT.</td></tr>
+<tr><td>Pequeña empresa</td><td>Empresa con ventas anuales de más de 150 y hasta 1700 UIT.</td></tr>
+<tr><td>Mediana empresa</td><td>Empresa con ventas anuales de más de 1700 y hasta 4300 UIT.</td></tr>
+<tr><td>Gran empresa</td><td>Empresa cuyas ventas anuales superan las 4300 UIT.</td></tr>
+<tr><td>UIT</td><td>Unidad Impositiva Tributaria; su valor en soles lo fija cada año el Ministerio de Economía y Finanzas.</td></tr>
+<tr><td>RUC</td><td>Registro Único de Contribuyentes que otorga la SUNAT para identificar a la empresa.</td></tr>
+<tr><td>Licencia de funcionamiento</td><td>Autorización municipal para operar un negocio.</td></tr>
+<tr><td>Boleta o factura</td><td>Comprobante de pago que respalda la venta y protege al consumidor.</td></tr>
+<tr><td>Empresa pública</td><td>Empresa propiedad del Estado.</td></tr>
+<tr><td>Empresa privada</td><td>Empresa propiedad de personas o socios particulares.</td></tr>
+</table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos de empresas, costos y organización industrial.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre decisión empresarial y riesgo.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de producción y firmas.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de empresas y mercados.</li>
+      <li>Decreto Legislativo n.º 1086, Ley MYPE y su reglamento (normativa peruana de referencia para la clasificación por tamaño).</li>
+      <li>Ministerio de la Producción (PRODUCE) y Superintendencia Nacional de Aduanas y de Administración Tributaria (SUNAT). Material institucional sobre MYPE y formalización (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 03 de 2.º de secundaria: Empresa y empresario. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
