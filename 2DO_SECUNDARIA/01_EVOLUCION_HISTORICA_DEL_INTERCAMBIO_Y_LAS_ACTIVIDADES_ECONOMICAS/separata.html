@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 01: Evolución histórica del intercambio y las actividades económicas — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 01 — Evolución histórica del intercambio y las actividades económicas (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 01: Evolución histórica del intercambio y las actividades económicas</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>En 1.º de secundaria se estudiaron el intercambio y el dinero como herramientas del presente: qué es intercambiar, para qué sirve el dinero y cómo se organiza un mercado. Este tema añade la dimensión histórica: la humanidad no siempre compró con monedas ni con billeteras móviles. Durante miles de años el intercambio fue <strong>trueque</strong>; después inventó el dinero mercancía, la moneda acuñada, el billete y el dinero bancario y electrónico. Conocer ese recorrido permite entender por qué el dinero actual es una de las instituciones más útiles de la economía y por qué sigue cambiando.</p>
+    <p>El tema revisa también cómo evolucionaron las <strong>actividades económicas</strong>: de la recolección y la caza a la agricultura, la artesanía, el comercio, la industria y los servicios. El Perú y la región de Piura son un buen laboratorio de esta historia: la cerámica de Vicús, la filigrana de Catacaos, el petróleo de Talara y la agroexportación del mango cuentan, en un mismo territorio, etapas distintas de una misma historia económica.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Ordenar cronológicamente las formas del intercambio y del dinero, desde el trueque hasta el dinero electrónico.</li>
+      <li>Explicar los límites del trueque y las funciones del dinero que los resuelven.</li>
+      <li>Describir la evolución de las actividades económicas y reconocer ejemplos peruanos y piuranos de cada etapa.</li>
+      <li>Valorar el uso de la moneda nacional y el registro de los pagos en la actividad económica actual.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 El trueque: el intercambio antes del dinero</h4>
+    <p>El <strong>trueque</strong> es el intercambio directo de un bien por otro bien, sin usar dinero: maíz por pescado, cerámica por sal, fruta por tejido. Fue la forma dominante en comunidades pequeñas, y en los Andes se practicó mediante las <strong>changas</strong> entre la costa y la sierra: sal, ají y algodón de la costa cambiaban por papa, chuño y carne de la altura. Una precisión importante para no confundir conceptos: instituciones andinas como el <strong>ayni</strong> y la <strong>minka</strong> fueron, más que intercambios de bienes, formas de <strong>trabajo colectivo y recíproco</strong> que organizaban la producción.</p>
+    <p>El trueque funciona, pero tiene límites claros. Exige la <strong>doble coincidencia de necesidades</strong>: cada participante debe desear exactamente lo que el otro ofrece, al mismo tiempo. Además, muchos bienes no se pueden dividir (¿cuánta sal vale una vaca?), el valor de cada producto se negocia en cada cambio y los productos perecibles se dañan si el intercambio demora. Por eso el trueque resulta adecuado en mercados pequeños y poco variados, y se vuelve cada vez más difícil a medida que crecen la variedad de productos y el número de personas que participan.</p>
+    <h4>3.2 Del dinero mercancía a la moneda acuñada</h4>
+    <p>Para superar esos límites, muchas culturas eligieron una mercancía aceptada por todos que actuara de intermediario: la sal, el cacao, las conchas, el ganado o los metales. Ese <strong>dinero mercancía</strong> ya cumple la función esencial del dinero: quien no quiere el pescado del pescador acepta la sal, porque sabe que con ella podrá obtener lo que sí necesita. Las primeras <strong>monedas acuñadas</strong> —piezas metálicas cuyo peso y valor garantiza una autoridad— aparecieron aproximadamente en el siglo VII antes de Cristo, en la región de Lidia, en Asia Menor. Acuñar la moneda la hizo fácil de contar, transportar y verificar.</p>
+    <p>En el Perú prehispánico no existió moneda acuñada por el Estado: la producción y el intercambio se organizaron con el trabajo colectivo, el almacenamiento estatal y las changas entre regiones. La moneda llegó con la colonia: la plata extraída de minas como la de Potosí circuló por el virreinato y por el mundo en el <strong>real de a ocho</strong>, una de las monedas más importantes de su época. En la república se consolidó la moneda nacional, el <strong>sol</strong>, y el <strong>billete</strong> de papel, más liviano y fácil de transportar, se convirtió en el signo visible del dinero.</p>
+    <h4>3.3 El dinero bancario y el dinero electrónico</h4>
+    <p>El dinero moderno es, en su mayor parte, <strong>dinero bancario</strong>: registros de depósitos y transferencias en entidades financieras que se mueven sin necesidad de billetes. El <strong>Banco Central de Reserva del Perú (BCRP)</strong>, creado en 1922, emite la moneda y los billetes nacionales y custodia su valor. En las últimas décadas se sumó el <strong>dinero electrónico</strong>: pagos con tarjeta, transferencias y billeteras móviles que permiten pagar desde un celular. La función del dinero no cambia —medio de cambio, unidad de cuenta y reserva de valor—, pero sí su forma, cada vez más veloz y mejor registrada. El dinero electrónico exige hábitos nuevos: verificar el destinatario, guardar el comprobante y registrar cada pago, como se hizo desde 1.º con el registro de gastos.</p>
+    <h4>3.4 La evolución de las actividades económicas</h4>
+    <p>Las actividades económicas también tienen historia. La humanidad comenzó con la <strong>recolección y la caza</strong>; la <strong>revolución agrícola</strong> —el descubrimiento de que se puede sembrar y domesticar animales— hizo posibles las aldeas permanentes. Cuando la agricultura produjo excedentes, algunas personas pudieron especializarse en oficios: nació la <strong>artesanía</strong>, con la cerámica, la metalurgia y el tejido. El <strong>comercio</strong> puso en contacto a productores y compradores lejanos mediante caravanas, ferias y puertos; la <strong>revolución industrial</strong> introdujo máquinas y fábricas que multiplicaron la producción; y en las últimas décadas los <strong>servicios</strong> —educación, salud, banca, transporte, turismo, telecomunicaciones— se convirtieron en la actividad de mayor peso en la mayoría de las economías.</p>
+    <p>Cada etapa no elimina a la anterior: la agricultura sigue existiendo junto a la industria y los servicios; lo que cambia es el peso de cada actividad y la forma de trabajar. Ese proceso es una <strong>evolución</strong>, no un reemplazo, y explica que en un mismo distrito piurano convivan una chacra, un taller de cerámica, un mercado, una planta procesadora y una universidad.</p>
+    <h4>3.5 El Perú y Piura: etapas de una misma historia</h4>
+    <p>En el Perú prehispánico destacaron la agricultura de terrazas, el almacenamiento y la cerámica; en la región piurana, la cultura <strong>Vicús</strong> dejó una cerámica de gran valor histórico y artístico. La colonia trajo la moneda de plata y la fundación de ciudades: <strong>San Miguel de Piura, fundada en 1532, es considerada la primera ciudad española del Perú</strong>. En la república, el petróleo de <strong>Talara</strong> y la agricultura regional marcaron la economía local, mientras el Perú se volvía exportador de minerales. En las últimas décadas crecieron la <strong>agroexportación</strong> —mango, banano orgánico, arándanos, espárragos— y los servicios, como el turismo y las telecomunicaciones.</p>
+    <p>La lección histórica es doble. Primero, las formas del dinero y del intercambio cambiaron para resolver problemas concretos, como los límites del trueque. Segundo, las actividades económicas se diversificaron sin borrar a las anteriores. El estudiante que entiende esta historia reconoce en su propio distrito las huellas de cada etapa.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La línea del tiempo del intercambio.</strong> Cada etapa de la historia del dinero resuelve un problema de la anterior: el trueque exigía coincidir en deseos; el dinero mercancía, la moneda, el billete y el dinero bancario y electrónico fueron superando esa dificultad. La función del dinero no cambia; cambia su forma. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="300" viewBox="0 0 780 300" role="img" aria-label="Línea del tiempo del intercambio">
+        <rect x="10" y="60" width="130" height="74" rx="9" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="75" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">TRUEQUE</text>
+        <text x="75" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">bien por bien,</text>
+        <text x="75" y="121" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">sin dinero</text>
+        <line x1="142" y1="97" x2="164" y2="97" stroke="#1f3a5f" stroke-width="1.8"/>
+        <polygon points="164,93 172,97 164,101" fill="#1f3a5f"/>
+        <rect x="174" y="60" width="130" height="74" rx="9" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="2"/>
+        <text x="239" y="82" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">DINERO</text>
+        <text x="239" y="97" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">MERCANCÍA</text>
+        <text x="239" y="115" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">sal, cacao,</text>
+        <text x="239" y="129" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">conchas, metales</text>
+        <line x1="306" y1="97" x2="328" y2="97" stroke="#3c6e3c" stroke-width="1.8"/>
+        <polygon points="328,93 336,97 328,101" fill="#3c6e3c"/>
+        <rect x="338" y="60" width="130" height="74" rx="9" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="2"/>
+        <text x="403" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">MONEDA</text>
+        <text x="403" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">metal acuñado</text>
+        <text x="403" y="121" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">con valor oficial</text>
+        <line x1="470" y1="97" x2="492" y2="97" stroke="#7a1e1e" stroke-width="1.8"/>
+        <polygon points="492,93 500,97 492,101" fill="#7a1e1e"/>
+        <rect x="502" y="60" width="130" height="74" rx="9" fill="#f4f1f9" stroke="#5b3d86" stroke-width="2"/>
+        <text x="567" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#5b3d86">BILLETE</text>
+        <text x="567" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">papel liviano</text>
+        <text x="567" y="121" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">con valor oficial</text>
+        <line x1="634" y1="97" x2="656" y2="97" stroke="#5b3d86" stroke-width="1.8"/>
+        <polygon points="656,93 664,97 656,101" fill="#5b3d86"/>
+        <rect x="666" y="42" width="104" height="110" rx="9" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="718" y="62" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#1f3a5f">DINERO</text>
+        <text x="718" y="77" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#1f3a5f">BANCARIO</text>
+        <text x="718" y="92" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#1f3a5f">Y ELECTRÓNICO</text>
+        <text x="718" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">depósitos,</text>
+        <text x="718" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">transferencias,</text>
+        <text x="718" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">billeteras móviles</text>
+        <text x="390" y="180" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#20242c">La función del dinero no cambia: cambia su forma</text>
+        <text x="390" y="204" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">medio de cambio aceptado por todos · unidad de cuenta que permite fijar precios · reserva de valor</text>
+        <text x="390" y="232" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#4a5361">Monedas acuñadas: siglo VII a. C. (Lidia) · Moneda de plata en la colonia · BCRP: 1922 · Billeteras móviles: actualidad</text>
+        <text x="390" y="272" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Esquema didáctico; fechas aproximadas de referencia general.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Trueque e intercambio con dinero</caption>
+<tr><th style="width:22%;">Aspecto</th><th style="width:38%;">Trueque</th><th style="width:40%;">Intercambio con dinero</th></tr>
+<tr><td>Cómo se paga</td><td>Un bien se entrega por otro bien.</td><td>Se paga con moneda, billete o dinero electrónico.</td></tr>
+<tr><td>Condición</td><td>Doble coincidencia de necesidades.</td><td>Basta que ambos acepten el dinero.</td></tr>
+<tr><td>Medición del valor</td><td>Se negocia producto por producto.</td><td>Los precios permiten comparar con rapidez.</td></tr>
+<tr><td>Dónde funciona mejor</td><td>Mercados pequeños y poco variados.</td><td>Economías grandes y diversificadas.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Formas del dinero a través del tiempo</caption>
+<tr><th style="width:22%;">Forma</th><th style="width:30%;">En qué consiste</th><th style="width:26%;">Ejemplo histórico</th><th style="width:22%;">Aportación principal</th></tr>
+<tr><td>Trueque</td><td>Intercambio directo de bienes.</td><td>Sal de la costa por papas de la sierra.</td><td>Primer intercambio entre familias y regiones.</td></tr>
+<tr><td>Dinero mercancía</td><td>Mercancía aceptada por todos.</td><td>Sal, cacao, conchas, metales.</td><td>Supera la doble coincidencia de necesidades.</td></tr>
+<tr><td>Moneda</td><td>Metal acuñado con valor oficial.</td><td>Real de a ocho de plata en la colonia.</td><td>Fácil de contar, verificar y transportar.</td></tr>
+<tr><td>Billete</td><td>Papel con valor oficial.</td><td>Billetes del sol peruano.</td><td>Transporta montos mayores con comodidad.</td></tr>
+<tr><td>Dinero bancario y electrónico</td><td>Depósitos, transferencias y billeteras móviles.</td><td>Pago con transferencia en el mercado actual.</td><td>Velocidad, registro y alcance nacional.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Etapas de las actividades económicas</caption>
+<tr><th style="width:18%;">Etapa</th><th style="width:34%;">Actividad principal</th><th style="width:26%;">Ejemplo histórico peruano</th><th style="width:22%;">Ejemplo de Piura</th></tr>
+<tr><td>Agricultura</td><td>Cultivar la tierra y criar animales.</td><td>Terrazas y andenes andinos.</td><td>Chacras de mango y limón.</td></tr>
+<tr><td>Artesanía</td><td>Oficios manuales especializados.</td><td>Cerámica de culturas prehispánicas.</td><td>Filigrana de Catacaos, cerámica de Chulucanas.</td></tr>
+<tr><td>Comercio</td><td>Conectar productores y compradores.</td><td>Ferias coloniales y rutas comerciales.</td><td>Mercados y ferias dominicales.</td></tr>
+<tr><td>Industria</td><td>Producción a gran escala con máquinas.</td><td>Planta de procesamiento de harina de pescado.</td><td>Refinería de Talara.</td></tr>
+<tr><td>Servicios</td><td>Atender necesidades sin producir bienes materiales.</td><td>Banca, transporte y telecomunicaciones.</td><td>Turismo en Máncora y servicios bancarios.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Piura: ayer y hoy</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Ayer</th><th style="width:38%;">Hoy</th></tr>
+<tr><td>Qué se producía</td><td>Cerámica Vicús, sal, algodón y petróleo.</td><td>Mango y banano agroexportables, artesanía y servicios.</td></tr>
+<tr><td>Cómo se intercambiaba</td><td>Changas entre costa y sierra, trueque local.</td><td>Moneda, billete, transferencias y billeteras móviles.</td></tr>
+<tr><td>Dónde se vendía</td><td>Plazas, caminos y ferias locales.</td><td>Mercados, tiendas formales y ventas al exterior.</td></tr>
+<tr><td>Quién participaba</td><td>Familias y comunidades cercanas.</td><td>Productores, empresas, bancos y compradores internacionales.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. La evolución de las actividades económicas.</strong> Cada etapa surge cuando la anterior produce excedentes: la agricultura libera personas para la artesanía; el comercio conecta excedentes regionales; la industria multiplica la producción con máquinas; los servicios atienden necesidades sin producir bienes materiales. Ninguna etapa elimina a la anterior: todas siguen vivas. Esquema didáctico; fechas aproximadas, no estadística oficial.</figcaption>
+      <svg width="700" height="320" viewBox="0 0 700 320" role="img" aria-label="Evolución de las actividades económicas">
+        <defs>
+          <marker id="m21a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="40" y1="200" x2="655" y2="200" stroke="#20242c" stroke-width="1.6" marker-end="url(#m21a)"/>
+        <text x="655" y="190" text-anchor="end" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">tiempo →</text>
+        <rect x="50" y="130" width="88" height="46" rx="7" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="94" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#1f3a5f">Recolección</text>
+        <text x="94" y="165" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#1f3a5f">y caza</text>
+        <text x="94" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">hace milenios</text>
+        <rect x="148" y="130" width="88" height="46" rx="7" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="192" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">Agricultura</text>
+        <text x="192" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">≈ 8000 a. C.</text>
+        <rect x="246" y="130" width="88" height="46" rx="7" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="290" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">Artesanía</text>
+        <text x="290" y="165" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">cerámica, tejido</text>
+        <text x="290" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">excedentes agrícolas</text>
+        <rect x="344" y="130" width="88" height="46" rx="7" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="388" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#5b3d86">Comercio</text>
+        <text x="388" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">ferias y rutas</text>
+        <rect x="442" y="130" width="88" height="46" rx="7" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="486" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">Industria</text>
+        <text x="486" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">siglo XVIII</text>
+        <rect x="540" y="130" width="100" height="46" rx="7" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="590" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">Servicios</text>
+        <text x="590" y="165" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">banca, turismo,</text>
+        <text x="590" y="178" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">telecomunicaciones</text>
+        <text x="590" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">siglos XX–XXI</text>
+        <text x="350" y="272" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" fill="#20242c">Cada etapa se suma a las anteriores: en un mismo distrito conviven chacra, taller, mercado, fábrica y universidad.</text>
+        <text x="350" y="294" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Datos de estudio, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la línea de las actividades económicas no es una escalera en la que cada piso reemplaza al anterior, sino una cadena que se alarga: hoy el Perú produce alimentos, manufactura y, sobre todo, servicios. Cuando en el distrito se abre una agencia bancaria o un hotel, no desaparece la chacra: se suma una etapa más al mismo camino.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El BCRP conserva y difunde la historia de la moneda peruana, y sus publicaciones muestran cómo la economía nacional pasó de la plata colonial a la moneda nacional y al dinero bancario. El Perú de hoy exporta minerales y productos agroexportables, y sus servicios concentran la mayor parte de la producción nacional. Comprender la evolución histórica ayuda a leer las noticias económicas: cuando se anuncia una nueva agroexportación o una nueva forma de pago digital, se está viviendo la continuación de la misma historia estudiada en este tema.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura conserva en su territorio casi todas las etapas estudiadas. La cerámica de <strong>Vicús</strong> recuerda la producción prehispánica; la filigrana de <strong>Catacaos</strong> y la cerámica de <strong>Chulucanas</strong> muestran una artesanía viva; el mercado de la ciudad y las ferias dominicales son comercio; la refinería de <strong>Talara</strong> representa la industria; y el turismo de <strong>Máncora</strong> junto con los servicios bancarios son el presente de la etapa de servicios. El estudiante puede recorrer su propio distrito y encontrar un ejemplo de cada etapa: esa es la mejor prueba de que la historia económica sigue viva y de que conocerla ayuda a decidir mejor, por ejemplo, al pedir boleta en cada compra y registrar cada pago.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Ordenar la línea del tiempo del dinero</div>
+      <p>Ordena cronológicamente estas formas de intercambio y explica el problema que resolvió cada una: billete, trueque, moneda, dinero mercancía, dinero bancario y electrónico.</p>
+      <ol class="procedimiento">
+        <li>Orden correcto: trueque → dinero mercancía → moneda → billete → dinero bancario y electrónico.</li>
+        <li>El trueque era directo, pero exigía doble coincidencia de necesidades.</li>
+        <li>El dinero mercancía intermedia el intercambio; la moneda acuñada añade peso y valor verificados.</li>
+        <li>El billete transporta mejor los montos grandes; el dinero bancario y electrónico agrega velocidad y registro.</li>
+      </ol>
+      <p>Respuesta: cada forma resuelve un problema de la anterior; la función del dinero (cambiar, medir, guardar valor) permanece.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — El problema de la doble coincidencia</div>
+      <p>Un pescador ofrece pescado y quiere maíz; un agricultor ofrece maíz y quiere cerámica; un ceramista ofrece vasijas y quiere pescado. Con trueque puro, ¿puede resolverse el intercambio? ¿Qué aporta el dinero?</p>
+      <ol class="procedimiento">
+        <li>Con trueque: el pescador no quiere cerámica, y el agricultor no quiere pescado; nadie coincide por parejas con lo que el otro desea.</li>
+        <li>Con dinero: el pescador vende el pescado al ceramista y recibe dinero.</li>
+        <li>Con ese dinero compra maíz al agricultor; el agricultor usa el dinero para comprar cerámica.</li>
+        <li>Las tres necesidades se atienden sin que nadie tenga que desear el producto del otro.</li>
+      </ol>
+      <p>Respuesta: el dinero elimina la exigencia de doble coincidencia: basta que todos lo acepten como medio de cambio.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Clasificar actividades económicas de Piura</div>
+      <p>Clasifica cada actividad según su etapa: (a) chacra de mango en Tambogrande; (b) taller de filigrana en Catacaos; (c) feria dominical de Morropón; (d) refinería de Talara; (e) hotel frente a la playa de Máncora; (f) agencia bancaria en el centro de Piura.</p>
+      <ol class="procedimiento">
+        <li>(a) Agricultura: se cultiva la tierra.</li>
+        <li>(b) Artesanía: oficio manual especializado.</li>
+        <li>(c) Comercio: pone en contacto productores y compradores.</li>
+        <li>(d) Industria: procesamiento a gran escala con instalaciones industriales.</li>
+        <li>(e) y (f) Servicios: atienden necesidades sin producir bienes materiales.</li>
+      </ol>
+      <p>Respuesta: a) agricultura; b) artesanía; c) comercio; d) industria; e) y f) servicios. Todas conviven hoy en la misma región.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Por qué la agricultura no desapareció</div>
+      <p>Un compañero afirma: «Como hoy domina la etapa de servicios, la agricultura desapareció». ¿Es correcto? Razona la respuesta con un ejemplo de la región.</p>
+      <ol class="procedimiento">
+        <li>La evolución económica suma etapas; no las reemplaza por completo.</li>
+        <li>Los servicios necesitan alimentos: los restaurantes, mercados y hoteles dependen de la producción agrícola.</li>
+        <li>En Piura, el mango agroexportado sigue cultivándose mientras crecen los servicios de transporte, banca y turismo.</li>
+        <li>Lo que cambia es el peso relativo de cada actividad y la forma de trabajar en ellas.</li>
+      </ol>
+      <p>Respuesta: la afirmación es incorrecta; cada etapa se suma a las anteriores y la agricultura sigue siendo base de la alimentación y de la agroexportación.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>El trueque fue el primer intercambio: exige doble coincidencia de necesidades y funciona mejor en mercados pequeños.</li>
+      <li>El dinero apareció para superar esos límites: primero mercancías, luego moneda, billete, dinero bancario y electrónico.</li>
+      <li>El dinero cumple tres funciones: medio de cambio aceptado por todos, unidad de cuenta que permite fijar precios y reserva de valor.</li>
+      <li>Las actividades económicas evolucionaron: recolección, agricultura, artesanía, comercio, industria y servicios; cada etapa se suma a las anteriores.</li>
+      <li>El Perú y Piura muestran esa historia: Vicús, Catacaos, Talara y la agroexportación son etapas vivas de la economía regional.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+<table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+<tr><td>Trueque</td><td>Intercambio directo de un bien por otro bien, sin usar dinero.</td></tr>
+<tr><td>Doble coincidencia de necesidades</td><td>Exigencia del trueque: cada parte debe desear lo que la otra ofrece.</td></tr>
+<tr><td>Changa</td><td>Intercambio de productos entre regiones con distintos pisos ecológicos en los Andes.</td></tr>
+<tr><td>Dinero mercancía</td><td>Mercancía aceptada por todos que funciona como dinero: sal, cacao, conchas, metales.</td></tr>
+<tr><td>Moneda</td><td>Pieza metálica acuñada cuyo peso y valor garantiza una autoridad.</td></tr>
+<tr><td>Billete</td><td>Papel impreso con valor oficial que representa dinero en efectivo.</td></tr>
+<tr><td>Dinero bancario</td><td>Dinero registrado en depósitos y transferencias de entidades financieras.</td></tr>
+<tr><td>Dinero electrónico</td><td>Pagos y transferencias por medios digitales, como las billeteras móviles.</td></tr>
+<tr><td>Medio de cambio</td><td>Función del dinero: es aceptado por todos para comprar y vender.</td></tr>
+<tr><td>Unidad de cuenta</td><td>Función del dinero: permite fijar precios y comparar valores.</td></tr>
+<tr><td>Reserva de valor</td><td>Función del dinero: permite guardar valor para el futuro.</td></tr>
+<tr><td>Actividades económicas</td><td>Actividades que producen bienes y servicios para atender necesidades.</td></tr>
+<tr><td>Agricultura</td><td>Actividad que cultiva la tierra y cría animales.</td></tr>
+<tr><td>Artesanía</td><td>Producción especializada en oficios manuales, como la cerámica y el tejido.</td></tr>
+<tr><td>Comercio</td><td>Actividad que pone en contacto a productores y compradores.</td></tr>
+<tr><td>Industria</td><td>Producción a gran escala con máquinas y fábricas.</td></tr>
+<tr><td>Servicios</td><td>Actividades que atienden necesidades sin producir bienes materiales: educación, salud, banca, turismo.</td></tr>
+<tr><td>Agroexportación</td><td>Venta al exterior de productos agrícolas, como el mango y el banano piuranos.</td></tr>
+</table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos de dinero, precios e historia económica.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre intercambio, especialización y dinero.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de dinero y actividades económicas.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de historia económica y dinero.</li>
+      <li>Banco Central de Reserva del Perú (BCRP). Publicaciones sobre la historia de la moneda en el Perú y material de educación económica (referencia institucional general).</li>
+      <li>Superintendencia de Banca, Seguros y AFP del Perú (SBS). Material educativo sobre dinero bancario y protección del usuario financiero (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 01 de 2.º de secundaria: Evolución histórica del intercambio y las actividades económicas. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
