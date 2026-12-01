@@ -15,11 +15,11 @@ Documento complementario del README maestro. **Forma parte de las reglas del pro
 
 | Estado | Cantidad de temas |
 |---|---:|
-| Pendiente | 52 |
+| Pendiente | 49 |
 | En investigación | 0 |
 | En elaboración | 0 |
 | En revisión | 0 |
-| Completado | 13 |
+| Completado | 16 |
 | Requiere corrección | 0 |
 | **Total** | **65** |
 
@@ -48,9 +48,9 @@ Fecha de registro inicial: 2026-11-30 (configuración de la infraestructura del 
 
 | Grado | N.º | Tema | Estado | Archivo HTML | Última actualización | Observaciones |
 |---|---:|---|---|---|---|---|
-| 2.º de secundaria | 01 | Evolución histórica del intercambio y las actividades económicas | Pendiente | separata.html, cuestionario.html, practica_A/B/C.html y apuntes_pizarra.html (por crear) | 2026-11-30 | — |
-| 2.º de secundaria | 02 | Producción y factores productivos | Pendiente | separata.html, cuestionario.html, practica_A/B/C.html y apuntes_pizarra.html (por crear) | 2026-11-30 | — |
-| 2.º de secundaria | 03 | Empresa y empresario | Pendiente | separata.html, cuestionario.html, practica_A/B/C.html y apuntes_pizarra.html (por crear) | 2026-11-30 | — |
+| 2.º de secundaria | 01 | Evolución histórica del intercambio y las actividades económicas | Completado | 2DO_SECUNDARIA/01_EVOLUCION_HISTORICA_DEL_INTERCAMBIO_Y_LAS_ACTIVIDADES_ECONOMICAS/ (separata.html, cuestionario.html, practica_A.html, practica_B.html, practica_C.html, apuntes_pizarra.html) | 2026-12-01 | Elaborado directamente en la estructura de seis archivos; verificación por script verificar_tema_v2.py aprobada. Separata con 11 apartados, 4 cuadros comparativos (trueque/dinero; formas del dinero; etapas de actividades; Piura ayer-hoy), 2 figuras SVG (línea del tiempo del intercambio; evolución de las actividades económicas) y 4 ejercicios resueltos. Cuestionario de 44 preguntas (claves 3/4/4/3); prácticas A/B/C de 20 preguntas y 20.0 puntos (claves 2/2/2/2). Historia con precisión andina (ayni y minka como trabajo colectivo, no trueque), monedas de Lidia, plata colonial, BCRP 1922. Aplicaciones a Piura (Vicús, San Miguel de Piura 1532, Catacaos, Talara, agroexportación). |
+| 2.º de secundaria | 02 | Producción y factores productivos | Completado | 2DO_SECUNDARIA/02_PRODUCCION_Y_FACTORES_PRODUCTIVOS/ (separata.html, cuestionario.html, practica_A.html, practica_B.html, practica_C.html, apuntes_pizarra.html) | 2026-12-01 | Elaborado directamente en la estructura de seis archivos; verificación por script verificar_tema_v2.py aprobada. Separata con 11 apartados, 4 cuadros comparativos (factores y recompensas; sectores; cadena del mango; productividad), 2 figuras SVG (cadena productiva del mango con valor agregado por etapa; composición sectorial aproximada del PBI) y 4 ejercicios resueltos. Cuestionario de 44 preguntas (claves 3/4/4/3); prácticas A/B/C de 20 preguntas y 20.0 puntos (claves 2/2/2/2). Profundiza el tema 05 de 1.º con valor agregado, cadena productiva, sectores y productividad. Aplicaciones a Piura (Tambogrande, Chulucanas, Paita, Máncora). |
+| 2.º de secundaria | 03 | Empresa y empresario | Completado | 2DO_SECUNDARIA/03_EMPRESA_Y_EMPRESARIO/ (separata.html, cuestionario.html, practica_A.html, practica_B.html, practica_C.html, apuntes_pizarra.html) | 2026-12-01 | Elaborado directamente en la estructura de seis archivos; verificación por script verificar_tema_v2.py aprobada. Separata con 11 apartados, 4 cuadros comparativos (empresa por actividad; tamaños DL n.º 1086; funciones del empresario; informal/formal), 2 figuras SVG (la empresa como sistema; base MYPE de la pirámide empresarial) y 4 ejercicios resueltos. Cuestionario de 44 preguntas (claves 3/4/4/3); prácticas A/B/C de 20 preguntas y 20.0 puntos (claves 2/2/2/2). Clasificación por tamaño conforme al Decreto Legislativo n.º 1086; cálculos con UIT de S/5,000 como dato de estudio. Aplicaciones a Piura (Caja Piura, Catacaos, Chulucanas). |
 | 2.º de secundaria | 04 | Costos, ingresos y beneficios empresariales | Pendiente | separata.html, cuestionario.html, practica_A/B/C.html y apuntes_pizarra.html (por crear) | 2026-11-30 | — |
 | 2.º de secundaria | 05 | Mercado y sus elementos | Pendiente | separata.html, cuestionario.html, practica_A/B/C.html y apuntes_pizarra.html (por crear) | 2026-11-30 | — |
 | 2.º de secundaria | 06 | Demanda | Pendiente | separata.html, cuestionario.html, practica_A/B/C.html y apuntes_pizarra.html (por crear) | 2026-11-30 | — |
