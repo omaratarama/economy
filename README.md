@@ -4,7 +4,7 @@
 
 **Versión del documento:** 1.0
 **Fecha de configuración del proyecto:** 2026-11-30
-**Estado general:** Infraestructura documental configurada. Temas desarrollados: 19 de 65 (1.º-01 a 1.º-13, de Introducción a la Economía a Economía de mi localidad y del Perú; 2.º-01 a 2.º-06, de Evolución histórica del intercambio a Demanda). El grado 1.º de secundaria está completo y 2.º de secundaria avanza por el bloque de microeconomía.
+**Estado general:** Infraestructura documental configurada. Temas desarrollados: 22 de 65 (1.º-01 a 1.º-13, de Introducción a la Economía a Economía de mi localidad y del Perú; 2.º-01 a 2.º-06 y 2.º-08 a 2.º-10, de Evolución histórica del intercambio a Competencia y estructuras de mercado). El grado 1.º de secundaria está completo y 2.º de secundaria avanza por el bloque de microeconomía; el tema 2.º-07 (Oferta) queda pendiente por instrucción del propietario, que pidió elaborar antes los temas 08 a 10.
 
 ---
 
