@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 08: Equilibrio de mercado — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 08 — Equilibrio de mercado (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 08: Equilibrio de mercado</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> La ley de la oferta dice que, con todo lo demás constante, el precio y la cantidad ofrecida se relacionan:</p>
+      <ul class="alternativas">
+        <li>A) inversamente.</li>
+        <li>B) directamente.</li>
+        <li>C) sin relación alguna.</li>
+        <li>D) solo por escrito.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> A S/3.00 se traen 10 kg de limón y solo se piden 2 kg. La situación es:</p>
+      <ul class="alternativas">
+        <li>A) un equilibrio estable.</li>
+        <li>B) una escasez de 8 kg.</li>
+        <li>C) un desplazamiento de la demanda.</li>
+        <li>D) un excedente de 8 kg.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> La señal típica de una escasez es:</p>
+      <ul class="alternativas">
+        <li>A) cajones llenos al final del día.</li>
+        <li>B) rebajas de última hora.</li>
+        <li>C) filas de compradores y producto agotado.</li>
+        <li>D) anuncios de sobrantes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> Si el precio sube desde un punto de escasez hacia el equilibrio:</p>
+      <ul class="alternativas">
+        <li>A) la cantidad demandada baja y la ofrecida sube.</li>
+        <li>B) la cantidad demandada sube y la ofrecida baja.</li>
+        <li>C) ambas cantidades suben.</li>
+        <li>D) ninguna cantidad cambia.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> La «mano invisible» explica que:</p>
+      <ul class="alternativas">
+        <li>A) los precios los esconde el Estado.</li>
+        <li>B) los mercados no se corrigen jamás.</li>
+        <li>C) el interés individual coordina el mercado a través del precio.</li>
+        <li>D) un solo vendedor fija todos los precios.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> En la tabla del limón, el precio de equilibrio S/2.00 es la fila donde:</p>
+      <ul class="alternativas">
+        <li>A) la demanda supera a la oferta.</li>
+        <li>B) las dos cantidades valen 6 kg.</li>
+        <li>C) la oferta vale cero.</li>
+        <li>D) el precio es el más alto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> Un excedente desaparece porque:</p>
+      <ul class="alternativas">
+        <li>A) el municipio recoge la mercadería.</li>
+        <li>B) los compradores aceptan cualquier precio.</li>
+        <li>C) la oferta vuelve a subir el precio.</li>
+        <li>D) los vendedores rebajan y los compradores llevan más.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Si las lluvias dañan la cosecha de limón, en el mercado se espera:</p>
+      <ul class="alternativas">
+        <li>A) un nuevo equilibrio con precio mayor y cantidad menor.</li>
+        <li>B) un precio menor y cantidad mayor.</li>
+        <li>C) el mismo precio de siempre.</li>
+        <li>D) la desaparición de la demanda.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "El equilibrio de mercado es el punto donde la cantidad demandada iguala a la ofrecida." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "La escasez presiona el precio hacia arriba y el excedente lo presiona hacia abajo." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El precio de equilibrio es el precio más barato del mercado." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Una cosecha abundante desplaza la oferta a la izquierda." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: Al final del día quedan cajones sin vender porque el precio quedó sobre el equilibrio: hay <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: La «mano invisible» fue descrita por <span class="linea-respuesta">&nbsp;</span> en 1776.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Demanda ( ) ( )</td><td>A. Relación directa con el precio.</td></tr><tr><td>2. Oferta ( ) ( )</td><td>B. Relación inversa con el precio.</td></tr><tr><td>3. Escasez ( ) ( )</td><td>C. Se ve en filas y producto agotado.</td></tr><tr><td>4. Excedente ( ) ( )</td><td>D. Se ve en cajones llenos y rebajas.</td></tr><tr><td>5. Equilibrio ( ) ( )</td><td>E. No faltan ni sobran unidades.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa el mercado del limón de tres semanas y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Semana</th><th>Precio (S/ por kg)</th><th>Kilos demandados</th><th>Kilos ofrecidos</th></tr>
+        <tr><td>1</td><td>2.50</td><td>4</td><td>8</td></tr><tr><td>2</td><td>2.00</td><td>6</td><td>6</td></tr><tr><td>3</td><td>1.50</td><td>8</td><td>4</td></tr>
+      </table>
+      <p>(a) ¿En qué semana el mercado estuvo en equilibrio? (0.5) (b) ¿Qué desequilibrio se ve en la semana 1 y de cuántos kilos? (0.5) (c) Si el precio de la semana 3 sube hasta S/2.00, ¿qué pasa con las dos cantidades? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> El puesto de quinua del mercado registró: a S/7.00 se piden 10 kg y se traen 25; a S/5.00, 18 y 18; a S/4.00, 24 y 12. (a) ¿Cuál es el equilibrio? (1) (b) ¿Cuántos kilos sobran a S/7.00? (1) (c) ¿Qué señal se vería a S/4.00 y hacia dónde se moverá el precio? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> La bodega del barrio vende panetones: en diciembre faltan por las mañanas y la bodega sube S/1.00 al precio; en enero sobran y anuncia rebajas. (a) ¿Qué desequilibrio se ve en diciembre? (1) (b) ¿Por qué el alza es una decisión razonable? (1) (c) ¿Qué hace el mecanismo de precios en enero? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Qué pasaría con el mercado del limón si una norma fijara su precio en S/1.00, muy por debajo del equilibrio?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué el equilibrio ayuda a planificar a compradores y vendedores?</p>    </div>
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (cálculo del equilibrio)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (desequilibrios)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (mecanismo de precios)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>B</td><td>Ley de la oferta: relación directa entre precio y cantidad ofrecida.</td></tr><tr><td>2</td><td>D</td><td>Se traen 10 y se piden 2: sobran 8 kg, excedente.</td></tr><tr><td>3</td><td>C</td><td>Las filas y el producto agotado son la señal visible de la escasez.</td></tr><tr><td>4</td><td>A</td><td>Precio mayor: se piden menos unidades y se traen más; la brecha se cierra.</td></tr><tr><td>5</td><td>C</td><td>Smith (1776): el interés individual, guiado por los precios, coordina el mercado.</td></tr><tr><td>6</td><td>B</td><td>La fila central de la tabla: 6 kg y 6 kg.</td></tr><tr><td>7</td><td>D</td><td>La rebaja atrae compradores y despeja el sobrante: eso elimina el excedente.</td></tr><tr><td>8</td><td>A</td><td>Menos oferta desplaza la curva a la izquierda: precio mayor y cantidad menor en el nuevo E.</td></tr><tr><td>9</td><td>V</td><td>Definición del equilibrio.</td></tr><tr><td>10</td><td>V</td><td>Las dos presiones trabajan en direcciones opuestas y ambas llevan al punto E.</td></tr><tr><td>11</td><td>F</td><td>No es el más barato. Corrección: es el precio que cuadra los planes; por debajo de él faltan unidades.</td></tr><tr><td>12</td><td>F</td><td>Es al revés. Corrección: la abundancia desplaza la oferta a la derecha; la escasez de cosecha, a la izquierda.</td></tr><tr><td>13</td><td>excedente</td><td>Excedente: se ofrecen más unidades de las que se piden.</td></tr><tr><td>14</td><td>Adam Smith</td><td>Autor de La riqueza de las naciones (1776).</td></tr><tr><td>15</td><td>1-B; 2-A; 3-C; 4-D; 5-E</td><td>Demanda (B), oferta (A), escasez (C), excedente (D), equilibrio (E). Cada letra se usa una sola vez.</td></tr><tr><td>16</td><td>(a) en la semana 2, a S/2.00 con 6 kg y 6 kg; (b) excedente de 4 kg (8 − 4); (c) la demandada sube de 8 a 6 y la ofrecida baja de 4 a 6</td><td>(a) La fila 2. (b) Se traen 8 y se piden 4. (c) El movimiento hacia el equilibrio cierra la brecha por los dos lados.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) S/5.00, con 18 kg y 18 kg. (b) Sobran 25 − 10 = 15 kg (excedente). (c) Se verían filas y quinua agotada temprano (escasez de 12 kg); el precio tenderá a subir hacia S/5.00.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) Escasez: se piden más panetones de los que la bodega puede vender a ese precio. (b) Con compradores que no alcanzan producto, cobrar S/1.00 más reduce la fila y mejora el margen; el mercado empuja el precio hacia arriba. (c) El sobrante de enero presiona rebajas: el precio baja, se llevan más unidades y el desequilibrio desaparece.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Se formaría una escasez permanente: a S/1.00 se piden 10 kg y se traen solo 2. Faltaría producto casi todo el día, aparecerían filas y revendedores, y la norma debería completarse con racionamiento, porque el precio ya no podría cumplir su función de ajuste.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Porque el precio de equilibrio resume la información del mercado: indica cuánto habrá disponible y a qué costo. El comprador planifica con precios que no cambian de golpe y el vendedor ordena su stock sabiendo que, en E, no le sobra ni le falta mercadería.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 08 de 2.º de secundaria: Equilibrio de mercado. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
