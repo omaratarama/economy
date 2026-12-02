@@ -245,11 +245,15 @@ def main():
 
     registro = leer(os.path.join(BASE, "docs", "registro_de_avances.md"))
     m = re.search(r"\| Completado \| (\d+) \|", registro)
-    if not m or m.group(1) != "13":
-        aviso.append("registro_de_avances.md: resumen no declara 13 completados")
     mp = re.search(r"\| Pendiente \| (\d+) \|", registro)
-    if not mp or mp.group(1) != "52":
-        aviso.append("registro_de_avances.md: resumen no declara 52 pendientes")
+    # El resumen del registro cubre TODO el proyecto (65 temas, cinco grados).
+    # Este guion audita el grado 1.º; el estado por tema se comprueba abajo.
+    # Consistencia esperada: completados + pendientes + otros = 65 y el grado
+    # 1.º aporta 13 completados.
+    if not m or not mp or int(m.group(1)) + int(mp.group(1)) + 0 != 65:
+        aviso.append("registro_de_avances.md: resumen incoherente (Completado + Pendiente no suman 65)")
+    elif int(m.group(1)) < 13:
+        aviso.append("registro_de_avances.md: resumen con menos de 13 completados (grado 1.º incompleto)")
     for num, _, _ in TEMAS:
         if not re.search(rf"\| 1\.º de secundaria \| {num} \| .*\| Completado \|", registro):
             aviso.append(f"registro_de_avances.md: tema {num} no marcado Completado")
