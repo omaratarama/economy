@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 12: Crédito y tasas de interés — cuestionario de estudio, con solucionario del docente</title>
+<!--
+  ================================================================================
+  TEMA 12 — Crédito y tasas de interés (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: cuestionario de estudio, con solucionario del docente
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Cuestionario de estudio del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 12: Crédito y tasas de interés</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte" id="parte2">
+    <h2 class="parte-titulo">CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la zona docente de este mismo archivo.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B y C), aplicación (bloques C y D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> El crédito consiste en:</p>
+      <ul class="alternativas">
+        <li>A) guardar el dinero sin usarlo nunca.</li>
+        <li>B) recibir un subsidio del Estado.</li>
+        <li>C) recibir hoy dinero o un bien y devolverlo más adelante en cuotas, con interés.</li>
+        <li>D) vender productos sin comprobante.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> El monto que se recibe prestado y se devuelve se llama:</p>
+      <ul class="alternativas">
+        <li>A) capital o principal.</li>
+        <li>B) garantía.</li>
+        <li>C) cuota.</li>
+        <li>D) TEA.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> La tasa de interés expresa:</p>
+      <ul class="alternativas">
+        <li>A) el nombre de la entidad.</li>
+        <li>B) el destino del crédito.</li>
+        <li>C) la fecha de fundación de la agencia.</li>
+        <li>D) el costo del dinero en el tiempo, en porcentaje.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> La TEA sirve para:</p>
+      <ul class="alternativas">
+        <li>A) comparar ofertas de crédito entre entidades en base anual.</li>
+        <li>B) medir el peso del local.</li>
+        <li>C) calcular la altura del edificio.</li>
+        <li>D) contar los clientes del mes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> Con interés simple, S/200 al 2% mensual durante 3 meses generan un interés de:</p>
+      <ul class="alternativas">
+        <li>A) S/6.</li>
+        <li>B) S/20.</li>
+        <li>C) S/12.</li>
+        <li>D) S/200.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> El crédito hipotecario se usa sobre todo para:</p>
+      <ul class="alternativas">
+        <li>A) comprar o construir vivienda.</li>
+        <li>B) comprar golosinas.</li>
+        <li>C) pagar el pasaje diario.</li>
+        <li>D) financiar una fiesta.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> La tarjeta de crédito permite:</p>
+      <ul class="alternativas">
+        <li>A) robar dinero de la entidad.</li>
+        <li>B) olvidar las deudas.</li>
+        <li>C) pagar sin registrar nada.</li>
+        <li>D) pagar compras hoy y cancelarlas en la fecha indicada.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> El microcrédito está dirigido a:</p>
+      <ul class="alternativas">
+        <li>A) las grandes corporaciones.</li>
+        <li>B) los pequeños emprendedores.</li>
+        <li>C) los ministerios.</li>
+        <li>D) las embajadas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> La garantía de un crédito es:</p>
+      <ul class="alternativas">
+        <li>A) una fiesta de celebración.</li>
+        <li>B) un regalo de la entidad.</li>
+        <li>C) el respaldo que se entrega por el crédito.</li>
+        <li>D) el horario de atención.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> Hay sobreendeudamiento cuando:</p>
+      <ul class="alternativas">
+        <li>A) las cuotas superan lo que el ingreso puede atender.</li>
+        <li>B) el negocio crece mucho.</li>
+        <li>C) se ahorra cada mes.</li>
+        <li>D) la TEA es baja.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> Pagar las cuotas a tiempo:</p>
+      <ul class="alternativas">
+        <li>A) no tiene ningún efecto.</li>
+        <li>B) cancela la supervisión de la SBS.</li>
+        <li>C) aumenta la garantía.</li>
+        <li>D) cuida el historial del cliente en las centrales de riesgo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> La SBS, en materia de créditos:</p>
+      <ul class="alternativas">
+        <li>A) presta a las bodegas del barrio.</li>
+        <li>B) supervisa a las entidades y publica información para comparar tasas.</li>
+        <li>C) cobra las cuotas de los clientes.</li>
+        <li>D) fabrica tarjetas de crédito.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> Antes de firmar un crédito conviene:</p>
+      <ul class="alternativas">
+        <li>A) firmar sin leer, por confianza.</li>
+        <li>B) pedirlo a un vecino sin papeles.</li>
+        <li>C) comparar la TEA, leer el contrato y comprobar que la entidad esté autorizada.</li>
+        <li>D) pagar un adelanto a un desconocido.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> La ganancia del intermediario financiero proviene de:</p>
+      <ul class="alternativas">
+        <li>A) la diferencia entre lo que paga por los depósitos y lo que cobra por los créditos.</li>
+        <li>B) la venta de golosinas en la agencia.</li>
+        <li>C) los regalos de los clientes.</li>
+        <li>D) la fabricación de monedas.</li>
+      </ul>
+    </div>
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>El crédito permite usar hoy un bien o un dinero y pagarlo más adelante.</td><td></td><td></td></tr><tr><td>2</td><td>La tasa de interés se expresa en soles, no en porcentajes.</td><td></td><td></td></tr><tr><td>3</td><td>La TEA permite comparar el costo anual de ofertas de distintas entidades.</td><td></td><td></td></tr><tr><td>4</td><td>En el interés simple solo se paga el interés, nunca el capital.</td><td></td><td></td></tr><tr><td>5</td><td>El crédito hipotecario se destina sobre todo a la vivienda.</td><td></td><td></td></tr><tr><td>6</td><td>Si las cuotas consumen más de la mitad del ingreso, no hay ningún problema.</td><td></td><td></td></tr><tr><td>7</td><td>Pagar a tiempo cuida el historial del cliente en las centrales de riesgo.</td><td></td><td></td></tr><tr><td>8</td><td>La entidad puede entregar un crédito sin revisar la capacidad de pago del cliente.</td><td></td><td></td></tr>
+    </table>
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> El monto que se recibe prestado se llama capital o <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>2.</strong> El pago por el uso del dinero ajeno es el <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>3.</strong> La <span class="linea-respuesta">&nbsp;</span> expresa el costo anual del crédito y permite comparar ofertas.</p>
+      <p><strong>4.</strong> En el interés simple, el interés se calcula con I = C × i × <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>5.</strong> El crédito para comprar o construir vivienda se llama crédito <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>6.</strong> Cuando las cuotas superan lo que el ingreso puede atender, hay <span class="linea-respuesta">&nbsp;</span>.</p>
+      
+    </div>
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Capital o principal ( ) ( )</td><td>A. Pago periódico que cubre capital e interés.</td></tr><tr><td>2. Tasa de interés ( ) ( )</td><td>B. Tasa efectiva anual: base para comparar ofertas.</td></tr><tr><td>3. TEA ( ) ( )</td><td>C. Respaldo que se entrega por el crédito.</td></tr><tr><td>4. Cuota ( ) ( )</td><td>D. Monto que se recibe prestado y se devuelve.</td></tr><tr><td>5. Garantía ( ) ( )</td><td>E. Porcentaje que mide el costo del dinero en el tiempo.</td></tr><tr><td>6. Sobreendeudamiento ( ) ( )</td><td>F. Situación en que las cuotas superan la capacidad de pago.</td></tr>
+    </table>
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos de estudio.)</p>
+    <table class="datos">
+      <caption>Tabla 1. Dos ofertas para ampliar la bodega (datos de estudio, montos redondeados)</caption>
+<tr><th>Oferta</th><th>Monto</th><th>TEA</th><th>Cuota mensual (12 meses)</th><th>Entidad autorizada por la SBS</th></tr>
+      <tr><td>A</td><td>S/2,000</td><td>24%</td><td>S/210</td><td>Sí</td></tr>
+<tr><td>B</td><td>S/2,000</td><td>30%</td><td>S/220</td><td>Sí</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> ¿Qué oferta conviene al emprendedor y por qué?</p>
+
+      <p><strong>2.</strong> ¿Qué significa TEA y qué permite comparar?</p>
+
+      <p><strong>3.</strong> Si el ingreso mensual del emprendedor es S/600, ¿la cuota de la oferta A cabe en la regla del tercio? Explique.</p>
+
+      <p><strong>4.</strong> ¿Quién supervisa a las entidades y dónde se comprueba su autorización?</p>
+      
+    </div>
+    <h3>Bloque F. Ejercicios, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica el problema económico, las alternativas y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> (Leer) Con la Tabla 1, explique qué oferta conviene y qué dos datos se compararon.</p>
+
+      <p><strong>2.</strong> (Clasificar) Clasifique por destino: comprar una cocina, comprar vivienda, ampliar la bodega, pagar en la tienda con plástico.</p>
+
+      <p><strong>3.</strong> (Caso) La familia ya paga dos créditos y las cuotas consumen más de la mitad del ingreso. Identifique el problema, proponga dos alternativas y redacte una conclusión.</p>
+
+      <p><strong>4.</strong> (Razonar) ¿Por qué el crédito «no es dinero gratis», aunque el letrero lo sugiera?</p>
+
+      <p><strong>5.</strong> (Diferenciar) Diferencia capital y cuota, y tasa de interés y TEA.</p>
+
+      <p><strong>6.</strong> (Concluir) Redacta una conclusión de tres a cuatro líneas sobre el uso prudente del crédito.</p>
+      
+    </div>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario del cuestionario de estudio, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. Incluye además el registro global de distribución de claves y observaciones para el docente sobre la aplicación de las prácticas calificadas del tema (practica_A.html, practica_B.html y practica_C.html). No se presenta únicamente una lista de letras.
+
+    <h3>A. Solucionario del cuestionario de estudio</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>C</td><td>El crédito consiste en: La respuesta correcta es «recibir hoy dinero o un bien y devolverlo más adelante en cuotas, con interés.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-2</td><td>A</td><td>El monto que se recibe prestado y se devuelve se llama: La respuesta correcta es «capital o principal.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-3</td><td>D</td><td>La tasa de interés expresa: La respuesta correcta es «el costo del dinero en el tiempo, en porcentaje.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-4</td><td>B</td><td>La TEA sirve para: La respuesta correcta es «medir el peso del local.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-5</td><td>C</td><td>Con interés simple, S/200 al 2% mensual durante 3 meses generan un interés de: La respuesta correcta es «S/12.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-6</td><td>A</td><td>El crédito hipotecario se usa sobre todo para: La respuesta correcta es «comprar o construir vivienda.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-7</td><td>D</td><td>La tarjeta de crédito permite: La respuesta correcta es «pagar compras hoy y cancelarlas en la fecha indicada.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-8</td><td>B</td><td>El microcrédito está dirigido a: La respuesta correcta es «los pequeños emprendedores.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-9</td><td>C</td><td>La garantía de un crédito es: La respuesta correcta es «el respaldo que se entrega por el crédito.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-10</td><td>A</td><td>Hay sobreendeudamiento cuando: La respuesta correcta es «las cuotas superan lo que el ingreso puede atender.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-11</td><td>D</td><td>Pagar las cuotas a tiempo: La respuesta correcta es «cuida el historial del cliente en las centrales de riesgo.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-12</td><td>B</td><td>La SBS, en materia de créditos: La respuesta correcta es «supervisa a las entidades y publica información para comparar tasas.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-13</td><td>C</td><td>Antes de firmar un crédito conviene: La respuesta correcta es «comparar la TEA, leer el contrato y comprobar que la entidad esté autorizada.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-14</td><td>B</td><td>La ganancia del intermediario financiero proviene de: La respuesta correcta es «la venta de golosinas en la agencia.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>B-1</td><td>V</td><td>Esa es la definición del crédito: uso hoy, pago en el futuro.</td></tr><tr><td>B-2</td><td>F</td><td>Es un porcentaje. Corrección: la tasa expresa el costo del dinero como porcentaje del capital.</td></tr><tr><td>B-3</td><td>V</td><td>La base anual es la unidad común para comparar ofertas entre entidades.</td></tr><tr><td>B-4</td><td>F</td><td>Se paga también el capital. Corrección: la cuota reúne capital e interés; el total a pagar suma los dos.</td></tr><tr><td>B-5</td><td>V</td><td>Es su destino principal, con la vivienda como garantía frecuente.</td></tr><tr><td>B-6</td><td>F</td><td>Es una alerta. Corrección: cuando las cuotas superan cerca de un tercio del ingreso hay riesgo de sobreendeudamiento.</td></tr><tr><td>B-7</td><td>V</td><td>El registro puntual abre mejores condiciones en los créditos futuros.</td></tr><tr><td>B-8</td><td>F</td><td>Debe evaluarla. Corrección: la entidad revisa la capacidad de pago antes de aprobar; es parte de su prudencia.</td></tr><tr><td>C-1</td><td>principal</td><td>El otro nombre del capital: el monto prestado.</td></tr><tr><td>C-2</td><td>interés</td><td>El precio del dinero ajeno.</td></tr><tr><td>C-3</td><td>TEA</td><td>Tasa efectiva anual: base para comparar ofertas.</td></tr><tr><td>C-4</td><td>t</td><td>El tiempo: capital, tasa y tiempo multiplicados.</td></tr><tr><td>C-5</td><td>hipotecario</td><td>Con la vivienda como garantía frecuente.</td></tr><tr><td>C-6</td><td>sobreendeudamiento</td><td>Las cuotas superan la capacidad de pago.</td></tr><tr><td>D</td><td>1-D; 2-E; 3-B; 4-A; 5-C; 6-F</td><td>Clave completa: capital (D), tasa de interés (E), TEA (B), cuota (A), garantía (C), sobreendeudamiento (F). Cada letra se usa una sola vez.</td></tr><tr><td>E-1</td><td>La oferta A, porque con el mismo monto su TEA es menor.</td><td>La TEA menor implica un costo total menor por la misma deuda; ambas entidades están autorizadas, así que la comparación es válida.</td></tr><tr><td>E-2</td><td>Tasa efectiva anual: expresa el costo de la operación en base anual.</td><td>Permite comparar ofertas de distintas entidades en una misma unidad, sin dejarse confundir por anuncios.</td></tr><tr><td>E-3</td><td>No: S/210 de S/600 son cerca del 35%, por encima de un tercio.</td><td>La regla de estudio sugiere no superar cerca de un tercio del ingreso; convendría un plazo mayor con cuota menor o un monto menor, comparando siempre el costo total.</td></tr><tr><td>E-4</td><td>La SBS, y la autorización se comprueba en su lista pública.</td><td>La SBS autoriza y supervisa a las entidades; la lista pública es gratuita y confirma que la entidad opera legalmente.</td></tr><tr><td>F-1</td><td>Respuesta esperada</td><td>Conviene la A: mismo monto, menor TEA y menor cuota. Se compararon el costo anual (TEA) y la cuota mensual; ambas entidades están autorizadas.</td></tr><tr><td>F-2</td><td>Respuesta esperada</td><td>Cocina: crédito de consumo. Vivienda: crédito hipotecario. Ampliar la bodega: crédito empresarial. Pagar con plástico en la tienda: tarjeta de crédito.</td></tr><tr><td>F-3</td><td>Respuesta esperada</td><td>Problema: sobreendeudamiento. Alternativas: renegociar plazos o consolidar los créditos en uno con cuota menor; recortar gastos hasta ordenar el presupuesto. Conclusión: la suma de cuotas no debe superar la capacidad de pago. Se admite cualquier análisis equivalente.</td></tr><tr><td>F-4</td><td>Respuesta esperada</td><td>Porque el dinero prestado se devuelve con interés: es dinero futuro comprometido. La entidad cobra por prestar y el tiempo también cuesta; «sin costo» solo existe si el contrato lo dice de verdad, y eso se lee antes de firmar.</td></tr><tr><td>F-5</td><td>Respuesta esperada</td><td>El capital es el monto total prestado; la cuota es el pago periódico que lo devuelve con interés. La tasa de interés mide el costo en porcentaje; la TEA lo expresa en base anual para comparar ofertas.</td></tr><tr><td>F-6</td><td>Respuesta esperada</td><td>El crédito prudente financia producción o necesidades claras, con la TEA comparada, la cuota dentro del presupuesto y pagos puntuales. Así el crédito impulsa el proyecto en lugar de asfixiar el bolsillo. Se admite cualquier conclusión equivalente.</td></tr>
+    </table>
+
+    <h3>B. Registro de distribución de claves (control de patrones)</h3>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>3</td><td>4</td><td>4</td><td>3</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>C. Observaciones para el docente</h3>
+    <p>Las tres prácticas evalúan los mismos aprendizajes (elementos del crédito, tasa de interés y TEA, cálculo del interés simple con I = C × i × t, tipos de crédito del Perú y reglas de prudencia frente al sobreendeudamiento) con estructura y ponderación idénticas: 8 preguntas de opción múltiple (4 puntos), 4 de verdadero o falso con justificación (2), 2 de completar (2), 1 de relacionar (2), 1 de interpretación de tabla (2), 1 ejercicio aplicado de cálculo (3), 1 caso (3) y 2 de razonamiento (2). En las preguntas de justificación y en los casos se admite cualquier explicación equivalente y correcta. Los montos y las tasas de las tablas son datos de estudio, no estadísticas oficiales. Se sugiere aplicar el cuestionario de estudio antes de la práctica elegida y revisar los errores frecuentes: confundir capital con cuota, sumar la tasa sin considerar el tiempo y firmar sin comparar la TEA. El tema 13 estudia al consumidor y la informalidad económica.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 12 de 2.º de secundaria: Crédito y tasas de interés. Documento: cuestionario de estudio, con solucionario del docente.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

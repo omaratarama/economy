@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 13: Consumidor e informalidad económica — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 13 — Consumidor e informalidad económica (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 13: Consumidor e informalidad económica</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema 12 cerró el estudio del crédito; ahora el recorrido llega al punto final de la cadena económica: el <strong>consumidor</strong>, la persona que usa bienes y servicios para satisfacer sus necesidades. Todo lo producido —del pan del mercado al celular del barrio— termina en su decisión de comprar. Y porque decide, el consumidor tiene <strong>derechos</strong> que lo protegen frente a precios confusos, productos vencidos o publicidad engañosa.</p>
+    <p>En el camino de la cadena también aparece una realidad visible en toda la calle: la <strong>informalidad económica</strong>, la actividad que opera sin registro ni licencias, con trabajadores sin contrato y ventas sin comprobantes. En Piura se ve en los puestos del mercado, en los mototaxis y en los talleres de Catacaos. Comprender sus causas, sus efectos y el camino de la formalización es parte de la educación económica del ciudadano.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar el papel del consumidor en la cadena económica y reconocer sus principales derechos.</li>
+      <li>Identificar las funciones del Indecopi, del libro de reclamaciones y de los comprobantes de venta.</li>
+      <li>Explicar qué es la informalidad económica, sus causas y sus efectos para el trabajador y el país.</li>
+      <li>Describir los pasos de la formalización y las decisiones del consumidor que la apoyan.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 El consumidor: el punto final de la cadena económica</h4>
+    <p>La cadena producción–distribución–consumo termina en el <strong>consumidor</strong>: quien compra o usa el bien o el servicio para satisfacer una necesidad. Con su presupuesto limitado, decide qué comprar, dónde y cuánto; y esas decisiones, sumadas a las de millones de consumidores, orientan a productores y comerciantes. En 1.º se estudió el consumo responsable: comparar precios, distinguir necesidades de deseos y cuidar el presupuesto son hábitos que ahora cobran sentido económico pleno.</p>
+    <p>El consumidor no es solo un bolsillo: es también un ciudadano. Cada compra es una decisión económica con dos efectos: satisface su necesidad y, según cómo compre, sostiene una u otra forma de vender. De esa doble condición nacen los derechos del consumidor y la importancia de los comprobantes.</p>
+    <h4>3.2 Los derechos del consumidor y el Indecopi</h4>
+    <p>El Código de Protección y Defensa del Consumidor reúne los derechos básicos: recibir <strong>información veraz</strong> sobre precio y características; la <strong>salud e inocuidad</strong> del producto, que no dañe la salud; la <strong>indemnización o el cambio</strong> cuando el producto falla; y la protección frente a la <strong>publicidad engañosa</strong>. En el Perú, el instituto protector es el <strong>Indecopi</strong>, creado a inicios de la década de 1990, que orienta al consumidor y sanciona a las empresas que incumplen.</p>
+    <p>La herramienta cotidiana del reclamo es el <strong>libro de reclamaciones</strong>, que los establecimientos deben poner a disposición del cliente; guardada la <strong>boleta o factura</strong>, el reclamo queda documentado. El comprobante no es un papel de más: documenta la venta, protege el reclamo y declara la operación al Estado. Pedirlo es un derecho y un gesto de ciudadanía económica.</p>
+    <h4>3.3 La informalidad económica: qué es</h4>
+    <p>La <strong>informalidad económica</strong> es la actividad que opera fuera de las normas básicas: sin registro tributario, sin licencia municipal, con trabajadores sin contrato ni beneficios y con ventas sin comprobantes. Se la reconoce en los ambulantes sin puesto autorizado, los talleres sin licencia, las bodegas sin registro y las labores por encargo sin contrato. En las encuestas nacionales, cerca de <strong>siete de cada diez trabajadores ocupados</strong> aparecen en situación de empleo informal (dato aproximado de estudio).</p>
+    <p>La informalidad no es igual en todos los casos: hay quien informal por necesidad inmediata y quien informal para evadir normas y costos. El punto de partida es comprender que la calle expresa una condición económica: millones de personas producen y venden fuera del circuito formal, con ventajas cortas y costos largos.</p>
+    <h4>3.4 Causas y efectos de la informalidad</h4>
+    <p>Entre las <strong>causas</strong> se cuentan el costo y el tiempo que exige formalizarse, el desempleo y los bajos ingresos que empujan a la venta ambulante, la poca información sobre los trámites y la fiscalización débil en algunas zonas. Las <strong>efectos</strong> se reparten: el trabajador informal carece de contrato, seguros y pensiones; el negocio informal no accede al crédito formal y se estanca; el país recauda menos tributos para servicios públicos; y los comerciantes formales compiten deslealmente con quien no paga ni cumple.</p>
+    <p>El balance es claro: la informalidad funciona como <strong>refugio</strong> para quien no encuentra cabida en el circuito formal, pero como <strong>freno</strong> para el desarrollo: menor productividad, menor recaudación, menor protección. Por eso la política pública busca eliminar barreras de entrada con trámites simplificados y apoyo a las micro y pequeñas empresas (MYPE).</p>
+    <h4>3.5 Formalización: el camino y el papel del consumidor</h4>
+    <p>La <strong>formalización</strong> de un negocio pequeño comienza con el <strong>registro único de contribuyentes (RUC)</strong> que entrega la SUNAT, continúa con la <strong>licencia municipal</strong> y se sostiene con el uso de <strong>boletas y facturas</strong> y el pago de los tributos. A cambio llegan los beneficios: acceso al crédito formal, la posibilidad de contratar con beneficios, la confianza de los clientes y la chance de crecer y vender más lejos.</p>
+    <p>El consumidor también participa: pedir la boleta o factura en cada compra, reclamar cuando se incumple y preferir comercios que cumplan. Con estas decisiones simples, la calle enseña a las tiendas que la formalidad se agradece; y con los tributos que la formalidad recauda, la comunidad financia los servicios públicos que todos usan.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La cadena económica y sus dos rutas de venta.</strong> Del productor al consumidor, la venta puede seguir la ruta formal —con registro, comprobantes y tributos— o la ruta informal, sin registro ni protección. Cada ruta lleva consecuencias distintas para el trabajador, el consumidor y el país. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="700" height="370" viewBox="0 0 700 370" role="img" aria-label="Cadena económica con ruta formal e informal">
+        <defs>
+          <marker id="m13a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <rect x="150" y="20" width="180" height="60" rx="9" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="240" y="46" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">PRODUCCIÓN</text>
+        <text x="240" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">talleres, chacras, fábricas</text>
+        <rect x="470" y="20" width="180" height="60" rx="9" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="560" y="46" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">DISTRIBUCIÓN</text>
+        <text x="560" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">mercados, bodegas, tiendas</text>
+        <line x1="330" y1="50" x2="466" y2="50" stroke="#20242c" stroke-width="2.2" marker-end="url(#m13a)"/>
+        <rect x="470" y="130" width="180" height="60" rx="9" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="560" y="156" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">CONSUMO</text>
+        <text x="560" y="176" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">el punto final de la cadena</text>
+        <line x1="560" y1="80" x2="560" y2="126" stroke="#20242c" stroke-width="2.2" marker-end="url(#m13a)"/>
+        <rect x="40" y="120" width="290" height="80" rx="9" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="2"/>
+        <text x="185" y="144" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">RUTA FORMAL</text>
+        <text x="185" y="164" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">con RUC y licencia · boleta o factura</text>
+        <text x="185" y="182" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">contratos y beneficios · tributos que financian servicios</text>
+        <rect x="40" y="215" width="290" height="80" rx="9" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="2"/>
+        <text x="185" y="239" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">RUTA INFORMAL</text>
+        <text x="185" y="259" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">sin registro ni licencia · sin comprobante</text>
+        <text x="185" y="277" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">sin contrato ni beneficios · evasión de tributos</text>
+        <line x1="330" y1="160" x2="466" y2="160" stroke="#3c6e3c" stroke-width="2.2" marker-end="url(#m13a)"/>
+        <line x1="330" y1="255" x2="466" y2="170" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m13a)"/>
+        <rect x="40" y="310" width="620" height="44" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="350" y="328" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Regla para recordar: cada compra es una decisión — pedir la boleta apoya la ruta formal y sus beneficios.</text>
+        <text x="350" y="346" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">La informalidad es refugio para algunos y freno para todos.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. El consumidor frente al productor</caption>
+<tr><th style="width:22%;">Aspecto</th><th style="width:39%;">Consumidor</th><th style="width:39%;">Productor o comerciante</th></tr>
+      <tr><td>Rol en la cadena</td><td>Punto final: usa el bien o el servicio.</td><td>Origen: crea o vende el bien.</td></tr>
+<tr><td>Qué decide</td><td>Qué comprar, dónde y cuánto, con su presupuesto.</td><td>Qué producir, cómo y a qué precio.</td></tr>
+<tr><td>Qué lo protege</td><td>Sus derechos, el Indecopi y el libro de reclamaciones.</td><td>El registro, la licencia y los contratos.</td></tr>
+<tr><td>Su decisión económica</td><td>Consumo responsable: comparar y elegir informado.</td><td>Formalizarse para crecer y acceder al crédito.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Derechos del consumidor</caption>
+<tr><th style="width:24%;">Derecho</th><th style="width:40%;">En qué consiste</th><th style="width:36%;">Ejemplo de estudio</th></tr>
+      <tr><td>Información veraz</td><td>Precios y características claras y ciertas.</td><td>El precio anunciado es el que se cobra.</td></tr>
+<tr><td>Salud e inocuidad</td><td>El producto no daña la salud.</td><td>Los alimentos con fecha vigente.</td></tr>
+<tr><td>Indemnización o cambio</td><td>Reparación cuando el producto falla.</td><td>El cambio del electrodoméstico defectuoso.</td></tr>
+<tr><td>Protección ante publicidad engañosa</td><td>La oferta debe ser real.</td><td>La «oferta» que no existía se sanciona.</td></tr>
+<tr><td>Reclamo documentado</td><td>Libro de reclamaciones y comprobante.</td><td>La queja registrada con la boleta guardada.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Comercio formal frente a informal</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Formal</th><th style="width:38%;">Informal</th></tr>
+      <tr><td>Registro</td><td>Con RUC y licencia.</td><td>Sin registro ni licencia.</td></tr>
+<tr><td>Comprobantes</td><td>Boleta o factura en cada venta.</td><td>Sin comprobante.</td></tr>
+<tr><td>Trabajo</td><td>Con contrato y beneficios.</td><td>Sin contrato ni beneficios.</td></tr>
+<tr><td>Tributos</td><td>Paga y financia servicios públicos.</td><td>No paga: evasión tributaria.</td></tr>
+<tr><td>Crédito formal</td><td>Puede acceder y crecer.</td><td>No accede; se estanca.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Causas y efectos de la informalidad (visión escolar)</caption>
+<tr><th style="width:50%;">Causa frecuente</th><th style="width:50%;">Efecto que produce</th></tr>
+      <tr><td>Costo y tiempo de formalizarse</td><td>Negocios que nacen y quedan fuera del registro.</td></tr>
+<tr><td>Desempleo y bajos ingresos</td><td>Venta ambulante como refugio de ingreso.</td></tr>
+<tr><td>Poca información sobre los trámites</td><td>Miedo o descuido frente a los requisitos.</td></tr>
+<tr><td>Fiscalización débil en algunas zonas</td><td>Evasión extendida y competencia desleal.</td></tr>
+<tr><td>Trabajo sin contrato ni beneficios</td><td>Familias sin seguros ni pensiones.</td></tr>
+<tr><td>Menor recaudación de tributos</td><td>Menos recursos para servicios públicos.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Pasos de la formalización de un negocio pequeño (visión escolar).</strong> La formalización comienza con el registro único de contribuyentes que entrega la SUNAT y continúa con la licencia municipal y los comprobantes de venta; al final llegan los beneficios: crédito formal, contratos y crecimiento. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="700" height="360" viewBox="0 0 700 360" role="img" aria-label="Pasos de la formalización">
+        <defs>
+          <marker id="m13b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <rect x="30" y="60" width="120" height="110" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="90" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#1f3a5f">paso 1</text>
+        <text x="90" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">definir la</text>
+        <text x="90" y="124" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">actividad del</text>
+        <text x="90" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">negocio</text>
+        <line x1="150" y1="115" x2="178" y2="115" stroke="#20242c" stroke-width="2" marker-end="url(#m13b)"/>
+        <rect x="182" y="60" width="120" height="110" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="242" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">paso 2</text>
+        <text x="242" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">RUC en la</text>
+        <text x="242" y="124" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">SUNAT</text>
+        <text x="242" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#3c6e3c">el registro</text>
+        <line x1="302" y1="115" x2="330" y2="115" stroke="#20242c" stroke-width="2" marker-end="url(#m13b)"/>
+        <rect x="334" y="60" width="120" height="110" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="394" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#8a5a13">paso 3</text>
+        <text x="394" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">licencia</text>
+        <text x="394" y="124" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">municipal</text>
+        <text x="394" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">el permiso</text>
+        <line x1="454" y1="115" x2="482" y2="115" stroke="#20242c" stroke-width="2" marker-end="url(#m13b)"/>
+        <rect x="486" y="60" width="120" height="110" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="546" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#5b3d86">paso 4</text>
+        <text x="546" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">boletas y</text>
+        <text x="546" y="124" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">facturas</text>
+        <text x="546" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#5b3d86">los comprobantes</text>
+        <rect x="150" y="200" width="400" height="76" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="2"/>
+        <text x="350" y="226" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">paso 5: los beneficios de la formalidad</text>
+        <text x="350" y="248" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">crédito formal · contratos y beneficios · confianza de los clientes</text>
+        <text x="350" y="266" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">posibilidad de crecer y vender más lejos</text>
+        <rect x="60" y="296" width="580" height="44" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="350" y="314" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Nota escolar: el Estado promueve la formalización con trámites simplificados y apoyo a las MYPE.</text>
+        <text x="350" y="332" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">Esquema de estudio; no sustituye los requisitos legales reales.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: el cuadro 3 muestra que la diferencia entre formalidad e informalidad no está en el tamaño del negocio sino en su relación con las normas. La venta del puesto con boleta declara su operación, paga tributos y puede pedir crédito; la venta sin registro escapa de todo y también de todo beneficio. La comparación enseña la regla de ciudadanía económica: cada compra con comprobante apoya la ruta que protege al trabajador, al consumidor y a los servicios públicos.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>En el Perú, la protección del consumidor recae en el Indecopi y en el Código de Protección y Defensa del Consumidor; el registro tributario lo administra la SUNAT; y el empleo se mide con encuestas permanentes del INEI, que muestran una proporción alta de empleo informal en el país (dato aproximado de estudio). El Estado promueve la formalización con trámites simplificados y programas de apoyo a las micro y pequeñas empresas, porque la formalidad amplía la recaudación y la protección del trabajo.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura muestra la convivencia de las dos rutas: los mercados de abastos con puestos registrados junto a vendedores ambulantes, los mototaxis que recorren los distritos, los talleres artesanales de Catacaos con su filigrana de plata —patrimonio local— que muchas veces vende sin comprobante. El ejercicio del estudiante es observar con respeto y preguntar: ¿el puesto tiene registro?, ¿entrega boleta?, ¿qué ganaría al formalizarse? Con esas preguntas, la informalidad deja de ser un paisaje invisible y se vuelve un tema de análisis y decisiones.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Reconocer el derecho</div>
+      <p>La tienda anuncia un precio y en caja cobra otro mayor. ¿Qué derecho se incumple y qué puede hacer el consumidor?</p>
+      <ol class="procedimiento">
+        <li>Se incumple el derecho a la información veraz: el precio anunciado debe respetarse.</li>
+        <li>El consumidor puede reclamar en el libro de reclamaciones del establecimiento, con su boleta como sustento.</li>
+        <li>Si no hay solución, puede acudir al Indecopi, que orienta y sanciona.</li>
+      </ol>
+      <p>Respuesta: Se incumple el derecho a la información veraz; el reclamo se registra en el libro de reclamaciones y puede llegar al Indecopi.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Clasificar la ruta</div>
+      <p>Compare dos puestos del mercado: uno con RUC y boleta, otro sin registro ni comprobante. ¿Qué consecuencias tiene cada ruta?</p>
+      <ol class="procedimiento">
+        <li>El puesto formal declara su venta, paga tributos y puede pedir crédito para crecer.</li>
+        <li>El puesto informal no declara ni paga: su trabajador no tiene beneficios y no accede al crédito formal.</li>
+        <li>El país recauda menos y la competencia se vuelve desleal contra el que cumple.</li>
+      </ol>
+      <p>Respuesta: La ruta formal protege y permite crecer; la informal ofrece ventajas cortas pero deja sin protección al trabajador y sin recursos al país.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Calcular el porcentaje informal</div>
+      <p>En un mercado de estudio hay 90 puestos, de los cuales 58 no tienen RUC. Calcule el porcentaje de puestos informales.</p>
+      <ol class="procedimiento">
+        <li>Identifique: informales = 58; total = 90.</li>
+        <li>Divida: 58 ÷ 90 ≈ 0.644.</li>
+        <li>Convierta a porcentaje: 0.644 × 100 ≈ 64.4%.</li>
+      </ol>
+      <p>Respuesta: Cerca del 64.4% de los puestos del mercado de estudio opera sin RUC: una mayoría informal con efectos para todos.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — El reclamo paso a paso</div>
+      <p>La familia compró un alimento vencido y guardó la boleta. ¿Qué pasos sigue el reclamo?</p>
+      <ol class="procedimiento">
+        <li>Registre el reclamo en el libro de reclamaciones del establecimiento.</li>
+        <li>Presente la boleta como comprobante de la compra.</li>
+        <li>Si el proveedor no responde, acuda al Indecopi con el reclamo documentado.</li>
+      </ol>
+      <p>Respuesta: Libro de reclamaciones, boleta guardada e Indecopi: tres pasos que convierten una queja en un reclamo con efectos.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>El consumidor es el punto final de la cadena económica; sus decisiones orientan la producción.</li>
+      <li>El consumidor tiene derechos: información veraz, salud e inocuidad, indemnización y protección ante la publicidad engañosa.</li>
+      <li>El Indecopi protege al consumidor; el libro de reclamaciones y la boleta o factura documentan el reclamo.</li>
+      <li>La informalidad opera sin registro ni normas: sin contrato para el trabajador, sin tributos para el país, sin crédito para el negocio.</li>
+      <li>La formalización —RUC, licencia, comprobantes— abre crédito y crecimiento; el consumidor la apoya pidiendo siempre su comprobante.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Consumidor</td><td>Persona que usa bienes y servicios para satisfacer sus necesidades.</td></tr>
+<tr><td>Consumo responsable</td><td>Comprar comparando y eligiendo informado, con el presupuesto en orden.</td></tr>
+<tr><td>Derechos del consumidor</td><td>Garantías básicas: información veraz, inocuidad, indemnización y más.</td></tr>
+<tr><td>Indecopi</td><td>Instituto peruano que protege a los consumidores y la competencia leal.</td></tr>
+<tr><td>Libro de reclamaciones</td><td>Registro obligatorio donde el cliente documenta su queja.</td></tr>
+<tr><td>Publicidad engañosa</td><td>Oferta que promete lo que no cumple; prohibida por la ley.</td></tr>
+<tr><td>Boleta de venta</td><td>Comprobante que documenta la venta para el cliente.</td></tr>
+<tr><td>Factura</td><td>Comprobante que además sustenta operaciones entre negocios.</td></tr>
+<tr><td>Informalidad económica</td><td>Actividad sin registro ni cumplimiento de las normas básicas.</td></tr>
+<tr><td>Trabajador informal</td><td>Quien labora sin contrato, ni seguros, ni beneficios.</td></tr>
+<tr><td>Evasión tributaria</td><td>No pagar los tributos que corresponden.</td></tr>
+<tr><td>RUC</td><td>Registro único de contribuyentes que entrega la SUNAT.</td></tr>
+<tr><td>SUNAT</td><td>Superintendencia Nacional de Aduanas y de Administración Tributaria.</td></tr>
+<tr><td>Formalización</td><td>Proceso de inscribir y registrar el negocio para operar en la legalidad.</td></tr>
+<tr><td>MYPE</td><td>Micro y pequeña empresa; el Estado le da apoyo para formalizar y crecer.</td></tr>
+<tr><td>Competencia desleal</td><td>Ventaja injusta frente a quien sí cumple las normas.</td></tr>
+<tr><td>Contrato de trabajo</td><td>Acuerdo que da beneficios y protección al trabajador.</td></tr>
+<tr><td>Tributo</td><td>Pago obligatorio que financia los servicios públicos.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos sobre mercados, eficiencia y el papel del Estado.</li>
+      <li>Frank, R. y Bernanke, B. (2012). <em>Principios de economía</em> (5.ª ed.). McGraw-Hill. Capítulos sobre consumidores, producción y desigualdad.</li>
+      <li>Parkin, M. (2018). <em>Economía</em> (13.ª ed.). Pearson Educación. Capítulos de demanda del consumidor, producción y sector público.</li>
+      <li>Samuelson, P. A., y Nordhaus, W. D. (2010). <em>Economía con aplicaciones a Latinoamérica</em> (19.ª ed.). McGraw-Hill. Capítulos de consumo y economía informal.</li>
+      <li>Indecopi. Código de Protección y Defensa del Consumidor y materiales de educación al consumidor (referencia institucional general).</li>
+      <li>INEI. Encuestas permanentes de empleo y medición del empleo informal (referencia estadística general).</li>
+      <li>SUNAT. Información sobre el RUC y los trámites de formalización (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 13 de 2.º de secundaria: Consumidor e informalidad económica. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

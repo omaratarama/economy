@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 13: Consumidor e informalidad económica — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 13 — Consumidor e informalidad económica (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 13: Consumidor e informalidad económica</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 13: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Qué gana y qué pierde un barrio cuando vende sin comprobante?"<br>☐ Conectar: el tema 12 cerró el crédito; hoy llegamos al punto final de la cadena.<br>☐ Anunciar el tema: el consumidor y la informalidad económica.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ El consumidor en la cadena producción–distribución–consumo.<br>☐ Derechos del consumidor: información veraz, inocuidad, indemnización.<br>☐ Primer check: inventar un caso de reclamo con libro y boleta.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Indecopi y libro de reclamaciones: el reclamo documentado.<br>☐ Boleta y factura: proteger al cliente y declarar la venta.<br>☐ Segundo check: resolver el caso del precio cambiado en la caja.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ La informalidad: qué es y dónde se la observa con respeto.<br>☐ Causas: barreras de entrada, desempleo, poca información.<br>☐ Efectos: sin protección, sin tributos, sin crédito.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Pasos de la formalización: RUC, licencia, comprobantes.<br>☐ El papel del consumidor: pedir siempre el comprobante.<br>☐ Errores frecuentes: creer que la boleta es opcional.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: consumidor e informalidad económica.</strong> Del consumidor y sus derechos al Indecopi y los comprobantes, la informalidad con sus causas y efectos y el camino de la formalización, con los ejemplos del Perú y de Piura. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="410" viewBox="0 0 780 410" role="img" aria-label="Mapa conceptual del tema">
+        <defs>
+          <marker id="m13c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="280" y="14" width="220" height="42" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">CONSUMIDOR</text>
+        <line x1="390" y1="56" x2="390" y2="74" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m13c)"/>
+        <rect x="170" y="76" width="440" height="50" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="390" y="96" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">DERECHOS DEL CONSUMIDOR</text>
+        <text x="390" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">información veraz · salud e inocuidad · indemnización · contra la publicidad engañosa</text>
+        <line x1="390" y1="126" x2="120" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m13c)"/>
+        <line x1="390" y1="126" x2="390" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m13c)"/>
+        <line x1="390" y1="126" x2="660" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m13c)"/>
+        <rect x="40" y="154" width="250" height="104" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="165" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#5b3d86">INDECOPI Y COMPROBANTES</text>
+        <text x="165" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">orienta y sanciona</text>
+        <text x="165" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">libro de reclamaciones · boleta</text>
+        <text x="165" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#5b3d86">el reclamo exige comprobante</text>
+        <rect x="265" y="154" width="250" height="104" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="390" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">INFORMALIDAD ECONÓMICA</text>
+        <text x="390" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">sin registro, sin licencia, sin contrato</text>
+        <text x="390" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">causas: barreras, desempleo, poca info</text>
+        <text x="390" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#7a1e1e">efectos: sin tributos, sin protección</text>
+        <rect x="490" y="154" width="250" height="104" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="615" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">FORMALIZACIÓN</text>
+        <text x="615" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">RUC en la SUNAT · licencia</text>
+        <text x="615" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">boletas y facturas · tributos</text>
+        <text x="615" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#3c6e3c">crédito y crecimiento</text>
+        <line x1="390" y1="258" x2="390" y2="288" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#m13c)"/>
+        <rect x="210" y="290" width="360" height="62" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="390" y="310" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#8a5a13">DECISIÓN DEL CONSUMIDOR</text>
+        <text x="390" y="328" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">consumo responsable · reclamar cuando se incumple</text>
+        <text x="390" y="346" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#8a5a13">pedir siempre la boleta apoya la formalidad</text>
+        <rect x="150" y="360" width="480" height="40" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="378" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">PERÚ Y PIURA HOY</text>
+        <text x="390" y="394" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">mercados y ambulantes · mototaxis · talleres de Catacaos · el ejercicio: preguntar por el registro</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar la cadena económica primero y fijar con doble trazo la regla «cada compra con comprobante apoya la formalidad»: es la decisión que el estudiante puede aplicar mañana mismo.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. La cadena económica con sus dos rutas, dibujada paso a paso.</strong> Cómo dibujarla en la pizarra: (1) la cadena producción–distribución–consumo; (2) la ruta formal con registro y boleta; (3) la ruta informal sin registro; (4) los efectos de cada ruta en los lados; (5) pregunta a la sección. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="700" height="340" viewBox="0 0 700 340" role="img" aria-label="Pasos para dibujar la cadena con sus dos rutas">
+        <defs>
+          <marker id="m13d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <rect x="70" y="40" width="130" height="52" rx="7" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="135" y="62" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#5b3d86">paso 1</text>
+        <text x="135" y="80" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">producción</text>
+        <line x1="200" y1="66" x2="280" y2="66" stroke="#20242c" stroke-width="2" marker-end="url(#m13d)"/>
+        <rect x="285" y="40" width="130" height="52" rx="7" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="350" y="62" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#5b3d86">paso 1</text>
+        <text x="350" y="80" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">distribución</text>
+        <line x1="415" y1="66" x2="495" y2="66" stroke="#20242c" stroke-width="2" marker-end="url(#m13d)"/>
+        <rect x="500" y="40" width="130" height="52" rx="7" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.8"/>
+        <text x="565" y="62" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#5b3d86">paso 1</text>
+        <text x="565" y="80" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">consumo</text>
+        <rect x="90" y="130" width="220" height="66" rx="7" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="200" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#3c6e3c">paso 2: ruta formal</text>
+        <text x="200" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">RUC y licencia · boleta · tributos</text>
+        <rect x="390" y="130" width="220" height="66" rx="7" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="500" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#7a1e1e">paso 3: ruta informal</text>
+        <text x="500" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">sin registro · sin comprobante</text>
+        <rect x="90" y="212" width="220" height="54" rx="7" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="200" y="234" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">paso 4: efectos — crédito, contratos,</text>
+        <text x="200" y="252" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">tributos que financian servicios</text>
+        <rect x="390" y="212" width="220" height="54" rx="7" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="500" y="234" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">paso 4: efectos — sin protección,</text>
+        <text x="500" y="252" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">sin crédito, evasión tributaria</text>
+        <rect x="120" y="282" width="460" height="40" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="350" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Pregunta a la sección (paso 5): ¿qué gana el barrio cuando todas las ventas llevan boleta?</text>
+        <text x="350" y="316" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#7a1e1e">cada compra con comprobante apoya la ruta formal</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que complete la tabla formal–informal antes de mostrarla, y cerrar preguntando qué gana el barrio con boletas en todas las ventas. Con este tema se completa el temario del grado: enlazar con los temas 11 y 12 para repasar el circuito ahorro–crédito–consumo.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Derechos del consumidor (versión corta)</caption>
+<tr><th style="width:26%;">Derecho</th><th style="width:40%;">Consiste en</th><th style="width:34%;">Ejemplo</th></tr>
+      <tr><td>Información veraz</td><td>Precios y características ciertas</td><td>El precio anunciado se respeta</td></tr>
+<tr><td>Salud e inocuidad</td><td>El producto no daña la salud</td><td>Alimentos con fecha vigente</td></tr>
+<tr><td>Indemnización</td><td>Reparación si el producto falla</td><td>El cambio del producto defectuoso</td></tr>
+<tr><td>Reclamo documentado</td><td>Libro de reclamaciones y boleta</td><td>La queja registrada y respaldada</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Formal frente a informal (versión corta)</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Formal</th><th style="width:38%;">Informal</th></tr>
+      <tr><td>Registro</td><td>RUC y licencia</td><td>Sin registro ni licencia</td></tr>
+<tr><td>Comprobantes</td><td>Boleta o factura</td><td>Sin comprobante</td></tr>
+<tr><td>Trabajo</td><td>Contrato y beneficios</td><td>Sin contrato ni beneficios</td></tr>
+<tr><td>Tributos</td><td>Paga y financia servicios</td><td>Evasión tributaria</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Causas y efectos de la informalidad (versión corta)</caption>
+<tr><th style="width:50%;">Causa</th><th style="width:50%;">Efecto</th></tr>
+      <tr><td>Costo y tiempo de formalizar</td><td>Negocios fuera del registro</td></tr>
+<tr><td>Desempleo y bajos ingresos</td><td>Venta ambulante como refugio</td></tr>
+<tr><td>Poca información</td><td>Miedo frente a los trámites</td></tr>
+<tr><td>Menor recaudación</td><td>Menos recursos para servicios</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. Pasos de la formalización (versión corta)</caption>
+<tr><th style="width:22%;">Paso</th><th style="width:42%;">Qué se hace</th><th style="width:36%;">Qué aporta</th></tr>
+      <tr><td>RUC</td><td>Inscribirse en la SUNAT</td><td>Identidad tributaria</td></tr>
+<tr><td>Licencia</td><td>Autorización municipal</td><td>Operación legal en el distrito</td></tr>
+<tr><td>Comprobantes</td><td>Boletas y facturas</td><td>Confianza del cliente</td></tr>
+<tr><td>Tributos</td><td>Declarar y pagar</td><td>Servicios y acceso al crédito</td></tr>
+    </table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Creer que la boleta es un papel opcional. Corrección: documenta el reclamo y declara la venta al Estado.</li>
+      <li>☐ Confundir el Indecopi con la SUNAT. Corrección: el Indecopi protege al consumidor; la SUNAT administra el registro tributario.</li>
+      <li>☐ Pensar que la informalidad no tiene efectos. Corrección: deja sin protección al trabajador, evade tributos y compite deslealmente.</li>
+      <li>☐ Juzgar al vendedor informal sin ver las causas. Corrección: hay barreras, desempleo y poca información; la solución es facilitar la formalización.</li>
+      <li>☐ Olvidar que el reclamo exige comprobante. Corrección: guardar la boleta o factura es la evidencia del reclamo.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué gana el barrio cuando las ventas llevan comprobante?</li>
+      <li>☐ ¿Por qué el ambulante no formaliza de un día para otro?</li>
+      <li>☐ ¿Qué tres derechos reclamarías en una compra con problemas?</li>
+      <li>☐ ¿Cómo apoya el consumidor la formalidad con sus decisiones?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Explicar el papel del consumidor en la cadena económica.</li>
+      <li>☐ Reconocer los derechos del consumidor y el papel del Indecopi.</li>
+      <li>☐ Diferenciar la ruta formal de la informal en registro, comprobantes y beneficios.</li>
+      <li>☐ Explicar las causas y los efectos de la informalidad económica.</li>
+      <li>☐ Describir los pasos de la formalización y el papel del comprobante.</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 13 de 2.º de secundaria: Consumidor e informalidad económica. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 13: Consumidor e informalidad económica — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 13 — Consumidor e informalidad económica (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 13: Consumidor e informalidad económica</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> Con su presupuesto limitado, el consumidor decide:</p>
+      <ul class="alternativas">
+        <li>A) qué produce la fábrica.</li>
+        <li>B) qué comprar, dónde y cuánto.</li>
+        <li>C) las tasas del crédito.</li>
+        <li>D) los tributos del país.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> En el Perú, los derechos del consumidor se reúnen en el Código de Protección y:</p>
+      <ul class="alternativas">
+        <li>A) Trabajo Igualitario.</li>
+        <li>B) Transparencia Bancaria.</li>
+        <li>C) Comercio Exterior.</li>
+        <li>D) Defensa del Consumidor.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> El reclamo ante el proveedor se registra en:</p>
+      <ul class="alternativas">
+        <li>A) el libro de reclamaciones.</li>
+        <li>B) el almanaque del barrio.</li>
+        <li>C) la cartelera del cine.</li>
+        <li>D) el registro de la SBS.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> La informalidad empresarial opera:</p>
+      <ul class="alternativas">
+        <li>A) con facturas y tributos al día.</li>
+        <li>B) con licencia municipal.</li>
+        <li>C) sin registro ni comprobantes.</li>
+        <li>D) con crédito formal aprobado.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> Sin boleta ni factura, el Estado pierde:</p>
+      <ul class="alternativas">
+        <li>A) el nombre del cliente.</li>
+        <li>B) el horario de la tienda.</li>
+        <li>C) la lista de la feria.</li>
+        <li>D) tributos para los servicios públicos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Un ejemplo piurano donde conviven la formalidad y la informalidad son:</p>
+      <ul class="alternativas">
+        <li>A) los talleres artesanales y los ambulantes de la región.</li>
+        <li>B) las oficinas del banco central.</li>
+        <li>C) las plantas de tratamiento.</li>
+        <li>D) las bases militares.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> La formalización comienza con:</p>
+      <ul class="alternativas">
+        <li>A) la venta sin papeles.</li>
+        <li>B) la publicidad engañosa.</li>
+        <li>C) el RUC y la licencia municipal.</li>
+        <li>D) la evasión tributaria.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> El consumo responsable implica:</p>
+      <ul class="alternativas">
+        <li>A) comprar por impulso en las ofertas.</li>
+        <li>B) comparar y elegir informado, con el presupuesto en orden.</li>
+        <li>C) gastar sin presupuesto el mismo día.</li>
+        <li>D) evitar los comprobantes de venta.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "La boleta protege al consumidor en su reclamo." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "Todos los vendedores informales evaden a propósito." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "La informalidad limita el acceso del negocio al crédito formal." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Formalizar solo sirve para pagar más." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: el instituto que protege al consumidor en el Perú es el <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: la <span class="linea-respuesta">&nbsp;</span> tributaria ocurre cuando no se pagan los tributos que corresponden.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Información veraz ( ) ( )</td><td>B. Precios y características claras y ciertas.</td></tr><tr><td>2. Salud e inocuidad ( ) ( )</td><td>E. El producto no daña la salud.</td></tr><tr><td>3. Indemnización o cambio ( ) ( )</td><td>A. Reparación cuando el producto falla.</td></tr><tr><td>4. Libro de reclamaciones ( ) ( )</td><td>C. Registro del reclamo del cliente.</td></tr><tr><td>5. Publicidad engañosa ( ) ( )</td><td>D. Oferta que promete lo que no cumple.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa los datos del taller de artesanía y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Dato del taller de artesanía (datos de estudio)</th><th>Valor</th></tr>
+        <tr><td>Ventas mensuales sin boleta</td><td>S/3,000</td></tr><tr><td>Tributos estimados al formalizar</td><td>S/150 al mes</td></tr><tr><td>Crédito formal al que accedería</td><td>S/5,000</td></tr>
+      </table>
+      <p>(a) ¿Qué pierde el taller informal? (0.5) (b) ¿Qué gana al formalizarse? (0.5) (c) ¿Qué haría usted como consumidor frente a este taller? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> En una galería de estudio hay 50 puestos y 32 operan sin RUC. Calcule el porcentaje informal y comente el resultado.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Un joven vende postres sin registro y quiere crecer. (a) ¿Qué causas lo mantienen informal? (1) (b) ¿Qué pasos seguiría para formalizar? (1) (c) ¿Qué conclusión redacta? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué el reclamo sin boleta pierde fuerza?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Qué pasaría si todos los comercios del barrio entregaran boleta o factura?</p>    </div>
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (porcentaje de informalidad)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (causas de la informalidad)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (papel del consumidor)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>B</td><td>Con su presupuesto, el consumidor decide qué, dónde y cuánto comprar.</td></tr><tr><td>2</td><td>D</td><td>Código de Protección y Defensa del Consumidor.</td></tr><tr><td>3</td><td>A</td><td>El libro de reclamaciones registra la queja.</td></tr><tr><td>4</td><td>C</td><td>Informalidad empresarial: sin registro ni comprobantes.</td></tr><tr><td>5</td><td>D</td><td>Los tributos no pagados dejan de financiar servicios.</td></tr><tr><td>6</td><td>A</td><td>Mercados, ambulantes y talleres muestran ambas rutas.</td></tr><tr><td>7</td><td>C</td><td>RUC y licencia municipal son el punto de partida.</td></tr><tr><td>8</td><td>B</td><td>Consumo responsable: comparar y elegir informado.</td></tr><tr><td>9</td><td>V</td><td>La boleta es la evidencia del reclamo.</td></tr><tr><td>10</td><td>F</td><td>No siempre. Corrección: hay causas estructurales, como el desempleo y las barreras para formalizar.</td></tr><tr><td>11</td><td>V</td><td>Sin registro, la entidad formal no puede financiar el negocio.</td></tr><tr><td>12</td><td>F</td><td>Da más. Corrección: la formalidad abre crédito, contratos y crecimiento.</td></tr><tr><td>13</td><td>Indecopi</td><td>El instituto protector del consumidor.</td></tr><tr><td>14</td><td>evasión</td><td>No pagar los tributos que corresponden.</td></tr><tr><td>15</td><td>1-B; 2-E; 3-A; 4-C; 5-D</td><td>Información veraz (B), inocuidad (E), indemnización (A), libro (C), publicidad engañosa (D).</td></tr><tr><td>16</td><td>(a) protección y acceso al crédito; (b) crédito formal, contratos y confianza; (c) pedir la boleta para apoyar su formalidad</td><td>(a) Sin registro no accede al crédito ni a los contratos. (b) Con tributos al día, el taller gana financiamiento y confianza. (c) Exigir el comprobante premia la formalidad; se admite cualquier respuesta correcta.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>32 ÷ 50 = 0.64 → 64%. La mayoría de la galería de estudio opera sin registro: menos tributos y menos protección (dato de estudio).</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) El costo y el tiempo que percibe, y la poca información sobre los trámites. (b) RUC en la SUNAT, licencia municipal y comprobantes de venta. (c) La formalización abre crédito y clientes nuevos; se admite cualquier análisis equivalente.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Porque sin comprobante no hay prueba documentada de la compra: la boleta es la evidencia que sostiene el reclamo ante el proveedor y el Indecopi.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Las ventas quedarían registradas, los tributos financiarían más servicios y los comercios tendrían historial para acceder al crédito: la ruta formal crecería en todo el barrio.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 13 de 2.º de secundaria: Consumidor e informalidad económica. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

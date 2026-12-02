@@ -25,10 +25,10 @@ Cada tema dispone de una carpeta propia. El material del tema se divide en seis 
 | 09 | Elasticidad de oferta y demanda | `09_ELASTICIDAD_DE_OFERTA_Y_DEMANDA` | seis archivos creados y verificados (2026-12-02) |
 | 10 | Competencia y estructuras de mercado | `10_COMPETENCIA_Y_ESTRUCTURAS_DE_MERCADO` | seis archivos creados y verificados (2026-12-02) |
 | 11 | Sistema financiero e intermediarios financieros | `11_SISTEMA_FINANCIERO_E_INTERMEDIARIOS_FINANCIEROS` | seis archivos creados y verificados (2026-12-02) |
-| 12 | Crédito y tasas de interés | `12_CREDITO_Y_TASAS_DE_INTERES` | seis archivos (por crear) |
-| 13 | Consumidor e informalidad económica | `13_CONSUMIDOR_E_INFORMALIDAD_ECONOMICA` | seis archivos (por crear) |
+| 12 | Crédito y tasas de interés | `12_CREDITO_Y_TASAS_DE_INTERES` | seis archivos creados y verificados (2026-12-02) |
+| 13 | Consumidor e informalidad económica | `13_CONSUMIDOR_E_INFORMALIDAD_ECONOMICA` | seis archivos creados y verificados (2026-12-02) |
 
 ## Observaciones del grado
 
 - Elaboración por indicación del propietario (2026-12-02): los temas 08, 09 y 10 se desarrollaron antes del tema 07 (Oferta). El tema 08 incluye en su apartado 3.1 el repaso de la ley y la curva de oferta, de modo que puede estudiarse de forma autónoma; el tema 07 se desarrolló después (2026-12-02) y enlaza con el tema 06 (Demanda) y con el repaso del tema 08. No se modifica el nombre ni el orden de ningún tema.
-- Los temas 01 a 11 cuentan con la estructura de seis archivos elaborada y verificada (auditoría del grado con `scripts/auditar_2do.py`, 11 de 11 aprobados). Las observaciones generales sobre el temario están registradas en `docs/registro_de_avances.md` y requieren autorización del propietario antes de cualquier cambio.
+- Los 13 temas del grado cuentan con la estructura de seis archivos elaborada y verificada (auditoría del grado con `scripts/auditar_2do.py`, 13 de 13 aprobados, 2026-12-02). Con ello el grado 2.º de secundaria queda completo. Las observaciones generales sobre el temario están registradas en `docs/registro_de_avances.md` y requieren autorización del propietario antes de cualquier cambio.

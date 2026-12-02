@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 12: Crédito y tasas de interés — práctica calificada A (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 12 — Crédito y tasas de interés (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada A (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada A (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 12: Crédito y tasas de interés</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte3">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA A</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El crédito consiste en recibir hoy y devolver más adelante:</p>
+      <ul class="alternativas">
+        <li>A) sin compromiso alguno.</li>
+        <li>B) solo el interés.</li>
+        <li>C) en cuotas, con capital e interés.</li>
+        <li>D) sin registro ni contrato.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El capital o principal es:</p>
+      <ul class="alternativas">
+        <li>A) el monto que se recibe prestado y se devuelve.</li>
+        <li>B) la garantía del crédito.</li>
+        <li>C) la lista de entidades autorizadas.</li>
+        <li>D) el pago de la supervisión.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> La tasa de interés se expresa como:</p>
+      <ul class="alternativas">
+        <li>A) un dibujo del contrato.</li>
+        <li>B) un saludo de la agencia.</li>
+        <li>C) una lista de clientes.</li>
+        <li>D) un porcentaje del capital.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> La TEA permite:</p>
+      <ul class="alternativas">
+        <li>A) medir el volumen de la bodega.</li>
+        <li>B) comparar ofertas de crédito en base anual.</li>
+        <li>C) contar los días feriados.</li>
+        <li>D) repartir las utilidades.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> Con interés simple, S/200 al 2% mensual por 3 meses generan un interés de:</p>
+      <ul class="alternativas">
+        <li>A) S/2.</li>
+        <li>B) S/40.</li>
+        <li>C) S/12.</li>
+        <li>D) S/212.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> El crédito hipotecario financia sobre todo:</p>
+      <ul class="alternativas">
+        <li>A) la compra o construcción de vivienda.</li>
+        <li>B) la golosina del recreo.</li>
+        <li>C) el pasaje diario.</li>
+        <li>D) la rifa del salón.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> La cuota es:</p>
+      <ul class="alternativas">
+        <li>A) la garantía del préstamo.</li>
+        <li>B) el pago periódico que cubre capital e interés.</li>
+        <li>C) el nombre de la entidad.</li>
+        <li>D) la lista pública de la SBS.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Hay sobreendeudamiento cuando:</p>
+      <ul class="alternativas">
+        <li>A) el negocio produce más.</li>
+        <li>B) la TEA baja.</li>
+        <li>C) se paga puntual.</li>
+        <li>D) las cuotas superan lo que el ingreso puede atender.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "El interés simple se calcula multiplicando capital por tasa por tiempo." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "La TEA es un impuesto municipal." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Antes de firmar conviene comparar la TEA y leer el contrato." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "La tarjeta de crédito usa únicamente el dinero guardado en la cuenta de ahorros." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: el monto que se recibe prestado se llama capital o <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: la SBS <span class="linea-respuesta">&nbsp;</span> a las entidades que ofrecen créditos al público.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Capital o principal ( ) ( )</td><td>C. Monto que se recibe prestado y se devuelve.</td></tr><tr><td>2. Tasa de interés ( ) ( )</td><td>E. Porcentaje que mide el costo del dinero.</td></tr><tr><td>3. Cuota ( ) ( )</td><td>A. Pago periódico de capital e interés.</td></tr><tr><td>4. TEA ( ) ( )</td><td>B. Costo anual que permite comparar ofertas.</td></tr><tr><td>5. Garantía ( ) ( )</td><td>D. Respaldo que se entrega por el crédito.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la oferta del crédito para la cocina y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Dato de la oferta (datos de estudio)</th><th>Valor</th></tr>
+        <tr><td>Monto del crédito para la cocina</td><td>S/1,000</td></tr><tr><td>Tasa mensual</td><td>2%</td></tr><tr><td>Plazo</td><td>5 meses</td></tr>
+      </table>
+      <p>(a) ¿Qué interés simple genera en todo el plazo? (0.5) (b) ¿Cuánto se pagará en total? (0.5) (c) ¿Qué dos datos conviene revisar antes de aceptar? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Calcula el interés simple de S/300 al 2% mensual durante 4 meses. Escriba la fórmula, el reemplazo y el total a pagar.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Un amigo ofrece prestar S/500 «sin papeles y al 10% semanal». (a) ¿Qué riesgos tiene aceptar? (1) (b) ¿Qué convendría comparar en una entidad autorizada? (1) (c) ¿Qué se recomienda? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué el crédito no es «dinero extra», aunque el dinero llegue hoy?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> Menciona una situación de tu entorno donde un crédito bien elegido ayudaría a una familia, y explica por qué.</p>    </div>
+    <table class="datos" id="pond-A">
+      <caption>Tabla de ponderación — Práctica A (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (cálculo del interés simple)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (el costo real del crédito)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (prudencia y puntualidad)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica A</h3>
+    <table class="datos" id="sol-A">
+      <caption>Solucionario — Práctica A</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>C</td><td>El crédito se devuelve en cuotas que reúnen capital e interés.</td></tr><tr><td>2</td><td>A</td><td>Capital o principal: el monto prestado.</td></tr><tr><td>3</td><td>D</td><td>La tasa se expresa como porcentaje del capital.</td></tr><tr><td>4</td><td>B</td><td>La TEA es la base anual para comparar ofertas.</td></tr><tr><td>5</td><td>C</td><td>I = 200 × 0.02 × 3 = S/12.</td></tr><tr><td>6</td><td>A</td><td>El hipotecario financia vivienda.</td></tr><tr><td>7</td><td>B</td><td>La cuota es el pago periódico de capital e interés.</td></tr><tr><td>8</td><td>D</td><td>Sobreendeudamiento: las cuotas superan la capacidad de pago.</td></tr><tr><td>9</td><td>V</td><td>Es la fórmula I = C × i × t.</td></tr><tr><td>10</td><td>F</td><td>No es un impuesto. Corrección: es la tasa efectiva anual, base para comparar ofertas.</td></tr><tr><td>11</td><td>V</td><td>Comparar tasa anual y leer el contrato son reglas de prudencia.</td></tr><tr><td>12</td><td>F</td><td>No usa el ahorro propio. Corrección: usa la línea de crédito de la entidad; se cancela en la fecha indicada.</td></tr><tr><td>13</td><td>principal</td><td>El otro nombre del capital.</td></tr><tr><td>14</td><td>supervisa</td><td>La SBS autoriza y supervisa a las entidades.</td></tr><tr><td>15</td><td>1-C; 2-E; 3-A; 4-B; 5-D</td><td>Capital (C), tasa (E), cuota (A), TEA (B), garantía (D).</td></tr><tr><td>16</td><td>(a) S/100; (b) S/1,100; (c) la tasa anual y que la cuota quepa en el presupuesto</td><td>(a) I = 1,000 × 0.02 × 5 = S/100. (b) 1,000 + 100 = S/1,100. (c) El costo anual comparado (TEA) y la relación cuota–ingreso.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>I = C × i × t = 300 × 0.02 × 4 = S/24; total a pagar = 300 + 24 = S/324.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) Sin contrato ni supervisión, el costo se dispara y no hay protección; puede terminar pagando mucho más. (b) La tasa anual (TEA), la cuota frente al ingreso y que la entidad esté en la lista pública de la SBS. (c) No aceptar préstamos sin papeles; acudir a una entidad autorizada.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Porque es dinero futuro comprometido: se devuelve con interés, y cada cuota viene del ingreso de los meses siguientes.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Por ejemplo el crédito para herramientas o para ampliar la bodega: financia producción que después paga las cuotas. Se admite cualquier situación correcta.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 12 de 2.º de secundaria: Crédito y tasas de interés. Documento: práctica calificada A (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
