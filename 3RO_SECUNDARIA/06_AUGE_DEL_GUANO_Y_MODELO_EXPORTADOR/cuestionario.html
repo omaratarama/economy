@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 06: Auge del guano y modelo exportador — cuestionario de estudio, con solucionario del docente</title>
+<!--
+  ================================================================================
+  TEMA 06 — Auge del guano y modelo exportador (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: cuestionario de estudio, con solucionario del docente
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Cuestionario de estudio del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Auge del guano y modelo exportador</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte" id="parte2">
+    <h2 class="parte-titulo">CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la zona docente de este mismo archivo.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B y C), aplicación (bloques C y D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> El guano peruano es:</p>
+      <ul class="alternativas">
+        <li>A) el excremento acumulado de las aves guaneras, usado como abono.</li>
+        <li>B) un mineral de cobre de la costa.</li>
+        <li>C) una tela de exportación.</li>
+        <li>D) una moneda colonial.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> Las islas guaneras más famosas del circuito fueron las:</p>
+      <ul class="alternativas">
+        <li>A) islas Galápagos.</li>
+        <li>B) islas Chincha.</li>
+        <li>C) islas del Callao.</li>
+        <li>D) islas del Titicaca.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> La exportación comercial del guano a gran escala comenzó hacia:</p>
+      <ul class="alternativas">
+        <li>A) 1821.</li>
+        <li>B) 1863.</li>
+        <li>C) 1841.</li>
+        <li>D) 1879.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> El guano se vendía principalmente a:</p>
+      <ul class="alternativas">
+        <li>A) las fábricas de autos de Detroit.</li>
+        <li>B) los galeones de Manila.</li>
+        <li>C) los obrajes coloniales.</li>
+        <li>D) la agricultura europea.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> El modelo exportador primario consiste en:</p>
+      <ul class="alternativas">
+        <li>A) vender materias primas sin transformar al exterior.</li>
+        <li>B) producir manufacturas para el mundo.</li>
+        <li>C) prohibir el comercio exterior.</li>
+        <li>D) importar abonos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> La renta del guano fue fundamentalmente:</p>
+      <ul class="alternativas">
+        <li>A) un impuesto interno cobrado a los campesinos.</li>
+        <li>B) un ingreso extraordinario del Estado por la venta al exterior.</li>
+        <li>C) un préstamo de bancos europeos.</li>
+        <li>D) un tributo de los consignatarios.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> La abolición de la esclavitud (1854) se financió:</p>
+      <ul class="alternativas">
+        <li>A) con oro de Potosí.</li>
+        <li>B) con el galeón de Manila.</li>
+        <li>C) con bonos compensatorios pagados con la renta guanera.</li>
+        <li>D) con préstamos de España.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> La consolidación de la deuda interna la ordenó:</p>
+      <ul class="alternativas">
+        <li>A) Ramón Castilla, en 1849.</li>
+        <li>B) José de San Martín, en 1821.</li>
+        <li>C) Francisco Pizarro, en 1532.</li>
+        <li>D) Henry Meiggs, en 1851.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> El primer ferrocarril del Perú (1851) unió:</p>
+      <ul class="alternativas">
+        <li>A) Arequipa y Mollendo.</li>
+        <li>B) Piura y Paita.</li>
+        <li>C) Cusco y Puno.</li>
+        <li>D) Lima y el Callao.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> Una debilidad estructural del modelo guanero fue:</p>
+      <ul class="alternativas">
+        <li>A) demasiadas fábricas.</li>
+        <li>B) depender de un solo producto sin diversificar.</li>
+        <li>C) el exceso de ahorro público.</li>
+        <li>D) el exceso de consignatarios.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> La guerra con España (1864-1866) estalló cuando una escuadra española ocupó:</p>
+      <ul class="alternativas">
+        <li>A) el Callao.</li>
+        <li>B) la isla Foca.</li>
+        <li>C) las islas Chincha.</li>
+        <li>D) el puerto de Paita.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> En Piura, la demanda internacional de algodón subió durante:</p>
+      <ul class="alternativas">
+        <li>A) las reformas borbónicas.</li>
+        <li>B) el galeón de Manila.</li>
+        <li>C) la Independencia.</li>
+        <li>D) la Guerra de Secesión de Estados Unidos (1861-1865).</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> Las consignatarias eran:</p>
+      <ul class="alternativas">
+        <li>A) casas comerciales que vendían el guano en el exterior a cambio de comisión.</li>
+        <li>B) obreros de las islas.</li>
+        <li>C) impuestos sobre las ventas.</li>
+        <li>D) naves de guerra españolas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> La lección económica central del ciclo del guano es:</p>
+      <ul class="alternativas">
+        <li>A) las rentas naturales no reemplazan al desarrollo productivo y diversificado.</li>
+        <li>B) las rentas naturales garantizan el desarrollo para siempre.</li>
+        <li>C) el comercio exterior debe prohibirse.</li>
+        <li>D) ahorrar es siempre un error.</li>
+      </ul>
+    </div>
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>El guano de las islas peruanas era un abono natural muy demandado por la agricultura europea.</td><td></td><td></td></tr><tr><td>2</td><td>La renta del guano era un impuesto interno cobrado a los campesinos.</td><td></td><td></td></tr><tr><td>3</td><td>En muchos años del auge, el guano aportó más de la mitad de los ingresos del Estado.</td><td></td><td></td></tr><tr><td>4</td><td>El guano se agotó porque las aves se multiplicaron cada año en exceso.</td><td></td><td></td></tr><tr><td>5</td><td>La renta del guano financió ferrocarriles como la línea Lima-Callao (1851).</td><td></td><td></td></tr><tr><td>6</td><td>El modelo exportador primario transformó el guano en productos industriales peruanos.</td><td></td><td></td></tr><tr><td>7</td><td>El Estado ahorró prudentemente toda la renta del guano en un fondo para el futuro.</td><td></td><td></td></tr><tr><td>8</td><td>Piura aumentó su producción de algodón cuando subió el precio mundial durante la Guerra de Secesión.</td><td></td><td></td></tr>
+    </table>
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> El abono natural exportado por el Perú desde 1841 se llama ____________________.</p>
+      <p><strong>2.</strong> Las ____________________ fueron las islas guaneras más famosas, ocupadas por España en 1864.</p>
+      <p><strong>3.</strong> Vender materia prima sin transformar al exterior es el modelo ____________________.</p>
+      <p><strong>4.</strong> La ____________________ de la deuda interna (1849) ordenó las deudas del Estado.</p>
+      <p><strong>5.</strong> El primer ____________________ del Perú unió Lima y el Callao en 1851.</p>
+      <p><strong>6.</strong> Las casas ____________________ vendían el guano en el exterior a cambio de una comisión.</p>
+      
+    </div>
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Guano ( )</td><td>A. Abono natural de las aves guaneras.</td></tr><tr><td>2. Islas Chincha ( )</td><td>B. Fuente principal del guano exportado.</td></tr><tr><td>3. Ramón Castilla ( )</td><td>C. Consolidó la deuda interna y abolió la esclavitud.</td></tr><tr><td>4. Ferrocarril Lima-Callao ( )</td><td>D. Primera línea ferroviaria del Perú (1851).</td></tr><tr><td>5. Consignatarias ( )</td><td>E. Casas que vendían el guano a cambio de comisión.</td></tr><tr><td>6. Isla Foca ( )</td><td>F. Isla guanera frente a Paita.</td></tr>
+    </table>
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos de estudio.)</p>
+    <table class="datos">
+      <caption>Usos de la renta del guano (datos de estudio)</caption>
+<tr><th>Uso de la renta</th><th>Año</th><th>Qué buscaba</th><th>Resultado</th></tr>
+      <tr><td>Consolidación de la deuda interna</td><td>1849</td><td>Ordenar las deudas del Estado</td><td>Finanzas más claras</td></tr>
+<tr><td>Ferrocarril Lima-Callao</td><td>1851</td><td>Abaratar el transporte</td><td>Primera línea del Perú</td></tr>
+<tr><td>Abolición de la esclavitud</td><td>1854</td><td>Terminar la esclavitud compensando a los dueños</td><td>Libertad legal con costo fiscal</td></tr>
+<tr><td>Gasto corriente y endeudamiento</td><td>años de auge</td><td>Sostener sueldos y compromisos</td><td>Poca industria; deuda al final</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> ¿Qué uso de la renta buscó ordenar las deudas internas y en qué año?</p>
+
+      <p><strong>2.</strong> ¿Qué reforma social se financió en 1854 y con qué método?</p>
+
+      <p><strong>3.</strong> ¿Qué uso dejó infraestructura y cuál dejó poca industria?</p>
+
+      <p><strong>4.</strong> Explica por qué la renta del guano no se convirtió automáticamente en desarrollo.</p>
+      
+    </div>
+    <h3>Bloque F. Ejercicios, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica el problema económico, las alternativas y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> El Estado recibe 2 000 000 de pesos por el guano en un año de auge; gasta 1 200 000 en deuda y sueldos y 300 000 en ferrocarriles. Calcula cuánto queda y qué porcentaje del gasto se destinó a infraestructura.</p>
+
+      <p><strong>2.</strong> Caso: un país con una sola renta (el guano) decide entre ahorrarla en un fondo para el futuro o gastarla toda en el presente. Identifica el problema económico, evalúa las dos alternativas y entrega una conclusión razonada.</p>
+
+      <p><strong>3.</strong> El precio de un abono químico sustituto cae 30 % y la demanda de guano baja con él. Explica el efecto sobre el presupuesto público usando el concepto de renta volátil.</p>
+
+      <p><strong>4.</strong> ¿Por qué las islas guaneras eran tan valiosas y, al mismo tiempo, tan frágiles como fuente de ingresos?</p>
+
+      <p><strong>5.</strong> Compara la renta minera colonial (quinto real) con la renta del guano en origen, destino e impacto.</p>
+
+      <p><strong>6.</strong> ¿Qué lecciones del ciclo del guano aplican hoy a las rentas mineras del Perú?</p>
+      
+    </div>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario del cuestionario de estudio, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. Incluye además el registro global de distribución de claves y observaciones para el docente sobre la aplicación de las prácticas calificadas del tema (practica_A.html, practica_B.html y practica_C.html). No se presenta únicamente una lista de letras.
+
+    <h3>A. Solucionario del cuestionario de estudio</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>A</td><td>El guano peruano es: La respuesta correcta es «el excremento acumulado de las aves guaneras, usado como abono.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-2</td><td>B</td><td>Las islas guaneras más famosas del circuito fueron las: La respuesta correcta es «islas Chincha.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-3</td><td>C</td><td>La exportación comercial del guano a gran escala comenzó hacia: La respuesta correcta es «1841.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-4</td><td>D</td><td>El guano se vendía principalmente a: La respuesta correcta es «la agricultura europea.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-5</td><td>A</td><td>El modelo exportador primario consiste en: La respuesta correcta es «vender materias primas sin transformar al exterior.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-6</td><td>B</td><td>La renta del guano fue fundamentalmente: La respuesta correcta es «un ingreso extraordinario del Estado por la venta al exterior.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-7</td><td>C</td><td>La abolición de la esclavitud (1854) se financió: La respuesta correcta es «con bonos compensatorios pagados con la renta guanera.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-8</td><td>D</td><td>La consolidación de la deuda interna la ordenó: La respuesta correcta es «Henry Meiggs, en 1851.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-9</td><td>D</td><td>El primer ferrocarril del Perú (1851) unió: La respuesta correcta es «Lima y el Callao.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-10</td><td>B</td><td>Una debilidad estructural del modelo guanero fue: La respuesta correcta es «depender de un solo producto sin diversificar.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-11</td><td>C</td><td>La guerra con España (1864-1866) estalló cuando una escuadra española ocupó: La respuesta correcta es «las islas Chincha.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-12</td><td>D</td><td>En Piura, la demanda internacional de algodón subió durante: La respuesta correcta es «la Guerra de Secesión de Estados Unidos (1861-1865).». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-13</td><td>A</td><td>Las consignatarias eran: La respuesta correcta es «casas comerciales que vendían el guano en el exterior a cambio de comisión.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-14</td><td>B</td><td>La lección económica central del ciclo del guano es: La respuesta correcta es «las rentas naturales garantizan el desarrollo para siempre.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>B-1</td><td>V</td><td>La agricultura europea intensiva demandaba abonos naturales: el guano peruano era el mejor.</td></tr><tr><td>B-2</td><td>F</td><td>Era un ingreso por la venta al exterior. Corrección: la renta guanera venía del comercio de exportación, no de impuestos internos.</td></tr><tr><td>B-3</td><td>V</td><td>En muchos años del auge, el guano representó más de la mitad del presupuesto nacional.</td></tr><tr><td>B-4</td><td>F</td><td>El recurso era finito y la extracción intensiva. Corrección: el guano declinó por agotamiento y competencia del salitre y los abonos químicos.</td></tr><tr><td>B-5</td><td>V</td><td>Lima-Callao (1851) fue la primera línea ferroviaria del Perú, financiada con la renta guanera.</td></tr><tr><td>B-6</td><td>F</td><td>Salía sin transformar. Corrección: el guano se cargaba directo de las islas; la transformación quedaba para los compradores.</td></tr><tr><td>B-7</td><td>F</td><td>Se gastó en presente. Corrección: gran parte de la renta se consumió en sueldos, obras y deudas sin fondo de ahorro; al final del ciclo quedó endeudamiento.</td></tr><tr><td>B-8</td><td>V</td><td>La Guerra de Secesión (1861-1865) elevó el precio mundial del algodón y disparó la siembra en los valles piuranos.</td></tr><tr><td>C-1</td><td>guano</td><td>Abono natural de las aves marinas: la gran renta del período.</td></tr><tr><td>C-2</td><td>Chincha</td><td>Frente a Pisco; su ocupación por España (1864) mostró el valor estratégico del guano.</td></tr><tr><td>C-3</td><td>exportador primario</td><td>Materia prima sale; manufactura entra: la posición del Perú en el siglo XIX.</td></tr><tr><td>C-4</td><td>consolidación</td><td>Obra de Ramón Castilla: deudas ordenadas con la renta del auge.</td></tr><tr><td>C-5</td><td>ferrocarril</td><td>Lima-Callao, 1851: infraestructura financiada por el guano.</td></tr><tr><td>C-6</td><td>consignatarias</td><td>Intermediarios del circuito: carga y venta a cambio de comisión.</td></tr><tr><td>D</td><td>1-A; 2-B; 3-C; 4-D; 5-E; 6-F</td><td>Guano (A), islas Chincha (B), Ramón Castilla (C), ferrocarril Lima-Callao (D), consignatarias (E) e isla Foca (F). Cada letra se usa una sola vez.</td></tr><tr><td>E-1</td><td>La consolidación de la deuda interna</td><td>Castilla la ordenó en 1849: unificar y ordenar las deudas para dar claridad fiscal.</td></tr><tr><td>E-2</td><td>La abolición de la esclavitud</td><td>En 1854, con bonos de compensación a los dueños pagados con la renta guanera.</td></tr><tr><td>E-3</td><td>Los ferrocarriles dejaron infraestructura</td><td>Lima-Callao y las grandes líneas del sur; el gasto corriente dejó poca industria.</td></tr><tr><td>E-4</td><td>Respuesta esperada</td><td>Porque se gastó en consumo, sueldos y deuda en lugar de construir industria, técnica y educación diversificadas. La renta fluye sin exigir estructura interna; si no se convierte en capacidad productiva, al terminar el ciclo el país vuelve a su base débil.</td></tr><tr><td>F-1</td><td>Respuesta esperada</td><td>Total gastado = 1 200 000 + 300 000 = 1 500 000; queda 500 000. Infraestructura = 300 000 ÷ 1 500 000 = 20 % del gasto: solo una quinta parte de la renta se convirtió en obra duradera.</td></tr><tr><td>F-2</td><td>Respuesta esperada</td><td>Problema: renta única, finita y volátil. Ahorrarla (fondo): beneficia a generaciones futuras, pero exige disciplina política y cuesta en el presente. Gastarla: beneficios inmediatos, nada cuando el ciclo termine. Conclusión razonada: la opción prudente combina gasto productivo (infraestructura, educación) con ahorro; la historia del guano mostró el costo de elegir solo el gasto.</td></tr><tr><td>F-3</td><td>Respuesta esperada</td><td>Si la demanda baja, caen ventas y precio, y con ellos los ingresos del Estado: como el gasto fijo no baja igual, aparece el déficit. Esa es la renta volátil: el presupuesto entero oscila con el precio de un producto que el país no controla.</td></tr><tr><td>F-4</td><td>Respuesta esperada</td><td>Valiosas: concentraban un abono natural escaso y demandado por la agricultura europea, sin costo de producción interna. Frágiles: el recurso es finito, depende de las aves y del mar, y del precio internacional; cualquier sustituto (salitre, abono químico) la derrumba.</td></tr><tr><td>F-5</td><td>Respuesta esperada</td><td>Quinto real: renta colonial que salía para España; extraía plata con trabajo forzado. Renta del guano: renta republicana que entraba al presupuesto propio. Ambas dependen de un recurso natural y de un mercado externo; la diferencia es que la del guano permitió financiar reformas propias, aunque no desarrollo duradero.</td></tr><tr><td>F-6</td><td>Respuesta esperada</td><td>Ahorrar en tiempos de auge (fondos que hoy existen en varios países), invertir la renta en educación, infraestructura y transformación, diversificar la economía antes del fin del ciclo y no comprometer el presupuesto a ingresos volátiles.</td></tr>
+    </table>
+
+    <h3>B. Registro de distribución de claves (control de patrones)</h3>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>3</td><td>4</td><td>3</td><td>4</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>C. Observaciones para el docente</h3>
+    <p>Las tres prácticas evalúan los mismos aprendizajes (el circuito del guano: islas, consignatarias y demanda europea, la renta del guano en el presupuesto y sus usos de 1849, 1851 y 1854, las sombras del modelo exportador primario con la ocupación de las Chinchas de 1864, el ciclo alternativo del algodón y las lecciones para las rentas actuales) con estructura y ponderación idénticas: 8 preguntas de opción múltiple (4 puntos), 4 de verdadero o falso con justificación (2), 2 de completar (2), 1 de relacionar (2), 1 de interpretación de tabla (2), 1 ejercicio aplicado (3), 1 caso (3) y 2 de razonamiento (2). En las preguntas de justificación y en los casos se admite cualquier explicación equivalente y correcta. Los cálculos son ejemplos de estudio; los referentes históricos (1841, Chincha, Castilla 1849 y 1854, Lima-Callao 1851, España 1864-1866, Guerra de Secesión 1861-1865, isla Foca) son de carácter general según la bibliografía. Se sugiere aplicar el cuestionario de estudio antes de la práctica elegida y revisar los errores frecuentes: confundir la renta del guano con un impuesto interno, creer que el guano se transformaba en el Perú, olvidar que el Estado no ahorró la renta, ubicar las islas Chincha frente a la costa piurana y desconocer la isla Foca y el boom algodonero piurano.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 3.º de secundaria: Auge del guano y modelo exportador. Documento: cuestionario de estudio, con solucionario del docente.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

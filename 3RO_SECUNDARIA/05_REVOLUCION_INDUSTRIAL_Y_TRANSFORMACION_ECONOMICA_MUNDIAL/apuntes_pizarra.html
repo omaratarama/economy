@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 05: Revolución Industrial y transformación económica mundial — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 05 — Revolución Industrial y transformación económica mundial (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 05: Revolución Industrial y transformación económica mundial</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 05: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Qué pasa cuando una máquina reemplaza al taller?"<br>☐ Conectar: el Perú vendía guano y fibras; ¿quién los compraba y para qué?<br>☐ Anunciar el tema: carbón, fábrica, ferrocarril y un mundo dividido en industrial y exportador.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Qué fue la Revolución Industrial: del taller a la fábrica (Gran Bretaña, siglo XVIII).<br>☐ Carbón y máquina de vapor (Watt, 1769): energía que se puede llevar a cualquier parte.<br>☐ Textil como industria punta.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Fábrica y división del trabajo: Smith 1776; dibujar la Figura 2 con las dos barras.<br>☐ Ejercicio rápido: 8 piezas contra 14 piezas con la misma gente.<br>☐ Producción en serie: piezas estándar y precio unitario menor.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Ferrocarril (1830): fletes menores, mercados mayores.<br>☐ Burguesía y proletariado; jornadas, éxodo rural, sindicatos y leyes.<br>☐ Marx y Engels (1848): la crítica que nació en la fábrica.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Segunda Revolución Industrial: electricidad, acero (Bessemer 1856), petróleo; Ford 1908-1913.<br>☐ División internacional del trabajo: Perú y Piura exportadores (guano, algodón, Catacaos, jabón).<br>☐ Resolver dudas sobre productividad y costo por pieza.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: la Revolución Industrial.</strong> Energía, fábrica y transporte forman el corazón técnico; sociedad y economía mundial muestran sus consecuencias; el bloque final conecta con el Perú exportador. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="400" viewBox="0 0 780 400" role="img" aria-label="Mapa conceptual del tema">
+        <defs>
+          <marker id="m05c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="250" y="14" width="280" height="44" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="36" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">REVOLUCIÓN INDUSTRIAL</text>
+        <text x="390" y="50" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Gran Bretaña · desde fines del siglo XVIII</text>
+        <line x1="390" y1="58" x2="390" y2="92" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m05c)"/>
+        <rect x="250" y="94" width="280" height="44" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="390" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#7a1e1e">CARBÓN · VAPOR · FÁBRICA</text>
+        <text x="390" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Watt 1769 · división del trabajo · producción en serie</text>
+        <line x1="250" y1="138" x2="170" y2="176" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m05c)"/>
+        <line x1="530" y1="138" x2="610" y2="176" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m05c)"/>
+        <rect x="40" y="178" width="300" height="120" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="190" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#8a5a13">TRANSPORTE Y MERCADOS</text>
+        <text x="190" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">1. Ferrocarril: Liverpool-Manchester 1830</text>
+        <text x="190" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">2. Fletes menores · mercados mayores</text>
+        <text x="190" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">3. Escala: precio unitario menor</text>
+        <text x="190" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#8a5a13">transporte barato = mercado amplio</text>
+        <rect x="440" y="178" width="300" height="120" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="590" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">SOCIEDAD INDUSTRIAL</text>
+        <text x="590" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">1. Burguesía industrial y proletariado</text>
+        <text x="590" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">2. Jornadas duras · éxodo rural</text>
+        <text x="590" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">3. Sindicatos · leyes · Manifiesto (1848)</text>
+        <text x="590" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">la fábrica reordenó la sociedad</text>
+        <line x1="190" y1="298" x2="330" y2="338" stroke="#8a5a13" stroke-width="1.6" marker-end="url(#m05c)"/>
+        <line x1="590" y1="298" x2="450" y2="338" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#m05c)"/>
+        <rect x="220" y="340" width="340" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="360" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">DIVISIÓN INTERNACIONAL DEL TRABAJO</text>
+        <text x="390" y="376" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Perú y Piura: guano, algodón, sombreros de Catacaos, jabón</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: partir de la caja central (carbón, vapor, fábrica) y abrir hacia transporte y sociedad, preguntando en cada nivel qué se abarata y quién gana. Encerrar «transporte barato = mercado amplio» y «el valor se queda en quien transforma» en recuadros dobles: son las dos confusiones más frecuentes del tema.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. La productividad, dibujada paso a paso.</strong> Cómo dibujarla en la pizarra: (1) trazar dos barras con la misma base (10 trabajadores): taller 80 piezas y fábrica 140; (2) marcar el salto y rotularlo «+75 % por división del trabajo»; (3) anotar debajo el costo por pieza de cada caso; (4) repetir con otras cifras (por ejemplo, 8 y 15 piezas) para practicar. Esquema didáctico con cifras de estudio.</figcaption>
+      <svg width="700" height="340" viewBox="0 0 700 340" role="img" aria-label="Productividad para la pizarra">
+        <defs>
+          <marker id="m05d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="290" x2="655" y2="290" stroke="#20242c" stroke-width="1.6" marker-end="url(#m05d)"/>
+        <line x1="70" y1="290" x2="70" y2="50" stroke="#20242c" stroke-width="1.6" marker-end="url(#m05d)"/>
+        <text x="86" y="62" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">paso 1: misma base, 10 trabajadores</text>
+        <rect x="150" y="180" width="170" height="110" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="235" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">TALLER 80</text>
+        <text x="235" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">8 piezas por artesano</text>
+        <rect x="390" y="120" width="170" height="170" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="475" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">FÁBRICA 140</text>
+        <text x="475" y="132" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">14 piezas por obrero</text>
+        <line x1="320" y1="180" x2="390" y2="150" stroke="#8a5a13" stroke-width="1.6" stroke-dasharray="4,3"/>
+        <text x="500" y="100" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">paso 2: salto +75 %</text>
+        <text x="500" y="118" text-anchor="start" font-family="Segoe UI, Arial" font-size="9.5" fill="#8a5a13">división del trabajo</text>
+        <text x="230" y="266" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#1f3a5f">paso 3: costo por pieza abajo</text>
+        <rect x="60" y="300" width="580" height="28" rx="6" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.4"/>
+        <text x="76" y="319" text-anchor="start" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">Leer en voz alta: «misma gente, mejor organización: la productividad no siempre exige gastar más».</text>
+        <text x="80" y="336" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que calcule el porcentaje de aumento ((140 − 80) ÷ 80) antes de rotular el salto, y repetir el gráfico con 8 y 15 piezas por trabajador. Cerrar preguntando qué trabajo actual se organiza por fases como una cadena de montaje.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Taller frente a fábrica (versión corta)</caption>
+<tr><th style="width:30%;">Criterio</th><th style="width:35%;">Taller</th><th style="width:35%;">Fábrica</th></tr>
+      <tr><td>Máquinas</td><td>Manuales</td><td>Vapor o electricidad</td></tr>
+<tr><td>Trabajo</td><td>Un artesano hace todo</td><td>Cada obrero una fase</td></tr>
+<tr><td>Producción</td><td>Baja y lenta</td><td>Alta y en serie</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Primera y Segunda Revolución Industrial (versión corta)</caption>
+<tr><th style="width:30%;">Criterio</th><th style="width:35%;">Primera</th><th style="width:35%;">Segunda</th></tr>
+      <tr><td>Energía</td><td>Carbón y vapor</td><td>Electricidad y petróleo</td></tr>
+<tr><td>Símbolo</td><td>Textil y ferrocarril</td><td>Acero y automóvil</td></tr>
+<tr><td>Figura</td><td>Watt y Smith</td><td>Bessemer y Ford</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Energías por época (versión corta)</caption>
+<tr><th style="width:50%;">Época</th><th style="width:50%;">Energía principal</th></tr>
+      <tr><td>Taller artesanal</td><td>Fuerza humana y animal</td></tr>
+<tr><td>Primera Revolución Industrial</td><td>Carbón (vapor)</td></tr>
+<tr><td>Segunda Revolución Industrial</td><td>Electricidad y petróleo</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. Piura y los mercados industriales (versión corta)</caption>
+<tr><th style="width:40%;">Producto</th><th style="width:60%;">Mercado</th></tr>
+      <tr><td>Sombreros de paja toquilla</td><td>Catacaos hacia mercados regionales y externos</td></tr>
+<tr><td>Jabón de algarrobo</td><td>Ciudades del norte</td></tr>
+<tr><td>Algodón de los valles</td><td>Textiles nacionales y extranjeros</td></tr>
+    </table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Atribuir la electricidad a la Primera Revolución Industrial: fue energía de la Segunda.</li>
+      <li>☐ Creer que el proletariado era dueño de las fábricas: vendía su trabajo por salario.</li>
+      <li>☐ Olvidar que el ferrocarril abarató el transporte: los mercados crecen cuando el flete baja.</li>
+      <li>☐ Pensar que el Perú exportaba manufacturas: exportaba materias primas sin transformar.</li>
+      <li>☐ Desconocer los productos piuranos de la época: sombreros de Catacaos, jabón de algarrobo, algodón.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Por qué la especialización aumenta la productividad sin contratar más gente?</li>
+      <li>☐ ¿Qué cambia para una fábrica cuando el transporte se abarata a la mitad?</li>
+      <li>☐ ¿Por qué el país que transforma gana más que el país que solo vende la materia prima?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Explicar la máquina de vapor y el carbón como base de la Primera Revolución Industrial.</li>
+      <li>☐ Comparar taller y fábrica con el ejemplo de las piezas por día.</li>
+      <li>☐ Distinguir las dos revoluciones industriales con sus energías y símbolos.</li>
+      <li>☐ Calcular aumentos porcentuales de productividad y margen de ganancia.</li>
+      <li>☐ Ubicar al Perú y a Piura en la división internacional del trabajo.</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 05 de 3.º de secundaria: Revolución Industrial y transformación económica mundial. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

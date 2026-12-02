@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 01: Economía de las primeras civilizaciones — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 01 — Economía de las primeras civilizaciones (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 01: Economía de las primeras civilizaciones</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>En 2.º de secundaria se estudió la evolución histórica del intercambio: del trueque al dinero electrónico, y cómo las actividades económicas pasaron de la agricultura a la industria y los servicios. En este grado se estudia la historia económica y la economía peruana, y el camino comienza en el origen mismo de la economía organizada: las <strong>primeras civilizaciones</strong>, las sociedades que, al aprender a producir sus alimentos, transformaron la vida humana para siempre.</p>
+    <p>Durante casi toda su historia, el ser humano vivió de la recolección y de la caza, trasladándose tras los alimentos. Hace unos diez mil años, en varias regiones del planeta, comunidades humanas comenzaron a <strong>sembrar y domesticar</strong> plantas y animales: fue la revolución agrícola. Ese cambio produjo algo decisivo para la economía: alimentos <strong>suficientes y almacenables</strong>, es decir, un excedente. El excedente alimentó a personas que dejaron de cultivar para dedicarse a otras tareas: tejer, modelar cerámica, comerciar, dirigir, contar y escribir. Así nacieron la división del trabajo, la ciudad, el tributo y la contabilidad.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar la revolución agrícola como el origen de la economía organizada y del excedente de alimentos.</li>
+      <li>Describir cómo el excedente originó la división del trabajo, la especialización y la ciudad.</li>
+      <li>Comparar la economía de Mesopotamia, Egipto y Caral: ríos, irrigación, tributo y registro contable.</li>
+      <li>Clasificar ejemplos peruanos y piuranos (Caral, Vicús) dentro de las bases económicas estudiadas.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 La revolución agrícola: de recolectar a producir</h4>
+    <p>Durante milenios el ser humano fue <strong>recolector y cazador</strong>: tomaba de la naturaleza lo que esta ofrecía, sin producirla. La <strong>revolución agrícola</strong> —también llamada neolítica— consistió en aprender a <strong>sembrar</strong> las semillas útiles, <strong>domesticar</strong> animales y conservar la cosecha para el año. En el Creciente Fértil (Mesopotamia, entre los ríos Tigris y Éufrates) se domesticaron el trigo y la cebada; en China, el arroz; en Mesoamérica, el maíz; y en los Andes centrales, la papa, el maíz, el algodón y camélidos como la llama y la alpaca.</p>
+    <p>Producir alimentos cambió todo: los grupos dejaron de moverse y fundaron <strong>asentamientos permanentes</strong> junto a los ríos y valles, donde construyeron canales de <strong>irrigación</strong> para regar los campos. Con mejores herramientas y agua controlada, una familia podía cosechar más de lo que consumía. Esa diferencia —lo que sobra después de comer y sembrar de nuevo— es el <strong>excedente</strong>, y es la primera gran cifra de la historia económica.</p>
+    <h4>3.2 El excedente y la división del trabajo</h4>
+    <p>Mientras cada familia producía apenas para sí misma, todos debían ser agricultores. Con el excedente, por primera vez, parte de la comunidad podía <strong>dejar de cultivar</strong> y dedicarse a otras actividades, porque los agricultores la alimentaban. Apareció la <strong>división del trabajo</strong>: unos modelaban cerámica, otros tejían, otros trabajaban los metales, otros intercambiaban productos con aldeas lejanas (comerciantes), otros dirigían los canales y las cosechas (autoridades) y otros registraban lo producido (escribas y contadores).</p>
+    <p>Esta <strong>especialización</strong> hizo mejores los productos: quien teje todos los días teje mejor que quien teje a veces. Pero también creó la <strong>estratificación social</strong>: no todos poseían tierras ni almacenaban excedente, y los que dirigían y registraban se volvieron grupos con poder. La economía, desde su origen, tiene dos caras: produce riqueza nueva y al mismo tiempo organiza cómo se distribuye y quién la administra.</p>
+    <h4>3.3 Mesopotamia y Egipto: ríos, tributo y escritura contable</h4>
+    <p>En <strong>Mesopotamia</strong> (actual Irak, entre los ríos Tigris y Éufrates) la irrigación exigía coordinar a miles de personas: de esa necesidad nacieron los <strong>templos y el palacio</strong> como centros económicos, que almacenaban el grano recibido como <strong>tributo</strong> y lo repartían entre artesanos y funcionarios. Para no perder la cuenta, los <strong>escribas</strong> inventaron la <strong>escritura cuneiforme</strong> sobre tablillas de arcilla: las tablillas más antiguas no son poemas, sino <strong>registros contables</strong> de granos, animales, deudas y pagos. El Código de Hammurabi (aproximadamente siglo XVIII a. C.) fijó incluso salarios y condiciones de préstamos: es una de las primeras normativas económicas de la historia.</p>
+    <p>En <strong>Egipto</strong>, las crecidas del Nilo fertilizaban los campos y el <strong>Estado del faraón</strong> organizaba la producción, cobraba el tributo en granos y lo almacenaba en graneros estatales. El grano funcionaba casi como dinero: trabajadores y funcionarios eran pagados con entregas de trigo, pan y cerveza. Las grandes construcciones —graneros, templos y pirámides— fueron <strong>obras públicas</strong> financiadas con ese tributo y con trabajo organizado por turnos: la historia muestra que el Estado egipcio administraba la economía casi en su totalidad.</p>
+    <h4>3.4 El mundo andino: Caral y la civilización del Norte Chico</h4>
+    <p>El Perú no quedó fuera de este proceso. En el <strong>valle de Supe</strong>, en la costa central del Perú, se desarrolló <strong>Caral</strong> (aproximadamente 2600 a. C.), considerada la <strong>ciudad más antigua de América</strong>. Sus investigadoras, encabezadas por Ruth Shady, mostraron un caso singular: Caral levantó pirámides y plazas <strong>sin cerámica ni metales</strong>, y su base económica fue la combinación del <strong>algodón</strong> —con el que se tejieron redes de pesca— y el <strong>trueque</strong>: las comunidades del valle intercambiaban su producción con pescadores de la costa y con poblaciones de la sierra.</p>
+    <p>Caral demuestra que la <strong>irrigación</strong>, el <strong>excedente agrícola</strong>, la <strong>división del trabajo</strong> y la <strong>arquitectura monumental</strong> financiada con tributo y trabajo organizado también se dieron muy temprano en los Andes. Después de Caral, la secuencia andina (Chavín, Paracas, Nazca, Moche, Wari, Tiahuanaco, Chimú y, finalmente, el Tahuantinsuyo, que se estudia en el siguiente tema) mantuvo esas mismas bases: agricultura irrigada de valles, almacenamiento y trabajo colectivo organizado.</p>
+    <h4>3.5 Tributo, registro y las primeras instituciones económicas</h4>
+    <p>Las primeras civilizaciones inventaron instituciones que siguen vivas. El <strong>tributo</strong> —entrega de parte de la cosecha al Estado o al templo— es el antecedente directo del impuesto que se estudia en grados posteriores. El <strong>registro contable</strong> —tablillas cuneiformes, listas de granos y de deudas, y en los Andes los quipus de cuerdas anudadas— es el antecedente de la boleta, del libro de ventas y de la estadística. El <strong>almacén estatal</strong> (graneros egipcios, depósitos andinos) es el antecedente de la reserva y de la planificación.</p>
+    <p>La lección de este tema es histórica y económica a la vez: la economía organizada no nació con el dinero ni con las fábricas, sino con la <strong>agricultura y su excedente</strong>; y desde entonces, toda civilización necesita <strong>producir, almacenar, repartir, tributar y registrar</strong>. Quien entienda esos cinco verbos entenderá por qué las sociedades posteriores —el Tahuantinsuyo, el Virreinato y el Perú republicano— son eslabones de una misma historia económica.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La cadena económica de la primera civilización.</strong> La revolución agrícola produce un excedente; el excedente permite alimentar a personas que ya no cultivan; esas personas se especializan; la ciudad concentra el intercambio; el Estado cobra tributo y lo registra. Cada eslabón depende del anterior. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="320" viewBox="0 0 780 320" role="img" aria-label="Cadena económica de la primera civilización">
+        <defs>
+          <marker id="m31a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="30" y="24" width="180" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="120" y="46" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">REVOLUCIÓN AGRÍCOLA</text>
+        <text x="120" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">siembra, domesticación, irrigación</text>
+        <line x1="210" y1="50" x2="268" y2="50" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m31a)"/>
+        <rect x="270" y="24" width="180" height="52" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="360" y="46" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">EXCEDENTE</text>
+        <text x="360" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">producir más de lo que se consume</text>
+        <line x1="450" y1="50" x2="508" y2="50" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m31a)"/>
+        <rect x="510" y="24" width="200" height="52" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="610" y="46" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">DIVISIÓN DEL TRABAJO</text>
+        <text x="610" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">artesanos, comerciantes, escribas</text>
+        <line x1="610" y1="76" x2="610" y2="122" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m31a)"/>
+        <rect x="510" y="124" width="200" height="52" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="610" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#8a5a13">CIUDAD</text>
+        <text x="610" y="164" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">centro del intercambio y del poder</text>
+        <line x1="510" y1="150" x2="452" y2="150" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m31a)"/>
+        <rect x="270" y="124" width="180" height="52" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="360" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">TRIBUTO</text>
+        <text x="360" y="164" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">pago de los productores al Estado</text>
+        <line x1="270" y1="150" x2="212" y2="150" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m31a)"/>
+        <rect x="30" y="124" width="180" height="52" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="120" y="146" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">REGISTRO CONTABLE</text>
+        <text x="120" y="164" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">tablillas cuneiformes, quipus</text>
+        <rect x="30" y="210" width="720" height="76" rx="8" fill="#ffffff" stroke="#4a5361" stroke-width="1.4"/>
+        <text x="390" y="234" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#4a5361">Idea central: sin excedente no hay especialistas; sin especialistas no hay ciudad;</text>
+        <text x="390" y="252" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#4a5361">sin ciudad ni Estado no hay tributo ni contabilidad.</text>
+        <text x="390" y="274" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">La economía de las primeras civilizaciones nace de la agricultura y se organiza con el registro.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. De la recolección a la agricultura</caption>
+<tr><th style="width:22%;">Aspecto</th><th style="width:39%;">Sociedad recolectora y cazadora</th><th style="width:39%;">Sociedad agrícola</th></tr>
+      <tr><td>Obtención del alimento</td><td>Recolecta, caza y pesca del entorno.</td><td>Siembra, domesticación y cosecha.</td></tr>
+<tr><td>Vivienda</td><td>Migración constante tras los recursos.</td><td>Asentamiento permanente junto al valle y al río.</td></tr>
+<tr><td>Cantidad de alimento</td><td>Justo para el día; sin almacén.</td><td>Cosecha almacenable: hay excedente.</td></tr>
+<tr><td>Ocupaciones</td><td>Todos buscan alimentos.</td><td>División del trabajo: artesanos, comerciantes, escribas.</td></tr>
+<tr><td>Registro</td><td>Memoria oral.</td><td>Contabilidad: tablillas, listas y quipus.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Mesopotamia, Egipto y Caral (bases económicas)</caption>
+<tr><th style="width:16%;">Aspecto</th><th style="width:28%;">Mesopotamia</th><th style="width:28%;">Egipto</th><th style="width:28%;">Caral (Perú)</th></tr>
+      <tr><td>Río base</td><td>Tigris y Éufrates.</td><td>Nilo.</td><td>Río Supe (costa central).</td></tr>
+<tr><td>Base económica</td><td>Irrigación, grano y templos.</td><td>Crecidas del Nilo y grano estatal.</td><td>Agricultura y algodón con trueque pesquero.</td></tr>
+<tr><td>Registro</td><td>Escritura cuneiforme en tablillas.</td><td>Listas y escribas del faraón.</td><td>Sociedades sin escritura; quipus llegarán después.</td></tr>
+<tr><td>Obra pública</td><td>Canales, templos y murallas.</td><td>Graneros, templos y pirámides.</td><td>Pirámides y plazas monumentales.</td></tr>
+<tr><td>Pago del trabajo</td><td>Raciones repartidas por el templo.</td><td>Grano, pan y cerveza.</td><td>Reciprocidad y festines comunitarios.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. La división del trabajo en una civilización</caption>
+<tr><th style="width:24%;">Especialista</th><th style="width:38%;">Actividad</th><th style="width:38%;">Aporte económico</th></tr>
+      <tr><td>Agricultor</td><td>Siembra, riega y cosecha.</td><td>Produce el alimento y el excedente.</td></tr>
+<tr><td>Artesano</td><td>Modela cerámica, teje, trabaja metales.</td><td>Transforma materias primas en bienes.</td></tr>
+<tr><td>Comerciante</td><td>Transporta e intercambia productos.</td><td>Conecta aldeas y valles; mueve el trueque.</td></tr>
+<tr><td>Escriba y contador</td><td>Registra granos, deudas y tributo.</td><td>Crea la información que permite administrar.</td></tr>
+<tr><td>Autoridad o sacerdote</td><td>Organiza canales, cosechas y cultos.</td><td>Coordina el trabajo colectivo y el almacén.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Piura prehispánica: la economía de Vicús</caption>
+<tr><th style="width:26%;">Actividad</th><th style="width:37%;">Dónde se practicaba</th><th style="width:37%;">Producto o aporte</th></tr>
+      <tr><td>Agricultura irrigada</td><td>Valles del Piura y del Chira.</td><td>Maíz, frijoles, calabazas y frutales.</td></tr>
+<tr><td>Pesca y marisqueo</td><td>Costa de Paita y Talara.</td><td>Pescado para el trueque con los valles.</td></tr>
+<tr><td>Cerámica y metalurgia</td><td>Talleres de Vicús (zona de Chulucanas).</td><td>Cerámica con rasgos propios y adornos de cobre y oro.</td></tr>
+<tr><td>Trueque a distancia</td><td>Caminos hacia la sierra (Ayabaca) y hacia el sur.</td><td>Intercambio de productos de valle, mar y sierra.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Producción, consumo y excedente de una aldea (datos de estudio).</strong> Cada barra mide la cosecha anual; la línea marca el consumo mínimo para comer y sembrar. La diferencia entre ambos es el excedente que alimenta a los especialistas. Esquema didáctico con cifras de estudio, no estadística oficial.</figcaption>
+      <svg width="740" height="330" viewBox="0 0 740 330" role="img" aria-label="Producción, consumo y excedente de una aldea">
+        <defs>
+          <marker id="m31b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="280" x2="700" y2="280" stroke="#20242c" stroke-width="1.6" marker-end="url(#m31b)"/>
+        <line x1="70" y1="280" x2="70" y2="40" stroke="#20242c" stroke-width="1.6" marker-end="url(#m31b)"/>
+        <text x="60" y="302" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">años</text>
+        <text x="46" y="45" text-anchor="end" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">maíz (unidades)</text>
+        <rect x="110" y="205" width="70" height="75" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="145" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#1f3a5f">600</text>
+        <text x="145" y="298" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">año 1</text>
+        <rect x="230" y="170" width="70" height="110" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="265" y="161" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#1f3a5f">800</text>
+        <text x="265" y="298" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">año 2</text>
+        <rect x="350" y="125" width="70" height="155" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="385" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#1f3a5f">1 000</text>
+        <text x="385" y="298" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">año 3</text>
+        <rect x="470" y="170" width="70" height="110" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="505" y="161" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#1f3a5f">800</text>
+        <text x="505" y="298" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">año 4</text>
+        <rect x="590" y="125" width="70" height="155" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="625" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#1f3a5f">1 000</text>
+        <text x="625" y="298" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">año 5</text>
+        <line x1="60" y1="170" x2="700" y2="170" stroke="#7a1e1e" stroke-width="1.8" stroke-dasharray="6,4"/>
+        <text x="76" y="164" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#7a1e1e">consumo mínimo: 800 unidades (comer y sembrar)</text>
+        <rect x="110" y="60" width="290" height="44" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.4"/>
+        <text x="255" y="78" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">barras por debajo de la línea: no hay excedente</text>
+        <text x="255" y="95" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">la aldea solo sobrevive; nadie puede especializarse</text>
+        <rect x="430" y="60" width="250" height="44" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.4"/>
+        <text x="555" y="78" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">barras por encima: hay excedente</text>
+        <text x="555" y="95" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">ese sobrante paga artesanos, comerciantes y escribas</text>
+        <text x="80" y="322" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la figura muestra el despegue económico original. Con solo producción de subsistencia (cuando la cosecha apenas cubre el consumo), nadie puede dedicarse a otra tarea. El excedente —la franja entre producción y consumo— es lo que paga a los artesanos, a los comerciantes y a los escribas. Por eso la primera pregunta de todo historiador económico es: ¿cuánto se producía y cuánto de eso se podía guardar?</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El Perú es un país donde la historia económica tiene casi cinco mil años de continuidad. La <strong>domesticación andina</strong> aportó al mundo la papa, el maíz, el algodón Pima peruano y los camélidos; <strong>Caral</strong>, declarada Patrimonio Cultural de la Humanidad por la Unesco en 2009, puede visitarse hoy en el valle de Supe y demuestra irrigación, excedente y arquitectura monumental desde aproximadamente 2600 a. C. El Ministerio de Cultura y la Zona Arqueológica Caral difunden estos hallazgos, y los textos escolares de Historia, Geografía y Economía los presentan como el punto de partida de la historia económica peruana.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>En Piura, la historia económica prehispánica tiene nombre propio: la cultura <strong>Vicús</strong>, que floreció en el norte de la región (zona de Chulucanas y valles del Piura y el Chira) entre aproximadamente el año 700 a. C. y el 1400 d. C. Vicús combinó <strong>agricultura irrigada de valle</strong>, pesca costera, <strong>cerámica</strong> de rasgos propios —hoy inspiración del estilo cerámico de Chulucanas— y <strong>metalurgia</strong> de cobre y oro para adornos. Su economía fue de <strong>trueque</strong>: conectó el mar de Paita, los valles piuranos y la sierra de Ayabaca.</p>
+    <p>El estudiante piurano puede leer este tema con orgullo local: las mismas bases económicas de Mesopotamia y Egipto —excedente, división del trabajo, irrigación, registro y trueque— funcionaron también en los valles y en el desierto de Sechura, mucho antes de que existieran monedas, fábricas o computadoras.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Calcular el excedente de una aldea</div>
+      <p>En una aldea agrícola se cosechan 1 000 unidades de maíz al año y la población consume 800 unidades para comer y sembrar. ¿Cuánto es el excedente y a quién puede alimentar?</p>
+      <ol class="procedimiento">
+        <li>Excedente = producción − consumo = 1 000 − 800 = 200 unidades.</li>
+        <li>Con 200 unidades se puede alimentar, por ejemplo, a dos familias enteras de artesanos o a un grupo de escribas y autoridades.</li>
+        <li>Sin ese excedente, todos tendrían que dedicarse a cultivar.</li>
+      </ol>
+      <p>Respuesta: Excedente de 200 unidades: es el alimento disponible para los primeros especialistas; por eso el excedente es la condición de la división del trabajo.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Clasificar ocupaciones por especialización</div>
+      <p>Clasifica cada ocupación de una civilización antigua según su función económica: (a) modelar vasijas; (b) llevar la cuenta del grano en tablillas; (c) regar los canales de la aldea; (d) intercambiar sal por maíz con otra aldea; (e) dirigir la construcción de un granero.</p>
+      <ol class="procedimiento">
+        <li>(a) Artesanía: transforma materias primas en bienes.</li>
+        <li>(b) Registro contable: produce información para administrar.</li>
+        <li>(c) Producción agrícola: genera el alimento y el excedente.</li>
+        <li>(d) Comercio: conecta y mueve bienes entre comunidades.</li>
+        <li>(e) Organización y obra pública: coordina el trabajo colectivo.</li>
+      </ol>
+      <p>Respuesta: (a) artesano; (b) escriba-contador; (c) agricultor; (d) comerciante; (e) autoridad. La división del trabajo distingue funciones, no jerarquías de importancia.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Comparar Mesopotamia y Caral</div>
+      <p>Explica una semejanza y una diferencia entre la economía de Mesopotamia y la de Caral.</p>
+      <ol class="procedimiento">
+        <li>Semejanza: ambas nacieron de la agricultura irrigada junto a un río, generaron excedente y levantaron arquitectura monumental con trabajo organizado.</li>
+        <li>Diferencia: Mesopotamia inventó la escritura contable (tablillas cuneiformes) y administraba por templo y palacio; Caral, mucho antes de la escritura andina, organizó su economía con el algodón, el trueque con pescadores y la reciprocidad.</li>
+      </ol>
+      <p>Respuesta: Ambas son civilizaciones hidráulicas con excedente y obra pública; difieren en el registro (escritura cuneiforme frente a organización sin escritura) y en la forma de administrar.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Razonar: ¿qué pasaría sin excedente?</div>
+      <p>Una sequía reduce la cosecha de una civilización antigua al mínimo necesario para comer y sembrar. Explica qué consecuencias económicas prevees.</p>
+      <ol class="procedimiento">
+        <li>El excedente desaparece: no hay granos para almacenar ni para tributar.</li>
+        <li>Los especialistas (artesanos, comerciantes, escribas) deben volver al campo, porque nadie puede alimentarlos.</li>
+        <li>Se detienen las obras públicas y el registro se reduce; la ciudad pierde población y poder.</li>
+      </ol>
+      <p>Respuesta: Sin excedente se deshace la cadena completa: división del trabajo, ciudad, tributo y registro. El excedente es la base económica de toda civilización.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La revolución agrícola —sembrar y domesticar— reemplazó la recolección y creó asentamientos permanentes junto a ríos y valles.</li>
+      <li>El excedente (producción mayor que el consumo) es la primera condición de la economía organizada: sin excedente no hay especialistas.</li>
+      <li>La división del trabajo generó especialización (artesanos, comerciantes, escribas, autoridades) y también estratificación social.</li>
+      <li>Mesopotamia y Egipto administraron la economía con tributo, almacenes y escritura contable; en los Andes, Caral logró lo mismo con algodón, trueque y reciprocidad.</li>
+      <li>Tributo, registro contable, almacén estatal y obra pública son las primeras instituciones económicas y son antecedentes directos del impuesto, la boleta, la reserva y la planificación actuales.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Revolución agrícola</td><td>Cambio decisivo consistente en sembrar y domesticar plantas y animales en lugar de recolectarlos.</td></tr>
+<tr><td>Recolector y cazador</td><td>Persona de sociedades que obtenían el alimento directamente del entorno, sin producirlo.</td></tr>
+<tr><td>Domesticación</td><td>Proceso de adaptar plantas y animales a las necesidades humanas: papa, maíz, algodón, llama.</td></tr>
+<tr><td>Irrigación</td><td>Conducción de agua por canales para regar los campos de cultivo.</td></tr>
+<tr><td>Excedente</td><td>Parte de la producción que sobra después del consumo y de la semilla; base de la economía organizada.</td></tr>
+<tr><td>División del trabajo</td><td>Reparto de tareas económicas entre personas y grupos especializados.</td></tr>
+<tr><td>Especialización</td><td>Dedicarse a una sola actividad, que se ejecuta con mayor destreza y calidad.</td></tr>
+<tr><td>Estratificación social</td><td>Organización de la sociedad en niveles con distinto acceso a la riqueza y al poder.</td></tr>
+<tr><td>Civilización</td><td>Sociedad con agricultura, ciudades, división del trabajo, Estado y registro.</td></tr>
+<tr><td>Ciudad</td><td>Centro poblado concentrador del intercambio, la administración y la obra pública.</td></tr>
+<tr><td>Tributo</td><td>Entrega obligatoria de parte de la producción al Estado o al templo; antecedente del impuesto.</td></tr>
+<tr><td>Escritura contable</td><td>Uso inicial de la escritura para registrar granos, animales, deudas y pagos.</td></tr>
+<tr><td>Tablilla cuneiforme</td><td>Soporte mesopotámico de arcilla con escritura en cuña; muchas eran registros económicos.</td></tr>
+<tr><td>Código de Hammurabi</td><td>Normativa mesopotámica antigua que fijaba salarios y condiciones de préstamos.</td></tr>
+<tr><td>Granero estatal</td><td>Almacén del Estado para guardar el tributo en grano y repartirlo cuando correspondía.</td></tr>
+<tr><td>Obra pública</td><td>Construcción colectiva financiada y organizada por el Estado: canales, templos, pirámides.</td></tr>
+<tr><td>Caral</td><td>Ciudad más antigua de América, en el valle de Supe, Perú, con base económica en algodón y trueque.</td></tr>
+<tr><td>Vicús</td><td>Cultura prehispánica del norte de Piura: agricultura de valle, cerámica, metalurgia y trueque.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos de introducción: escasez, especialización e intercambio.</li>
+      <li>Shady Solís, R. (2004). <em>Caral, la ciudad más antigua de América</em>. Universidad Nacional Mayor de San Marcos. Estudio de la economía de la civilización de Caral.</li>
+      <li>Rostworowski, M. (2007). <em>Historia del Perú: los primeros pobladores y la formación de las culturas andinas</em>. Lima. Panorama de las bases económicas prehispánicas.</li>
+      <li>Céspedes del Castillo, G. (1996). <em>América hispánica (1492-1898)</em>. Marcial Pons. Antecedentes generales de las economías antiguas y americanas.</li>
+      <li>Ministerio de Cultura del Perú. Material divulgativo sobre Caral, Vicús y las culturas prehispánicas (referencia institucional general).</li>
+      <li>Unesco. Ficha de la Ciudad Sagrada de Caral-Supe, Patrimonio Cultural de la Humanidad (2009) (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 01 de 3.º de secundaria: Economía de las primeras civilizaciones. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 04: Economía peruana durante la Independencia y la República — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 04 — Economía peruana durante la Independencia y la República (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 04: Economía peruana durante la Independencia y la República</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 04: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Con qué caja nació el Perú como país independiente?"<br>☐ Conectar: del Virreinato con plata decreciente al Estado nuevo sin riqueza fiscal.<br>☐ Anunciar el tema: Independencia, deuda, caudillismo y primeros órdenes.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Fechas clave: proclamación 1821 (San Martín) y Ayacucho 1824.<br>☐ Cambio de reglas: fin del monopolio, puertos abiertos, fin del quinto real.<br>☐ La caja vacía: minería agotada y gastos de guerra.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Deuda de 1822: 1 200 000 libras pactadas, entrada parcial; dibujar la Figura 2.<br>☐ Contribuciones: abolición 1821 y restauración 1826 (advertencia explícita).<br>☐ Desorden monetario y su salida: el sol en 1863.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Caudillismo: revoluciones, gastos militares e inversión asustada.<br>☐ Tabla comparativa en la pizarra: Virreinato frente a república temprana.<br>☐ Ejercicio rápido: clasificar cargas fiscales en coloniales y republicanas.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Castilla: consolidación 1849 y abolición 1854 financiadas por el guano.<br>☐ Piura: declaración del 4 de enero de 1821, hatos, jabonerías y Paita.<br>☐ Resolver dudas sobre el cálculo del déficit (Figura 2).</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: la economía de la república temprana.</strong> La caja vacía, la deuda y el caudillismo forman el lado de los problemas; las aduanas, las contribuciones, el ordenamiento de Castilla y el guano son el lado de las respuestas. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="400" viewBox="0 0 780 400" role="img" aria-label="Mapa conceptual del tema">
+        <defs>
+          <marker id="m04c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="250" y="14" width="280" height="44" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="36" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">REPÚBLICA TEMPRANA</text>
+        <text x="390" y="50" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">1821-1863 · Estado con caja vacía</text>
+        <line x1="390" y1="58" x2="390" y2="92" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m04c)"/>
+        <rect x="250" y="94" width="280" height="44" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="390" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#7a1e1e">INDEPENDENCIA: CAMBIO DE REGLAS</text>
+        <text x="390" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">fin del monopolio · puertos abiertos · gastos de guerra</text>
+        <line x1="250" y1="138" x2="170" y2="176" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m04c)"/>
+        <line x1="530" y1="138" x2="610" y2="176" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m04c)"/>
+        <rect x="40" y="178" width="300" height="120" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="190" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">PROBLEMAS</text>
+        <text x="190" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">1. Deuda externa (1822)</text>
+        <text x="190" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">2. Desorden monetario</text>
+        <text x="190" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">3. Caudillismo e inestabilidad</text>
+        <text x="190" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">caja vacía · inversión asustada</text>
+        <rect x="440" y="178" width="300" height="120" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="590" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">RESPUESTAS</text>
+        <text x="590" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">1. Aduanas y contribuciones</text>
+        <text x="590" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">2. Castilla: consolidación 1849 · abolición 1854</text>
+        <text x="590" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">3. Sol, moneda nacional (1863)</text>
+        <text x="590" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">renta nueva: el guano desde 1841</text>
+        <line x1="190" y1="298" x2="330" y2="338" stroke="#7a1e1e" stroke-width="1.6" marker-end="url(#m04c)"/>
+        <line x1="590" y1="298" x2="450" y2="338" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#m04c)"/>
+        <rect x="220" y="340" width="340" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="360" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">CAMINO AL TEMA 6</text>
+        <text x="390" y="376" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Piura: independencia 1821 · hatos, jabonerías y Paita</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: partir de la caja superior (cambio de reglas) y abrir hacia problemas y respuestas, preguntando en cada rama quién paga y quién gana. Encerrar «la caja vacía: cambiar reglas no es crear riqueza» en un recuadro doble: es la confusión más frecuente del tema.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. La caja del Estado temprano, dibujada paso a paso.</strong> Cómo dibujarla en la pizarra: (1) trazar una barra de ingresos y dividirla en aduanas y contribuciones; (2) marcar el bloque de gastos (guerra, deudas, sueldos); (3) mostrar el hueco (déficit) y rotular «se cubre con deuda → costos futuros»; (4) repetir con una renta nueva (guano) y comparar. Esquema didáctico con cifras de estudio.</figcaption>
+      <svg width="700" height="340" viewBox="0 0 700 340" role="img" aria-label="Caja del Estado para la pizarra">
+        <defs>
+          <marker id="m04d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="290" x2="655" y2="290" stroke="#20242c" stroke-width="1.6" marker-end="url(#m04d)"/>
+        <line x1="70" y1="290" x2="70" y2="50" stroke="#20242c" stroke-width="1.6" marker-end="url(#m04d)"/>
+        <text x="86" y="62" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">paso 1: ingresos del año (ejemplo: aduanas 400 + contribuciones 250 = 650)</text>
+        <rect x="150" y="150" width="160" height="140" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="230" y="170" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#1f3a5f">INGRESOS 650</text>
+        <text x="230" y="188" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">aduanas + contribuciones</text>
+        <rect x="330" y="110" width="160" height="180" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="410" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#7a1e1e">GASTOS 800</text>
+        <text x="410" y="148" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">guerra · deuda · sueldos</text>
+        <rect x="510" y="150" width="110" height="140" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.4" stroke-dasharray="4,3"/>
+        <text x="565" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">paso 3: hueco 150</text>
+        <text x="565" y="158" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#8a5a13">se cubre con deuda</text>
+        <text x="565" y="176" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#8a5a13">→ costos futuros</text>
+        <rect x="60" y="268" width="580" height="30" rx="6" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.4"/>
+        <text x="76" y="288" text-anchor="start" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">Leer en voz alta: «cuando el gasto supera al ingreso, alguien lo paga hoy con deuda o lo pagará mañana».</text>
+        <text x="80" y="326" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que calcule el hueco (800 − 650) antes de dibujar la caja del déficit, y luego repetir el gráfico suponiendo la renta del guano. Cerrar preguntando qué decisiones públicas actuales repiten la lógica de deuda e inversión.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Fechas económicas clave (versión corta)</caption>
+<tr><th style="width:16%;">Año</th><th style="width:40%;">Hecho</th><th style="width:44%;">Significado económico</th></tr>
+      <tr><td>1821</td><td>Proclamación de la Independencia</td><td>Fin del monopolio; caja vacía</td></tr>
+<tr><td>1822</td><td>Préstamo de Londres</td><td>Primera deuda externa</td></tr>
+<tr><td>1849</td><td>Consolidación de la deuda interna</td><td>Ordenamiento fiscal de Castilla</td></tr>
+<tr><td>1863</td><td>Adopción del sol</td><td>Moneda nacional con sistema decimal</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Ingresos del Estado temprano (versión corta)</caption>
+<tr><th style="width:40%;">Fuente</th><th style="width:60%;">Sobre qué recaía</th></tr>
+      <tr><td>Aduanas</td><td>El comercio exterior libre</td></tr>
+<tr><td>Contribución directa</td><td>Rentas y propiedades declaradas</td></tr>
+<tr><td>Contribución de indígenas</td><td>Pago anual restaurado en 1826</td></tr>
+<tr><td>Guano (desde 1841)</td><td>Venta al exterior del abono de islas</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Virreinato y república (versión corta)</caption>
+<tr><th style="width:20%;">Criterio</th><th style="width:40%;">Virreinato</th><th style="width:40%;">República temprana</th></tr>
+      <tr><td>Meta</td><td>Extraer plata para España</td><td>Sostener al Estado propio</td></tr>
+<tr><td>Comercio</td><td>Monopolio de puertos</td><td>Libertad de comercio</td></tr>
+<tr><td>Moneda</td><td>Peso de a ocho</td><td>Monedas mezcladas; sol desde 1863</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. Piura republicana (versión corta)</caption>
+<tr><th style="width:40%;">Aspecto</th><th style="width:60%;">Dato de estudio</th></tr>
+      <tr><td>Independencia</td><td>Declarada el 4 de enero de 1821</td></tr>
+<tr><td>Producción</td><td>Hatos de cabras y jabonerías de algarrobo</td></tr>
+<tr><td>Valles</td><td>Algodón en crecimiento</td></tr>
+<tr><td>Puerto</td><td>Paita reactivado con el comercio libre</td></tr>
+    </table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Creer que la Independencia trajo riqueza inmediata: la caja fiscal nació vacía.</li>
+      <li>☐ Confundir la proclamación (28 de julio de 1821) con la consolidación en Ayacucho (1824).</li>
+      <li>☐ Olvidar que la contribución de indígenas, abolida en 1821, volvió en 1826.</li>
+      <li>☐ Pensar que el préstamo de 1822 resolvió el problema fiscal: lo trasladó al futuro.</li>
+      <li>☐ Desconocer que Piura declaró su independencia el 4 de enero de 1821.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué diferencias hay entre cambiar las reglas económicas y construir la riqueza fiscal?</li>
+      <li>☐ ¿Por qué la inestabilidad política desalienta la inversión privada?</li>
+      <li>☐ ¿Qué hace prudente (o imprudente) un préstamo público?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Explicar los costos económicos de la Independencia con ejemplos.</li>
+      <li>☐ Distinguir deuda externa, aduanas y contribuciones con casos.</li>
+      <li>☐ Relacionar el caudillismo con la debilidad de la recaudación.</li>
+      <li>☐ Calcular déficit y porcentajes de recaudación con cifras dadas.</li>
+      <li>☐ Ubicar la huella republicana de Piura (1821, hatos, jabonerías, Paita).</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 04 de 3.º de secundaria: Economía peruana durante la Independencia y la República. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 03: Economía durante el Virreinato — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 03 — Economía durante el Virreinato (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 03: Economía durante el Virreinato</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema anterior mostró una economía planificada sin moneda ni mercados. Este tema estudia el cambio radical que siguió a la conquista: durante el <strong>Virreinato del Perú (1542-1824)</strong>, la economía andina se conectó —a la fuerza— con el sistema comercial del Imperio español. La moneda, los impuestos, los mercados y el comercio a larga distancia, que el Tahuantinsuyo no usaba, se convirtieron en el centro de una economía dirigida a <strong>extraer plata</strong> para la corona.</p>
+    <p>Para el estudiante peruano, el Virreinato es una lección económica doble: por un lado, introduce instituciones que siguen vivas (la moneda, el impuesto, el registro notarial, el puerto autorizado); por otro, muestra el costo social de una economía construida sobre el <strong>trabajo obligatorio</strong> y el <strong>monopolio comercial</strong>. Entre ambas lecciones está la historia del Perú colonial: Potosí y Huancavelica, los obrajes, las haciendas y los pueblos que pagaban tributo.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar la minería de Potosí y Huancavelica como base de la economía virreinal y del quinto real.</li>
+      <li>Distinguir la encomienda, la mita minera, la hacienda y el obraje como formas de organización del trabajo.</li>
+      <li>Describir el monopolio comercial y las rutas que conectaban el Perú con España y Asia.</li>
+      <li>Comparar la economía colonial con la del Tahuantinsuyo y valorar la huella virreinal en Piura.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 La plata: Potosí y Huancavelica</h4>
+    <p>La economía del Virreinato se levantó sobre la <strong>minería de la plata</strong>. El Cerro Rico de <strong>Potosí</strong> (actual Bolivia, entonces dentro del Virreinato del Perú) fue descubierto en 1545 y se convirtió en el corazón del sistema: de sus vetas salía la plata que alimentaba a la corona española. Para refinarla se necesitaba <strong>mercurio</strong>, que se extraía de la mina de <strong>Huancavelica</strong> (Perú), descubierta hacia mediados del siglo XVI. Potosí y Huancavelica funcionaban como una sola máquina económica: sin mercurio peruano, la plata boliviana no se procesaba con el método de la amalgamación.</p>
+    <p>Sobre la producción minera se cobraba el <strong>quinto real</strong>: una quinta parte (el 20 %) de la plata extraída, que correspondía al rey de España. La plata se acuñaba en las Casas de Moneda —la de Lima funcionó desde el siglo XVI— en <strong>pesos de a ocho</strong>, la famosa moneda de plata que circuló por Europa, América y Asia: los historiadores la llaman la <strong>primera moneda global</strong>. Parte del tributo indígena y del comercio interno también se monetizó: por primera vez, la economía andina operaba con dinero, precios y registros contables europeos.</p>
+    <h4>3.2 Trabajo obligatorio: encomienda, mita minera, hacienda y obraje</h4>
+    <p>Después de la conquista, los españoles recibieron el derecho de cobrar <strong>tributo y trabajo</strong> de las poblaciones indígenas asignadas: era la <strong>encomienda</strong>, entregada a un encomendero a cambio, en teoría, de protegerlos y evangelizarlos. La encomienda decayó durante el siglo XVI, y con ella creció la <strong>hacienda</strong>: la explotación agrícola-ganadera privada que ocupaba las tierras y demandaba trabajadores.</p>
+    <p>Para sostener la minería, el virrey Francisco de Toledo organizó en la década de 1570 la <strong>mita minera</strong>: cada año, una fracción de los hombres adultos de las provincias asignadas debía servir por turnos en las minas de Potosí y Huancavelica, con salario obligatorio pero en condiciones extremadamente duras. Tomaba el nombre de la mita incaica, pero era otra cosa: el Estado inca alimentaba y redistribuía; el sistema colonial dirigía el trabajo indígena hacia la extracción de plata para España. Complementaban el cuadro los <strong>obrajes</strong>: talleres textiles —muchos con trabajo forzado— que producían paños y ropa para la colonia.</p>
+    <h4>3.3 El monopolio comercial y las rutas del imperio</h4>
+    <p>España organizó su comercio americano como <strong>monopolio</strong>: solo los puertos autorizados podían exportar e importar, y solo con barcos y rutas aprobadas. El flujo principal partía de Sevilla (a través de la Casa de Contratación), cruzaba el Atlántico con flotas, pasaba por la feria de <strong>Portobelo</strong> (Panamá) y llegaba al Callao y a <strong>Lima</strong>, el centro comercial de la América del Sur virreinal. Desde Lima, la plata viajaba a Potosí y a España; por el <strong>galeón de Manila</strong>, la plata americana cruzaba el Pacífico para comprar bienes de Asia, en uno de los primeros grandes circuitos comerciales del mundo.</p>
+    <p>El monopolio generó, por ley económica, un mercado paralelo: el <strong>contrabando</strong>. Mercancías más baratas entraban por puertos no autorizados —incluidos los de la costa norte— porque los precios del monopolio eran altos. La lección económica es directa: cuando un monopolio fija precios lejos de los del mercado, aparece la oferta informal; es la misma lógica que en 2.º de secundaria se estudió con la informalidad y que en este grado se lee en la historia.</p>
+    <h4>3.4 Impuestos y moneda colonial</h4>
+    <p>El sistema fiscal colonial era variado: el <strong>quinto real</strong> sobre la plata; el <strong>tributo indígena</strong>, pago que los hombres indígenas adultos debían entregar anualmente en dinero o especies; la <strong>alcabala</strong>, impuesto sobre las ventas; y el <strong>diezmo</strong>, la décima parte de las cosechas para sostener a la Iglesia. Sobre ellos, la corona añadía estancos (monopolios estatales) sobre productos como el tabaco a fines del siglo XVIII.</p>
+    <p>La <strong>moneda</strong> cambió la vida económica andina: salarios, ventas, tributos y deudas se registraban en pesos. Junto a la moneda venía el <strong>registro</strong>: escribanos, libros de cuentas, aduanas y cajas reales. En el Virreinato, la administración del imperio era una administración de papel: los impuestos que hoy se estudian en grados posteriores —el tributo sobre la renta, el consumo y las ventas— tienen ahí sus antecedentes directos.</p>
+    <h4>3.5 Reformas borbónicas y crisis final</h4>
+    <p>En el siglo XVIII la corona española reformó su imperio para extraer más recursos: fueron las <strong>reformas borbónicas</strong>. El <strong>reglamento de comercio libre (1778)</strong> autorizó el comercio entre más puertos españoles y americanos, reduciendo el monopolio rígido; se crearon las <strong>intendencias</strong> (1784) para administrar con más control; se expulsó a los <strong>jesuitas (1767)</strong> y sus haciendas pasaron a la corona; y los corregidores extendieron el <strong>reparto de mercancías</strong>: la venta forzada de bienes a las familias indígenas a precios abusivos.</p>
+    <p>Las reformas cobraron su precio. El <strong>alzamiento de Túpac Amaru II (1780)</strong> —contra los repartos y los abusos del sistema— marcó la crisis del orden colonial en los Andes, mientras la producción de Potosí y Huancavelica declinaba por el agotamiento de las vetas y la destrucción del ambiente minero. En 1776, la creación del Virreinato del Río de la Plata separó el Alto Perú (y Potosí) del Virreinato del Perú. A la llegada de la Independencia, la economía del Virreinato era una economía de plata cansada, haciendas extendidas y tributos que la población ya no soportaba.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. El flujo de la plata durante el Virreinato.</strong> La minería de Potosí y Huancavelica alimentaba la acuñación de moneda; el quinto real enviaba una parte a España; el resto financiaba la administración colonial y el comercio interno. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="320" viewBox="0 0 780 320" role="img" aria-label="Flujo de la plata colonial">
+        <defs>
+          <marker id="m33a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="30" y="40" width="180" height="60" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="120" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">MINAS</text>
+        <text x="120" y="82" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Potosí (plata) · Huancavelica (mercurio)</text>
+        <line x1="210" y1="70" x2="288" y2="70" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m33a)"/>
+        <rect x="290" y="40" width="180" height="60" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="380" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">FUNDICIÓN Y ACUÑACIÓN</text>
+        <text x="380" y="82" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Casas de Moneda: peso de a ocho</text>
+        <line x1="470" y1="58" x2="548" y2="58" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m33a)"/>
+        <line x1="470" y1="84" x2="548" y2="110" stroke="#3c6e3c" stroke-width="2" marker-end="url(#m33a)"/>
+        <rect x="550" y="34" width="200" height="50" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="650" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">QUINTO REAL (20%)</text>
+        <text x="650" y="72" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">impuesto real sobre la plata</text>
+        <rect x="550" y="96" width="200" height="50" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="650" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">ECONOMÍA COLONIAL</text>
+        <text x="650" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">administración, comercio y obrajes</text>
+        <rect x="30" y="180" width="720" height="110" rx="8" fill="#ffffff" stroke="#4a5361" stroke-width="1.4"/>
+        <text x="390" y="206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#4a5361">Condiciones del flujo: mita minera (trabajo obligatorio por turnos) · monopolio comercial</text>
+        <text x="390" y="228" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#4a5361">(el comercio exterior se concentraba en los puertos autorizados por España)</text>
+        <text x="390" y="252" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#8b97a8">La plata andina llegó a convertirse en la base monetaria de Europa y Asia: el peso de a ocho circula en el mundo entero.</text>
+        <text x="390" y="274" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#8b97a8">Esquema didáctico de estudio, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Formas de trabajo y explotación colonial</caption>
+<tr><th style="width:20%;">Institución</th><th style="width:44%;">En qué consistía</th><th style="width:36%;">Quién se beneficiaba</th></tr>
+      <tr><td>Encomienda</td><td>Cobro de tributo y trabajo de las poblaciones asignadas a un encomendero.</td><td>El encomendero y, en teoría, la evangelización.</td></tr>
+<tr><td>Mita minera</td><td>Turno anual obligatorio de trabajo en Potosí y Huancavelica, con salario forzoso.</td><td>La corona y los dueños de las minas.</td></tr>
+<tr><td>Hacienda</td><td>Explotación agrícola-ganadera privada con trabajadores dependientes.</td><td>El hacendado.</td></tr>
+<tr><td>Obraje</td><td>Taller textil con trabajo forzado o semilibre.</td><td>El dueño del obraje y el mercado colonial.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Principales impuestos del Virreinato</caption>
+<tr><th style="width:24%;">Impuesto</th><th style="width:42%;">Sobre qué se cobraba</th><th style="width:34%;">Quién lo pagaba</th></tr>
+      <tr><td>Quinto real</td><td>La plata extraída de las minas (una quinta parte: 20 %).</td><td>Los dueños de minas y la minería.</td></tr>
+<tr><td>Tributo indígena</td><td>Pago anual en dinero o especies.</td><td>Los hombres indígenas adultos.</td></tr>
+<tr><td>Alcabala</td><td>Las ventas de bienes (impuesto al comercio).</td><td>Comerciantes y compradores.</td></tr>
+<tr><td>Diezmo</td><td>La décima parte de las cosechas.</td><td>Los agricultores (para la Iglesia).</td></tr>
+<tr><td>Estanco del tabaco</td><td>La venta exclusiva estatal del tabaco.</td><td>Los consumidores (fines del siglo XVIII).</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Tahuantinsuyo y Virreinato frente a frente</caption>
+<tr><th style="width:20%;">Criterio</th><th style="width:40%;">Tahuantinsuyo</th><th style="width:40%;">Virreinato del Perú</th></tr>
+      <tr><td>Meta económica</td><td>Sostener y redistribuir para la comunidad.</td><td>Extraer plata para la corona de España.</td></tr>
+<tr><td>Moneda</td><td>No existía.</td><td>Peso de a ocho, de circulación mundial.</td></tr>
+<tr><td>Trabajo</td><td>Mita de turnos con sostén estatal y reciprocidad.</td><td>Mita minera, encomienda y obrajes.</td></tr>
+<tr><td>Comercio</td><td>Reciprocidad y redistribución interna.</td><td>Monopolio con puertos autorizados y contrabando.</td></tr>
+<tr><td>Impuesto</td><td>Tributo en trabajo.</td><td>Quinto real, tributo indígena, alcabala, diezmo.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Piura durante el Virreinato</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:40%;">Qué ocurrió</th><th style="width:36%;">Huella económica</th></tr>
+      <tr><td>Fundación</td><td>San Miguel de Piura (1532), primera ciudad española del Perú, en el valle del Chira.</td><td>Inicio de la vida urbana y administrativa.</td></tr>
+<tr><td>Encomiendas</td><td>Repartimiento de la población local entre vecinos de la ciudad.</td><td>Tributo y trabajo para los conquistadores.</td></tr>
+<tr><td>Puerto de Paita</td><td>Escala del comercio del Pacífico sur.</td><td>Exportación e importación; ataque del corsario Francis Drake (1578).</td></tr>
+<tr><td>Agricultura</td><td>Valles del Piura y del Chira: algodón, tabaco y cultivos locales.</td><td>Haciendas y estanco del tabaco a fines del siglo XVIII.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Las rutas comerciales del imperio (esquema didáctico).</strong> El flujo autorizado: Sevilla → Portobelo → Lima → Potosí; el flujo del Pacífico: Lima → Acapulco → Manila con plata a cambio de bienes asiáticos. El contrabando circuló por fuera de estas rutas. Esquema elaborado para la clase.</figcaption>
+      <svg width="780" height="330" viewBox="0 0 780 330" role="img" aria-label="Rutas comerciales del imperio">
+        <defs>
+          <marker id="m33b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="30" y="50" width="150" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="105" y="72" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#1f3a5f">SEVILLA</text>
+        <text x="105" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">Casa de Contratación</text>
+        <line x1="180" y1="75" x2="268" y2="75" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m33b)"/>
+        <text x="224" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#4a5361">flotas del Atlántico</text>
+        <rect x="270" y="50" width="150" height="50" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="345" y="72" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#8a5a13">PORTOBELO</text>
+        <text x="345" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">feria de intercambio (Panamá)</text>
+        <line x1="420" y1="75" x2="508" y2="75" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m33b)"/>
+        <text x="464" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#4a5361">Pacífico sur</text>
+        <rect x="510" y="50" width="140" height="50" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="580" y="72" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#3c6e3c">LIMA - CALLAO</text>
+        <text x="580" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">centro comercial virreinal</text>
+        <line x1="580" y1="100" x2="580" y2="150" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m33b)"/>
+        <rect x="500" y="152" width="160" height="50" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="580" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#7a1e1e">POTOSÍ</text>
+        <text x="580" y="190" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">plata y moneda</text>
+        <line x1="660" y1="75" x2="716" y2="75" stroke="#3c6e3c" stroke-width="1.8" marker-end="url(#m33b)"/>
+        <text x="688" y="62" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#4a5361">Acapulco</text>
+        <rect x="716" y="50" width="60" height="50" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="746" y="72" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">MANILA</text>
+        <text x="746" y="88" text-anchor="middle" font-family="Segoe UI, Arial" font-size="8.5" fill="#20242c">galeón</text>
+        <rect x="30" y="160" width="400" height="120" rx="8" fill="#ffffff" stroke="#4a5361" stroke-width="1.4"/>
+        <text x="230" y="188" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#4a5361">Regla del monopolio</text>
+        <text x="230" y="212" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">1. Solo puertos autorizados y barcos aprobados.</text>
+        <text x="230" y="232" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">2. Precios altos y oferta limitada.</text>
+        <text x="230" y="252" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">3. Resultado: contrabando por puertos menores.</text>
+        <rect x="450" y="230" width="300" height="60" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="600" y="254" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#8a5a13">Piura en el sistema: Paita como escala del Pacífico</text>
+        <text x="600" y="274" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">ataque del corsario Drake (1578); contrabando costero</text>
+        <text x="80" y="318" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Esquema didáctico de estudio; no constituye mapa histórico oficial.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la figura muestra la lógica central del Virreinato. La plata era el motor: las minas la producían con trabajo de mita, la corona tomaba el quinto (20 %), y el resto circulaba como moneda y comercio. Pero el circuito dependía de dos condiciones injustas: trabajo obligatorio y monopolio comercial. Cuando esas condiciones se rompieron —rebeliones, contrabando, vetas agotadas— el sistema entró en crisis.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El Virreinato dejó en el Perú su arquitectura económica: la Casa de Moneda, las cajas reales, los libros de tributos y la estructura de haciendas que sobrevivió hasta el siglo XX. La investigación histórica peruana —Guillermo Céspedes del Castillo, Pablo Macera, María Rostworowski— reconstruyó el papel central de Potosí y Huancavelica: durante siglos, la plata andina fue la base monetaria del comercio mundial. El peso de a ocho que circuló en Europa y Asia nació de minas peruanas y bolivianas trabajadas con mita.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura es el punto de partida de esa historia: <strong>San Miguel de Piura fue fundada en 1532 por Francisco Pizarro y es la primera ciudad española del Perú</strong>, asentada en el valle del Chira (Tangarará) antes de trasladarse a su sitio actual. Durante el Virreinato, la economía piurana giró en torno a las <strong>encomiendas</strong> del valle, la agricultura de algodón y tabaco y el <strong>puerto de Paita</strong>, escala del comercio del Pacífico que sufrió el ataque del corsario inglés Francis Drake en 1578.</p>
+    <p>La huella colonial sigue visible: el nombre mismo de la ciudad, los templos y las haciendas de los valles, y en la memoria económica local el recuerdo de que el tabaco piurano llegó a estar bajo el estanco estatal a fines del siglo XVIII. El estudiante puede leer este tema como el nacimiento de la economía monetaria de su región: por primera vez, el valle pagaba tributo en dinero, vendía en mercados y exportaba por un puerto.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Calcular el quinto real</div>
+      <p>Una fundición colonial produce 800 pesos en plata en un mes. Calcula el quinto real y cuánto queda para el dueño de la mina.</p>
+      <ol class="procedimiento">
+        <li>Quinto real = 20 % de 800 = 0.20 × 800 = 160 pesos.</li>
+        <li>Resto: 800 − 160 = 640 pesos.</li>
+      </ol>
+      <p>Respuesta: El rey recibe 160 pesos y el dueño queda con 640, de donde pagaba costos y trabajadores: el impuesto minero era la columna fiscal del imperio.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Clasificar instituciones coloniales</div>
+      <p>Clasifica cada enunciado como encomienda (E), mita minera (M), hacienda (H) u obraje (O): (a) turno anual en Potosí; (b) tributo cobrado por un vecino de San Miguel de Piura; (c) taller textil con trabajo forzado; (d) explotación agrícola-ganadera privada.</p>
+      <ol class="procedimiento">
+        <li>(a) Mita minera: turno obligatorio en las minas.</li>
+        <li>(b) Encomienda: tributo de las poblaciones asignadas.</li>
+        <li>(c) Obraje: producción textil con trabajo forzado.</li>
+        <li>(d) Hacienda: unidad agrícola-ganadera privada.</li>
+      </ol>
+      <p>Respuesta: (a) M; (b) E; (c) O; (d) H. Cada institución organizaba el trabajo hacia la extracción o la producción colonial.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Comparar mita incaica y mita minera</div>
+      <p>Explica dos diferencias entre la mita del Tahuantinsuyo y la mita minera colonial.</p>
+      <ol class="procedimiento">
+        <li>Finalidad: la mita incaica sostenía obras, tambos y redistribución para la comunidad; la mita minera extraía plata para España.</li>
+        <li>Condiciones: el Estado inca alimentaba y devolvía el trabajo con reciprocidad; la mita colonial imponía turnos anuales en minas con condiciones extremadamente duras y salario forzoso.</li>
+      </ol>
+      <p>Respuesta: Mismo nombre, lógica opuesta: redistribución comunitaria frente a extracción imperial. Por eso los historiadores las distinguen con cuidado.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Razonar: el contrabando como respuesta al monopolio</div>
+      <p>Los precios del monopolio comercial eran altos y la oferta limitada. Explica por qué el contrabando creció y qué concepto económico moderno lo explica.</p>
+      <ol class="procedimiento">
+        <li>Un monopolio fija precios por encima de los del mercado y limita la oferta; aparece entonces un margen de ganancia para quien venda más barato por fuera de la ley.</li>
+        <li>El contrabando era la oferta no autorizada que ocupaba ese margen: puertos menores, incluidos los de la costa norte, participaban del mercado paralelo.</li>
+      </ol>
+      <p>Respuesta: El contrabando es la respuesta de mercado al monopolio: la misma lógica que hoy explica la oferta informal frente a precios o barreras oficiales.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La economía del Virreinato se levantó sobre la plata de Potosí y Huancavelica, unidas por el método de amalgamación y el quinto real (20 %).</li>
+      <li>El peso de a ocho acuñado en el Perú circuló por el mundo: es considerada la primera moneda global.</li>
+      <li>El trabajo colonial se organizó con encomienda, mita minera, hacienda y obrajes: formas de trabajo obligatorio o dependiente.</li>
+      <li>El comercio era monopolio de puertos autorizados, con rutas Sevilla-Portobelo-Lima y el galeón de Manila; el contrabando creció como respuesta.</li>
+      <li>Las reformas borbónicas (comercio libre de 1778, intendencias, estancos, repartos) y sus abusos llevaron al alzamiento de Túpac Amaru II (1780) y a la crisis del sistema.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Virreinato del Perú</td><td>División administrativa del Imperio español en América del Sur (1542-1824).</td></tr>
+<tr><td>Quinto real</td><td>Impuesto real del 20 % sobre la plata extraída de las minas.</td></tr>
+<tr><td>Potosí</td><td>Cerro Rico de plata descubierto en 1545, corazón de la economía virreinal.</td></tr>
+<tr><td>Huancavelica</td><td>Mina peruana de mercurio (azogue) necesaria para refinar la plata.</td></tr>
+<tr><td>Amalgamación</td><td>Método de refinar plata con mercurio.</td></tr>
+<tr><td>Peso de a ocho</td><td>Moneda de plata colonial de circulación mundial; primera moneda global.</td></tr>
+<tr><td>Casa de Moneda</td><td>Establecimiento estatal donde se acuñaba la moneda.</td></tr>
+<tr><td>Encomienda</td><td>Derecho de cobrar tributo y trabajo de poblaciones indígenas asignadas a un encomendero.</td></tr>
+<tr><td>Mita minera</td><td>Turno anual obligatorio de trabajo indígena en las minas, organizado por el virrey Toledo.</td></tr>
+<tr><td>Hacienda</td><td>Explotación agrícola-ganadera privada del período colonial.</td></tr>
+<tr><td>Obraje</td><td>Taller textil colonial, muchos con trabajo forzado.</td></tr>
+<tr><td>Monopolio comercial</td><td>Exclusiva del comercio exterior en manos de España y sus puertos autorizados.</td></tr>
+<tr><td>Casa de Contratación</td><td>Institución de Sevilla que controlaba el comercio y la navegación con América.</td></tr>
+<tr><td>Feria de Portobelo</td><td>Gran mercado de intercambio en Panamá en la ruta del comercio colonial.</td></tr>
+<tr><td>Galeón de Manila</td><td>Ruta comercial que llevaba plata americana a Asia a cambio de bienes orientales.</td></tr>
+<tr><td>Tributo indígena</td><td>Pago anual que los hombres indígenas adultos debían al Estado colonial.</td></tr>
+<tr><td>Alcabala</td><td>Impuesto sobre las ventas de bienes.</td></tr>
+<tr><td>Reparto de mercancías</td><td>Venta forzada de bienes a las familias indígenas por parte de los corregidores.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Céspedes del Castillo, G. (1996). <em>América hispánica (1492-1898)</em>. Marcial Pons. Economía y administración del imperio español.</li>
+      <li>Rostworowski, M. (2005). <em>Historia del Perú: el Perú en el siglo XVI y XVII</em>. Lima. Panorama económico del período colonial temprano.</li>
+      <li>Macera, P. (1977). <em>Trabajos de historia</em>. Lima. Análisis de haciendas y estructura económica colonial peruana.</li>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos sobre impuestos y monopolio.</li>
+      <li>Banco Central de Reserva del Perú. Material histórico sobre la moneda en el Perú (referencia institucional general).</li>
+      <li>Ministerio de Cultura del Perú y BNP. Material divulgativo sobre el período colonial peruano (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 03 de 3.º de secundaria: Economía durante el Virreinato. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 06: Auge del guano y modelo exportador — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 06 — Auge del guano y modelo exportador (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Auge del guano y modelo exportador</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 06: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Qué hace un país cuando el mar le regala una fortuna?"<br>☐ Conectar: la Revolución Industrial demanda abonos; las islas peruanas los tienen.<br>☐ Anunciar el tema: circuito del guano, renta pública y lecciones del modelo exportador.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Qué es el guano: aves guaneras, anchoveta, islas (Chincha, Lobos, Foca).<br>☐ Exportación desde 1841: consignatarias y demanda europea.<br>☐ El concepto de renta: ingreso que no exige estructura productiva interna.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ El guano en el presupuesto: más de la mitad de los ingresos en muchos años.<br>☐ Dibujar la Figura 2: auge frente a caída y el déficit sin fondo de ahorro.<br>☐ Ejercicio rápido: 60 % de 5 000 000 y 30 % de 4 000 000.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Qué financió la renta: consolidación 1849, abolición 1854, Lima-Callao 1851.<br>☐ Qué aplazó: industria, técnica y diversificación.<br>☐ Cuadro en la pizarra: renta frente a desarrollo.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Riesgos y final del ciclo: Chinchas 1864, salitre, agotamiento, deuda.<br>☐ Piura: isla Foca, boom del algodón 1861-1865, sombreros de Catacaos.<br>☐ Resolver dudas sobre volatilidad y fondo de ahorro.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: el auge del guano.</strong> El recurso natural genera renta; la renta entra al presupuesto y se gasta; los usos dejan herencias distintas; el riesgo del monoproducto cierra el circuito con la lección final. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="400" viewBox="0 0 780 400" role="img" aria-label="Mapa conceptual del tema">
+        <defs>
+          <marker id="m06c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="250" y="14" width="280" height="44" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="36" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">AUGE DEL GUANO</text>
+        <text x="390" y="50" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">1841-1870 · renta del mar para el presupuesto</text>
+        <line x1="390" y1="58" x2="390" y2="92" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m06c)"/>
+        <rect x="250" y="94" width="280" height="44" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="390" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#3c6e3c">ISLAS · CONSIGNATARIAS · EUROPA</text>
+        <text x="390" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Chincha · Lobos · Foca (Paita) → abono exportado</text>
+        <line x1="250" y1="138" x2="170" y2="176" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m06c)"/>
+        <line x1="530" y1="138" x2="610" y2="176" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m06c)"/>
+        <rect x="40" y="178" width="300" height="120" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="190" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">QUÉ FINANCIÓ</text>
+        <text x="190" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">1. Consolidación de deudas (1849)</text>
+        <text x="190" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">2. Abolición con bonos (1854)</text>
+        <text x="190" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">3. Ferrocarriles (Lima-Callao, 1851)</text>
+        <text x="190" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">ordenamiento e infraestructura</text>
+        <rect x="440" y="178" width="300" height="120" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="590" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">QUÉ APLAZÓ Y ARRIESGÓ</text>
+        <text x="590" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">1. Poca industria y poca técnica</text>
+        <text x="590" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">2. Monoproducto y volatilidad</text>
+        <text x="590" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">3. Chinchas 1864 · deuda final</text>
+        <text x="590" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">renta gastada ≠ desarrollo</text>
+        <line x1="190" y1="298" x2="330" y2="338" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#m06c)"/>
+        <line x1="590" y1="298" x2="450" y2="338" stroke="#7a1e1e" stroke-width="1.6" marker-end="url(#m06c)"/>
+        <rect x="220" y="340" width="340" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="360" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">LECCIÓN: AHORRAR Y DIVERSIFICAR</text>
+        <text x="390" y="376" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Piura: isla Foca · boom del algodón 1861-1865 · Catacaos</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: partir del circuito superior (islas → venta → renta) y abrir hacia usos y riesgos, preguntando en cada rama quién gana y quién queda expuesto. Encerrar «renta gastada no es desarrollo» y «monoproducto = presupuesto entero expuesto» en recuadros dobles: son las confusiones más frecuentes del tema.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El presupuesto del auge, dibujado paso a paso.</strong> Cómo dibujarlo en la pizarra: (1) trazar la barra de ingresos y sombrear la porción del guano (ejemplo: 60 %); (2) trazar debajo la barra del año de caída y marcar el hueco frente al gasto fijo; (3) rotular «renta volátil → déficit sin fondo de ahorro»; (4) preguntar a la sección cuánto habría que ahorrar en el auge para cubrir la caída. Esquema didáctico con cifras de estudio.</figcaption>
+      <svg width="700" height="340" viewBox="0 0 700 340" role="img" aria-label="Presupuesto del auge para la pizarra">
+        <defs>
+          <marker id="m06d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="290" x2="655" y2="290" stroke="#20242c" stroke-width="1.6" marker-end="url(#m06d)"/>
+        <line x1="70" y1="290" x2="70" y2="50" stroke="#20242c" stroke-width="1.6" marker-end="url(#m06d)"/>
+        <text x="86" y="62" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">paso 1: año de auge (ingresos 5 000 · guano 3 000 = 60 %)</text>
+        <rect x="150" y="130" width="170" height="160" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <rect x="150" y="130" width="170" height="96" fill="#cfe3cf" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="235" y="180" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#1f3a5f">guano 3 000</text>
+        <text x="235" y="262" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">otras rentas 2 000</text>
+        <rect x="390" y="196" width="170" height="94" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="475" y="188" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">paso 2: caída 3 200</text>
+        <text x="475" y="232" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#7a1e1e">gasto fijo 4 000 (línea)</text>
+        <line x1="390" y1="166" x2="560" y2="166" stroke="#7a1e1e" stroke-width="1.8" stroke-dasharray="5,3"/>
+        <text x="500" y="104" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">paso 3: hueco → déficit</text>
+        <text x="500" y="122" text-anchor="start" font-family="Segoe UI, Arial" font-size="9.5" fill="#8a5a13">sin fondo de ahorro</text>
+        <rect x="60" y="300" width="580" height="28" rx="6" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.4"/>
+        <text x="76" y="319" text-anchor="start" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">Leer en voz alta: «la renta del auge se gasta o se guarda: la historia del guano eligió gastarla».</text>
+        <text x="80" y="336" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que calcule el 60 % de 5 000 antes de sombrear la barra del guano, y luego que estime el hueco del año de caída frente al gasto fijo. Cerrar preguntando qué rentas actuales del Perú repiten el patrón del guano y cómo se protegen hoy (fondos de ahorro, regla fiscal).</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. El circuito del guano (versión corta)</caption>
+<tr><th style="width:40%;">Eslabón</th><th style="width:60%;">Función</th></tr>
+      <tr><td>Islas guaneras</td><td>Fuente natural del abono</td></tr>
+<tr><td>Consignatarias</td><td>Carga y venta a cambio de comisión</td></tr>
+<tr><td>Europa agrícola</td><td>Demanda que fija el precio</td></tr>
+<tr><td>Estado peruano</td><td>Recibe la renta y decide su destino</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Usos de la renta (versión corta)</caption>
+<tr><th style="width:40%;">Uso</th><th style="width:16%;">Año</th><th style="width:44%;">Herencia</th></tr>
+      <tr><td>Consolidación de deudas</td><td>1849</td><td>Orden fiscal</td></tr>
+<tr><td>Ferrocarril Lima-Callao</td><td>1851</td><td>Infraestructura</td></tr>
+<tr><td>Abolición con bonos</td><td>1854</td><td>Reforma social</td></tr>
+<tr><td>Gasto corriente</td><td>auge</td><td>Sin obra duradera</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Renta frente a desarrollo (versión corta)</caption>
+<tr><th style="width:30%;">Criterio</th><th style="width:35%;">Renta</th><th style="width:35%;">Desarrollo</th></tr>
+      <tr><td>Origen</td><td>Recurso natural</td><td>Producción organizada</td></tr>
+<tr><td>Duración</td><td>Ciclo finito</td><td>Perdurable</td></tr>
+<tr><td>Resultado</td><td>Oportunidad</td><td>Meta a construir</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. Piura en la era del guano (versión corta)</caption>
+<tr><th style="width:40%;">Aspecto</th><th style="width:60%;">Dato de estudio</th></tr>
+      <tr><td>Isla</td><td>Foca, frente a Paita, en el circuito del norte</td></tr>
+<tr><td>Algodón</td><td>Boom con la Guerra de Secesión (1861-1865)</td></tr>
+<tr><td>Artesanía</td><td>Sombreros de Catacaos y jabón de algarrobo</td></tr>
+<tr><td>Lección</td><td>Rentas que llegan del mercado y se van con él</td></tr>
+    </table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir la renta del guano con un impuesto interno: venía de la venta al exterior.</li>
+      <li>☐ Creer que el guano se transformaba en el Perú: se cargaba directo de las islas.</li>
+      <li>☐ Olvidar que el Estado no ahorró la renta: al final del ciclo quedó deuda.</li>
+      <li>☐ Ubicar las Chinchas frente a Piura: están frente a Pisco; la isla piurana es la Foca.</li>
+      <li>☐ Pensar que renta garantiza desarrollo: sin ahorro y diversificación, el ciclo se cierra en deuda.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué debía hacer el Estado en el auge para estar preparado para la caída?</li>
+      <li>☐ ¿Por qué el destino del gasto decide la herencia de una renta?</li>
+      <li>☐ ¿Qué rasgos del modelo guanero reconoces en las rentas mineras actuales?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Explicar el circuito del guano con sus actores.</li>
+      <li>☐ Calcular porcentajes de la renta en el presupuesto con cifras dadas.</li>
+      <li>☐ Distinguir qué financió y qué aplazó la renta del guano.</li>
+      <li>☐ Describir el ciclo exportador: auge, competencia, agotamiento y crisis.</li>
+      <li>☐ Ubicar la huella piurana del ciclo (isla Foca, algodón, Catacaos).</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 3.º de secundaria: Auge del guano y modelo exportador. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

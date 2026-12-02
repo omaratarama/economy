@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 04: Economía peruana durante la Independencia y la República — práctica calificada A (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 04 — Economía peruana durante la Independencia y la República (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada A (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada A (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 04: Economía peruana durante la Independencia y la República</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte3">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA A</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> La Independencia del Perú fue proclamada el:</p>
+      <ul class="alternativas">
+        <li>A) 28 de julio de 1821.</li>
+        <li>B) 28 de julio de 1831.</li>
+        <li>C) 9 de diciembre de 1824.</li>
+        <li>D) 4 de enero de 1821.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> La batalla de Ayacucho consolidó la Independencia en:</p>
+      <ul class="alternativas">
+        <li>A) 1821.</li>
+        <li>B) 1822.</li>
+        <li>C) 1824.</li>
+        <li>D) 1826.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> El primer préstamo externo del Perú se contrató en Londres en:</p>
+      <ul class="alternativas">
+        <li>A) 1819.</li>
+        <li>B) 1822.</li>
+        <li>C) 1841.</li>
+        <li>D) 1863.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> La restauración de la contribución de indígenas en 1826 muestra:</p>
+      <ul class="alternativas">
+        <li>A) la riqueza de la minería republicana.</li>
+        <li>B) la debilidad fiscal del Estado nuevo.</li>
+        <li>C) el éxito de las aduanas.</li>
+        <li>D) el fin de los impuestos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> El caudillismo afectó la economía porque:</p>
+      <ul class="alternativas">
+        <li>A) atraía capitales estables.</li>
+        <li>B) aumentaba el quinto real.</li>
+        <li>C) generaba gastos militares y revoluciones constantes.</li>
+        <li>D) creaba monedas fuertes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Ramón Castilla consolidó la deuda interna en:</p>
+      <ul class="alternativas">
+        <li>A) 1822.</li>
+        <li>B) 1849.</li>
+        <li>C) 1863.</li>
+        <li>D) 1879.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> La moneda nacional adoptada en 1863 fue:</p>
+      <ul class="alternativas">
+        <li>A) el peso de a ocho.</li>
+        <li>B) el real.</li>
+        <li>C) la libra.</li>
+        <li>D) el sol.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Piura declaró su independencia el:</p>
+      <ul class="alternativas">
+        <li>A) 28 de julio de 1821.</li>
+        <li>B) 4 de enero de 1821.</li>
+        <li>C) 9 de diciembre de 1824.</li>
+        <li>D) 5 de diciembre de 1854.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "Tras la Independencia, los puertos peruanos se abrieron al comercio de cualquier nación." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El préstamo de 1822 entró completo a las cajas fiscales y resolvió el problema fiscal del Estado." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Ramón Castilla ordenó las finanzas públicas apoyado en la renta del guano." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Las jabonerías de Piura producían plata refinada para la exportación." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: La batalla de ____________________ (1824) consolidó la Independencia del Perú.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: La ____________________ de indígenas, restaurada en 1826, reprodujo el tributo colonial con otro nombre.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Préstamo de 1822 ( )</td><td>A. Primera deuda externa del Perú.</td></tr><tr><td>2. Batalla de Ayacucho ( )</td><td>B. Consolidó la Independencia en 1824.</td></tr><tr><td>3. Contribución directa ( )</td><td>C. Impuesto republicano sobre rentas y propiedades.</td></tr><tr><td>4. Ramón Castilla ( )</td><td>D. Consolidación de la deuda interna en 1849.</td></tr><tr><td>5. Paita ( )</td><td>E. Puerto piurano reactivado con el comercio libre.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla de ingresos del Estado republicano temprano y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Fuente de ingreso</th><th>De dónde venía</th><th>Quién la aportaba</th><th>Destino</th></tr>
+        <tr><td>Aduanas</td><td>Comercio exterior</td><td>Comerciantes y exportadores</td><td>Gastos del Estado nuevo</td></tr><tr><td>Contribución directa</td><td>Rentas y propiedades declaradas</td><td>Propietarios</td><td>Cajas fiscales</td></tr><tr><td>Contribución de indígenas</td><td>Pago anual (1826)</td><td>Hombres indígenas adultos</td><td>Cajas fiscales</td></tr><tr><td>Renta del guano</td><td>Venta al exterior (desde 1841)</td><td>Compradores europeos</td><td>Financiamiento del Estado</td></tr>
+      </table>
+      <p>(a) ¿Qué fuente de ingreso se restauró en 1826? (0.5) (b) ¿Qué ingreso creció desde 1841? (0.5) (c) Explica por qué las aduanas se volvieron la fuente central de la recaudación. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Un año fiscal de la república temprana recauda 400 000 pesos de aduanas, 150 000 de contribución directa y 100 000 de contribución de indígenas. (a) Calcula el total recaudado. (1) (b) ¿Qué porcentaje representan las aduanas? (1) (c) ¿Qué revela esa proporción sobre la economía del Estado temprano? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Caso: el Estado nuevo debe decidir entre subir las contribuciones internas a una población ya agotada o apoyarse en las aduanas del comercio libre. Identifica el problema económico, evalúa las dos alternativas y entrega una conclusión razonada.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> Explica en dos pasos por qué el préstamo de 1822 comprometió los ingresos del futuro.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué el caudillismo es un problema económico además de un problema político?</p>    </div>
+    <table class="datos" id="pond-A">
+      <caption>Tabla de ponderación — Práctica A (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (deuda e ingresos públicos)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso (finanzas del Estado naciente)</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (endeudamiento público)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (inestabilidad y caudillismo)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica A</h3>
+    <table class="datos" id="sol-A">
+      <caption>Solucionario — Práctica A</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>A</td><td>La Independencia fue proclamada el 28 de julio de 1821 por San Martín.</td></tr><tr><td>2</td><td>C</td><td>Ayacucho consolidó la Independencia el 9 de diciembre de 1824.</td></tr><tr><td>3</td><td>B</td><td>El préstamo de Londres de 1822 fue la primera deuda externa del Perú.</td></tr><tr><td>4</td><td>B</td><td>Restaurar el tributo muestra que la caja del Estado nuevo seguía vacía.</td></tr><tr><td>5</td><td>C</td><td>Revoluciones y gastos militares desalientan la inversión y drenan la caja.</td></tr><tr><td>6</td><td>D</td><td>Castilla ordenó en 1849 la consolidación de la deuda interna.</td></tr><tr><td>7</td><td>D</td><td>El sol, moneda nacional de sistema decimal, se adoptó en 1863.</td></tr><tr><td>8</td><td>A</td><td>Piura declaró su independencia el 4 de enero de 1821.</td></tr><tr><td>9</td><td>V</td><td>Terminó el monopolio español: los puertos se abrieron al mundo.</td></tr><tr><td>10</td><td>F</td><td>Entró una fracción del monto y se comprometió todo. Corrección: el préstamo trasladó costos al futuro en lugar de resolverlos.</td></tr><tr><td>11</td><td>V</td><td>La renta del guano permitió a Castilla consolidar deudas y ordenar las finanzas.</td></tr><tr><td>12</td><td>F</td><td>Producían jabón de algarrobo y cueros. Corrección: la plata no era producto piurano de esa época.</td></tr><tr><td>13</td><td>Ayacucho</td><td>Victoria decisiva del 9 de diciembre de 1824.</td></tr><tr><td>14</td><td>contribución</td><td>El tributo colonial volvió con otro nombre ante la falta de ingresos.</td></tr><tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Préstamo de 1822 (A), Ayacucho (B), contribución directa (C), Castilla (D), Paita (E).</td></tr><tr><td>16</td><td>(a) la contribución de indígenas; (b) la renta del guano; (c) porque el comercio libre creció y las aduanas gravan cada operación</td><td>(a) La contribución de indígenas, restaurada en 1826. (b) La renta del guano desde 1841. (c) El comercio libre multiplicó las operaciones de importación y exportación; gravarlas produce ingresos regulares sin castigar de nuevo a la misma población.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) Total = 400 000 + 150 000 + 100 000 = 650 000 pesos. (b) 400 000 ÷ 650 000 ≈ 61.5 %. (c) El comercio exterior era la columna vertebral de la recaudación: el Estado temprano vivía de los puertos.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>Problema: llenar una caja vacía sin asfixiar a la población. Subir contribuciones: ingreso rápido, pero carga sobre base pobre y riesgo de descontento (el antecedente de 1826). Aduanas: ingresos que crecen con el comercio, menos dolorosos, aunque requieren puertos activos. Conclusión razonada: la vía sostenible apoya el ingreso en el comercio; el Estado combinó ambas y terminó necesitando una renta nueva (el guano).</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Primero: entró menos dinero del pactado (por ejemplo, un 60 %). Segundo: se comprometió devolver el monto completo más intereses; los ingresos de años siguientes quedaron hipotecados.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Cada revolución exige gastos imprevistos (tropas, armas) y genera inseguridad: sin estabilidad, nadie invierte, la producción no crece y la recaudación tampoco.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 04 de 3.º de secundaria: Economía peruana durante la Independencia y la República. Documento: práctica calificada A (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

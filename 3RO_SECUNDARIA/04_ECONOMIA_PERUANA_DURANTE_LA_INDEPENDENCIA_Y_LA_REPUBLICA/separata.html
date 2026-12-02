@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 04: Economía peruana durante la Independencia y la República — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 04 — Economía peruana durante la Independencia y la República (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 04: Economía peruana durante la Independencia y la República</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema anterior terminó con un Virreinato cansado: plata decreciente, tributos que la población ya no soportaba y un comercio de monopolio lleno de huecos. Este tema estudia la gran transición que siguió: la <strong>Independencia del Perú (1821-1824)</strong> y los primeros años de la <strong>República</strong>, cuando el país cambió de sistema económico —del monopolio a la libertad de comercio, del quinto real a las aduanas— pero descubrió que fundar un Estado es carísimo y que la caja fiscal nacía vacía.</p>
+    <p>Para el estudiante, este tema muestra dos lecciones económicas centrales: la <strong>Independencia política no es lo mismo que la riqueza económica</strong>, y toda decisión pública —hacer la guerra, pedir préstamos, crear impuestos— tiene un costo y un destino que se deben evaluar. Es también la puerta de entrada al ciclo del guano, que se estudiará en el tema 6.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar los costos económicos de la Independencia: minería agotada, gastos de guerra y una caja fiscal vacía.</li>
+      <li>Describir la primera deuda externa (1822), el desorden monetario y las contribuciones de la república temprana.</li>
+      <li>Relacionar el caudillismo con la debilidad fiscal y con la dificultad de invertir de forma estable.</li>
+      <li>Valorar los primeros pasos hacia la estabilidad (consolidación de la deuda, moneda nacional) y la huella de la Independencia en Piura.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 La crisis final del sistema colonial</h4>
+    <p>A comienzos del siglo XIX, el sistema económico colonial estaba en crisis. La plata de Potosí y Huancavelica, que había sostenido al imperio, declinaba por el agotamiento de las vetas; los tributos y repartos forzados habían generado rebeliones como la de Túpac Amaru II (1780); y el comercio europeo, desordenado por las guerras de Europa y el contrabando, ya no daba la abundancia de tiempos anteriores. La caja del Virreinato era la caja de un Estado en quiebra.</p>
+    <p>En esa situación llegó la Independencia. Las guerras por la emancipación —con campañas militares, bloqueos y gastos crecientes— consumieron los recursos que quedaban: cuando el Perú nació como república, heredó territorio, población y una <strong>caja fiscal vacía</strong>.</p>
+    <h4>3.2 La Independencia: costos económicos de fundar una república</h4>
+    <p>La Independencia del Perú fue <strong>proclamada el 28 de julio de 1821</strong> por José de San Martín y se consolidó con la <strong>batalla de Ayacucho, el 9 de diciembre de 1824</strong>. En el plano económico significó tres cambios de reglas: terminó el <strong>monopolio comercial</strong> español y los puertos se abrieron al comercio de cualquier nación; terminó el quinto real y el sistema tributario colonial se reordenó; y el nuevo Estado debía financiarse solo, sin la plata de las cajas reales de España.</p>
+    <p>Fundar la república costó dinero que el país no tenía. El 1822, ya como Estado, el Perú contrató en Londres su <strong>primera deuda externa</strong>: un préstamo por 1 200 000 libras esterlinas. Como ocurre con frecuencia con estos contratos, el dinero que entró a las cajas fue bastante menor que el pactado, pero la deuda se comprometió completa, con intereses: la república empezó su vida comprometiendo ingresos futuros. Este es el primer ejemplo peruano de una lección que este grado repite: <strong>el endeudamiento traslada costos al futuro</strong>.</p>
+    <h4>3.3 Moneda, impuestos y deuda en los primeros años republicanos</h4>
+    <p>El Estado nuevo necesitaba ingresos y no tenía minería fuerte. Recurrió entonces a <strong>aduanas</strong> (impuestos al comercio exterior, ahora libre y creciente) y a <strong>contribuciones</strong> directas sobre rentas y propiedades. La contradicción más notoria fue la <strong>contribución de indígenas</strong>: San Martín la abolió en 1821 con el argumento de eliminar el tributo colonial, pero la caja estaba tan vacía que en 1826, bajo Bolívar, se restauró con otro nombre. La población que había esperado una carga menor siguió pagando: la lógica fiscal sobrevivió al cambio político.</p>
+    <p>En la circulación había <strong>monedas de muchos orígenes</strong>: pesos coloniales, monedas republicanas recién acuñadas y piezas extranjeras que entraban con el comercio libre. Este desorden monetario dificultaba fijar precios, pagar sueldos y llevar cuentas. Solo en <strong>1863</strong> el Perú adoptó una moneda nacional clara, el <strong>sol</strong>, con sistema decimal: se necesitó más de cuatro décadas para ordenar el dinero.</p>
+    <h4>3.4 Caudillismo e inestabilidad económica</h4>
+    <p>Los primeros decenios republicanos vivieron el <strong>caudillismo</strong>: generosos en batallas y revoluciones, los caudillos militares se disputaban el poder con levantamientos casi permanentes. Para la economía, cada revolución era un drenaje: gastos militares imprevistos, compras de armas, pagos a tropas, y sobre todo <strong>inseguridad</strong>. Nadie invierte con confianza en un país donde el gobierno puede cambiar por la fuerza cada año; sin inversión estable no crece la producción ni la recaudación.</p>
+    <p>La inestabilidad también impidió construir instituciones fiscales sólidas: presupuestos que se cumplían a medias, deudas que se acumulaban y contribuciones que cambiaban de nombre. A mediados del siglo XIX, el país necesitaba con urgencia una renta grande y estable: la encontró, de manera inesperada, en el mar.</p>
+    <h4>3.5 Los primeros pasos hacia la estabilidad</h4>
+    <p>Entre finales de los 1840 y los 1860 el Perú tomó tres decisiones económicas de largo alcance, apoyadas en la nueva renta del guano que se estudiará en el tema 6. Primera: el presidente <strong>Ramón Castilla ordenó en 1849 la consolidación de la deuda interna</strong>, es decir, unificó y ordenó las deudas que el Estado tenía con sus propios acreedores. Segunda: en <strong>1854 decretó la abolición de la esclavitud</strong>, compensando a los dueños con bonos pagados con la renta guanera. Tercera: en <strong>1863 adoptó el sol</strong> como moneda nacional de sistema decimal.</p>
+    <p>Al mismo tiempo, la economía empezó a probar cultivos y productos de exportación que, junto al guano, alimentarían el modelo exportador: la <strong>cascarilla</strong> (la corteza andina que la farmacia europea demandaba), el <strong>algodón</strong> y el <strong>azúcar</strong> de la costa. La república temprana termina así con un país aún débil fiscalmente, pero ya conectado —como exportador de materias primas— con la economía mundial industrial que se estudia en el tema 5.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La caja del Estado naciente.</strong> Al terminar el Virreinato, la minería estaba agotada y la caja vacía; la guerra de la Independencia gastó recursos y dejó deudas; la República temprana buscó ingresos en las aduanas y las contribuciones, mientras el guano aparecía en el horizonte como la gran renta. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="320" viewBox="0 0 780 320" role="img" aria-label="La caja del Estado naciente">
+        <defs>
+          <marker id="m04a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="30" y="40" width="200" height="90" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="130" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">HERENCIA COLONIAL</text>
+        <text x="130" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">minería agotada · caja vacía</text>
+        <text x="130" y="102" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">tributos que la población no soportaba</text>
+        <line x1="230" y1="85" x2="298" y2="85" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m04a)"/>
+        <rect x="300" y="40" width="180" height="90" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="390" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#8a5a13">INDEPENDENCIA</text>
+        <text x="390" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">1821-1824 · gastos de guerra</text>
+        <text x="390" y="102" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">fin del monopolio comercial</text>
+        <line x1="480" y1="85" x2="548" y2="85" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m04a)"/>
+        <rect x="550" y="40" width="200" height="90" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="650" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">REPÚBLICA TEMPRANA</text>
+        <text x="650" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">deuda externa (1822) · aduanas</text>
+        <text x="650" y="102" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">contribuciones · caudillismo</text>
+        <line x1="650" y1="130" x2="650" y2="168" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m04a)"/>
+        <rect x="330" y="170" width="320" height="60" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="490" y="194" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">BUSCANDO NUEVA RENTA</text>
+        <text x="490" y="214" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">cascarilla, algodón, azúcar y, desde 1841, el guano</text>
+        <rect x="30" y="250" width="720" height="54" rx="8" fill="#ffffff" stroke="#4a5361" stroke-width="1.4"/>
+        <text x="390" y="272" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#4a5361">Piura: declaración de la independencia el 4 de enero de 1821 · hatos, jabonerías y Paita reactivado</text>
+        <text x="390" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#8b97a8">Esquema didáctico de estudio, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Los costos económicos de la Independencia</caption>
+<tr><th style="width:20%;">Aspecto</th><th style="width:44%;">Situación al terminar el Virreinato</th><th style="width:36%;">Consecuencia republicana</th></tr>
+      <tr><td>Minería</td><td>Plata decreciente por vetas agotadas y daños ambientales.</td><td>El Estado pierde su principal fuente histórica de ingresos.</td></tr>
+<tr><td>Comercio</td><td>Monopolio roto por las guerras y el contrabando.</td><td>Libertad de comercio: puertos abiertos a cualquier nación.</td></tr>
+<tr><td>Caja fiscal</td><td>Quiebra: tributos odiados y gastos de guerra.</td><td>Primer préstamo externo en Londres (1822) y contribuciones nuevas.</td></tr>
+<tr><td>Población</td><td>Cansada por tributos, mitas y repartos.</td><td>Esperaba menos carga; la contribución de indígenas volvió en 1826.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Cargas fiscales: del Virreinato a la república temprana</caption>
+<tr><th style="width:26%;">Carga fiscal</th><th style="width:32%;">Período</th><th style="width:42%;">Sobre qué recaía</th></tr>
+      <tr><td>Quinto real</td><td>Virreinato</td><td>La plata extraída (una quinta parte: 20 %).</td></tr>
+<tr><td>Tributo indígena</td><td>Virreinato</td><td>Pago anual de los hombres indígenas adultos, en dinero o especies.</td></tr>
+<tr><td>Contribución directa</td><td>República temprana</td><td>Rentas y propiedades declaradas por los propietarios.</td></tr>
+<tr><td>Contribución de indígenas</td><td>República (1826)</td><td>El antiguo tributo con otro nombre: señal de una caja vacía.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Virreinato y república temprana frente a frente</caption>
+<tr><th style="width:20%;">Criterio</th><th style="width:40%;">Virreinato</th><th style="width:40%;">República temprana</th></tr>
+      <tr><td>Meta económica</td><td>Extraer plata para la corona de España.</td><td>Sostener a un Estado nuevo y endeudado.</td></tr>
+<tr><td>Moneda</td><td>Peso de a ocho, estable y mundial.</td><td>Circulación de monedas de varios orígenes; sol desde 1863.</td></tr>
+<tr><td>Comercio</td><td>Monopolio de puertos autorizados.</td><td>Libertad de comercio y puertos abiertos.</td></tr>
+<tr><td>Fuente principal de ingresos</td><td>Minería (quinto real) y tributos.</td><td>Aduanas, contribuciones y, desde 1841, el guano.</td></tr>
+<tr><td>Estabilidad política</td><td>Administración centralizada.</td><td>Caudillismo y revoluciones casi constantes.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Piura en la Independencia y la república temprana</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:40%;">Qué ocurrió</th><th style="width:36%;">Huella económica</th></tr>
+      <tr><td>Independencia</td><td>Piura declaró su independencia el 4 de enero de 1821, antes de la proclamación de San Martín.</td><td>Una de las primeras decisiones políticas del país naciente.</td></tr>
+<tr><td>Puerto de Paita</td><td>Reactivado con la libertad de comercio.</td><td>Vuelta de la vida exportadora por el norte.</td></tr>
+<tr><td>Campo</td><td>Hatos de cabras y jabonerías de algarrobo.</td><td>Producción local para los mercados regionales.</td></tr>
+<tr><td>Valles</td><td>Algodón y cultivos de exportación en crecimiento.</td><td>Anticipo del ciclo algodonero del siglo XIX.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Línea de tiempo económica de la república temprana (esquema didáctico).</strong> Seis hitos que ordenan el tema: proclamación (1821), préstamo de Londres (1822), restauración de la contribución (1826), consolidación de la deuda interna (1849), abolición de la esclavitud (1854) y moneda nacional (1863). Esquema elaborado para la clase.</figcaption>
+      <svg width="780" height="330" viewBox="0 0 780 330" role="img" aria-label="Línea de tiempo económica 1821-1863">
+        <defs>
+          <marker id="m04b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <line x1="40" y1="170" x2="740" y2="170" stroke="#1f3a5f" stroke-width="2.2" marker-end="url(#m04b)"/>
+        <text x="742" y="186" text-anchor="end" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">tiempo</text>
+        <line x1="90" y1="170" x2="90" y2="120" stroke="#7a1e1e" stroke-width="1.8"/>
+        <rect x="30" y="70" width="120" height="50" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="90" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">1821</text>
+        <text x="90" y="108" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#20242c">proclamación</text>
+        <line x1="210" y1="170" x2="210" y2="220" stroke="#8a5a13" stroke-width="1.8"/>
+        <rect x="150" y="222" width="120" height="50" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="210" y="242" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">1822</text>
+        <text x="210" y="260" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#20242c">préstamo de Londres</text>
+        <line x1="330" y1="170" x2="330" y2="120" stroke="#7a1e1e" stroke-width="1.8"/>
+        <rect x="270" y="70" width="120" height="50" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="330" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">1826</text>
+        <text x="330" y="108" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#20242c">contribución restaurada</text>
+        <line x1="450" y1="170" x2="450" y2="220" stroke="#3c6e3c" stroke-width="1.8"/>
+        <rect x="390" y="222" width="120" height="50" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="450" y="242" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">1849</text>
+        <text x="450" y="260" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#20242c">consolidación de la deuda</text>
+        <line x1="570" y1="170" x2="570" y2="120" stroke="#3c6e3c" stroke-width="1.8"/>
+        <rect x="510" y="70" width="120" height="50" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="570" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">1854</text>
+        <text x="570" y="108" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#20242c">abolición de la esclavitud</text>
+        <line x1="690" y1="170" x2="690" y2="220" stroke="#1f3a5f" stroke-width="1.8"/>
+        <rect x="630" y="222" width="120" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="690" y="242" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">1863</text>
+        <text x="690" y="260" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" fill="#20242c">sol, moneda nacional</text>
+        <rect x="30" y="292" width="720" height="30" rx="6" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.4"/>
+        <text x="46" y="312" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#8a5a13">Piura: declaración de independencia, 4 de enero de 1821 — antes de la proclamación general.</text>
+        <text x="46" y="326" text-anchor="start" font-family="Segoe UI, Arial" font-size="9.5" fill="#8b97a8">Esquema didáctico de estudio; las fechas son referentes históricos de carácter general.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la figura muestra la secuencia del tema. La república heredó una caja vacía, la Independencia consumió recursos y cambió las reglas (monopolio → libertad), y el Estado nuevo buscó ingresos donde pudo: préstamos, aduanas y contribuciones. La salida estable llegó solo cuando apareció una renta grande y creciente —el guano— que permitió ordenar deudas, abolir la esclavitud y adoptar la moneda nacional.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>La investigación histórica peruana —Jorge Basadre a la cabeza, con Carlos Contreras y Marcos Cueto, y los estudios de Alfonso Quiroz sobre la deuda— describió la república temprana como un país con libertad política recién ganada y finanzas públicas recién nacidas: deudas heredadas y creadas, monedas mezcladas y contribuciones que volvían a la misma población. De ese diagnóstico se entiende el entusiasmo con que los historiadores explican el orden de Castilla y, a la vez, la advertencia permanente de la historiografía: no basta cambiar de gobierno si la estructura productiva sigue igual.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura fue protagonista temprana: <strong>el 4 de enero de 1821 declaró su independencia</strong>, meses antes de la proclamación de San Martín en Lima, en una de las primeras decisiones de ese tipo del país. Económicamente, la región vivía de su campo y su puerto: <strong>hatos de cabras</strong> que daban cueros, <strong>jabonerías</strong> que fabricaban jabón con algarrobo, y los <strong>valles</strong> que empezaban a sembrar algodón para los mercados que se abrían.</p>
+    <p>El puerto de Paita, que en el Virreinato había sido escala del Pacífico, recuperó vida con la libertad de comercio: barcos de varias naciones tocaban el norte. La lección local del tema es directa: la Independencia abrió las reglas, y regiones como Piura probaron fortuna con sus productos —cueros, jabón, algodón— en un mercado nacional e internacional que recién se formaba.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Calcular cuánto entró del préstamo de 1822</div>
+      <p>El contrato de 1822 pactó 1 200 000 libras esterlinas, pero en operaciones de este tipo el Estado llegó a recibir solo una fracción del monto. Calcula cuánto entró a las cajas si se recibió el 60 % del monto pactado y explica el problema económico.</p>
+      <ol class="procedimiento">
+        <li>Recibido = 60 % de 1 200 000 = 0.60 × 1 200 000 = 720 000 libras.</li>
+        <li>Comprometido = 1 200 000 libras completas, más intereses.</li>
+      </ol>
+      <p>Respuesta: La deuda se pagaba por el monto pactado aunque el dinero entrara parcialmente: el endeudamiento compromete ingresos futuros mayores a los recursos que realmente se reciben.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Clasificar cargas fiscales</div>
+      <p>Clasifica cada carga como colonial (C) o republicana temprana (R): (a) quinto real; (b) contribución directa; (c) tributo indígena; (d) contribución de indígenas de 1826.</p>
+      <ol class="procedimiento">
+        <li>(a) Quinto real: impuesto colonial sobre la plata.</li>
+        <li>(b) Contribución directa: impuesto republicano sobre rentas y propiedades.</li>
+        <li>(c) Tributo indígena: pago anual colonial.</li>
+        <li>(d) Contribución de indígenas: republican en su período, pero colonial en su origen y su carga.</li>
+      </ol>
+      <p>Respuesta: (a) C; (b) R; (c) C; (d) R (con origen colonial). Cambió el nombre del Estado, no siempre la carga sobre la población.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Comparar la moneda del Virreinato y la de la república</div>
+      <p>Explica dos diferencias entre la moneda del Virreinato y la circulación monetaria de la república temprana.</p>
+      <ol class="procedimiento">
+        <li>El Virreinato tenía una moneda fuerte y reconocida (peso de a ocho, acuñada en grandes cantidades).</li>
+        <li>La república temprana circulaba monedas mezcladas de varios orígenes; el orden llegó con el sol en 1863.</li>
+      </ol>
+      <p>Respuesta: Una moneda estable facilita precios, pagos y cuentas: el desorden monetario encarecía toda transacción.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Razonar: ¿de dónde sacará el dinero un Estado sin minería?</div>
+      <p>El Perú republicano no tenía minería fuerte, estaba endeudado y la población ya soportaba muchas contribuciones. Explica qué opciones fiscales tenía el Estado y cuál resultó ser la gran solución de mediados del siglo XIX.</p>
+      <ol class="procedimiento">
+        <li>Opciones: endeudarse afuera (traslada costos al futuro), cobrar aduanas al comercio libre, subir contribuciones internas (insostenible).</li>
+        <li>La gran solución fue una renta nueva y grande: la venta del guano de las islas al exterior desde 1841.</li>
+      </ol>
+      <p>Respuesta: Cuando la base productiva es débil, el Estado busca rentas externas: el guano financió el ordenamiento de Castilla, pero también inauguró la dependencia del modelo exportador.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La Independencia (1821-1824) cambió las reglas económicas —fin del monopolio, libertad de comercio— pero no trajo de inmediato riqueza fiscal: la caja nació vacía.</li>
+      <li>La primera deuda externa (1822, 1 200 000 libras) mostró el problema clásico del endeudamiento: compromete ingresos futuros.</li>
+      <li>El Estado nuevo se financió con aduanas y contribuciones; la contribución de indígenas, abolida en 1821, volvió en 1826.</li>
+      <li>El caudillismo drenó recursos e impidió inversiones estables: inestabilidad política es también un problema económico.</li>
+      <li>Con Castilla (consolidación de 1849, abolición de 1854) y el sol (1863) el país se ordenó, financiado ya por la renta del guano.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Independencia del Perú</td><td>Proclamación del 28 de julio de 1821; consolidada con la batalla de Ayacucho (9 de diciembre de 1824).</td></tr>
+<tr><td>Batalla de Ayacucho</td><td>Victoria decisiva de 1824 que consolidó la Independencia.</td></tr>
+<tr><td>Deuda externa</td><td>Dinero que el Estado debe a prestamistas de otros países; la primera fue el préstamo londinense de 1822.</td></tr>
+<tr><td>Libertad de comercio</td><td>Apertura de los puertos a comerciantes de cualquier nación después de la Independencia.</td></tr>
+<tr><td>Aduanas</td><td>Impuestos que se cobran al comercio exterior; ingreso central del Estado temprano.</td></tr>
+<tr><td>Contribución directa</td><td>Impuesto republicano sobre las rentas y propiedades declaradas.</td></tr>
+<tr><td>Contribución de indígenas</td><td>Antiguo tributo colonial restaurado en 1826 con otro nombre.</td></tr>
+<tr><td>Caudillismo</td><td>Etapa de caudillos militares y revoluciones constantes que drenó la caja fiscal.</td></tr>
+<tr><td>Desorden monetario</td><td>Circulación de monedas de varios orígenes durante la república temprana.</td></tr>
+<tr><td>Sol</td><td>Moneda nacional peruana adoptada en 1863 con sistema decimal.</td></tr>
+<tr><td>Ramón Castilla</td><td>Presidente que consolidó la deuda interna (1849) y abolió la esclavitud (1854).</td></tr>
+<tr><td>Consolidación de la deuda</td><td>Unificación y ordenamiento de las deudas del Estado (1849).</td></tr>
+<tr><td>Abolición de la esclavitud</td><td>Decreto de 1854; los dueños fueron compensados con bonos pagados con la renta del guano.</td></tr>
+<tr><td>Cascarilla</td><td>Corteza andina demandada por la farmacia europea; producto de exportación previo al gran auge del guano.</td></tr>
+<tr><td>Hato</td><td>Explotación de ganado menor, como las cabras de Piura.</td></tr>
+<tr><td>Jabonería</td><td>Taller que fabrica jabón; en Piura, con algarrobo.</td></tr>
+<tr><td>Paita</td><td>Puerto piurano reactivado con la libertad de comercio.</td></tr>
+<tr><td>Estado naciente</td><td>La república en sus primeros decenios: instituciones y finanzas en formación.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Basadre, J. (1968). <em>Historia de la República del Perú</em>. Lima. Referencia clásica de la vida económica y política republicana.</li>
+      <li>Contreras, C. y Cueto, M. (2000). <em>Historia del Perú contemporáneo</em>. Lima, Fondo Editorial PUCP. Panorama económico desde la Independencia.</li>
+      <li>Quiroz, A. W. (1987). <em>Historia de la deuda externa del Perú</em>. Lima. El préstamo de 1822 y sus consecuencias fiscales.</li>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos sobre deuda pública e impuestos.</li>
+      <li>Banco Central de Reserva del Perú. Material institucional sobre la historia monetaria del Perú (referencia general).</li>
+      <li>Biblioteca Nacional del Perú y Ministerio de Cultura. Material divulgativo sobre la Independencia del Perú (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 04 de 3.º de secundaria: Economía peruana durante la Independencia y la República. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

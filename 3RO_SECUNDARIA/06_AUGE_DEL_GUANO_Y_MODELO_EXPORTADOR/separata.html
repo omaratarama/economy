@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 06: Auge del guano y modelo exportador — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 06 — Auge del guano y modelo exportador (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Auge del guano y modelo exportador</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema anterior explicó quién demandaba las materias primas peruanas: las fábricas y los campos de una Europa industrializada. Este tema estudia el primero y más espectacular de esos ciclos: el <strong>auge del guano</strong> (1840-1870), cuando el excremento acumulado de las aves marinas se convirtió en la gran renta del Estado peruano y financió sus decisiones más importantes. Es también la lección más dura del modelo exportador: la renta que llega del mar sin esfuerzo productivo interno puede financiar mucho… y enseñar poco.</p>
+    <p>Para el estudiante, el guano es el ejemplo perfecto de los conceptos que este grado practica: <strong>renta natural, presupuesto público, deuda, diversificación</strong>. Lo que el Perú hizo con esa renta —y lo que dejó de hacer— explica en gran parte el desenlace del siglo XIX y ofrece lecciones directas para entender las rentas mineras del Perú actual.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar el circuito del guano: islas guaneras, exportación, demanda europea y renta fiscal.</li>
+      <li>Describir el modelo exportador primario y su característica central: vender materias primas sin transformar.</li>
+      <li>Evaluar qué financió y qué no financió la renta del guano (deudas, reformas, ferrocarriles, industria).</li>
+      <li>Valorar las lecciones del ciclo guanero y su huella en Piura (isla Foca, boom del algodón).</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 Una riqueza que venía del mar</h4>
+    <p>A lo largo de la costa peruana, millones de aves guaneras —que se alimentan de la anchoveta y otros peces del mar frío— depositan excremento que se acumula durante decenios en las islas. Con el clima seco del litoral, ese guano se guarda como un abono natural extraordinario: rico en nutrientes para la agricultura. Cuando la agricultura europea se intensificó y sus suelos pedían más abono, las islas peruanas —las <strong>Chincha</strong> frente a Pisco, los <strong>Lobos</strong>, y en el norte, frente a Paita, la isla <strong>Foca</strong>— se volvieron una mina de superficie.</p>
+    <p>La exportación comercial a gran escala comenzó hacia <strong>1841</strong>, con casas comerciales que gestionaron la carga y la venta en Europa a cambio de comisión (las <strong>consignatarias</strong>). El Perú no necesitaba transformar nada: se cargaba el abono directo de la isla. En pocos años, el guano se volvió el principal producto de exportación del país.</p>
+    <h4>3.2 La renta del guano en el presupuesto público</h4>
+    <p>El Estado cobraba por la venta al exterior una <strong>renta extraordinaria</strong>: en muchos años del auge, el guano aportó <strong>más de la mitad de los ingresos del presupuesto nacional</strong>. Nunca antes una renta tan grande había entrado a la caja pública peruana. La palabra clave para entenderlo es <strong>renta</strong>: un ingreso que fluye sin exigir una estructura productiva interna —fábricas, escuelas, técnicos— para existir.</p>
+    <p>Esa renta cambió la vida fiscal del país: sueldos que se pagaban, deudas que se refinanciaban, obras que se iniciaban. Pero tenía una sombra estructural: dependía del <strong>precio internacional</strong> y del <strong>agotamiento del recurso</strong>. Una renta volátil exige presupuesto prudente; lo que ocurrió fue, en gran parte, lo contrario.</p>
+    <h4>3.3 Qué financió la renta del guano</h4>
+    <p>La renta del guano hizo posibles decisiones históricas. El presidente <strong>Ramón Castilla</strong> ordenó en <strong>1849 la consolidación de la deuda interna</strong>, es decir, el ordenamiento de las deudas que el Estado arrastraba desde la Independencia; en <strong>1854 decretó la abolición de la esclavitud</strong>, compensando a los dueños con bonos pagados con la renta guanera; y en <strong>1857</strong> llegó la primera ley de convertibilidad del billete bancario. Los <strong>ferrocarriles</strong> empezaron con la línea <strong>Lima-Callao (1851)</strong>, la primera del Perú, y continuaron con las grandes líneas del sur construidas por Henry Meiggs en los años de mayor renta.</p>
+    <p>También se modernizó Lima y se sostuvo el aparato del Estado. Pero obsérvese el detalle: se financió <strong>gasto y ordenamiento</strong>, y muy poco <strong>desarrollo productivo</strong>. Nacieron pocas fábricas, pocos técnicos, poca transformación. La renta se consumió en presente; el país siguió sin estructura económica propia.</p>
+    <h4>3.4 Las sombras del modelo exportador</h4>
+    <p>El modelo tenía tres debilidades visibles. Primera: el <strong>monoproducto</strong>. Cuando una sola fuente domina el presupuesto, cualquier caída del precio o del recurso golpea todo el Estado a la vez. Segunda: la <strong>concentración</strong>. El circuito del guano benefició a comerciantes, consignatarias y grupos de Lima mucho más que al campesinado o a la economía regional. Tercera: la <strong>volatilidad</strong>. El guano competía con el salitre y, más adelante, con los abonos químicos; su recurso, además, no era infinito.</p>
+    <p>La historia confirmó las advertencias: en <strong>1864</strong> una escuadra española <strong>ocupó las islas Chincha</strong>, mostrando el valor estratégico del guano (el conflicto terminó con el combate del 2 de mayo de 1866 en el Callao); hacia fines de los años 1870 el guano declinaba, el Estado estaba endeudado y la dependencia se había trasladado al salitre de Tarapacá. El desenlace de esa cadena —la <strong>Guerra del Pacífico de 1879</strong>— cierra el ciclo y abre la historia del siglo XX peruano.</p>
+    <h4>3.5 El ciclo alternativo: algodón y azúcar, y la lección para hoy</h4>
+    <p>Mientras el guano brillaba, la costa peruana construía el segundo pilar del modelo exportador: el <strong>algodón</strong> y el <strong>azúcar</strong> de los grandes fundos. En <strong>Piura</strong>, el boom llegó con un golpe externo: la <strong>Guerra de Secesión de Estados Unidos (1861-1865)</strong> cortó el algodón del sur norteamericano, subió el precio mundial y disparó la siembra en los valles piuranos. Cuando la guerra terminó, el precio bajó: otra vez el ciclo volátil del producto primario.</p>
+    <p>La lección económica del ciclo guanero es la que los economistas repiten hoy con las rentas mineras: <strong>las rentas naturales no son desarrollo</strong>. Sirven si se ahorran en tiempos de auge, se invierten en infraestructura, educación y transformación, y se diversifica la economía antes de que el ciclo termine. El tema 10 de este grado (PBI y crecimiento) y el tema 13 (economía contemporánea) retomarán esta comparación con el Perú actual.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. El circuito del guano.</strong> Las aves guaneras acumulan el abono en las islas; contratistas y consignatarias lo cargan y lo venden en Europa; la renta entra al Estado peruano; el presupuesto la gasta en deudas, reformas, ferrocarriles y sueldos. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="320" viewBox="0 0 780 320" role="img" aria-label="Circuito del guano">
+        <defs>
+          <marker id="m06a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="30" y="40" width="180" height="80" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="120" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">ISLAS GUANERAS</text>
+        <text x="120" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Chincha · Lobos · Foca (Paita)</text>
+        <text x="120" y="102" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">aves que se alimentan del mar</text>
+        <line x1="210" y1="80" x2="288" y2="80" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m06a)"/>
+        <rect x="290" y="40" width="170" height="80" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="375" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#8a5a13">CARGA Y VENTA</text>
+        <text x="375" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">contratistas y consignatarias</text>
+        <text x="375" y="102" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">exportación desde 1841</text>
+        <line x1="460" y1="80" x2="528" y2="80" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m06a)"/>
+        <rect x="530" y="40" width="220" height="80" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="640" y="64" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">AGRICULTURA EUROPEA</text>
+        <text x="640" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">demanda de abono natural</text>
+        <text x="640" y="102" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">pagos al Perú</text>
+        <line x1="640" y1="120" x2="640" y2="158" stroke="#3c6e3c" stroke-width="2" marker-end="url(#m06a)"/>
+        <rect x="460" y="160" width="290" height="90" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="605" y="184" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">RENTA DEL ESTADO</text>
+        <text x="605" y="204" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">1. Consolidación de la deuda interna (1849)</text>
+        <text x="605" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">2. Abolición de la esclavitud con bonos (1854)</text>
+        <text x="605" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">3. Ferrocarriles (Lima-Callao, 1851) y sueldos</text>
+        <line x1="460" y1="205" x2="392" y2="205" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m06a)"/>
+        <rect x="180" y="160" width="210" height="90" rx="8" fill="#ffffff" stroke="#4a5361" stroke-width="1.4"/>
+        <text x="285" y="184" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#4a5361">Riesgos del modelo</text>
+        <text x="285" y="206" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">monoproducto · precios volátiles</text>
+        <text x="285" y="224" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">poca industria · deuda al final</text>
+        <line x1="180" y1="205" x2="112" y2="205" stroke="#8a5a13" stroke-width="2" marker-end="url(#m06a)"/>
+        <rect x="30" y="170" width="80" height="70" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="70" y="200" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#8a5a13">EL MAR</text>
+        <text x="70" y="218" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">renueva las aves</text>
+        <rect x="30" y="266" width="720" height="40" rx="8" fill="#ffffff" stroke="#4a5361" stroke-width="1.4"/>
+        <text x="390" y="291" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">En muchos años del auge, el guano aportó más de la mitad de los ingresos del Estado peruano. Esquema didáctico de estudio, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. El circuito del guano</caption>
+<tr><th style="width:26%;">Eslabón</th><th style="width:37%;">Actores</th><th style="width:37%;">Función económica</th></tr>
+      <tr><td>Islas guaneras</td><td>Aves marinas; islas Chincha, Lobos y Foca.</td><td>Fuente natural del abono exportado.</td></tr>
+<tr><td>Carga y contratos</td><td>Contratistas y consignatarias.</td><td>Gestionar carga y venta a cambio de comisión.</td></tr>
+<tr><td>Comprador</td><td>Agricultura europea.</td><td>Demanda que fija el precio del guano.</td></tr>
+<tr><td>Estado peruano</td><td>Ministerio y tesorería.</td><td>Recepta la renta y decide su destino.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Usos de la renta del guano</caption>
+<tr><th style="width:30%;">Uso</th><th style="width:12%;">Año</th><th style="width:30%;">Qué buscaba</th><th style="width:28%;">Resultado</th></tr>
+      <tr><td>Consolidación de la deuda interna</td><td>1849</td><td>Ordenar las deudas del Estado</td><td>Finanzas más claras</td></tr>
+<tr><td>Abolición de la esclavitud</td><td>1854</td><td>Terminar la esclavitud compensando a los dueños</td><td>Libertad legal con costo fiscal</td></tr>
+<tr><td>Ferrocarril Lima-Callao</td><td>1851</td><td>Abaratar el transporte</td><td>Primera línea ferroviaria del Perú</td></tr>
+<tr><td>Gasto corriente y deuda</td><td>años de auge</td><td>Sostener sueldos y compromisos</td><td>Poca industria; deuda al final del ciclo</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Renta natural frente a desarrollo productivo</caption>
+<tr><th style="width:24%;">Criterio</th><th style="width:38%;">Renta del guano</th><th style="width:38%;">Desarrollo productivo</th></tr>
+      <tr><td>Origen del ingreso</td><td>Recurso natural vendido sin transformar.</td><td>Producción organizada: industria, técnicas, servicios.</td></tr>
+<tr><td>Dependencia</td><td>Del precio internacional y del recurso.</td><td>De la capacidad interna (personas, instituciones).</td></tr>
+<tr><td>Duración</td><td>Ciclo: sube, auge y agotamiento.</td><td>Perdurable si se renueva con educación e inversión.</td></tr>
+<tr><td>Lección</td><td>Es una oportunidad, no una garantía.</td><td>Es el fin: usar la renta para construirla.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Piura en la era del guano</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:40%;">Qué ocurrió</th><th style="width:36%;">Huella económica</th></tr>
+      <tr><td>Islas guaneras</td><td>La isla Foca, frente a Paita, participó del circuito guanero del norte.</td><td>Renta de exportación en pequeña escala.</td></tr>
+<tr><td>Boom del algodón</td><td>La Guerra de Secesión (1861-1865) elevó el precio mundial.</td><td>Expansión de la siembra en los valles.</td></tr>
+<tr><td>Fin del boom</td><td>Terminada la guerra, el precio bajó.</td><td>Ciclo volátil del producto primario.</td></tr>
+<tr><td>Producción local</td><td>Sombreros de Catacaos y jabón de algarrobo.</td><td>Complementos artesanales del modelo exportador.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El presupuesto en dos años del ciclo (esquema didáctico).</strong> Barras comparadas con cifras de estudio: en el año de auge el guano aporta 3 000 de un total de 5 000 (60 %); en el año de caída aporta 1 200 de un total de 3 200 (37.5 %) y aparece el déficit. La misma renta, dos presupuestos: la lección de la volatilidad. Esquema elaborado para la clase.</figcaption>
+      <svg width="700" height="330" viewBox="0 0 700 330" role="img" aria-label="Presupuesto en dos años del ciclo">
+        <defs>
+          <marker id="m06b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="280" x2="655" y2="280" stroke="#20242c" stroke-width="1.6" marker-end="url(#m06b)"/>
+        <line x1="70" y1="280" x2="70" y2="60" stroke="#20242c" stroke-width="1.6" marker-end="url(#m06b)"/>
+        <text x="80" y="72" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">ingresos del Estado (cifras de estudio)</text>
+        <rect x="140" y="130" width="120" height="150" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="200" y="122" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">AUGE 5 000</text>
+        <rect x="140" y="130" width="120" height="90" fill="#cfe3cf" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="200" y="182" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#1f3a5f">guano 3 000 (60 %)</text>
+        <text x="200" y="260" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">otras rentas 2 000</text>
+        <rect x="420" y="176" width="120" height="104" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="480" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#7a1e1e">CAÍDA 3 200</text>
+        <rect x="420" y="240" width="120" height="40" fill="#f3d9d9" stroke="#7a1e1e" stroke-width="1.4"/>
+        <text x="480" y="266" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">guano 1 200 (37.5 %)</text>
+        <text x="480" y="222" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">otras rentas 2 000</text>
+        <line x1="260" y1="200" x2="420" y2="230" stroke="#8a5a13" stroke-width="1.6" stroke-dasharray="4,3"/>
+        <rect x="560" y="120" width="110" height="60" rx="6" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.5"/>
+        <text x="615" y="142" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">gasto fijo</text>
+        <text x="615" y="160" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#8a5a13">no baja igual</text>
+        <rect x="60" y="296" width="580" height="26" rx="6" fill="#ffffff" stroke="#4a5361" stroke-width="1.2"/>
+        <text x="76" y="314" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">Cuando la renta cae pero el gasto fijo no, aparece el déficit: por eso los auges exigen ahorrar.</text>
+        <text x="76" y="328" text-anchor="start" font-family="Segoe UI, Arial" font-size="9.5" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la figura muestra un circuito completo —recurso natural, comercio, renta pública y gasto— con su par de riesgos. El mar renueva a las aves, pero el guano acumulado en las islas es finito; la demanda europea fija el precio; el Estado recibe una renta enorme y decide su destino. El bloque de riesgos es la clave: monoproducto, volatilidad, poca industria. Donde el destino del gasto fue ordenamiento e infraestructura, quedaron instituciones y ferrocarriles; donde fue gasto corriente, quedó solo la deuda.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>La historiografía económica peruana estudió el guano como el laboratorio del modelo exportador: Heraclio Bonilla analizó el vínculo entre el guano y la burguesía comercial limeña; Paul Gootenberg examinó las ideas económicas de la «prosperidad falaz»; Jorge Basadre narró la era como el tránsito de la caótica república temprana al Estado rentista. La conclusión de esa investigación es la lección del tema: la renta del guano financió la fundación fiscal del Perú moderno y, al mismo tiempo, aplazó su transformación productiva.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura participó del ciclo guanero en dos frentes. El primero es marítimo: la <strong>isla Foca</strong>, frente a Paita, fue parte del circuito de islas guaneras del norte, con embarques de abono natural hacia los mercados externos; el puerto de Paita, ya reactivado por la libertad de comercio, tocó la bonanza del ciclo.</p>
+    <p>El segundo es agrícola: cuando la <strong>Guerra de Secesión de Estados Unidos (1861-1865)</strong> cortó el algodón sureño, el precio mundial subió y los valles piuranos expandieron su siembra para los mercados textiles; terminada la guerra, el precio cayó y el boom se apagó. La doble experiencia piurana —isla y valle— resume el tema: rentas que llegan del mercado mundial y se van con él. La diversificación (sombreros de Catacaos, jabonerías, ganadería) fue siempre el seguro local frente al ciclo.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Calcular el peso del guano en el presupuesto</div>
+      <p>En un año de auge, el Estado peruano recauda 5 000 000 de pesos en total y el guano aporta 3 000 000. Calcula el porcentaje del presupuesto que depende del guano y qué riesgo implica esa proporción.</p>
+      <ol class="procedimiento">
+        <li>Proporción = 3 000 000 ÷ 5 000 000 = 60 %.</li>
+        <li>Riesgo: si el precio o el recurso cae, más de la mitad del presupuesto se derrumba.</li>
+      </ol>
+      <p>Respuesta: Con el guano aportando la mayoría del ingreso, el Estado entero quedaba expuesto a la volatilidad de un solo producto.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Clasificar usos de la renta</div>
+      <p>Clasifica cada uso de la renta del guano como ordenamiento (O), inversión (I) o gasto corriente (G): (a) consolidación de la deuda interna de 1849; (b) ferrocarril Lima-Callao de 1851; (c) sueldos de la administración; (d) abolición de la esclavitud con bonos.</p>
+      <ol class="procedimiento">
+        <li>(a) Consolidación: ordenamiento fiscal.</li>
+        <li>(b) Ferrocarril: inversión en infraestructura.</li>
+        <li>(c) Sueldos: gasto corriente.</li>
+        <li>(d) Abolición: reformación social con costo fiscal (bonos).</li>
+      </ol>
+      <p>Respuesta: (a) O; (b) I; (c) G; (d) reforma social (bonos de compensación). El mismo peso de renta deja herencias distintas según su destino.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Comparar dos ciclos piuranos</div>
+      <p>La isla Foca aporta renta guanera y los valles siembran algodón en el boom de 1861-1865. Explica qué tienen en común ambas rentas y por qué ambas son volátiles.</p>
+      <ol class="procedimiento">
+        <li>Ambas vienen del mercado mundial: el abono europeo compra el guano y las textiles compran el algodón.</li>
+        <li>Ambas dependen de precios externos y de recursos finitos o estacionales; cuando cambia el mercado (abono químico, fin de la Guerra de Secesión), la renta cae.</li>
+      </ol>
+      <p>Respuesta: El destino de una renta externa se decide afuera: por eso la diversificación local es el seguro.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Razonar: renta no es desarrollo</div>
+      <p>El guano aportó más de la mitad del presupuesto por decenios. Explica por qué, aun así, se dice que «renta no es desarrollo», y qué debió hacer el Estado para convertir la renta en desarrollo.</p>
+      <ol class="procedimiento">
+        <li>La renta fluye sin estructura productiva interna: cuando el ciclo termina, lo único que queda es lo que se construyó con ella.</li>
+        <li>Debió ahorrar parte en el auge, invertir en educación, técnica e industria, y diversificar las exportaciones antes del agotamiento.</li>
+      </ol>
+      <p>Respuesta: El desarrollo se construye con capacidad interna; la renta es una oportunidad que se gasta o se transforma, según el destino que el Estado le dé.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>El guano —excremento de aves guaneras acumulado en las islas— se exportó comercialmente desde 1841 hacia la agricultura europea.</li>
+      <li>La renta del guano aportó en muchos años más de la mitad de los ingresos del Estado peruano.</li>
+      <li>Financió la consolidación de la deuda interna (1849), la abolición de la esclavitud con bonos (1854) y los primeros ferrocarriles (Lima-Callao, 1851).</li>
+      <li>Sus sombras: monoproducto, concentración de beneficios, volatilidad y poca industria; la ocupación española de las Chinchas (1864) mostró su valor estratégico.</li>
+      <li>En Piura, la isla Foca participó del circuito y el algodón tuvo su boom con la Guerra de Secesión (1861-1865): lección de ciclos que llegan y se van.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Guano</td><td>Excremento acumulado de las aves guaneras; abono natural exportado por el Perú desde 1841.</td></tr>
+<tr><td>Aves guaneras</td><td>Aves marinas que se alimentan del mar frío peruano y depositan el guano en las islas.</td></tr>
+<tr><td>Islas Chincha</td><td>Islas guaneras frente a Pisco; ocupadas por España en 1864.</td></tr>
+<tr><td>Isla Foca</td><td>Isla guanera frente a Paita, parte del circuito del norte.</td></tr>
+<tr><td>Auge del guano</td><td>Período (1840-1870) en que el guano fue la gran renta del Estado peruano.</td></tr>
+<tr><td>Renta</td><td>Ingreso que fluye de un recurso sin exigir estructura productiva interna.</td></tr>
+<tr><td>Modelo exportador primario</td><td>Vender materias primas sin transformar e importar manufacturas.</td></tr>
+<tr><td>Consignatarias</td><td>Casas comerciales que vendían el guano en el exterior a cambio de comisión.</td></tr>
+<tr><td>Presupuesto público</td><td>Plan de ingresos y gastos del Estado.</td></tr>
+<tr><td>Consolidación de la deuda</td><td>Ordenamiento y unificación de las deudas del Estado (1849).</td></tr>
+<tr><td>Abolición de la esclavitud</td><td>Decreto de 1854; los dueños fueron compensados con bonos.</td></tr>
+<tr><td>Bonos</td><td>Documentos de deuda que comprometen pagos futuros.</td></tr>
+<tr><td>Ferrocarril Lima-Callao</td><td>Primera línea ferroviaria del Perú, inaugurada en 1851.</td></tr>
+<tr><td>Monoproducto</td><td>Dependencia del presupuesto o de las exportaciones de un solo producto.</td></tr>
+<tr><td>Volatilidad</td><td>Variación fuerte e imprevisible de los precios o los ingresos.</td></tr>
+<tr><td>Salitre</td><td>Abono mineral competidor del guano; centro de la Guerra del Pacífico.</td></tr>
+<tr><td>Guerra de Secesión</td><td>Guerra civil de Estados Unidos (1861-1865); elevó el precio del algodón.</td></tr>
+<tr><td>Fondo de ahorro</td><td>Reserva de la renta de los auges para los tiempos de caída.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Bonilla, H. (1974). <em>El guano y el desarrollo histórico andino</em> / <em>Guano y burguesía en el Perú</em>. Lima. El ciclo guanero y sus beneficiarios.</li>
+      <li>Gootenberg, P. (1993). <em>Imagining Development: Economic Ideas in Peru's «Fictitious Prosperity» of Guano, 1840-1880</em>. University of California Press. Las ideas económicas de la era del guano.</li>
+      <li>Basadre, J. (1968). <em>Historia de la República del Perú</em>. Lima. Narración clásica de la era del guano y de Castilla.</li>
+      <li>Contreras, C. y Cueto, M. (2000). <em>Historia del Perú contemporáneo</em>. Lima, Fondo Editorial PUCP. Panorama del modelo exportador.</li>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos sobre rentas, presupuesto y volatilidad.</li>
+      <li>Banco Central de Reserva del Perú. Material institucional sobre la historia económica del Perú (referencia general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 3.º de secundaria: Auge del guano y modelo exportador. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

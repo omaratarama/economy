@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 01: Economía de las primeras civilizaciones — práctica calificada B (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 01 — Economía de las primeras civilizaciones (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada B (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada B (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 01: Economía de las primeras civilizaciones</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte4">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA B</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> Antes de la revolución agrícola, las sociedades obtenían su alimento:</p>
+      <ul class="alternativas">
+        <li>A) sembrando trigo y cebada.</li>
+        <li>B) recolectando, cazando y pescando.</li>
+        <li>C) comprándolo con monedas.</li>
+        <li>D) importándolo de otras civilizaciones.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> La irrigación permitió a las primeras civilizaciones:</p>
+      <ul class="alternativas">
+        <li>A) abandonar los ríos.</li>
+        <li>B) cobrar tributo en monedas.</li>
+        <li>C) dejar de almacenar alimentos.</li>
+        <li>D) cultivar en zonas áridas y de estación seca.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> En las primeras civilizaciones, los escribas y contadores:</p>
+      <ul class="alternativas">
+        <li>A) trabajaban el cobre y el oro.</li>
+        <li>B) transportaban sal a otras aldeas.</li>
+        <li>C) registraban granos, deudas y tributos.</li>
+        <li>D) regaban los canales.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> Una singularidad económica de Caral fue:</p>
+      <ul class="alternativas">
+        <li>A) levantar arquitectura monumental sin cerámica ni metales.</li>
+        <li>B) acuñar la primera moneda de América.</li>
+        <li>C) producir hierro para sus herramientas.</li>
+        <li>D) usar billetes de algodón.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> La estratificación social de las primeras civilizaciones se explica económicamente porque:</p>
+      <ul class="alternativas">
+        <li>A) todos tenían las mismas tierras.</li>
+        <li>B) no existía el tributo.</li>
+        <li>C) quienes dirigían y registraban el excedente concentraban poder y riqueza.</li>
+        <li>D) la escritura se prohibió a los agricultores.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> El grano en el antiguo Egipto funcionó casi como dinero porque:</p>
+      <ul class="alternativas">
+        <li>A) se regalaba a los extranjeros.</li>
+        <li>B) era el medio de pago del Estado para trabajadores y funcionarios.</li>
+        <li>C) era más pequeño que la moneda.</li>
+        <li>D) se exportaba a Mesopotamia.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> La cultura Vicús se desarrolló principalmente en:</p>
+      <ul class="alternativas">
+        <li>A) el norte de la actual región Piura.</li>
+        <li>B) el altiplano de Puno.</li>
+        <li>C) el valle de Ica.</li>
+        <li>D) la selva de Loreto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Un préstamo de semilla en una civilización antigua era:</p>
+      <ul class="alternativas">
+        <li>A) un regalo obligatorio del rey.</li>
+        <li>B) un impuesto sobre el consumo.</li>
+        <li>C) una obra pública.</li>
+        <li>D) una operación económica registrada en tablillas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "La división del trabajo mejora la calidad de los productos porque cada especialista gana destreza." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El excedente es la diferencia entre la producción total y el consumo más la semilla." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El Código de Hammurabi prohibió los préstamos de grano en Mesopotamia." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Vicús practicó el trueque entre el mar de Paita, los valles piuranos y la sierra de Ayabaca." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: La entrega obligatoria de parte de la cosecha al Estado o al templo se llama ____________________.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: La primera civilización se desarrolló en Mesopotamia, entre los ríos Tigris y ____________________.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona cada ocupación con su función económica. Cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Aldea agrícola ( )</td><td>A. Produce el alimento y el excedente.</td></tr><tr><td>2. Artesano ( )</td><td>B. Transforma materias primas en bienes.</td></tr><tr><td>3. Comerciante ( )</td><td>C. Transporta e intercambia productos.</td></tr><tr><td>4. Escriba ( )</td><td>D. Registra granos, deudas y tributos.</td></tr><tr><td>5. Autoridad del canal ( )</td><td>E. Organiza el riego y el trabajo colectivo.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla comparativa y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Civilización</th><th>Río base</th><th>Registro</th><th>Obra pública típica</th></tr>
+        <tr><td>Mesopotamia</td><td>Tigris y Éufrates</td><td>Tablillas cuneiformes</td><td>Canales y templos</td></tr><tr><td>Egipto</td><td>Nilo</td><td>Listas de escribas</td><td>Graneros y pirámides</td></tr><tr><td>Caral</td><td>Río Supe</td><td>Sin escritura</td><td>Pirámides y plazas</td></tr>
+      </table>
+      <p>(a) ¿Qué civilización usó la escritura cuneiforme? (0.5) (b) ¿Cuál no desarrolló escritura y qué alternativa usó para administrar? (0.5) (c) Explica una semejanza económica entre las tres. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Una aldea cosecha 2 000 unidades y consume 1 400 entre comida y semilla. (a) Calcula el excedente. (1) (b) Si con 200 unidades se mantiene a un artesano durante un año, ¿a cuántos artesanos puede alimentar? (1) (c) ¿Qué ocurriría si una sequía reduce la cosecha a 1 400 unidades? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Caso: el templo de una civilización antigua recibe 500 unidades de tributo y quiere decidir entre (1) almacenarlas para los años malos, (2) repartirlas entre artesanos o (3) financiar un nuevo canal. Identifica el problema económico, evalúa las tres alternativas y entrega una conclusión razonada.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> Explica por qué el trueque entre pisos productivos (mar, valle, sierra) aumentaba la variedad de alimentos disponibles.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué las primeras normas económicas (salarios, precios y deudas) aparecieron junto con las primeras ciudades?</p>    </div>
+    <table class="datos" id="pond-B">
+      <caption>Tabla de ponderación — Práctica B (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (cálculo del excedente)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (excedente y especialización)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (tributo y registro)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica B</h3>
+    <table class="datos" id="sol-B">
+      <caption>Solucionario — Práctica B</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>B</td><td>Recolectar, cazar y pescar era la forma de obtener alimentos antes de la agricultura.</td></tr><tr><td>2</td><td>D</td><td>La irrigación hizo posible cultivar donde la lluvia no alcanza: valles áridos y estaciones secas.</td></tr><tr><td>3</td><td>C</td><td>El escriba y el contador registraban granos, deudas y tributos: producían información para administrar.</td></tr><tr><td>4</td><td>A</td><td>Caral levantó pirámides y plazas sin cerámica ni metales; su base fue el algodón y el trueque.</td></tr><tr><td>5</td><td>C</td><td>La administración del excedente concentró poder y riqueza en los grupos que dirigían y registraban.</td></tr><tr><td>6</td><td>B</td><td>El grano era el medio de pago del Estado egipcio: pagaba trabajo con entregas de trigo, pan y cerveza.</td></tr><tr><td>7</td><td>A</td><td>Vicús floreció en el norte de Piura (zona de Chulucanas y valles del Piura y el Chira).</td></tr><tr><td>8</td><td>D</td><td>Los préstamos de semilla se registraban en tablillas; Hammurabi reguló sus condiciones.</td></tr><tr><td>9</td><td>V</td><td>La especialización gana destreza: quien repite una tarea la hace mejor y más rápido.</td></tr><tr><td>10</td><td>V</td><td>Excedente = producción − (consumo + semilla); es la base de la división del trabajo.</td></tr><tr><td>11</td><td>F</td><td>Hammurabi reguló los préstamos (intereses y condiciones), no los prohibió. Corrección: los normó y dio seguridad a las transacciones.</td></tr><tr><td>12</td><td>V</td><td>Vicús conectó mar, valle y sierra mediante el trueque.</td></tr><tr><td>13</td><td>tributo</td><td>El tributo es la entrega obligatoria de parte de la producción al Estado o al templo.</td></tr><tr><td>14</td><td>Éufrates</td><td>Mesopotamia nació entre el Tigris y el Éufrates, en el Creciente Fértil.</td></tr><tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Aldea agrícola (A), artesano (B), comerciante (C), escriba (D), autoridad del canal (E).</td></tr><tr><td>16</td><td>(a) Mesopotamia; (b) Caral; (c) todas combinaron río, agricultura y obra pública</td><td>(a) La escritura cuneiforme es mesopotámica. (b) Caral administró sin escritura, con reciprocidad y festines. (c) Las tres usaron ríos irrigados, generaron excedente y levantaron obras monumentales.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) Excedente = 2 000 − 1 400 = 600 unidades. (b) 600 ÷ 200 = 3 artesanos. (c) La cosecha igualaría al consumo: excedente cero; los artesanos deberían volver al campo y la aldea perdería su especialización.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>Problema: el excedente es único y los usos compiten. Almacenar protege contra sequías pero frena la artesanía; repartir activa la producción artesanal pero deja sin reserva; el canal aumenta la futura cosecha pero requiere trabajo ahora. Conclusión razonada: la mezcla más prudente combina reserva mínima, pago a artesanos del canal y obra pública, porque equilibra presente y futuro. Se admite cualquier combinación bien justificada.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Cada piso productivo ofrece lo que los otros no tienen: pescado y sal del mar, maíz y algodón del valle, carne y lana de la sierra. El trueque en cadena hace circular esos bienes y la dieta de cada zona se vuelve más variada y segura.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Porque la ciudad concentra intercambios, tributos y préstamos entre desconocidos: sin normas fijas, cada precio y cada deuda se vuelven disputa. Las normas estabilizan expectativas y reducen conflictos, lo que permite que la economía urbana funcione.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 01 de 3.º de secundaria: Economía de las primeras civilizaciones. Documento: práctica calificada B (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

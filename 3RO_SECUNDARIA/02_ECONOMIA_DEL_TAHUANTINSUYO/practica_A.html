@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 02: Economía del Tahuantinsuyo — práctica calificada A (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 02 — Economía del Tahuantinsuyo (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada A (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada A (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 02: Economía del Tahuantinsuyo</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte3">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA A</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El ayllu era:</p>
+      <ul class="alternativas">
+        <li>A) una moneda de cobre.</li>
+        <li>B) la comunidad de familias con tierras y antepasado comunes.</li>
+        <li>C) un almacén estatal.</li>
+        <li>D) un corredor de mensajes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El ayni se caracteriza porque:</p>
+      <ul class="alternativas">
+        <li>A) el Estado paga un salario.</li>
+        <li>B) se paga con monedas de plata.</li>
+        <li>C) la ayuda entre familias se devuelve en la misma forma.</li>
+        <li>D) solo trabajan los curacas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> La mita incaica era:</p>
+      <ul class="alternativas">
+        <li>A) un turno rotativo de trabajo al servicio del Estado.</li>
+        <li>B) un impuesto en moneda.</li>
+        <li>C) una fiesta religiosa.</li>
+        <li>D) un mercado de trueque.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> Los qullqas eran:</p>
+      <ul class="alternativas">
+        <li>A) terrazas de cultivo.</li>
+        <li>B) almacenes estatales de alimentos y bienes.</li>
+        <li>C) cuerdas con nudos.</li>
+        <li>D) corredores de relevo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> El «archipiélago vertical» significó que un ayllu:</p>
+      <ul class="alternativas">
+        <li>A) compraba productos en mercados lejanos.</li>
+        <li>B) vivía solo en la costa.</li>
+        <li>C) se dividía en cuatro suyos.</li>
+        <li>D) explotaba varios pisos ecológicos a la vez.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> El quipu servía para:</p>
+      <ul class="alternativas">
+        <li>A) tejer tocados ceremoniales.</li>
+        <li>B) pintar las pirámides.</li>
+        <li>C) registrar censos, rebaños, almacenes y tributos.</li>
+        <li>D) acumular monedas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> En los años de mala cosecha, la política económica del Estado inca era:</p>
+      <ul class="alternativas">
+        <li>A) cobrar más tributo.</li>
+        <li>B) dejar sin apoyo a los ayllus.</li>
+        <li>C) vender reservas a otros imperios.</li>
+        <li>D) abrir los qullqas y redistribuir alimentos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> El Qhapaq Ñan, declarado Patrimonio Mundial en 2014, es:</p>
+      <ul class="alternativas">
+        <li>A) una red vial andina de más de 30 000 kilómetros.</li>
+        <li>B) un río navegable de la selva.</li>
+        <li>C) un templo del Cusco.</li>
+        <li>D) una moneda antigua.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "La minka es el trabajo comunal para un beneficio de todos." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "En el Tahuantinsuyo circulaban monedas de oro como medio de pago." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "Los chasquis transmitían mensajes y quipus por relevos a lo largo del Qhapaq Ñan." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "El mitmac trasladaba familias enteras para poblar y producir en nuevos territorios." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: El trabajo comunal para limpiar un canal de riego del ayllu se llama ____________________.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: El registro contable del Estado inca se hacía con ____________________, cuerdas con nudos.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Ayni ( )</td><td>A. Ayuda recíproca entre familias que se devuelve.</td></tr><tr><td>2. Minka ( )</td><td>B. Trabajo comunal para beneficio de todos.</td></tr><tr><td>3. Mita ( )</td><td>C. Turno rotativo al servicio del Estado.</td></tr><tr><td>4. Qullqa ( )</td><td>D. Almacén estatal de alimentos.</td></tr><tr><td>5. Tambo ( )</td><td>E. Depósito y alojamiento a un día de marcha.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla de producción por piso ecológico de un ayllu y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Piso ecológico</th><th>Producto</th><th>Unidades</th><th>Destino</th></tr>
+        <tr><td>Costa</td><td>Pescado seco</td><td>300</td><td>Consumo y qullqa</td></tr><tr><td>Quechua</td><td>Maíz</td><td>500</td><td>Consumo, qullqa y fiestas</td></tr><tr><td>Suni</td><td>Papa</td><td>400</td><td>Consumo y qullqa</td></tr><tr><td>Puna</td><td>Lana de alpaca</td><td>120</td><td>Tejidos y trueque</td></tr>
+      </table>
+      <p>(a) ¿Qué piso aporta la lana para los tejidos estatales? (0.5) (b) ¿Cuántas unidades de alimentos produce el ayllu? (0.5) (c) ¿Por qué el ayllu con cuatro pisos resiste mejor una helada? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Un qullqa recibe 500 unidades y entrega 140 al ejército, 90 a los trabajadores de la mita y 70 a familias afectadas por heladas. (a) Calcula las entregas totales. (1) (b) Calcula la reserva que queda. (1) (c) ¿Para qué servirá esa reserva según la lógica de la redistribución? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Caso: un ayllu de la sierra piurana debe decidir entre enviar su mita a un tambo del Qhapaq Ñan o usarla para ampliar sus andenes. Identifica el problema económico, evalúa las dos alternativas y entrega una conclusión razonada.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> Explica por qué el Tahuantinsuyo podía coordinar su economía sin moneda ni mercados.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Qué función económica cumplen hoy la boleta y la estadística oficial, parecida a la del quipu incaico?</p>    </div>
+    <table class="datos" id="pond-A">
+      <caption>Tabla de ponderación — Práctica A (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (organización del trabajo andino)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (reciprocidad y redistribución)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (registro en quipus)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica A</h3>
+    <table class="datos" id="sol-A">
+      <caption>Solucionario — Práctica A</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>B</td><td>El ayllu es la comunidad de familias con antepasado y tierras comunes: la célula de la economía andina.</td></tr><tr><td>2</td><td>C</td><td>El ayni es la reciprocidad entre familias: la ayuda se devuelve en la misma forma.</td></tr><tr><td>3</td><td>A</td><td>La mita es el turno rotativo de trabajo para el Estado, alimentado y vestido por este.</td></tr><tr><td>4</td><td>B</td><td>Los qullqas son almacenes estatales desde los que se redistribuye la producción.</td></tr><tr><td>5</td><td>D</td><td>El archipiélago vertical explota varios pisos ecológicos a la vez desde el mismo ayllu (Murra).</td></tr><tr><td>6</td><td>C</td><td>El quipu es el registro contable andino: censos, rebaños, inventarios y tributos.</td></tr><tr><td>7</td><td>D</td><td>Abrir los qullqas en los años malos era la política económica contra el hambre.</td></tr><tr><td>8</td><td>A</td><td>El Qhapaq Ñan es la red vial andina de más de 30 000 kilómetros, Patrimonio Mundial de la Unesco (2014).</td></tr><tr><td>9</td><td>V</td><td>La minka reúne al ayllu para obras de beneficio común: canales, caminos, casas.</td></tr><tr><td>10</td><td>F</td><td>No existía moneda. Corrección: el intercambio se regulaba por reciprocidad, redistribución y tributo en trabajo.</td></tr><tr><td>11</td><td>V</td><td>Los chasquis eran corredores de relevo: movían mensajes de memoria y quipus por el camino.</td></tr><tr><td>12</td><td>V</td><td>El mitmac poblaba y reforzaba la producción de nuevos territorios.</td></tr><tr><td>13</td><td>minka</td><td>La minka es el trabajo comunal para un beneficio de todos.</td></tr><tr><td>14</td><td>quipus</td><td>Los quipus registraban la información económica del Estado inca.</td></tr><tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Ayni (A), minka (B), mita (C), qullqa (D), tambo (E). Cada letra se usa una sola vez.</td></tr><tr><td>16</td><td>(a) la puna; (b) 1 200 unidades; (c) porque la diversidad de pisos distribuye el riesgo</td><td>(a) La lana de alpaca (120) sale de la puna. (b) 300 + 500 + 400 = 1 200 unidades. (c) Si un piso falla, los otros sostienen al ayllu; el archipiélago vertical es una forma de seguro.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) 140 + 90 + 70 = 300 unidades entregadas. (b) Reserva: 500 − 300 = 200 unidades. (c) Proteger en el siguiente año malo, sostener nuevos turnos de la mita y financiar fiestas y reciprocidades.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>Problema: el turno de trabajo es único y sus usos compiten. Enviar la mita al tambo conecta al ayllu con la red imperial y cumple la obligación estatal; ampliar los andenes aumenta la producción futura del propio ayllu. Conclusión razonada: se admite cualquiera de las dos bien justificada, o una combinación si se propone repartir turnos, siempre que se explique el costo de oportunidad elegido.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Porque las instituciones no monetarias cumplían las funciones del dinero: la reciprocidad fijaba qué se debe devolver, la redistribución acumulaba y repartía desde los qullqas, y los quipus registraban todo; el orden comunitario sustituía al precio.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Ambos producen la información que permite administrar: la boleta registra ventas y tributos, la estadística mide la economía; el quipu registraba censos, almacenes y tributos del Estado inca. Sin registro no hay administración ni planificación.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 02 de 3.º de secundaria: Economía del Tahuantinsuyo. Documento: práctica calificada A (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

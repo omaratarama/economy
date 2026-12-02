@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 03: Economía durante el Virreinato — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 03 — Economía durante el Virreinato (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 03: Economía durante el Virreinato</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 03: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Qué haría un país si su riqueza principal fuera una montaña de plata?"<br>☐ Conectar: del Tahuantinsuyo sin moneda al Virreinato con plata, impuestos y puertos.<br>☐ Anunciar el tema: minería, trabajo obligatorio, monopolio y sistema fiscal.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Potosí y Huancavelica: plata y mercurio como una sola máquina económica.<br>☐ Quinto real en la pizarra con la Figura 2: 20 % sobre la plata.<br>☐ Peso de a ocho: la primera moneda global.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Encomienda, mita minera, hacienda y obraje: tabla comparativa en la pizarra.<br>☐ Diferencia entre mita incaica y mita minera colonial (advertencia explícita).<br>☐ Ejercicio rápido: clasificar cuatro situaciones de trabajo colonial.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Dibujar las rutas del monopolio: Sevilla-Portobelo-Lima-Potosí y galeón de Manila.<br>☐ Impuestos coloniales: tributo, alcabala, diezmo y estancos.<br>☐ Contrabando como respuesta de mercado al monopolio.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Reformas borbónicas: comercio libre 1778, intendencias 1784, repartos y Túpac Amaru II 1780.<br>☐ Piura: San Miguel 1532, encomiendas, Paita y Drake 1578, tabaco y estanco.<br>☐ Resolver dudas sobre cálculos de porcentajes (quinto, alcabala).</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: la economía del Virreinato.</strong> Plata, trabajo obligatorio, monopolio y sistema fiscal forman el circuito de extracción colonial; Piura aparece como puerta norte del nuevo orden. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="400" viewBox="0 0 780 400" role="img" aria-label="Mapa conceptual del tema">
+        <defs>
+          <marker id="m33c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="250" y="14" width="280" height="44" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="36" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">VIRREINATO DEL PERÚ</text>
+        <text x="390" y="50" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">1542-1824 · economía de extracción</text>
+        <line x1="390" y1="58" x2="390" y2="92" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m33c)"/>
+        <rect x="250" y="94" width="280" height="44" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="390" y="116" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#7a1e1e">PLATA: POTOSÍ Y HUANCAVELICA</text>
+        <text x="390" y="130" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">quinto real 20 % · peso de a ocho</text>
+        <line x1="250" y1="138" x2="170" y2="176" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m33c)"/>
+        <line x1="530" y1="138" x2="610" y2="176" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m33c)"/>
+        <rect x="40" y="178" width="300" height="120" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="190" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#8a5a13">TRABAJO Y CAMPO</text>
+        <text x="190" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">1. Encomienda: tributo y trabajo</text>
+        <text x="190" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">2. Mita minera: turnos obligatorios</text>
+        <text x="190" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">3. Hacienda y obrajes</text>
+        <text x="190" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#8a5a13">trabajo obligatorio sostiene la extracción</text>
+        <rect x="440" y="178" width="300" height="120" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="590" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">COMERCIO Y FISCALIDAD</text>
+        <text x="590" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">1. Monopolio: Sevilla-Portobelo-Lima</text>
+        <text x="590" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">2. Galeón de Manila hacia Asia</text>
+        <text x="590" y="256" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">3. Impuestos: tributo, alcabala, diezmo</text>
+        <text x="590" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">monopolio alto → contrabando</text>
+        <line x1="190" y1="298" x2="330" y2="338" stroke="#8a5a13" stroke-width="1.6" marker-end="url(#m33c)"/>
+        <line x1="590" y1="298" x2="450" y2="338" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#m33c)"/>
+        <rect x="220" y="340" width="340" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="360" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">CRISIS Y REFORMAS</text>
+        <text x="390" y="376" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">comercio libre 1778 · intendencias 1784 · Túpac Amaru II 1780</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: partir de la caja central (plata) y abrir hacia trabajo y comercio, preguntando en cada nivel quién gana y quién paga. Encerrar «mismo nombre, lógica opuesta: mita incaica frente a mita minera» en un recuadro doble: es la confusión más frecuente del tema.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El quinto real, dibujado paso a paso.</strong> Cómo dibujarlo en la pizarra: (1) barra total de plata producida en el mes; (2) marcar la quinta parte con color (20 %) y rotularla «quinto real → rey de España»; (3) rotular el resto «costos, salarios y comercio interno»; (4) repetir con otra cifra para practicar el porcentaje. Esquema didáctico con cifras de estudio.</figcaption>
+      <svg width="700" height="340" viewBox="0 0 700 340" role="img" aria-label="Quinto real para la pizarra">
+        <defs>
+          <marker id="m33d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="290" x2="655" y2="290" stroke="#20242c" stroke-width="1.6" marker-end="url(#m33d)"/>
+        <line x1="70" y1="290" x2="70" y2="50" stroke="#20242c" stroke-width="1.6" marker-end="url(#m33d)"/>
+        <text x="86" y="62" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">paso 1: barra total de plata (ejemplo: 800 pesos)</text>
+        <rect x="150" y="110" width="200" height="180" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <rect x="350" y="226" width="120" height="64" fill="#cfe3cf" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="410" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">paso 2: 20 % = quinto real (160)</text>
+        <text x="410" y="262" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">160</text>
+        <text x="250" y="270" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#1f3a5f">paso 3: resto = 640 (costos y comercio)</text>
+        <rect x="520" y="110" width="110" height="180" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.4" stroke-dasharray="4,3"/>
+        <text x="575" y="100" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#7a1e1e">paso 4: practicar con 1 500</text>
+        <text x="575" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#7a1e1e">quinto = 300</text>
+        <rect x="60" y="268" width="580" height="30" rx="6" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.4"/>
+        <text x="76" y="288" text-anchor="start" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">Leer en voz alta: «el quinto real es un impuesto porcentual: el mismo que hoy se aplica sobre la renta o las ventas».</text>
+        <text x="80" y="326" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que calcule el quinto de 800 antes de dibujar la partición, y luego repetir con 1 500 y con 2 400. Cerrar preguntando qué impuesto actual funciona igual (un porcentaje sobre una base declarada).</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Trabajo colonial (versión corta)</caption>
+<tr><th style="width:40%;">Institución</th><th style="width:60%;">En qué consistía</th></tr>
+      <tr><td>Encomienda</td><td>Tributo y trabajo de poblaciones asignadas</td></tr>
+<tr><td>Mita minera</td><td>Turno anual obligatorio en Potosí y Huancavelica</td></tr>
+<tr><td>Hacienda</td><td>Explotación agrícola-ganadera privada</td></tr>
+<tr><td>Obraje</td><td>Taller textil con trabajo forzado</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Impuestos coloniales (versión corta)</caption>
+<tr><th style="width:30%;">Impuesto</th><th style="width:45%;">Sobre qué</th><th style="width:25%;">Porcentaje</th></tr>
+      <tr><td>Quinto real</td><td>Plata extraída</td><td>20 %</td></tr>
+<tr><td>Diezmo</td><td>Cosechas</td><td>10 %</td></tr>
+<tr><td>Alcabala</td><td>Ventas</td><td>porcentaje sobre la venta</td></tr>
+<tr><td>Tributo indígena</td><td>Pago anual</td><td>monto fijado por ley</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Rutas del comercio (versión corta)</caption>
+<tr><th style="width:40%;">Ruta</th><th style="width:60%;">Ejes</th></tr>
+      <tr><td>Atlántica</td><td>Sevilla - Portobelo - Lima</td></tr>
+<tr><td>Transpacífica</td><td>Acapulco - Manila (galeón)</td></tr>
+<tr><td>Interna</td><td>Lima - Potosí (plata y víveres)</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. Piura colonial (versión corta)</caption>
+<tr><th style="width:40%;">Aspecto</th><th style="width:60%;">Dato de estudio</th></tr>
+      <tr><td>Fundación</td><td>San Miguel de Piura, 1532 (primera del Perú)</td></tr>
+<tr><td>Puerto</td><td>Paita: escala del Pacífico; Drake 1578</td></tr>
+<tr><td>Producción</td><td>Algodón y tabaco en los valles</td></tr>
+<tr><td>Fiscalidad</td><td>Tributo, alcabala y estanco del tabaco</td></tr>
+    </table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir la mita incaica con la mita minera colonial: mismo nombre, lógica opuesta.</li>
+      <li>☐ Creer que el quinto real era el salario del minero: era el impuesto del 20 % para la corona.</li>
+      <li>☐ Ubicar Potosí fuera del sistema económico del Virreinato del Perú hasta 1776.</li>
+      <li>☐ Pensar que el monopolio evitaba el contrabando: lo incentivaba por los precios altos.</li>
+      <li>☐ Olvidar que San Miguel de Piura fue la primera ciudad española del Perú (1532).</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué funciones del impuesto moderno ya cumplía el quinto real colonial?</li>
+      <li>☐ ¿Por qué el contrabando es la respuesta económica esperada frente a un monopolio?</li>
+      <li>☐ ¿Qué cambió en la vida económica andina cuando el tributo pasó de trabajo a dinero?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Explicar la relación entre Potosí, Huancavelica y el quinto real.</li>
+      <li>☐ Distinguir encomienda, mita minera, hacienda y obraje con ejemplos.</li>
+      <li>☐ Describir el monopolio comercial y el papel del contrabando.</li>
+      <li>☐ Calcular porcentajes de quinto real y alcabala con cifras dadas.</li>
+      <li>☐ Ubicar la huella virreinal de Piura (San Miguel 1532, Paita, tabaco).</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 03 de 3.º de secundaria: Economía durante el Virreinato. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

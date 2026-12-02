@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 01: Economía de las primeras civilizaciones — cuestionario de estudio, con solucionario del docente</title>
+<!--
+  ================================================================================
+  TEMA 01 — Economía de las primeras civilizaciones (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: cuestionario de estudio, con solucionario del docente
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Cuestionario de estudio del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 01: Economía de las primeras civilizaciones</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte" id="parte2">
+    <h2 class="parte-titulo">CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la zona docente de este mismo archivo.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B y C), aplicación (bloques C y D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> La revolución agrícola consistió en:</p>
+      <ul class="alternativas">
+        <li>A) cazar animales más grandes.</li>
+        <li>B) construir ciudades amuralladas.</li>
+        <li>C) inventar el dinero metálico.</li>
+        <li>D) sembrar y domesticar plantas y animales en lugar de recolectarlos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> El excedente económico es:</p>
+      <ul class="alternativas">
+        <li>A) el alimento que sobra después del consumo y de la semilla.</li>
+        <li>B) el impuesto que se paga al Estado.</li>
+        <li>C) el trueque entre dos aldeas.</li>
+        <li>D) el registro del grano en tablillas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> La división del trabajo surgió porque:</p>
+      <ul class="alternativas">
+        <li>A) los ríos dividían los territorios.</li>
+        <li>B) el excedente permitía alimentar a personas que dejaban de cultivar.</li>
+        <li>C) los Estados prohibieron la recolección.</li>
+        <li>D) el grano era difícil de almacenar.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> La primera civilización mesopotámica se desarrolló entre los ríos:</p>
+      <ul class="alternativas">
+        <li>A) Nilo y Jordán.</li>
+        <li>B) Indo y Ganges.</li>
+        <li>C) Tigris y Éufrates.</li>
+        <li>D) Amarillo y Azul.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> Las tablillas cuneiformes más antiguas registraban principalmente:</p>
+      <ul class="alternativas">
+        <li>A) poemas y canciones.</li>
+        <li>B) granos, animales, deudas y pagos.</li>
+        <li>C) mapas de constelaciones.</li>
+        <li>D) leyendas de reyes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> En el antiguo Egipto, los trabajadores de las grandes obras eran pagados principalmente con:</p>
+      <ul class="alternativas">
+        <li>A) monedas de plata.</li>
+        <li>B) tierras de cultivo.</li>
+        <li>C) entregas de grano, pan y cerveza.</li>
+        <li>D) permisos de pesca.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> Caral, la ciudad más antigua de América, se ubica en:</p>
+      <ul class="alternativas">
+        <li>A) el valle de Supe, costa central del Perú.</li>
+        <li>B) el valle del Vilcanota, Cusco.</li>
+        <li>C) el desierto de Sechura, Piura.</li>
+        <li>D) la meseta del Collao, Puno.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> Una singularidad económica de Caral fue:</p>
+      <ul class="alternativas">
+        <li>A) acuñar las primeras monedas de América.</li>
+        <li>B) producir hierro para sus herramientas.</li>
+        <li>C) acumular oro y plata a gran escala.</li>
+        <li>D) levantar arquitectura monumental sin cerámica ni metales.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> El tributo en las primeras civilizaciones era:</p>
+      <ul class="alternativas">
+        <li>A) un préstamo entre templos.</li>
+        <li>B) una entrega obligatoria de parte de la producción al Estado o al templo.</li>
+        <li>C) un premio a los mejores agricultores.</li>
+        <li>D) el salario de los escribas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> El Código de Hammurabi es importante para la historia económica porque:</p>
+      <ul class="alternativas">
+        <li>A) prohibió el comercio a distancia.</li>
+        <li>B) abolió el tributo en Mesopotamia.</li>
+        <li>C) fijó salarios y reguló préstamos y pagos.</li>
+        <li>D) inventó la moneda de cobre.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> La irrigación fue decisiva en las primeras civilizaciones porque:</p>
+      <ul class="alternativas">
+        <li>A) permitía viajar por los ríos más rápido.</li>
+        <li>B) evitaba todas las sequías de la historia.</li>
+        <li>C) servía para defender las ciudades.</li>
+        <li>D) hacía posible la agricultura en zonas áridas y de estación seca.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> En la cultura Vicús (Piura prehispánica), la cerámica y los adornos metálicos demuestran:</p>
+      <ul class="alternativas">
+        <li>A) que existió dinero metálico en circulación.</li>
+        <li>B) la ausencia total de agricultura.</li>
+        <li>C) especialización artesanal y metalurgia.</li>
+        <li>D) que Vicús fue una colonia egipcia.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> La estratificación social en las primeras civilizaciones se relaciona con la economía porque:</p>
+      <ul class="alternativas">
+        <li>A) todos los niveles tenían las mismas tierras.</li>
+        <li>B) quienes dirigían y registraban el excedente concentraban poder y riqueza.</li>
+        <li>C) los agricultores eran siempre la minoría rica.</li>
+        <li>D) la escritura se prohibió a los artesanos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> El registro contable (tablillas, listas, quipus) es el antecedente directo de:</p>
+      <ul class="alternativas">
+        <li>A) la boleta y el libro de ventas actuales.</li>
+        <li>B) la moneda electrónica.</li>
+        <li>C) las fábricas modernas.</li>
+        <li>D) el canal de irrigación.</li>
+      </ul>
+    </div>
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>Antes de la revolución agrícola, el ser humano producía sus propios alimentos mediante la siembra.</td><td></td><td></td></tr><tr><td>2</td><td>El excedente es la diferencia entre la producción total y el consumo más la semilla.</td><td></td><td></td></tr><tr><td>3</td><td>Las tablillas cuneiformes mesopotámicas se usaban sobre todo para registrar operaciones económicas.</td><td></td><td></td></tr><tr><td>4</td><td>En Egipto, el tributo en grano se almacenaba en graneros del Estado.</td><td></td><td></td></tr><tr><td>5</td><td>Caral construyó pirámides gracias a la abundancia de monedas de oro.</td><td></td><td></td></tr><tr><td>6</td><td>El algodón de la costa central peruana sirvió para tejer las redes de pesca del trueque con los pescadores.</td><td></td><td></td></tr><tr><td>7</td><td>La división del trabajo redujo la calidad de los productos artesanales.</td><td></td><td></td></tr><tr><td>8</td><td>La cultura Vicús practicó el trueque entre el mar de Paita, los valles piuranos y la sierra de Ayabaca.</td><td></td><td></td></tr>
+    </table>
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> El cambio de la recolección a la siembra y la domesticación se llama revolución ____________________.</p>
+      <p><strong>2.</strong> Lo que sobra de la cosecha después de comer y sembrar se llama ____________________.</p>
+      <p><strong>3.</strong> La primera civilización se desarrolló en Mesopotamia, entre los ríos Tigris y ____________________.</p>
+      <p><strong>4.</strong> En Egipto, el tributo en grano se guardaba en ____________________ del Estado.</p>
+      <p><strong>5.</strong> La ciudad más antigua de América es ____________________, en el valle de Supe.</p>
+      <p><strong>6.</strong> En Piura prehispánica, la cultura ____________________ destacó por su cerámica y su metalurgia.</p>
+      
+    </div>
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Revolución agrícola ( )</td><td>A. Sembrar y domesticar en lugar de recolectar.</td></tr><tr><td>2. Excedente ( )</td><td>B. Producción que sobra tras el consumo y la semilla.</td></tr><tr><td>3. Tributo ( )</td><td>C. Entrega obligatoria de parte de la cosecha al Estado o al templo.</td></tr><tr><td>4. Escritura contable ( )</td><td>D. Registro de granos, deudas y pagos en tablillas o listas.</td></tr><tr><td>5. Irrigación ( )</td><td>E. Conducción de agua por canales para regar los campos.</td></tr><tr><td>6. Granero estatal ( )</td><td>F. Almacén del Estado para guardar y repartir el grano tributado.</td></tr>
+    </table>
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos de estudio.)</p>
+    <table class="datos">
+      <caption>Producción y excedente de cuatro aldeas agrícolas (datos de estudio)</caption>
+<tr><th>Aldea</th><th>Cosecha anual</th><th>Consumo y semilla</th><th>Excedente</th></tr>
+      <tr><td>A</td><td>500 unidades</td><td>500 unidades</td><td>0 unidades</td></tr>
+<tr><td>B</td><td>700 unidades</td><td>500 unidades</td><td>200 unidades</td></tr>
+<tr><td>C</td><td>900 unidades</td><td>500 unidades</td><td>400 unidades</td></tr>
+<tr><td>D</td><td>500 unidades</td><td>600 unidades</td><td>−100 unidades</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> ¿Qué aldea no tiene excedente y por qué no puede mantener especialistas?</p>
+
+      <p><strong>2.</strong> ¿Qué aldea registra un déficit y qué significa económicamente ese resultado?</p>
+
+      <p><strong>3.</strong> ¿Cuántas unidades de excedente reunirían las aldeas B y C si las unieran?</p>
+
+      <p><strong>4.</strong> Con el excedente de la aldea C, ¿a qué ocupaciones nuevas se podría dedicar a personas de la aldea?</p>
+      
+    </div>
+    <h3>Bloque F. Ejercicios, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica el problema económico, las alternativas y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> Un agricultor de una civilización antigua dice: «cultivo 10 unidades y como 10». Explica por qué su aldea no puede tener escribas ni comerciantes, y qué le recomendarías para cambiar esa situación.</p>
+
+      <p><strong>2.</strong> Caso: en un valle costero antiguo, las aldeas del valle cultivan maíz y algodón y las familias de la costa pescan. ¿Cómo resolverían económicamente sus necesidades mediante el trueque? Identifica el problema (necesidades distintas), las alternativas de intercambio y una conclusión razonada.</p>
+
+      <p><strong>3.</strong> En Mesopotamia un templo recibe como tributo 300 unidades de grano y reparte 120 entre artesanos y funcionarios. ¿Cuántas unidades quedan almacenadas y para qué podría usarlas el templo?</p>
+
+      <p><strong>4.</strong> El Código de Hammurabi fijaba salarios máximos del artesano y condiciones de los préstamos. Explica con ideas económicas por qué un Estado antiguo necesita normas para precios, salarios y deudas.</p>
+
+      <p><strong>5.</strong> ¿Por qué la escritura cuneiforme nació primero como registro económico y no como literatura? Razona a partir de las necesidades de administrar un excedente.</p>
+
+      <p><strong>6.</strong> Vicús conectaba el mar, el valle y la sierra mediante el trueque. Explica qué problema económico del trueque (la doble coincidencia de necesidades) debieron resolver sus comerciantes y cómo lo hicieron.</p>
+      
+    </div>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario del cuestionario de estudio, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. Incluye además el registro global de distribución de claves y observaciones para el docente sobre la aplicación de las prácticas calificadas del tema (practica_A.html, practica_B.html y practica_C.html). No se presenta únicamente una lista de letras.
+
+    <h3>A. Solucionario del cuestionario de estudio</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>D</td><td>La revolución agrícola consistió en: La respuesta correcta es «sembrar y domesticar plantas y animales en lugar de recolectarlos.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-2</td><td>A</td><td>El excedente económico es: La respuesta correcta es «el alimento que sobra después del consumo y de la semilla.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-3</td><td>B</td><td>La división del trabajo surgió porque: La respuesta correcta es «el excedente permitía alimentar a personas que dejaban de cultivar.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-4</td><td>C</td><td>La primera civilización mesopotámica se desarrolló entre los ríos: La respuesta correcta es «Tigris y Éufrates.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-5</td><td>B</td><td>Las tablillas cuneiformes más antiguas registraban principalmente: La respuesta correcta es «granos, animales, deudas y pagos.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-6</td><td>C</td><td>En el antiguo Egipto, los trabajadores de las grandes obras eran pagados principalmente con: La respuesta correcta es «entregas de grano, pan y cerveza.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-7</td><td>A</td><td>Caral, la ciudad más antigua de América, se ubica en: La respuesta correcta es «el valle de Supe, costa central del Perú.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-8</td><td>D</td><td>Una singularidad económica de Caral fue: La respuesta correcta es «levantar arquitectura monumental sin cerámica ni metales.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-9</td><td>B</td><td>El tributo en las primeras civilizaciones era: La respuesta correcta es «una entrega obligatoria de parte de la producción al Estado o al templo.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-10</td><td>C</td><td>El Código de Hammurabi es importante para la historia económica porque: La respuesta correcta es «fijó salarios y reguló préstamos y pagos.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-11</td><td>D</td><td>La irrigación fue decisiva en las primeras civilizaciones porque: La respuesta correcta es «hacía posible la agricultura en zonas áridas y de estación seca.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-12</td><td>C</td><td>En la cultura Vicús (Piura prehispánica), la cerámica y los adornos metálicos demuestran: La respuesta correcta es «especialización artesanal y metalurgia.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-13</td><td>B</td><td>La estratificación social en las primeras civilizaciones se relaciona con la economía porque: La respuesta correcta es «quienes dirigían y registraban el excedente concentraban poder y riqueza.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-14</td><td>A</td><td>El registro contable (tablillas, listas, quipus) es el antecedente directo de: La respuesta correcta es «la boleta y el libro de ventas actuales.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>B-1</td><td>F</td><td>Antes de la revolución agrícola el ser humano era recolector y cazador. Corrección: producía alimentos solo después de aprender a sembrar y domesticar.</td></tr><tr><td>B-2</td><td>V</td><td>Excedente = producción − (consumo + semilla); es la base de la división del trabajo.</td></tr><tr><td>B-3</td><td>V</td><td>Las tablillas más antiguas son registros contables de granos, animales, deudas y pagos, no obras literarias.</td></tr><tr><td>B-4</td><td>V</td><td>El Estado del faraón cobraba el tributo en granos y lo guardaba en graneros estatales para repartirlo y financiar obras.</td></tr><tr><td>B-5</td><td>F</td><td>Caral levantó su arquitectura monumental sin cerámica ni metales. Corrección: su base fue el algodón, la agricultura irrigada y el trueque.</td></tr><tr><td>B-6</td><td>V</td><td>Ruth Shady mostró que Caral tejía redes de pesca con algodón y las intercambiaba con las comunidades costeras y de sierra.</td></tr><tr><td>B-7</td><td>F</td><td>La especialización mejora la destreza y la calidad. Corrección: quien realiza una actividad todos los días la ejecuta mejor.</td></tr><tr><td>B-8</td><td>V</td><td>Vicús conectó tres pisos productivos: pesca costera, agricultura de valle y sierra, mediante el trueque.</td></tr><tr><td>C-1</td><td>agrícola</td><td>Revolución agrícola (o neolítica): sembrar y domesticar en lugar de recolectar.</td></tr><tr><td>C-2</td><td>excedente</td><td>Producción mayor que el consumo y la semilla: alimento disponible para los especialistas.</td></tr><tr><td>C-3</td><td>Éufrates</td><td>Mesopotamia nació entre el Tigris y el Éufrates, en el Creciente Fértil.</td></tr><tr><td>C-4</td><td>graneros</td><td>El Estado egipcio almacenaba el grano tributado en graneros estatales.</td></tr><tr><td>C-5</td><td>Caral</td><td>Caral, valle de Supe, aproximadamente 2600 a. C., Patrimonio Cultural de la Humanidad.</td></tr><tr><td>C-6</td><td>Vicús</td><td>Vicús: agricultura de valle, pesca, cerámica propia y adornos de cobre y oro.</td></tr><tr><td>D</td><td>1-A; 2-B; 3-C; 4-D; 5-E; 6-F</td><td>Revolución agrícola (A), excedente (B), tributo (C), escritura contable (D), irrigación (E) y granero estatal (F). Cada letra se usa una sola vez.</td></tr><tr><td>E-1</td><td>Aldea A</td><td>Su cosecha (500) iguala al consumo y la semilla (500): excedente cero; todos deben cultivar y no puede mantener artesanos ni escribas.</td></tr><tr><td>E-2</td><td>Aldea D</td><td>Su consumo (600) supera la cosecha (500): déficit de 100 unidades; la aldea pierde reservas o pasa hambre.</td></tr><tr><td>E-3</td><td>600 unidades</td><td>200 + 400 = 600 unidades; juntas, las dos aldeas pueden mantener más especialistas que separadas.</td></tr><tr><td>E-4</td><td>Artesanos, comerciantes y escribas</td><td>Con 400 unidades se alimenta a personas dedicadas a la artesanía, el comercio y el registro; también a autoridades que organizen canales y almacenes.</td></tr><tr><td>F-1</td><td>Respuesta esperada</td><td>Si cultiva lo que come, no genera excedente: nadie puede dejar de cultivar porque no habría alimento para dedicarse a otra tarea. Recomendación: mejorar la irrigación y las herramientas para producir más del consumo y crear excedente.</td></tr><tr><td>F-2</td><td>Respuesta esperada</td><td>Problema: los pescadores necesitan maíz y los agricultores necesitan pescado, con temporadas y cantidades distintas. Alternativa: intercambio directo pescado por maíz y por algodón para redes; el trueque funciona si las necesidades coinciden. Conclusión: el trueque entre pisos productivos (mar, valle, sierra) aprovecha las ventajas de cada zona y aumenta la variedad de alimentos.</td></tr><tr><td>F-3</td><td>180 unidades</td><td>300 − 120 = 180 unidades almacenadas; con ellas el templo puede financiar obras, repartir en años de mala cosecha y préstamos de semilla.</td></tr><tr><td>F-4</td><td>Respuesta esperada</td><td>Porque sin normas, cada transacción se vuelve disputa: salarios y deudas sin límites generan conflictos y abandono del trabajo. Las normas estabilizan las expectativas, permiten planear y reducen el costo de las transacciones: la primera función de la ley económica.</td></tr><tr><td>F-5</td><td>Respuesta esperada</td><td>Porque administrar un excedente exige recordar con precisión: cuánto entró, cuánto salió, quién debe y a quién. La memoria escrita supera la memoria oral y permite cobrar tributo, planear y auditar; la literatura surgió después, cuando la escritura ya era una herramienta madura.</td></tr><tr><td>F-6</td><td>Respuesta esperada</td><td>El trueque exige que cada parte desee lo que la otra ofrece; en la ruta Vicús había tres zonas con necesidades complementarias: pescadores que querían maíz, agricultores que querían sal y pescado, y sierra que quería algodón y cerámica. Los comerciantes hicieron circuitos de intercambio en cadena, cumpliendo la doble coincidencia en cada escala.</td></tr>
+    </table>
+
+    <h3>B. Registro de distribución de claves (control de patrones)</h3>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>3</td><td>4</td><td>4</td><td>3</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>C. Observaciones para el docente</h3>
+    <p>Las tres prácticas evalúan los mismos aprendizajes (revolución agrícola y excedente, división del trabajo y especialización, bases económicas de Mesopotamia, Egipto y Caral, tributo y registro contable, y ejemplos de Vicús y de Piura prehispánica) con estructura y ponderación idénticas: 8 preguntas de opción múltiple (4 puntos), 4 de verdadero o falso con justificación (2), 2 de completar (2), 1 de relacionar (2), 1 de interpretación de tabla (2), 1 ejercicio aplicado (3), 1 caso (3) y 2 de razonamiento (2). En las preguntas de justificación y en los casos se admite cualquier explicación equivalente y correcta. Los datos de aldeas y cosechas son cifras de estudio para la clase, no estadísticas ni arqueología oficial; los referentes históricos (Mesopotamia, Egipto, Hammurabi, Caral, Vicús) son de carácter general según las fuentes citadas en la bibliografía. Se sugiere aplicar el cuestionario de estudio antes de la práctica elegida y revisar los errores frecuentes: confundir la revolución agrícola con la revolución industrial, creer que Caral acumuló oro, ubicar a Caral fuera del Perú, pensar que el tributo era un premio y olvidar que el excedente es la condición de la división del trabajo.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 01 de 3.º de secundaria: Economía de las primeras civilizaciones. Documento: cuestionario de estudio, con solucionario del docente.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

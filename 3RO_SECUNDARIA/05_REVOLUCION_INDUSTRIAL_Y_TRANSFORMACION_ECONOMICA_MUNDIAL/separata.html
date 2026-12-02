@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 05: Revolución Industrial y transformación económica mundial — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 05 — Revolución Industrial y transformación económica mundial (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 05: Revolución Industrial y transformación económica mundial</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema anterior terminó con el Perú buscando su lugar en el mundo: desde 1841, la gran renta era el guano y los cultivos de exportación crecían en los valles. ¿Y quién compraba esos productos? Un planeta que se estaba transformando: desde la segunda mitad del siglo XVIII, la <strong>Revolución Industrial</strong> había cambiado en Gran Bretaña la manera de producir, de trabajar, de vender y de vivir, y desde ahí se extendió por Europa y por Norteamérica.</p>
+    <p>Este tema estudia esa transformación porque explica la posición económica del Perú y de Piura en el siglo XIX: los países industrializados compraban materias primas —abonos, fibras, minerales— y vendían manufacturas. Entender la fábrica, la máquina de vapor y la división del trabajo es entender por qué el mundo andino se volvió exportador de materias primas, la pregunta central de este grado.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Explicar qué fue la Revolución Industrial y por qué la máquina de vapor y el carbón la hicieron posible.</li>
+      <li>Comparar el taller artesanal con la fábrica: máquinas, división del trabajo y producción en serie.</li>
+      <li>Describir las consecuencias sociales de la industrialización: clases sociales, jornadas y respuesta obrera.</li>
+      <li>Relacionar la división internacional del trabajo con la posición exportadora del Perú y los productos de Piura.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 ¿Qué fue la Revolución Industrial?</h4>
+    <p>La Revolución Industrial fue el cambio de la <strong>producción artesanal</strong> —el taller, la mano, la herramienta— a la <strong>producción mecanizada en fábrica</strong>. Comenzó en <strong>Gran Bretaña en la segunda mitad del siglo XVIII</strong>, primero en la industria textil, y se extendió después por Europa y Norteamérica. No fue solo un cambio de máquinas: fue un cambio completo en cómo se produce, dónde se trabaja, cuánto se vende y cómo se organiza la sociedad.</p>
+    <p>La clave energética fue el <strong>carbón</strong>, que alimentó la <strong>máquina de vapor</strong> mejorada por James Watt en 1769. La vapor liberó a la fábrica de depender de los ríos para mover sus máquinas: podía instalarse en las ciudades, junto a trabajadores, bancos y mercados. Cuando la energía se abarata y se puede transportar, la producción puede concentrarse y multiplicarse: esa es la lógica económica de la revolución.</p>
+    <h4>3.2 La fábrica, la división del trabajo y el ferrocarril</h4>
+    <p>La <strong>fábrica</strong> concentró máquinas, obreros y fases del proceso bajo un mismo techo. Dentro de ella se aplicó la <strong>división del trabajo</strong>: cada obrero ejecuta una parte del proceso en lugar del producto completo, lo que multiplica la productividad. Adam Smith, en <em>La riqueza de las naciones</em> (1776), explicó con ejemplos célebres cuánto aumenta la producción cuando el trabajo se especializa: es una de las ideas fundacionales de la economía.</p>
+    <p>La segunda pata del cambio fue el <strong>transporte</strong>: el ferrocarril (la línea Liverpool-Manchester abrió en 1830) redujo drásticamente el costo y el tiempo de mover mercancías. Un transporte barato <strong>amplía los mercados</strong>: una fábrica puede vender más lejos, comprar insumos de más zonas y producir en mayor escala. Por eso ferrocarril y fábrica crecieron juntos, y por eso los ferrocarriles que el Perú construiría después con la renta del guano se consideraban inversiones de progreso.</p>
+    <h4>3.3 Clases sociales y condiciones de trabajo</h4>
+    <p>La industrialización reordenó la sociedad: creció la <strong>burguesía industrial</strong> (dueña de fábricas y capitales) y se multiplicó el <strong>proletariado</strong> (la clase que no posee más que su trabajo y lo vende a cambio de un salario). Las ciudades crecieron rápido con el éxodo rural, muchas veces en hacinamiento: la fábrica atrajo a millones de campesinos con promesas de salario.</p>
+    <p>Las condiciones iniciales fueron duras: jornadas larguísimas, salarios bajos y trabajo infantil. La respuesta obrera fue la <strong>organización</strong>: surgieron los <strong>sindicatos</strong> para negociar salarios y jornadas, y poco a poco las leyes sociales acotaron los abusos. En 1848, Karl Marx y Friedrich Engels publicaron el <em>Manifiesto Comunista</em>, la crítica más influyente al capitalismo industrial: el debate sobre justicia y productividad en el trabajo nació en la fábrica y sigue vivo hoy.</p>
+    <h4>3.4 La Segunda Revolución Industrial</h4>
+    <p>A finales del siglo XIX, una segunda ola multiplicó el cambio: la <strong>electricidad</strong> como nueva energía, el <strong>acero</strong> barato gracias al proceso Bessemer (1856), el <strong>petróleo</strong>, la química y la construcción de grandes redes ferroviarias y marítimas. En esta ola nacen las grandes empresas modernas y la investigación aplicada a la producción.</p>
+    <p>El símbolo final del proceso fue <strong>Henry Ford</strong>: su <strong>cadena de montaje</strong> (aplicada al automóvil Modelo T entre 1908 y 1913) organizó la producción por fases con piezas estándar y bajó el precio del auto hasta ponerlo al alcance del obrero. La producción en serie es la versión industrial de la división del trabajo: la misma lógica de Smith, llevada al extremo por la máquina.</p>
+    <h4>3.5 El mundo se divide en industrial y exportador de materias primas</h4>
+    <p>La Revolución Industrial reordenó la economía mundial como una <strong>división internacional del trabajo</strong>: unos países producían manufacturas (telas, máquinas, ferrocarriles) y los demás les vendían materias primas y les compraban productos. El valor agregado —la ganancia mayor— quedaba en quien transformaba: exportar algodón crudo pagaba menos que exportar telas.</p>
+    <p>El Perú entró en ese esquema como <strong>exportador de materias primas</strong>: guano y salitre para abonar los campos europeos, algodón y azúcar para sus industrias textiles y alimentarias. Piura participó con <strong>sombreros de paja toquilla de Catacaos</strong>, <strong>jabón de algarrobo</strong> de sus jabonerías y <strong>algodón</strong> de sus valles; el petróleo de Talara, que llegaría en el siglo XX, es el capítulo siguiente de esa conexión. Esta posición —vender sin transformar— es la característica estructural que el resto del grado estudia: sus ventajas, sus riesgos y su dependencia.</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Del taller a la fábrica: el circuito de la Revolución Industrial.</strong> El carbón alimenta la máquina de vapor; la máquina concentra obreros y fases en la fábrica; la producción en serie abarata los precios; los ferrocarriles amplían los mercados; las ganancias reinvierten en más máquinas. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="320" viewBox="0 0 780 320" role="img" aria-label="Circuito de la Revolución Industrial">
+        <defs>
+          <marker id="m05a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="30" y="40" width="170" height="70" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="115" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">CARBÓN</text>
+        <text x="115" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">energía de la era industrial</text>
+        <text x="115" y="100" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">(Inglaterra, siglo XVIII)</text>
+        <line x1="200" y1="75" x2="268" y2="75" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m05a)"/>
+        <rect x="270" y="40" width="180" height="70" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="360" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">MÁQUINA DE VAPOR</text>
+        <text x="360" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">mejorada por Watt (1769)</text>
+        <text x="360" y="100" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">libera la fábrica de los ríos</text>
+        <line x1="450" y1="75" x2="518" y2="75" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m05a)"/>
+        <rect x="520" y="40" width="230" height="70" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="635" y="66" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">FÁBRICA</text>
+        <text x="635" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">máquinas + obreros + división del trabajo</text>
+        <text x="635" y="100" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">producción en serie</text>
+        <line x1="635" y1="110" x2="635" y2="148" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m05a)"/>
+        <rect x="520" y="150" width="230" height="70" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="635" y="176" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#8a5a13">FERROCARRIL</text>
+        <text x="635" y="194" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">transporte barato · mercados amplios</text>
+        <text x="635" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Liverpool-Manchester (1830)</text>
+        <line x1="520" y1="185" x2="452" y2="185" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m05a)"/>
+        <rect x="250" y="150" width="200" height="70" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="350" y="176" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#1f3a5f">PRECIO MENOR</text>
+        <text x="350" y="194" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">más ventas · más ganancias</text>
+        <text x="350" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">reinversión en máquinas</text>
+        <line x1="250" y1="185" x2="182" y2="185" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m05a)"/>
+        <rect x="30" y="150" width="150" height="70" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="105" y="176" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#7a1e1e">EL MUNDO</text>
+        <text x="105" y="194" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">compra manufacturas</text>
+        <text x="105" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">vende materias primas</text>
+        <rect x="30" y="250" width="720" height="54" rx="8" fill="#ffffff" stroke="#4a5361" stroke-width="1.4"/>
+        <text x="390" y="272" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#4a5361">División internacional del trabajo: países industriales venden manufacturas · países andinos venden guano, salitre, algodón y azúcar</text>
+        <text x="390" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#8b97a8">Esquema didáctico de estudio, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Taller artesanal frente a fábrica industrial</caption>
+<tr><th style="width:22%;">Criterio</th><th style="width:39%;">Taller artesanal</th><th style="width:39%;">Fábrica industrial</th></tr>
+      <tr><td>Máquinas</td><td>Herramientas manuales del artesano.</td><td>Máquinas movidas por vapor o electricidad.</td></tr>
+<tr><td>Organización</td><td>Un artesano domina el proceso completo.</td><td>División del trabajo: cada obrero hace una fase.</td></tr>
+<tr><td>Producción</td><td>Baja y lenta, piezas singulares.</td><td>Alta y en serie, piezas estándar.</td></tr>
+<tr><td>Precio unitario</td><td>Alto.</td><td>Menor: la escala abarata.</td></tr>
+<tr><td>Trabajador</td><td>Gremio y aprendizaje largo.</td><td>Asalariado, muchas veces sin dominar el proceso.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Primera y Segunda Revolución Industrial</caption>
+<tr><th style="width:22%;">Criterio</th><th style="width:39%;">Primera (desde 1760-1780)</th><th style="width:39%;">Segunda (finales del siglo XIX)</th></tr>
+      <tr><td>Energía</td><td>Carbón y vapor.</td><td>Electricidad, petróleo y química.</td></tr>
+<tr><td>Industria símbolo</td><td>Textil.</td><td>Acero, química y automóvil.</td></tr>
+<tr><td>Transporte</td><td>Ferrocarril y barco a vapor.</td><td>Grandes redes ferroviarias y marítimas.</td></tr>
+<tr><td>Organización</td><td>Fábrica y división del trabajo.</td><td>Cadena de montaje y grandes empresas.</td></tr>
+<tr><td>Figura</td><td>James Watt, Adam Smith.</td><td>Bessemer, Ford.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. País industrial y país exportador de materias primas</caption>
+<tr><th style="width:22%;">Criterio</th><th style="width:39%;">País industrializado</th><th style="width:39%;">País exportador de materias primas</th></tr>
+      <tr><td>Qué vende</td><td>Manufacturas: telas, máquinas, ferrocarriles.</td><td>Abonos, fibras, minerales sin transformar.</td></tr>
+<tr><td>Qué recibe</td><td>Materias primas baratas y mercados.</td><td>Manufacturas caras.</td></tr>
+<tr><td>Valor agregado</td><td>Se queda en la industria local.</td><td>Se queda en el comprador industrial.</td></tr>
+<tr><td>Ingresos</td><td>Estables y diversificados.</td><td>Volátiles: dependen del precio del producto.</td></tr>
+<tr><td>Ejemplo del siglo XIX</td><td>Gran Bretaña.</td><td>Perú: guano, salitre, algodón, azúcar.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Piura frente a la industrialización</caption>
+<tr><th style="width:26%;">Producto piurano</th><th style="width:37%;">Quién lo demandaba</th><th style="width:37%;">Rol económico</th></tr>
+      <tr><td>Sombreros de paja toquilla (Catacaos)</td><td>Mercados regionales y externos.</td><td>Artesanía con fama exportadora.</td></tr>
+<tr><td>Jabón de algarrobo</td><td>Ciudades del norte y del litoral.</td><td>Pequeña industria local de jabonerías.</td></tr>
+<tr><td>Algodón de los valles</td><td>Textiles nacionales y extranjeros.</td><td>Materia prima para fábricas lejanas.</td></tr>
+<tr><td>Petróleo de Talara (siglo XX)</td><td>Mercados energéticos.</td><td>Capítulo siguiente de la conexión exportadora.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. Productividad: taller y fábrica comparados (esquema didáctico).</strong> Barras de producción diaria con 10 trabajadores: el taller alcanza 80 piezas (8 por artesano); la fábrica con división del trabajo alcanza 140 (14 por obrero). La diferencia es el 75 % de aumento que explica la fábrica. Esquema elaborado para la clase con cifras de estudio.</figcaption>
+      <svg width="700" height="330" viewBox="0 0 700 330" role="img" aria-label="Comparación de productividad">
+        <defs>
+          <marker id="m05b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="280" x2="655" y2="280" stroke="#20242c" stroke-width="1.6" marker-end="url(#m05b)"/>
+        <line x1="70" y1="280" x2="70" y2="60" stroke="#20242c" stroke-width="1.6" marker-end="url(#m05b)"/>
+        <text x="80" y="72" text-anchor="start" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">producción diaria (piezas)</text>
+        <rect x="150" y="180" width="150" height="100" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="225" y="172" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">Taller: 80</text>
+        <text x="225" y="200" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">10 × 8 piezas</text>
+        <rect x="380" y="120" width="150" height="160" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="455" y="112" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">Fábrica: 140</text>
+        <text x="455" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">10 × 14 piezas</text>
+        <line x1="300" y1="180" x2="380" y2="150" stroke="#8a5a13" stroke-width="1.6" stroke-dasharray="4,3"/>
+        <rect x="330" y="228" width="200" height="34" rx="6" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.4"/>
+        <text x="430" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">Aumento: +75 %</text>
+        <rect x="60" y="296" width="580" height="26" rx="6" fill="#ffffff" stroke="#4a5361" stroke-width="1.2"/>
+        <text x="76" y="314" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">La división del trabajo multiplica la producción con el mismo número de trabajadores: esa es la lógica de la fábrica.</text>
+        <text x="76" y="328" text-anchor="start" font-family="Segoe UI, Arial" font-size="9.5" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la figura muestra el circuito que cambió el mundo. La energía barata (carbón) alimenta la máquina; la máquina permite la fábrica; la fábrica produce en serie y abarata; el ferrocarril lleva los productos lejos y trae ganancias que se reinvierten. Obsérvese el último bloque: los países que solo vendían materias primas quedaban fuera de la parte del circuito donde se genera el mayor valor. El Perú del guano y del algodón se movía en ese borde: vendía la entrada del circuito y compraba su salida.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>Los historiadores económicos peruanos —Carlos Contreras y Marcos Cueto en su panorama del país contemporáneo, y los estudios de Heraclio Bonilla sobre guano y burguesía— analizan el siglo XIX peruano leyéndolo desde la Revolución Industrial: la demanda europea de abono y fibras creó nuestras rentas y también nuestra dependencia. La discusión peruana sobre industrialización —cómo pasar de vender materias primas a fabricar— nació en esa época y atraviesa la historia económica del país hasta hoy.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>Piura se conectó con la era industrial desde su taller y su campo: los <strong>sombreros de paja toquilla de Catacaos</strong> —teñidos, finos, famosos— se vendían en mercados regionales y externos; las <strong>jabonerías</strong> convertían el algarrobo del bosque seco en jabón para las ciudades del norte; y los valles sembraban <strong>algodón</strong> que alimentaría el gran boom exportador de los años 1860.</p>
+    <p>La lección local es la del tema completo: cuando la fábrica es ajena, la región vende lo que la tierra da y compra lo que la máquina hace. Piura experimentó ambas caras: ganó mercados para sus productos, pero siguió dependiendo de compradores industriales. El estudiante puede leer en Catacaos, en las jabonerías y en los valles la versión piurana de la división internacional del trabajo.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Medir el efecto de la división del trabajo</div>
+      <p>En un taller, cada artesano produce 8 telas por día. En la fábrica con división del trabajo, cada obrero produce 14 telas por día. Calcula la producción diaria de 10 trabajadores en cada caso y el aumento porcentual.</p>
+      <ol class="procedimiento">
+        <li>Taller: 10 × 8 = 80 telas por día.</li>
+        <li>Fábrica: 10 × 14 = 140 telas por día.</li>
+        <li>Aumento: (140 − 80) ÷ 80 = 75 %.</li>
+      </ol>
+      <p>Respuesta: La especialización multiplica la productividad: es la explicación económica central de la fábrica.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — Clasificar hitos de cada revolución</div>
+      <p>Clasifica cada hito como Primera (P) o Segunda (S) Revolución Industrial: (a) máquina de vapor de Watt; (b) proceso Bessemer del acero; (c) cadena de montaje de Ford; (d) industria textil con carbón.</p>
+      <ol class="procedimiento">
+        <li>(a) Máquina de vapor: Primera.</li>
+        <li>(b) Bessemer (1856): Segunda.</li>
+        <li>(c) Ford: Segunda.</li>
+        <li>(d) Textil con carbón: Primera.</li>
+      </ol>
+      <p>Respuesta: (a) P; (b) S; (c) S; (d) P. Las dos olas comparten la lógica: más energía, más mecanización, más escala.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — Calcular el ahorro del transporte</div>
+      <p>Mover una tonelada costaba 30 pesos en carreta y 6 pesos en ferrocarril. Calcula el ahorro porcentual y explica qué significa para el alcance de los mercados.</p>
+      <ol class="procedimiento">
+        <li>Ahorro = 30 − 6 = 24 pesos.</li>
+        <li>Porcentaje = 24 ÷ 30 = 80 %.</li>
+      </ol>
+      <p>Respuesta: Un transporte 80 % más barato permite vender más lejos: el ferrocarril amplió los mercados de la fábrica y abarató los insumos.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Razonar: ¿por qué el Perú vendía abono y compraba telas?</div>
+      <p>Con la lógica de la división internacional del trabajo, explica por qué el Perú exportaba guano y algodón e importaba telas y máquinas.</p>
+      <ol class="procedimiento">
+        <li>El Perú tenía renta abundante en materias primas (guano, algodón) pero poca industria de transformación.</li>
+        <li>Los países industrializados transformaban y vendían manufacturas: el mayor valor se quedaba en la fábrica.</li>
+      </ol>
+      <p>Respuesta: Vender sin transformar deja el margen mayor fuera del país: de ahí la discusión peruana sobre industrialización que continúa hasta hoy.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>La Revolución Industrial (Gran Bretaña, segunda mitad del siglo XVIII) cambió el taller por la fábrica y la mano por la máquina.</li>
+      <li>El carbón y la máquina de vapor (Watt, 1769) dieron la energía; el ferrocarril (1830) amplió los mercados.</li>
+      <li>La división del trabajo (Adam Smith, 1776) y la producción en serie (Ford, 1908-1913) multiplicaron la productividad.</li>
+      <li>Burguesía y proletariado, jornadas duras y sindicatos: la fábrica reordenó la sociedad y creó el debate sobre justicia laboral.</li>
+      <li>La división internacional del trabajo puso al Perú como exportador de materias primas: guano, salitre, algodón y azúcar; en Piura, sombreros de Catacaos, jabón de algarrobo y algodón.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Revolución Industrial</td><td>Cambio de la producción artesanal a la producción mecanizada en fábrica; comenzó en Gran Bretaña a fines del siglo XVIII.</td></tr>
+<tr><td>Máquina de vapor</td><td>Motor movido por vapor de agua con carbón; mejorada por James Watt en 1769.</td></tr>
+<tr><td>Fábrica</td><td>Establecimiento que concentra máquinas y obreros para producir en gran escala.</td></tr>
+<tr><td>División del trabajo</td><td>Especialización de cada trabajador en una fase del proceso; idea central de Adam Smith.</td></tr>
+<tr><td>La riqueza de las naciones</td><td>Obra de Adam Smith (1776), fundamento de la economía moderna.</td></tr>
+<tr><td>Proletariado</td><td>Clase social que vende su trabajo a cambio de salario.</td></tr>
+<tr><td>Burguesía industrial</td><td>Clase dueña de las fábricas y de los capitales.</td></tr>
+<tr><td>Sindicato</td><td>Organización de trabajadores para defender salarios y condiciones.</td></tr>
+<tr><td>Ferrocarril</td><td>Transporte mecanizado que abarató el movimiento de mercancías; Liverpool-Manchester, 1830.</td></tr>
+<tr><td>Proceso Bessemer</td><td>Método (1856) que abarató el acero, materia de la Segunda Revolución Industrial.</td></tr>
+<tr><td>Electricidad</td><td>Energía central de la Segunda Revolución Industrial.</td></tr>
+<tr><td>Cadena de montaje</td><td>Producción por fases con piezas estándar, aplicada por Ford al Modelo T.</td></tr>
+<tr><td>Producción en serie</td><td>Fabricar muchas unidades idénticas para abaratar el precio unitario.</td></tr>
+<tr><td>Productividad</td><td>Producción por unidad de trabajo o de recurso; crece con la especialización.</td></tr>
+<tr><td>Manifiesto Comunista</td><td>Texto de Marx y Engels (1848), crítica al capitalismo industrial.</td></tr>
+<tr><td>División internacional del trabajo</td><td>Reparto mundial: países industrializados venden manufacturas; otros exportan materias primas.</td></tr>
+<tr><td>Materia prima</td><td>Recurso natural que sirve de insumo a la industria.</td></tr>
+<tr><td>Paja toquilla</td><td>Fibra con la que Catacaos teje sus sombreros de fama exportadora.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Hobsbawm, E. (1968). <em>Industria e imperio</em>. Barcelona. La Revolución Industrial británica y sus efectos mundiales.</li>
+      <li>Landes, D. (1999). <em>La riqueza y la pobreza de las naciones</em>. Barcelona. Causas económicas de la industrialización.</li>
+      <li>Smith, A. (1776). <em>La riqueza de las naciones</em>. Capítulo sobre la división del trabajo (fuente clásica).</li>
+      <li>Contreras, C. y Cueto, M. (2000). <em>Historia del Perú contemporáneo</em>. Lima, Fondo Editorial PUCP. El Perú en la economía mundial del siglo XIX.</li>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulos sobre productividad y comercio.</li>
+      <li>Biblioteca Nacional del Perú y Ministerio de Cultura. Material divulgativo sobre la artesanía y la economía regional piurana (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 05 de 3.º de secundaria: Revolución Industrial y transformación económica mundial. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

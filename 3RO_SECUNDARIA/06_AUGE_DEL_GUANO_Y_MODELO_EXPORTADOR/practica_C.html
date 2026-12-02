@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 06: Auge del guano y modelo exportador — práctica calificada C (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 06 — Auge del guano y modelo exportador (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada C (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada C (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 06: Auge del guano y modelo exportador</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte5">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA C</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> Las aves guaneras se alimentan de:</p>
+      <ul class="alternativas">
+        <li>A) palomas urbanas.</li>
+        <li>B) la anchoveta y otros peces del mar frío.</li>
+        <li>C) maíz de los valles.</li>
+        <li>D) algas de los ríos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> El Estado peruano del auge guanero:</p>
+      <ul class="alternativas">
+        <li>A) dependió en gran parte de la renta del guano.</li>
+        <li>B) vivió sin ingresos.</li>
+        <li>C) prohibió la exportación.</li>
+        <li>D) cerró su presupuesto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> La compensación a los dueños de esclavos se pagó con:</p>
+      <ul class="alternativas">
+        <li>A) oro de Potosí.</li>
+        <li>B) tributo indígena.</li>
+        <li>C) bonos financiados por la renta guanera.</li>
+        <li>D) monedas de cobre.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> El ferrocarril Lima-Callao (1851) fue:</p>
+      <ul class="alternativas">
+        <li>A) la primera línea ferroviaria del Perú.</li>
+        <li>B) una línea minera de Potosí.</li>
+        <li>C) un canal fluvial.</li>
+        <li>D) una carretera piurana.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> El guano declinó hacia:</p>
+      <ul class="alternativas">
+        <li>A) 1821.</li>
+        <li>B) 1863.</li>
+        <li>C) 1908.</li>
+        <li>D) fines de la década de 1870.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> La ocupación de las Chinchas (1864) la realizó:</p>
+      <ul class="alternativas">
+        <li>A) Chile.</li>
+        <li>B) España.</li>
+        <li>C) Brasil.</li>
+        <li>D) Estados Unidos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> En Piura, además del algodón, destacaban:</p>
+      <ul class="alternativas">
+        <li>A) autos y acero.</li>
+        <li>B) galeones.</li>
+        <li>C) sombreros de Catacaos y jabón de algarrobo.</li>
+        <li>D) coches eléctricos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> La regla económica del ciclo guanero es:</p>
+      <ul class="alternativas">
+        <li>A) gastar toda la renta hoy.</li>
+        <li>B) prohibir las exportaciones.</li>
+        <li>C) volver al trueque.</li>
+        <li>D) ahorrar en los auges y diversificar la economía.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "El guano era abono natural: su valor dependía de la demanda agrícola europea." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "Las islas Chincha están frente a la costa de Piura." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El auge del guano mostró los riesgos de depender de un solo producto." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "La renta del guano eliminó la deuda del Perú para siempre." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: Los ____________________ guaneros trabajaban en las islas retirando el abono para su exportación.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: La ____________________ de las islas Chincha (1864) mostró el valor estratégico del guano.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Anchoveta ( )</td><td>A. Alimento de las aves guaneras.</td></tr><tr><td>2. Bonos ( )</td><td>B. Compensación a los dueños de esclavos.</td></tr><tr><td>3. 1851 ( )</td><td>C. Ferrocarril Lima-Callao.</td></tr><tr><td>4. 1864 ( )</td><td>D. Ocupación española de las Chinchas.</td></tr><tr><td>5. Diversificación ( )</td><td>E. Lección del ciclo guanero.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la tabla del ciclo de una renta exportadora y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Fase del ciclo</th><th>Qué ocurre</th><th>Efecto fiscal</th></tr>
+        <tr><td>Descubrimiento del mercado</td><td>Demanda europea de abono</td><td>Ingresos extraordinarios</td></tr><tr><td>Auge</td><td>Contratos y consignatarias</td><td>Presupuesto holgado</td></tr><tr><td>Competencia y agotamiento</td><td>Salitre y abonos químicos</td><td>Caída de ingresos</td></tr><tr><td>Crisis</td><td>Deuda y guerra</td><td>Quiebra fiscal</td></tr>
+      </table>
+      <p>(a) ¿En qué fase los ingresos son extraordinarios? (0.5) (b) ¿Qué competidores aparecen en la tercera fase? (0.5) (c) Explica el ciclo completo y qué debía hacer el Estado en la fase de auge. (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> En 1860 el guano aporta 60 % de un presupuesto de 5 000 000 pesos; en 1875 aporta 30 % de un presupuesto de 4 000 000. (a) Calcula el monto del guano en 1860. (1) (b) El monto en 1875. (1) (c) ¿Qué revela la comparación sobre la dependencia? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> Caso: un gobierno decide entre guardar la renta del guano en un fondo de ahorro para las generaciones futuras o comprometerla en gastos de cada año. Identifica el problema económico, evalúa las dos alternativas y concluye qué fue lo que realmente ocurrió en el Perú del guano.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué se dice que el guano fue una renta y no un desarrollo?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> ¿Qué aporta el caso piurano (isla Foca, algodón, Catacaos) a la lectura del modelo exportador?</p>    </div>
+    <table class="datos" id="pond-C">
+      <caption>Tabla de ponderación — Práctica C (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (presupuesto y renta)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso (renta única frente a diversificación)</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (rentas naturales)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (ciclos exportadores)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica C</h3>
+    <table class="datos" id="sol-C">
+      <caption>Solucionario — Práctica C</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>B</td><td>Las aves guaneras viven del mar frío peruano: anchoveta y otros peces.</td></tr><tr><td>2</td><td>A</td><td>En muchos años del auge, el guano dominó los ingresos fiscales.</td></tr><tr><td>3</td><td>C</td><td>Bonos pagados con la renta guanera (1854).</td></tr><tr><td>4</td><td>A</td><td>Lima-Callao, 1851: la primera línea ferroviaria del país.</td></tr><tr><td>5</td><td>D</td><td>Hacia fines de los años 1870 el guano declinaba por agotamiento y competencia.</td></tr><tr><td>6</td><td>B</td><td>Una escuadra española tomó las Chinchas en 1864; el conflicto terminó en 1866.</td></tr><tr><td>7</td><td>C</td><td>Sombreros de Catacaos y jabón de algarrobo: complementos artesanales del modelo.</td></tr><tr><td>8</td><td>D</td><td>Ahorrar en los auges y diversificar: la regla que el ciclo enseñó.</td></tr><tr><td>9</td><td>V</td><td>Abono natural: su precio lo fijaba la demanda agrícola del exterior.</td></tr><tr><td>10</td><td>F</td><td>Frente a Pisco (Ica). Corrección: la isla piurana del circuito era la Foca, frente a Paita.</td></tr><tr><td>11</td><td>V</td><td>Monoproducto: cuando una sola renta domina el presupuesto, todo el Estado queda expuesto.</td></tr><tr><td>12</td><td>F</td><td>Quedó deuda. Corrección: al terminar el ciclo, el Estado estaba endeudado; la renta no eliminó la deuda para siempre.</td></tr><tr><td>13</td><td>trabajadores</td><td>La carga y el embarque del guano se hacían a mano en las islas.</td></tr><tr><td>14</td><td>ocupación</td><td>Operación naval española de 1864; el combate del Callao fue en 1866.</td></tr><tr><td>15</td><td>1-A; 2-B; 3-C; 4-D; 5-E</td><td>Anchoveta (A), bonos (B), 1851 (C), 1864 (D), diversificación (E).</td></tr><tr><td>16</td><td>(a) el descubrimiento del mercado y el auge; (b) el salitre y los abonos químicos; (c) ahorrar y diversificar durante el auge</td><td>(a) Las fases iniciales: demanda europea e ingresos extraordinarios. (b) El salitre y los abonos químicos. (c) El ciclo sube, brilla y cae; en el auge el Estado debía ahorrar parte, invertir en infraestructura y educación y diversificar antes de la caída.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) 60 % de 5 000 000 = 3 000 000 pesos. (b) 30 % de 4 000 000 = 1 200 000 pesos. (c) El aporte del guano cae en monto (−60 %) y en proporción: la dependencia de un producto volátil se confirma en las dos lecturas.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>Problema: renta finita que llega una vez y puede administrarse o quemarse. Fondo de ahorro: beneficios para el futuro, costo político presente. Comprometerla al gasto anual: bienestar inmediato, herencia de deuda. Conclusión razonada: en el Perú real predominó el gasto con algo de ordenamiento (1849, 1854, ferrocarriles); al agotarse el guano, quedó deuda y dependencia del salitre: el desenlace de 1879.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Porque fluyó de un recurso natural sin estructura productiva interna: cuando el ciclo terminó, lo único que quedó fue lo construido con la renta; la industria, la técnica y la diversificación quedaron pendientes.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Muestra las tres caras del modelo: la renta de la isla (guano), el boom agrícola por el mercado externo (algodón) y el seguro artesanal regional (Catacaos, jabón): rentas que llegan del mercado mundial, ciclos que se van y diversificación como defensa.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 06 de 3.º de secundaria: Auge del guano y modelo exportador. Documento: práctica calificada C (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

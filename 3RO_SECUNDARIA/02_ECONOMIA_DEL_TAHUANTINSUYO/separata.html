@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 3.º de secundaria — Tema 02: Economía del Tahuantinsuyo — separata teórica</title>
+<!--
+  ================================================================================
+  TEMA 02 — Economía del Tahuantinsuyo (3.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: separata teórica
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Separata teórica del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>3.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 02: Economía del Tahuantinsuyo</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="parte1">
+    <h2 class="parte-titulo">SEPARATA TEÓRICA</h2>
+    <h3>1. Introducción</h3>
+    <p>El tema anterior terminó con la secuencia andina iniciada en Caral. Este tema estudia su eslabón más alto: el <strong>Tahuantinsuyo</strong>, el Estado inca que organizó el territorio más extenso de la América antigua y que desarrolló una forma de economía muy distinta de la nuestra: <strong>sin mercado, sin moneda y sin comercio de especulación</strong>, pero capaz de alimentar a millones de personas, sostener ejércitos, construir caminos y proteger a las comunidades en los años de mala cosecha.</p>
+    <p>Para el estudiante peruano, este tema es el corazón de la historia económica nacional: el Tahuantinsuyo demuestra que una economía puede organizarse sobre la <strong>reciprocidad</strong> (dar y recibir entre familias), la <strong>redistribución</strong> (almacenar y repartir desde el Estado) y el <strong>trabajo colectivo</strong> (ayni, minka y mita). Esas instituciones sobreviven en formas de ayuda comunal que aún se practican en la sierra piurana y en todo el Perú andino.</p>
+    <h3>2. Propósito de aprendizaje</h3>
+    <p>Al terminar de estudiar este material, el estudiante será capaz de:</p>
+    <ul>
+      <li>Describir el ayllu como unidad económica básica del Tahuantinsuyo y su uso de los pisos ecológicos.</li>
+      <li>Distinguir el ayni, la minka y la mita como formas de trabajo colectivo y obligatorio.</li>
+      <li>Explicar la reciprocidad y la redistribución como alternativa a la economía de mercado sin moneda.</li>
+      <li>Valorar el Qhapaq Ñan, los tambos y los quipus como infraestructura económica y registro del Estado inca.</li>
+    </ul>
+    <h3>3. Desarrollo teórico del tema</h3>
+    <h4>3.1 El Tahuantinsuyo y el ayllu</h4>
+    <p>El <strong>Tahuantinsuyo</strong> —«el territorio de las cuatro partes», en quechua— fue el Estado que los incas organizaron desde el Cusco a partir del siglo XV, con los cuatro suyos (Chinchaysuyu, Antisuyu, Contisuyu y Collasuyu). Su unidad económica básica no era la empresa ni el individuo, sino el <strong>ayllu</strong>: la comunidad de familias que se reconocían un antepasado común, poseían las tierras en común y se ayudaban entre sí. Cada ayllu era dirigido por un <strong>curaca</strong>, que organizaba el trabajo, repartía las tierras y actuaba como enlace con el Estado.</p>
+    <p>El ayllu tenía tres funciones económicas: asignar las tierras de cultivo a cada familia según sus necesidades, organizar el trabajo colectivo y cuidar el cumplimiento de las obligaciones con el Estado. Por eso los historiadores económicos —John Murra, María Rostworowski, Waldemar Espinoza Soriano— lo llaman la <strong>célula de la economía andina</strong>: el Tahuantinsuyo entero se sostenía sobre millones de ayllus que producían, almacenaban y trabajaban en colectivo.</p>
+    <h4>3.2 Los pisos ecológicos y el archipiélago vertical</h4>
+    <p>El territorio andino es una escalera de <strong>pisos ecológicos</strong>: la costa (pescado, sal, algodón, ají y frutales), la yunga (frutas y coca), la quechua (maíz de las laderas templadas), la suni y la puna (papa, quinua, pastos y camélidos). Ningún piso produce todo; por eso los ayllus practicaron el que John Murra llamó <strong>control vertical de un máximo de pisos ecológicos</strong> o <strong>archipiélago vertical</strong>: una misma comunidad mantenía colonos y chacras en varios pisos a la vez, y su producción se reunía como si fuera un archipiélago de islas productivas.</p>
+    <p>Esta estrategia explicaba la variedad sin necesidad de mercados: el ayllu que controlaba costa y puna tenía pescado, algodón, papa y carne sin comprar nada. El intercambio entre pisos se daba dentro del propio ayllu o por <strong>reciprocidad</strong> entre comunidades vecinas, y los camélidos (llamas) servían como animales de carga para mover los productos entre pisos. La economía andina resolvía el problema de la variedad con la <strong>geografía administrada</strong>, no con el precio.</p>
+    <h4>3.3 Tierras y trabajo: ayni, minka, mita y mitmac</h4>
+    <p>Las tierras se dividían en tres categorías: las del <strong>Sol</strong> (para sostener al culto y a los sacerdotes), las del <strong>Inca</strong> (para el Estado y sus campañas) y las del <strong>ayllu</strong> (para las familias). Todos cultivaban primero las tierras del Sol y del Inca con fiestas y trabajo colectivo, y después las propias; ese orden era la forma que tomaba el tributo andino: un <strong>impuesto pagado en trabajo</strong>, no en dinero.</p>
+    <p>El trabajo tenía instituciones propias. El <strong>ayni</strong> es la ayuda recíproca entre familias: hoy siembro contigo, mañana tú siembras conmigo; se devuelve en la misma forma. La <strong>minka</strong> es el trabajo comunal para un beneficio de todos: limpiar un canal, construir una casa para una familia necesitada o mantener el camino. La <strong>mita</strong> es el turno de trabajo que cada ayllu enviaba al Estado, por rotación, para construir caminos, servir en los tambos o trabajar las tierras estatales; los trabajadores de la mita eran alimentados y vestidos por el Estado. Finalmente, el <strong>mitmac</strong> (o mitimaes) trasladaba familias enteras de un territorio a otro para poblar zonas nuevas, reforzar la producción de un piso ecológico o consolidar el control político.</p>
+    <h4>3.4 Reciprocidad y redistribución: una economía sin mercado ni moneda</h4>
+    <p>El Tahuantinsuyo <strong>no usaba moneda</strong> y <strong>no tenía mercados</strong> en el sentido que se estudia en 2.º de secundaria: no había precios que fluctuaran ni comerciantes profesionales que especularan. El intercambio funcionaba mediante <strong>reciprocidad</strong>: quien recibía ayuda o bienes estaba obligado a devolverlos en la misma forma y magnitud, y el Estado recompensaba el trabajo con festines, alimentos, tejidos y chicha. La reciprocidad no era caridad: era una <strong>obligación económica</strong> que ataba a las familias, a los curacas y al Estado.</p>
+    <p>La segunda institución era la <strong>redistribución</strong>. La producción de las tierras del Inca y del Sol, y los tributos en trabajo, se guardaban en los <strong>qullqas</strong> (almacenes estatales) repartidos por el territorio. Desde allí el Estado redistribuía: alimentaba al ejército en campaña, sostenía a los trabajadores de la mita, financiaba las fiestas y, sobre todo, <strong>protegía a las comunidades en los años de mala cosecha</strong>: abrir un qullqa era la política económica contra el hambre. Para los historiadores, el Tahuantinsuyo es el ejemplo más grande de planificación estatal de la América antigua.</p>
+    <h4>3.5 Infraestructura y registro: Qhapaq Ñan, tambos, chasquis y quipus</h4>
+    <p>Nada de esto funcionaría sin <strong>infraestructura y registro</strong>. El <strong>Qhapaq Ñan</strong> (camino principal andino) unía el territorio con más de 30 000 kilómetros de caminos, puentes y escalinatas, y fue declarado Patrimonio Mundial por la Unesco en 2014. A lo largo del camino se ubicaban los <strong>tambos</strong>: depósitos con alimentos y alojamiento para el ejército, los funcionarios y los viajeros oficiales, cada uno a un día de marcha del siguiente.</p>
+    <p>La información viajaba a pie: los <strong>chasquis</strong> eran corredores de relevo que transmitían mensajes de memoria y movían los quipus de estación en estación a gran velocidad. El <strong>quipu</strong> —cuerdas con nudos de distintos tipos y colores— era el <strong>registro contable del Estado inca</strong>: censos de población, conteos de rebaños de llamas y alpacas, inventarios de los qullqas y cuentas de los tributos en trabajo. Los administradores incas, los <strong>quipucamayos</strong>, eran los contadores oficiales del imperio. Completaban el sistema las obras hidráulicas: <strong>andenes</strong> (terrazas de cultivo en las laderas), canales y los <strong>waru waru</strong> (camellones de cultivo rodeados de agua que protegían de las heladas alrededor del lago Titicaca).</p>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. La organización económica del Tahuantinsuyo.</strong> El Estado inca administraba el territorio a través del ayllu; el ayllu explotaba varios pisos ecológicos a la vez; el trabajo colectivo alimentaba almacenes estatales que redistribuían la producción. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="780" height="330" viewBox="0 0 780 330" role="img" aria-label="Organización económica del Tahuantinsuyo">
+        <defs>
+          <marker id="m32a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="290" y="16" width="200" height="46" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="36" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">ESTADO INCA</text>
+        <text x="390" y="52" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">planifica, almacena y redistribuye</text>
+        <line x1="390" y1="62" x2="390" y2="96" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m32a)"/>
+        <rect x="290" y="98" width="200" height="44" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="390" y="118" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#3c6e3c">CUATRO SUYOS</text>
+        <text x="390" y="132" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Chinchaysuyu · Antisuyu · Contisuyu · Collasuyu</text>
+        <line x1="390" y1="142" x2="390" y2="176" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m32a)"/>
+        <rect x="290" y="178" width="200" height="44" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.8"/>
+        <text x="390" y="198" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#7a1e1e">AYLLU</text>
+        <text x="390" y="212" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">comunidad con tierras y antepasados comunes</text>
+        <line x1="290" y1="200" x2="232" y2="200" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m32a)"/>
+        <rect x="30" y="178" width="200" height="44" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="130" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#8a5a13">PISOS ECOLÓGICOS</text>
+        <text x="130" y="212" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">costa, yunga, quechua, suni, puna</text>
+        <line x1="490" y1="200" x2="548" y2="200" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m32a)"/>
+        <rect x="550" y="178" width="200" height="44" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="650" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#1f3a5f">TRABAJO COLECTIVO</text>
+        <text x="650" y="212" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">ayni · minka · mita</text>
+        <line x1="650" y1="222" x2="650" y2="258" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m32a)"/>
+        <line x1="130" y1="222" x2="130" y2="258" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m32a)"/>
+        <line x1="390" y1="222" x2="390" y2="258" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m32a)"/>
+        <rect x="90" y="260" width="600" height="50" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="282" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12.5" font-weight="bold" fill="#1f3a5f">QULLQAS Y TAMBOS → RECIPROCIDAD Y REDISTRIBUCIÓN</text>
+        <text x="390" y="299" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">el almacén estatal reparte en fiestas, campañas y años de mala cosecha, con registro en quipus</text>
+      </svg>
+    </figure>
+    <table class="datos">
+      <caption>Cuadro comparativo 1. Las tres formas de trabajo colectivo</caption>
+<tr><th style="width:18%;">Aspecto</th><th style="width:27%;">Ayni</th><th style="width:27%;">Minka</th><th style="width:28%;">Mita</th></tr>
+      <tr><td>Quién participa</td><td>Familias que se ayudan entre sí.</td><td>Miembros del ayllu y vecinos.</td><td>Turnos rotativos de cada ayllu.</td></tr>
+<tr><td>A quién beneficia</td><td>A las dos familias ayudadas.</td><td>A toda la comunidad.</td><td>Al Estado (camino, tambo, tierras).</td></tr>
+<tr><td>Qué obligación genera</td><td>Devolver la ayuda en la misma forma.</td><td>Participación por compromiso comunal.</td><td>Servicio por rotación, alimentado por el Estado.</td></tr>
+<tr><td>Ejemplo</td><td>Hoy siembro contigo; mañana tú conmigo.</td><td>Limpiar el canal o el camino del ayllu.</td><td>Construir un tramo del Qhapaq Ñan.</td></tr>
+    </table>
+    <h3>4. Clasificaciones y características</h3>
+    <p>Las siguientes tablas resumen las clasificaciones del tema para repasar y comparar.</p>
+    <table class="datos">
+      <caption>Cuadro comparativo 2. Pisos ecológicos y producción</caption>
+<tr><th style="width:22%;">Piso ecológico</th><th style="width:40%;">Productos típicos</th><th style="width:38%;">Estrategia del ayllu</th></tr>
+      <tr><td>Costa</td><td>Pescado, sal, algodón, ají, frutales.</td><td>Colonias de pescadores y campos costeros.</td></tr>
+<tr><td>Yunga</td><td>Frutas y coca.</td><td>Chacras de altura templada baja.</td></tr>
+<tr><td>Quechua</td><td>Maíz de laderas templadas.</td><td>Tierras de cultivo principal del ayllu.</td></tr>
+<tr><td>Suni y puna</td><td>Papa, quinua, pastos.</td><td>Camélidos: llamas y alpacas para carga, carne y lana.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 3. Economía inca y economía de mercado actual</caption>
+<tr><th style="width:20%;">Criterio</th><th style="width:40%;">Tahuantinsuyo</th><th style="width:40%;">Economía actual</th></tr>
+      <tr><td>Moneda</td><td>No existía.</td><td>Sol peruano y dinero electrónico.</td></tr>
+<tr><td>Intercambio</td><td>Reciprocidad y redistribución.</td><td>Compra y venta con precios.</td></tr>
+<tr><td>Trabajo</td><td>Ayni, minka y mita por rotación.</td><td>Empleo con salario.</td></tr>
+<tr><td>Almacén</td><td>Qullqas y tambos estatales.</td><td>Empresas, mercados y reservas.</td></tr>
+<tr><td>Registro</td><td>Quipus y quipucamayos.</td><td>Boletas, libros y estadística.</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Cuadro comparativo 4. Piura y el Tahuantinsuyo</caption>
+<tr><th style="width:22%;">Aspecto</th><th style="width:39%;">Qué ocurrió</th><th style="width:39%;">Huella económica</th></tr>
+      <tr><td>Anexión tardía</td><td>El Estado inca integró la región en la época de Huayna Cápac.</td><td>Organización del trabajo y control de los valles.</td></tr>
+<tr><td>Pueblos locales</td><td>Los Tallán de la costa y las comunidades de la sierra.</td><td>Agricultura de valle, pesca y trueque.</td></tr>
+<tr><td>Qhapaq Ñan en Piura</td><td>Ramales altos en Ayabaca y Huancabamba.</td><td>Caminos, tambos y conexión con el norte.</td></tr>
+<tr><td>Mitmac</td><td>Colonias trasladadas para poblar y producir.</td><td>Mezcla de poblaciones y técnica agrícola andina.</td></tr>
+    </table>
+    <h3>5. Gráficos y esquemas</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El ciclo de la redistribución inca (esquema didáctico).</strong> La producción entra al qullqa y sale hacia tres usos; el quipu registra cada flujo. Esquema elaborado para la clase; los montos son datos de estudio, no estadística oficial.</figcaption>
+      <svg width="780" height="340" viewBox="0 0 780 340" role="img" aria-label="Ciclo de la redistribución inca">
+        <defs>
+          <marker id="m32b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="40" y="40" width="200" height="54" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="140" y="62" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="bold" fill="#3c6e3c">PRODUCCIÓN</text>
+        <text x="140" y="80" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">tierras del Sol, del Inca y del ayllu</text>
+        <line x1="240" y1="67" x2="310" y2="67" stroke="#1f3a5f" stroke-width="2" marker-end="url(#m32b)"/>
+        <rect x="312" y="34" width="180" height="66" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="2"/>
+        <text x="402" y="56" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#8a5a13">QULLQA</text>
+        <text x="402" y="74" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">almacén estatal</text>
+        <text x="402" y="90" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">registro en quipus</text>
+        <line x1="492" y1="55" x2="562" y2="30" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m32b)"/>
+        <line x1="492" y1="67" x2="562" y2="67" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m32b)"/>
+        <line x1="492" y1="80" x2="562" y2="106" stroke="#7a1e1e" stroke-width="2" marker-end="url(#m32b)"/>
+        <rect x="564" y="12" width="200" height="40" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="664" y="30" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">1. Ejército y mita</text>
+        <text x="664" y="45" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">sostiene campañas y turnos de trabajo</text>
+        <rect x="564" y="50" width="200" height="40" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="664" y="68" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">2. Fiestas y reciprocidades</text>
+        <text x="664" y="83" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">devuelve el trabajo de los ayllus</text>
+        <rect x="564" y="88" width="200" height="40" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="664" y="106" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">3. Años de mala cosecha</text>
+        <text x="664" y="121" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">protege a las comunidades del hambre</text>
+        <path d="M664 128 L664 176 L420 176 L420 132" fill="none" stroke="#3c6e3c" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#m32b)"/>
+        <rect x="230" y="150" width="190" height="52" rx="8" fill="#eef2f7" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="325" y="170" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">REGISTRO EN QUIPUS</text>
+        <text x="325" y="186" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">entradas, salidas y obligaciones</text>
+        <rect x="60" y="210" width="660" height="100" rx="8" fill="#ffffff" stroke="#4a5361" stroke-width="1.4"/>
+        <text x="390" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#4a5361">Ciclo de la redistribución: producir → almacenar → repartir → registrar.</text>
+        <text x="390" y="260" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">Ejemplo con datos de estudio: entra 400; salen 120 al ejército, 80 a la mita y 60 a las heladas; quedan 140 de reserva.</text>
+        <text x="390" y="284" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#8b97a8">Cifras de estudio para la clase, no estadística oficial.</text>
+        <text x="80" y="332" text-anchor="start" font-family="Segoe UI, Arial" font-size="10.5" fill="#4a5361">El qullqa abierto en un año malo era la política económica contra el hambre: almacén y registro son la base de la redistribución.</text>
+      </svg>
+    </figure>
+    <p>Interpretación económica: la figura muestra el ciclo completo de la economía inca. La producción de los pisos ecológicos entraba a los qullqas; de allí salían tres flujos: el sostén del ejército y del trabajo estatal, el abastecimiento de fiestas y reciprocidades y la protección en los años de mala cosecha. El quipu cerraba el ciclo registrando entradas y salidas. Sin almacenes ni registro, la redistribución sería imposible: el almacén es la política económica del Estado inca.</p>
+    <h3>6. Aplicaciones al Perú</h3>
+    <p>El Qhapaq Ñan fue declarado Patrimonio Mundial de la Unesco en 2014 como «Qhapaq Ñan, sistema vial andino», y el Ministerio de Cultura mantiene programas de investigación y puesta en valor de sus tramos. La investigación académica peruana —en especial los trabajos de John Murra, María Rostworowski y Waldemar Espinoza Soriano— reconstruyó la lógica económica andina: reciprocidad, redistribución, archipiélago vertical y trabajo por mita. El ayni y la minka siguen practicándose en muchas comunidades campesinas del Perú, lo que convierte este tema en historia económica viva.</p>
+    <h3>7. Aplicaciones a Piura</h3>
+    <p>En Piura la huella inca es la más reciente de las culturas prehispánicas: la región fue incorporada al Tahuantinsuyo en la época de Huayna Cápac, en las últimas campañas de expansión hacia el norte. Los <strong>Tallán</strong> de la costa piurana y las comunidades de la sierra conservaban su economía de valle, pesca y trueque, ahora integrada a la organización imperial: tierras y trabajo organizados, caminos y tambos.</p>
+    <p>El legado más visible está en la sierra: los ramales del <strong>Qhapaq Ñan en las provincias de Ayabaca y Huancabamba</strong> —tramos de camino, escalinatas y asientos de tambos— conectaban la costa piurana con la sierra norte y con el corazón del imperio. El estudiante piurano puede leer este tema como un mapa: el ayni de las chacras, la minka que abre un canal en las comunidades altoandinas y el respeto por los caminos antiguos son la continuidad local de las instituciones económicas del Tahuantinsuyo.</p>
+    <h3>8. Ejercicios resueltos</h3>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 1 — Clasificar trabajos: ayni, minka o mita</div>
+      <p>Clasifica cada situación como ayni (A), minka (M) o mita (T): (a) dos familias se ayudan a cosechar y se devuelven la ayuda; (b) el ayllu envía un turno de trabajadores a construir un tramo de camino; (c) toda la comunidad limpia el canal de riego; (d) un turno de servidores sostiene los abastecimientos de un tambo.</p>
+      <ol class="procedimiento">
+        <li>(a) Ayni: ayuda recíproca entre familias que se devuelve.</li>
+        <li>(b) Mita: turno enviado al Estado para una obra pública.</li>
+        <li>(c) Minka: trabajo comunal para el beneficio de todos.</li>
+        <li>(d) Mita: el tambo es infraestructura del Estado.</li>
+      </ol>
+      <p>Respuesta: (a) A; (b) T; (c) M; (d) T. El criterio: quién se beneficia y quién devuelve el trabajo.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 2 — El ayllu y los pisos ecológicos</div>
+      <p>Un ayllu mantiene colonias en la costa, la quechua y la puna. Enumera tres productos que obtiene de cada piso y explica qué ventaja tiene el archipiélago vertical frente a depender de un solo piso.</p>
+      <ol class="procedimiento">
+        <li>Costa: pescado, sal y algodón. Quechua: maíz de laderas. Puna: papa, quinua, carne y lana de camélidos.</li>
+        <li>Ventaja: el ayllu reúne la variedad sin comprarla; si un piso falla por sequía o helada, los otros sostienen a la comunidad.</li>
+      </ol>
+      <p>Respuesta: Con tres pisos el ayllu obtiene pescado, maíz y papa sin mercado ni moneda: la geografía administrada reemplaza al intercambio de compra y venta.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 3 — La redistribución con cifras de estudio</div>
+      <p>Un qullqa recibe en la temporada 400 unidades de papa y entrega 120 al ejército en campaña, 80 a los trabajadores de la mita y 60 a familias afectadas por heladas. ¿Cuántas unidades quedan almacenadas y qué función cumple la reserva?</p>
+      <ol class="procedimiento">
+        <li>Entregas: 120 + 80 + 60 = 260 unidades.</li>
+        <li>Reserva: 400 − 260 = 140 unidades.</li>
+      </ol>
+      <p>Respuesta: Quedan 140 unidades: la reserva protege contra el hambre en el siguiente año malo y sostiene nuevos turnos de trabajo. El almacén es la política económica del Estado inca.</p>
+    </div>
+    <div class="ejercicio">
+      <div class="rotulo">Ejercicio resuelto 4 — Razonar: ¿cómo funcionaba una economía sin moneda?</div>
+      <p>Explica por qué el Tahuantinsuyo pudo funcionar sin moneda y sin mercados, y qué instituciones reemplazaban al precio y al dinero.</p>
+      <ol class="procedimiento">
+        <li>El precio lo reemplazaba la obligación recíproca: cada trabajo y cada entrega generaban una devolución equivalente, medida por costumbre.</li>
+        <li>El dinero lo reemplazaban el almacenamiento y la redistribución: el qullqa era el «tesoro» del Estado y el tributo se pagaba en trabajo.</li>
+        <li>El registro en quipus hacía auditable el sistema: entradas, salidas y obligaciones quedaban anotadas.</li>
+      </ol>
+      <p>Respuesta: La reciprocidad (con su obligación de devolver), la redistribución (almacenar y repartir) y el registro (quipus) cumplieron las funciones del dinero y del precio: coordinar la producción y el consumo sin mercado.</p>
+    </div>
+    <h3>9. Síntesis: ideas fundamentales</h3>
+    <ul>
+      <li>El Tahuantinsuyo fue un Estado planificador sin moneda ni mercados: coordinaba la economía con reciprocidad, redistribución y trabajo colectivo.</li>
+      <li>El ayllu era la célula económica: tierras comunes, ayuda mutua, curacas y colonias en varios pisos ecológicos (archipiélago vertical).</li>
+      <li>El ayni (reciprocidad familiar), la minka (trabajo comunal) y la mita (turno para el Estado) eran las instituciones del trabajo andino.</li>
+      <li>Los qullqas y tambos, abastecidos por el tributo en trabajo, permitían redistribuir en fiestas, campañas y años de mala cosecha.</li>
+      <li>El Qhapaq Ñan, los chasquis y los quipus eran la infraestructura y el registro contable del Estado; en Piura quedan ramales en Ayabaca y Huancabamba.</li>
+    </ul>
+    <h3>10. Glosario de términos importantes</h3>
+    <table class="datos">
+      <caption>Glosario del tema</caption>
+<tr><th style="width:28%;">Término</th><th style="width:72%;">Definición</th></tr>
+      <tr><td>Tahuantinsuyo</td><td>Territorio de las cuatro partes: el Estado inca con centro en el Cusco.</td></tr>
+<tr><td>Ayllu</td><td>Comunidad de familias con antepasado y tierras comunes; unidad económica básica andina.</td></tr>
+<tr><td>Curaca</td><td>Autoridad del ayllu que organizaba el trabajo y actuaba como enlace con el Estado.</td></tr>
+<tr><td>Piso ecológico</td><td>Cada franja del territorio andino con clima y productos propios.</td></tr>
+<tr><td>Archipiélago vertical</td><td>Estrategia de un ayllu de explotar varios pisos ecológicos a la vez (concepto de John Murra).</td></tr>
+<tr><td>Ayni</td><td>Ayuda recíproca entre familias que se devuelve en la misma forma.</td></tr>
+<tr><td>Minka</td><td>Trabajo comunal para un beneficio de todos.</td></tr>
+<tr><td>Mita</td><td>Turno rotativo de trabajo que cada ayllu enviaba al Estado, alimentado por este.</td></tr>
+<tr><td>Mitmac</td><td>Traslado de familias enteras a otros territorios para poblar y producir.</td></tr>
+<tr><td>Reciprocidad</td><td>Obligación económica de devolver en la misma forma lo recibido.</td></tr>
+<tr><td>Redistribución</td><td>Almacenar la producción en el Estado y repartirla según necesidades y campañas.</td></tr>
+<tr><td>Qullqa</td><td>Almacén estatal de alimentos y bienes del Tahuantinsuyo.</td></tr>
+<tr><td>Tambo</td><td>Depósito y alojamiento del Qhapaq Ñan, a un día de marcha del siguiente.</td></tr>
+<tr><td>Chasqui</td><td>Corredor de relevo que transmitía mensajes y quipus a gran velocidad.</td></tr>
+<tr><td>Quipu</td><td>Cuerdas con nudos usadas como registro contable del Estado inca.</td></tr>
+<tr><td>Quipucamayo</td><td>Administrador oficial encargado de llevar y leer los quipus.</td></tr>
+<tr><td>Qhapaq Ñan</td><td>Red vial andina de más de 30 000 kilómetros, Patrimonio Mundial de la Unesco (2014).</td></tr>
+<tr><td>Andenes</td><td>Terrazas de cultivo construidas en las laderas andinas.</td></tr>
+    </table>
+    <h3>11. Bibliografía y fuentes consultadas</h3>
+    <ul>
+      <li>Murra, J. V. (1975). <em>Formaciones económicas y políticas del mundo andino</em>. Instituto de Estudios Peruanos. Concepto de control vertical de pisos ecológicos.</li>
+      <li>Rostworowski, M. (2001). <em>Historia del Tahuantinsuyo</em>. Instituto de Estudios Peruanos. Organización económica y política del Estado inca.</li>
+      <li>Espinoza Soriano, W. (1987). <em>Los incas: economía, sociedad y Estado</em>. Amaru Editores. Panorama de la economía del Tahuantinsuyo.</li>
+      <li>Mankiw, N. G. (2020). <em>Principios de economía</em> (8.ª ed.). Cengage Learning. Capítulo introductorio sobre las formas de organizar una economía.</li>
+      <li>Ministerio de Cultura del Perú. Programa Qhapaq Ñan — Sistema Vial Andino (referencia institucional general).</li>
+      <li>Unesco (2014). Ficha de «Qhapaq Ñan, sistema vial andino», Patrimonio Mundial (referencia institucional general).</li>
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 02 de 3.º de secundaria: Economía del Tahuantinsuyo. Documento: separata teórica.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
