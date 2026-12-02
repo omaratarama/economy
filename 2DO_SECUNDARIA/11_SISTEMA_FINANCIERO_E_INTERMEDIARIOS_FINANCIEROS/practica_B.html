@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 11: Sistema financiero e intermediarios financieros — práctica calificada B (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 11 — Sistema financiero e intermediarios financieros (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada B (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada B (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 11: Sistema financiero e intermediarios financieros</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte4">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA B</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> El puente entre los que ahorran y los que necesitan dinero lo forman:</p>
+      <ul class="alternativas">
+        <li>A) los mercados de abastos.</li>
+        <li>B) los intermediarios financieros.</li>
+        <li>C) las ferias escolares.</li>
+        <li>D) los transportistas.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> Un depósito a plazo fijo sirve para:</p>
+      <ul class="alternativas">
+        <li>A) gastar cada día sin control.</li>
+        <li>B) dejar el dinero guardado un tiempo acordado a cambio de más interés.</li>
+        <li>C) pedir dinero prestado al banco.</li>
+        <li>D) pagar el pasaje con QR.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> Si la entidad presta S/2,000 para ampliar la bodega, la operación es:</p>
+      <ul class="alternativas">
+        <li>A) un depósito.</li>
+        <li>B) una transferencia al extranjero.</li>
+        <li>C) un crédito.</li>
+        <li>D) un impuesto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> El ahorrador recibe interés porque:</p>
+      <ul class="alternativas">
+        <li>A) la entidad usa su depósito para prestar.</li>
+        <li>B) regala su dinero a la entidad.</li>
+        <li>C) la municipalidad subsidia la cuenta.</li>
+        <li>D) el comercio del barrio lo recompensa.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> Las financieras y microfinancieras se especializan en:</p>
+      <ul class="alternativas">
+        <li>A) emitir la moneda nacional.</li>
+        <li>B) cobrar tarifas del agua.</li>
+        <li>C) organizar mercados de abastos.</li>
+        <li>D) créditos pequeños para emprendedores.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> La lista pública de entidades autorizadas la mantiene:</p>
+      <ul class="alternativas">
+        <li>A) la SBS.</li>
+        <li>B) el mercado central.</li>
+        <li>C) la bodega del barrio.</li>
+        <li>D) la feria escolar.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> Guardar el dinero bajo el colchón:</p>
+      <ul class="alternativas">
+        <li>A) genera el mayor interés posible.</li>
+        <li>B) no genera interés y expone el dinero al robo o la pérdida.</li>
+        <li>C) es un servicio financiero autorizado.</li>
+        <li>D) protege del todo contra la inflación.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> El pago con QR en la bodega del barrio es un ejemplo de:</p>
+      <ul class="alternativas">
+        <li>A) trueque moderno.</li>
+        <li>B) un impuesto municipal.</li>
+        <li>C) pagos y transferencias digitales.</li>
+        <li>D) un depósito a plazo fijo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "La entidad financiera guarda los depósitos sin utilizarlos nunca." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "El crédito permite recibir hoy dinero que se devuelve en plazos." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El BCRP presta dinero a las bodegas del barrio." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "Las cajas rurales atienden sobre todo zonas agrícolas." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: el <span class="linea-respuesta">&nbsp;</span> se deja guardado un tiempo acordado a cambio de un interés mayor.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: la SBS <span class="linea-respuesta">&nbsp;</span> el funcionamiento de las entidades y las supervisa.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Cuenta de ahorros ( ) ( )</td><td>B. Guardar y retirar con seguridad e interés.</td></tr><tr><td>2. Plazo fijo ( ) ( )</td><td>D. Se deja guardado el tiempo acordado.</td></tr><tr><td>3. Crédito para negocio ( ) ( )</td><td>A. Devolución en plazos con interés.</td></tr><tr><td>4. Pago con QR ( ) ( )</td><td>C. Transferencia sin efectivo.</td></tr><tr><td>5. Supervisión de la SBS ( ) ( )</td><td>E. Revisa a las entidades autorizadas.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa el ahorro escolar de la familia y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Mes (datos de estudio)</th><th>Monto guardado para la matrícula</th><th>Interés simple recibido</th></tr>
+        <tr><td>Enero</td><td>S/200</td><td>S/2</td></tr><tr><td>Marzo</td><td>S/400</td><td>S/4</td></tr><tr><td>Junio</td><td>S/600</td><td>S/6</td></tr>
+      </table>
+      <p>(a) ¿Qué servicio está usando la familia? (0.5) (b) ¿Qué gana además del dinero guardado? (0.5) (c) ¿Por qué conviene más que el colchón? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> Veinte familias depositan S/100 cada una en la agencia del barrio; cinco emprendedores piden S/400 cada uno. (a) ¿Cuánto reúne la agencia y cuánto necesita prestar? (1) (b) ¿Alcanza el fondo de depósitos? (1) (c) ¿Qué papel cumple la agencia? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> La familia duda entre guardar S/300 en casa o en una caja municipal autorizada. (a) ¿Qué riesgos tiene la casa? (1) (b) ¿Qué ventajas tiene la caja autorizada? (1) (c) ¿Qué comprobarían antes de depositar? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué la confianza es el insumo más valioso del sistema financiero?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> Menciona un servicio financiero que hayas visto usar en tu barrio y explica para qué sirve.</p>    </div>
+    <table class="datos" id="pond-B">
+      <caption>Tabla de ponderación — Práctica B (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (flujo de la intermediación)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (función de los intermediarios)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (supervisión y ahorro seguro)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica B</h3>
+    <table class="datos" id="sol-B">
+      <caption>Solucionario — Práctica B</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>B</td><td>Los intermediarios financieros son el puente del ahorro al crédito.</td></tr><tr><td>2</td><td>D</td><td>Plazo fijo: tiempo acordado y más interés.</td></tr><tr><td>3</td><td>C</td><td>La entidad presta: es un crédito.</td></tr><tr><td>4</td><td>A</td><td>La entidad usa el depósito para prestar y recompensa al ahorrador.</td></tr><tr><td>5</td><td>D</td><td>Financieras y microfinancieras: crédito pequeño al emprendedor.</td></tr><tr><td>6</td><td>A</td><td>La lista de entidades autorizadas es pública y la mantiene la SBS.</td></tr><tr><td>7</td><td>B</td><td>En el colchón el dinero no produce y corre riesgo.</td></tr><tr><td>8</td><td>C</td><td>El QR es un pago digital sin efectivo.</td></tr><tr><td>9</td><td>F</td><td>Los usa. Corrección: la entidad coloca los depósitos como créditos; así funciona la intermediación.</td></tr><tr><td>10</td><td>V</td><td>Es la definición del crédito.</td></tr><tr><td>11</td><td>F</td><td>No atiende al público. Corrección: el BCRP maneja la moneda; las cuentas las ofrecen las entidades supervisadas.</td></tr><tr><td>12</td><td>V</td><td>Las cajas rurales atienden zonas agrícolas, también bajo supervisión.</td></tr><tr><td>13</td><td>plazo fijo</td><td>Depósito con tiempo acordado e interés mayor.</td></tr><tr><td>14</td><td>autoriza</td><td>Función de la SBS junto con la supervisión.</td></tr><tr><td>15</td><td>1-B; 2-D; 3-A; 4-C; 5-E</td><td>Cuenta de ahorros (B), plazo fijo (D), crédito (A), pago con QR (C), supervisión (E).</td></tr><tr><td>16</td><td>(a) un depósito en una entidad autorizada (ahorro con meta anual); (b) gana interés y protección; (c) en el colchón no genera interés y corre riesgo de robo o pérdida</td><td>(a) La familia deja el dinero guardado. (b) El interés simple aparece en la tabla. (c) En la entidad autorizada hay protección, interés y acceso a pagos.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) 20 × S/100 = S/2,000 reunidos; 5 × S/400 = S/2,000 por prestar. (b) Sí, con margen mínimo: en los datos coincide el monto; la agencia suele conservar un margen de prudencia. (c) Intermediaria: convierte depósitos en créditos.</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) Robo, pérdida, sin interés ni protección. (b) Protección, interés, acceso a pagos y tarjeta; el depósito ayuda a financiar el barrio. (c) Que la entidad figure en la lista pública de autorizadas de la SBS.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Porque sin confianza nadie deposita y sin depósitos no hay créditos. La supervisión de la SBS y el Fondo de Seguro de Depósitos sostienen esa confianza y con ella todo el circuito.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Por ejemplo el pago con QR de la bodega (transferencia sin efectivo), la cuenta de ahorros de la familia o el crédito del emprendedor. Se admite cualquier servicio correcto con su función.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 11 de 2.º de secundaria: Sistema financiero e intermediarios financieros. Documento: práctica calificada B (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

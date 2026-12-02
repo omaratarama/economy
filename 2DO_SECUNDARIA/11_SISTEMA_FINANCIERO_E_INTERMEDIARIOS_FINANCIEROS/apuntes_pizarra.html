@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 11: Sistema financiero e intermediarios financieros — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 11 — Sistema financiero e intermediarios financieros (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 11: Sistema financiero e intermediarios financieros</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 11: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Dónde guarda su dinero la familia y por qué no debajo del colchón?"<br>☐ Conectar: el tema 01 contó del trueque al dinero; hoy se ve quién lo guarda y quién lo presta.<br>☐ Anunciar el tema: el sistema financiero y sus intermediarios.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Ahorradores y prestatarios: los dos lados que necesitan encontrarse.<br>☐ Intermediación: depósitos que se convierten en créditos.<br>☐ El interés como precio del dinero ajeno (el detalle de las tasas, en el tema 12).</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Dibujar el flujo paso a paso (Figura 2 de este documento).<br>☐ Depósito y crédito: las dos caras del intermediario.<br>☐ Primer check: rotular las flechas del flujo dictadas por la sección.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Entidades del Perú: banca múltiple, cajas municipales, financieras y microfinancieras.<br>☐ BCRP y SBS: quién maneja la moneda y quién autoriza y supervisa.<br>☐ Leer la tabla de servicios (Tabla 3 de este documento) con ejemplos del barrio.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Supervisión y Fondo de Seguro de Depósitos: la confianza con respaldo.<br>☐ Señales de alerta de las entidades no autorizadas y la lista pública de la SBS.<br>☐ Errores frecuentes: confundir el BCRP con un banco comercial.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: sistema financiero e intermediarios.</strong> De la intermediación (depósitos y créditos) a las entidades que atienden al público, los controles del BCRP y la SBS y el Fondo de Seguro de Depósitos, con los ejemplos del Perú y de Piura. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="410" viewBox="0 0 780 410" role="img" aria-label="Mapa conceptual del tema">
+        <defs>
+          <marker id="m11c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="280" y="14" width="220" height="42" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">SISTEMA FINANCIERO</text>
+        <line x1="390" y1="56" x2="390" y2="74" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m11c)"/>
+        <rect x="170" y="76" width="440" height="50" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="390" y="96" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">INTERMEDIACIÓN FINANCIERA</text>
+        <text x="390" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">depósitos de los ahorradores → créditos a los prestatarios · el interés como precio del dinero ajeno</text>
+        <line x1="390" y1="126" x2="120" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m11c)"/>
+        <line x1="390" y1="126" x2="390" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m11c)"/>
+        <line x1="390" y1="126" x2="660" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m11c)"/>
+        <rect x="40" y="154" width="250" height="104" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="165" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">BANCA MÚLTIPLE</text>
+        <text x="165" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">las más grandes</text>
+        <text x="165" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">todos los servicios</text>
+        <text x="165" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#3c6e3c">agencias en toda la ciudad</text>
+        <rect x="265" y="154" width="250" height="104" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="390" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">CAJAS MUNICIPALES</text>
+        <text x="390" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">fuerza en su región</text>
+        <text x="390" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">ahorro y crédito del barrio</text>
+        <text x="390" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">Caja Piura, en Piura</text>
+        <rect x="490" y="154" width="250" height="104" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="615" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#5b3d86">FINANCIERAS Y MICROFINANCIERAS</text>
+        <text x="615" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">créditos pequeños</text>
+        <text x="615" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">para emprendedores</text>
+        <text x="615" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#5b3d86">también supervisadas</text>
+        <line x1="390" y1="258" x2="390" y2="288" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#m11c)"/>
+        <rect x="210" y="290" width="360" height="62" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="390" y="310" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#7a1e1e">CONFIANZA Y CONTROL</text>
+        <text x="390" y="328" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">BCRP: maneja la moneda · SBS: autoriza y supervisa · Fondo de Seguro de Depósitos</text>
+        <text x="390" y="346" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">solo entidades autorizadas; fuera de la lista, alerta</text>
+        <rect x="150" y="360" width="480" height="40" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="378" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">PERÚ Y PIURA HOY</text>
+        <text x="390" y="394" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">agencias del centro · caja municipal en el mercado · pagos con QR en las bodegas</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar el flujo primero y fijar el marco de la SBS con doble trazo; cerrar con doble marco la regla «solo entidades autorizadas»: es la idea que más protege a la familia.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. El flujo de la intermediación, dibujado paso a paso.</strong> Cómo dibujarlo en la pizarra: (1) recuadro de ahorradores; (2) flecha de depósitos; (3) recuadro de la entidad; (4) flecha de créditos; (5) recuadro de prestatarios; (6) marco de la SBS alrededor de todo. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="700" height="340" viewBox="0 0 700 340" role="img" aria-label="Pasos para dibujar el flujo de la intermediación">
+        <defs>
+          <marker id="m11d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <rect x="70" y="150" width="130" height="64" rx="7" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.8"/>
+        <text x="135" y="178" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#3c6e3c">paso 1</text>
+        <text x="135" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">ahorradores</text>
+        <line x1="200" y1="182" x2="280" y2="182" stroke="#20242c" stroke-width="2" marker-end="url(#m11d)"/>
+        <text x="240" y="170" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">paso 2: depósitos</text>
+        <rect x="285" y="140" width="130" height="84" rx="7" fill="#eef2f7" stroke="#1f3a5f" stroke-width="2"/>
+        <text x="350" y="166" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#1f3a5f">paso 3</text>
+        <text x="350" y="184" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">entidad financiera</text>
+        <text x="350" y="204" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">el puente</text>
+        <line x1="420" y1="182" x2="500" y2="182" stroke="#20242c" stroke-width="2" marker-end="url(#m11d)"/>
+        <text x="460" y="170" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">paso 4: créditos</text>
+        <rect x="505" y="150" width="130" height="64" rx="7" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.8"/>
+        <text x="570" y="178" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">paso 5</text>
+        <text x="570" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">prestatarios</text>
+        <rect x="60" y="110" width="590" height="130" rx="9" fill="none" stroke="#7a1e1e" stroke-width="1.8" stroke-dasharray="6 4"/>
+        <text x="355" y="102" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#7a1e1e">paso 6: marco de la SBS (autoriza y supervisa)</text>
+        <rect x="120" y="256" width="460" height="44" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="350" y="274" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">Pregunta a la sección: ¿por qué la flecha de los depósitos entra y la de los créditos sale?</text>
+        <text x="350" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#7a1e1e">el dinero del barrio circula: nadie guarda sin usar</text>
+        <text x="350" y="322" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Esquema ilustrativo para la clase; montos de estudio, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que rotule las flechas antes de mostrar los rótulos, y cerrar preguntando qué pasaría si la flecha de los depósitos se detiene. Recordar el enlace con el tema 12: las tasas de interés.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Depósito frente a crédito (versión corta)</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Depósito</th><th style="width:38%;">Crédito</th></tr>
+      <tr><td>Quién entrega</td><td>El ahorrador</td><td>La entidad</td></tr>
+<tr><td>Quién recibe</td><td>La entidad</td><td>El prestatario</td></tr>
+<tr><td>El interés</td><td>A favor del ahorrador</td><td>A favor de la entidad</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Servicios del intermediario (versión corta)</caption>
+<tr><th style="width:28%;">Servicio</th><th style="width:38%;">Para qué</th><th style="width:34%;">Ejemplo</th></tr>
+      <tr><td>Cuenta de ahorros</td><td>Guardar y retirar con interés</td><td>Ventas de la dependienta</td></tr>
+<tr><td>Plazo fijo</td><td>Guardar un tiempo acordado</td><td>Meta anual de la matrícula</td></tr>
+<tr><td>Crédito</td><td>Recibir hoy y devolver en plazos</td><td>Ampliación de la bodega</td></tr>
+<tr><td>Pagos y QR</td><td>Mover dinero sin efectivo</td><td>Pasaje y bodega del barrio</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. Quién es quién en el Perú (versión corta)</caption>
+<tr><th style="width:30%;">Entidad</th><th style="width:44%;">Papel</th><th style="width:26%;">Atiende al público</th></tr>
+      <tr><td>Banca múltiple</td><td>Todos los servicios, todo el país</td><td>Sí</td></tr>
+<tr><td>Caja municipal</td><td>Fuerza regional: Caja Piura</td><td>Sí</td></tr>
+<tr><td>Financiera y microfinanciera</td><td>Créditos pequeños supervisados</td><td>Sí</td></tr>
+<tr><td>BCRP</td><td>Maneja la moneda</td><td>No</td></tr>
+<tr><td>SBS</td><td>Autoriza y supervisa</td><td>No</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. Señales de alerta y reglas de seguridad (versión corta)</caption>
+<tr><th style="width:50%;">Señal de alerta</th><th style="width:50%;">Regla de seguridad</th></tr>
+      <tr><td>Ganancias increíbles garantizadas</td><td>Desconfiar: nadie duplica el dinero en un mes</td></tr>
+<tr><td>Cobro adelantado para «activar» el crédito</td><td>No pagar antes de recibir el servicio</td></tr>
+<tr><td>Entidad fuera de la lista pública</td><td>Consultar la lista de autorizadas de la SBS</td></tr>
+<tr><td>Ofrecimiento en la puerta, sin papeles</td><td>Exigir comprobante y contrato antes de entregar dinero</td></tr>
+    </table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir el BCRP con un banco comercial. Corrección: el BCRP maneja la moneda y no ofrece cuentas al público.</li>
+      <li>☐ Creer que toda entidad «financiera» está autorizada. Corrección: solo las de la lista pública de la SBS operan con autorización y supervisión.</li>
+      <li>☐ Confundir depósito con crédito. Corrección: en el depósito el dinero entra a la entidad; en el crédito, la entidad lo presta.</li>
+      <li>☐ Olvidar el Fondo de Seguro de Depósitos. Corrección: cubre una parte de los depósitos hasta un límite en entidades autorizadas.</li>
+      <li>☐ Pensar que la entidad «regala» el interés. Corrección: el interés es el precio del dinero ajeno y la fuente del margen del intermediario.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Dónde guardarías el ahorro de la matrícula: en casa, en el colchón o en una entidad autorizada?</li>
+      <li>☐ ¿Por qué la caja del barrio puede prestar a la bodega si solo recibió depósitos pequeños?</li>
+      <li>☐ ¿Qué tres señales te harían desconfiar de una oferta de inversión?</li>
+      <li>☐ ¿Quién cuida que la entidad del barrio maneje bien el dinero de todos?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Explicar la intermediación financiera con el flujo depósito–crédito.</li>
+      <li>☐ Diferenciar depósito y crédito por quién entrega el dinero y a favor de quién corre el interés.</li>
+      <li>☐ Identificar las entidades peruanas que atienden al público y el papel del BCRP y de la SBS.</li>
+      <li>☐ Elegir el servicio financiero que encaja en una situación cotidiana.</li>
+      <li>☐ Aplicar las reglas de seguridad del ahorro y reconocer las señales de alerta.</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 11 de 2.º de secundaria: Sistema financiero e intermediarios financieros. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

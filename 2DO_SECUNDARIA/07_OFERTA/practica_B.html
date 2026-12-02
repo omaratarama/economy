@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 07: Oferta — práctica calificada B (20 puntos), con solucionario</title>
+<!--
+  ================================================================================
+  TEMA 07 — Oferta (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: práctica calificada B (20 puntos), con solucionario
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Práctica calificada B (20 puntos)</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 07: Oferta</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+<section class="parte" id="parte4">
+    <h2 class="parte-titulo">PRÁCTICA CALIFICADA B</h2>
+    <div class="nota-parte">
+      <p><strong>Valor: 20 puntos.</strong> La prueba contiene 20 preguntas con formatos combinados. Lee con atención y muestra el procedimiento donde se pida. Los casos y ejercicios usan situaciones hipotéticas de estudio.</p>
+    </div>
+    <table class="datos-practica">
+      <tr><td class="etiqueta">Apellidos y nombres</td><td>______________________________________________</td></tr>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º ________ — Fecha: ______________</td></tr>
+      <tr><td class="etiqueta">Nota</td><td><strong>__________ / 20</strong></td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> <span class="puntaje">(0.5 pts.)</span> Ofrecer más mercadería cuando el precio sube es propio de:</p>
+      <ul class="alternativas">
+        <li>A) los compradores del mercado.</li>
+        <li>B) la ley de la oferta.</li>
+        <li>C) la ley de la demanda.</li>
+        <li>D) la publicidad del producto.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> <span class="puntaje">(0.5 pts.)</span> La tabla de oferta de una caseta muestra:</p>
+      <ul class="alternativas">
+        <li>A) los gustos de los compradores.</li>
+        <li>B) precios y cantidades ofrecidas a cada precio.</li>
+        <li>C) el gasto mensual de la familia.</li>
+        <li>D) la lista de la municipalidad.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> <span class="puntaje">(0.5 pts.)</span> Si el costo del transporte de la fruta baja, la oferta:</p>
+      <ul class="alternativas">
+        <li>A) se desplaza a la derecha.</li>
+        <li>B) se desplaza a la izquierda.</li>
+        <li>C) desaparece del gráfico.</li>
+        <li>D) no puede cambiar.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> <span class="puntaje">(0.5 pts.)</span> El supuesto ceteris paribus significa que:</p>
+      <ul class="alternativas">
+        <li>A) el precio sube cada día.</li>
+        <li>B) los compradores no participan.</li>
+        <li>C) el vendedor no gana.</li>
+        <li>D) los demás factores se mantienen constantes al mover el precio.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> <span class="puntaje">(0.5 pts.)</span> La suma de las ofertas individuales de un mercado se llama:</p>
+      <ul class="alternativas">
+        <li>A) oferta regulada.</li>
+        <li>B) demanda de mercado.</li>
+        <li>C) oferta de mercado.</li>
+        <li>D) cosecha total del país.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> <span class="puntaje">(0.5 pts.)</span> Un casetero que guarda su arroz esperando un precio mayor está actuando por:</p>
+      <ul class="alternativas">
+        <li>A) la publicidad.</li>
+        <li>B) sus expectativas de precio.</li>
+        <li>C) una orden municipal.</li>
+        <li>D) el clima de la semana.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> <span class="puntaje">(0.5 pts.)</span> Fuera de temporada, la oferta de mango de Chulucanas:</p>
+      <ul class="alternativas">
+        <li>A) aumenta sin límite.</li>
+        <li>B) se reduce y el precio tiende a subir.</li>
+        <li>C) desaparece del mercado por completo.</li>
+        <li>D) se regula por tarifa.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> <span class="puntaje">(0.5 pts.)</span> Abrir una feria nueva con más puestos desplaza la oferta del barrio:</p>
+      <ul class="alternativas">
+        <li>A) a la izquierda.</li>
+        <li>B) al eje del precio.</li>
+        <li>C) a la derecha.</li>
+        <li>D) hacia el eje vertical.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> <span class="puntaje">(0.5 pts.)</span> "Cuando el precio baja, los vendedores ofrecen menos cantidad del producto." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> <span class="puntaje">(0.5 pts.)</span> "Un desplazamiento de la curva a la izquierda significa que a cada precio se ofrece más." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> <span class="puntaje">(0.5 pts.)</span> "El número de vendedores es un determinante de la oferta." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> <span class="puntaje">(0.5 pts.)</span> "La curva de oferta y la curva de demanda tienen la misma pendiente." ¿Verdadero o falso? Justifica brevemente.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> <span class="puntaje">(1 pts.)</span> Completa: la curva de oferta sube de izquierda a <span class="linea-respuesta">&nbsp;</span>.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> <span class="puntaje">(1 pts.)</span> Completa: en Piura, la oferta de limón del Bajo Piura depende de la <span class="linea-respuesta">&nbsp;</span> y del clima de cada semana.</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>15.</strong> <span class="puntaje">(2 pts.)</span> Relaciona las columnas. Escribe en el paréntesis la letra correcta; cada letra se usa una sola vez.</p>
+      <table class="datos">
+        <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+        <tr><td>1. Costos menores ( ) ( )</td><td>C. Desplaza la oferta a la derecha.</td></tr><tr><td>2. Sequía en el valle ( ) ( )</td><td>B. Desplaza la oferta a la izquierda.</td></tr><tr><td>3. Sube el precio propio ( ) ( )</td><td>A. Movimiento a lo largo de la curva.</td></tr><tr><td>4. Nueva feria con más puestos ( ) ( )</td><td>E. Amplía la oferta: hay más vendedores.</td></tr><tr><td>5. Guardar mercadería para mañana ( ) ( )</td><td>D. Expectativas del productor.</td></tr>
+      </table>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>16.</strong> <span class="puntaje">(2 pts.)</span> Observa la oferta del mango durante la campaña y responde. (Datos de estudio.)</p>
+      <table class="datos">
+        <tr><th>Momento de la campaña</th><th>Kilos de mango que llegan a la feria</th><th>Precio por kg</th></tr>
+        <tr><td>Plena temporada</td><td>600</td><td>S/2.50</td></tr><tr><td>Media temporada</td><td>350</td><td>S/3.20</td></tr><tr><td>Fin de temporada</td><td>120</td><td>S/4.50</td></tr>
+      </table>
+      <p>(a) ¿Qué ocurre con la cantidad ofrecida al avanzar la temporada? (0.5) (b) ¿Qué ocurre con el precio? (0.5) (c) ¿Qué determinante de la oferta explica estos cambios? (1)</p>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>17.</strong> <span class="puntaje">(3 pts.)</span> El riego tecnificado llega a las chacras del valle y la producción por hectárea aumenta. (a) ¿Qué ocurre con la curva de oferta del valle? (1) (b) ¿Qué se espera del precio si la demanda no cambia? (1) (c) ¿Qué determinante de la oferta actuó? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>18.</strong> <span class="puntaje">(3 pts.)</span> La pescadería del mercado ofrece mucho pescado los días de buen desembarque en Paita y casi nada cuando el mar está bravo. (a) ¿Qué determinante de la oferta se observa? (1) (b) ¿Cómo se dibuja cada situación? (1) (c) ¿Qué pasa con el precio del pescado en el día bravo? (1)</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>19.</strong> <span class="puntaje">(1 pts.)</span> ¿Por qué no se puede explicar el aumento de la cantidad ofrecida solo mirando el precio?</p>    </div>
+    <div class="item-pregunta">
+      <p><strong>20.</strong> <span class="puntaje">(1 pts.)</span> Menciona un producto de tu zona y explica qué factor mueve más su oferta a lo largo del año.</p>    </div>
+    <table class="datos" id="pond-B">
+      <caption>Tabla de ponderación — Práctica B (suma exacta: 20 puntos)</caption>
+      <tr><th style="width:16%;">Pregunta</th><th>Tipo</th><th style="width:20%;">Puntaje</th></tr>
+      <tr><td>1</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>2</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>3</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>4</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>5</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>6</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>7</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>8</td><td>Opción múltiple</td><td>0.5</td></tr>
+<tr><td>9</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>10</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>11</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>12</td><td>Verdadero o falso con justificación</td><td>0.5</td></tr>
+<tr><td>13</td><td>Completar</td><td>1</td></tr>
+<tr><td>14</td><td>Completar</td><td>1</td></tr>
+<tr><td>15</td><td>Relacionar columnas</td><td>2</td></tr>
+<tr><td>16</td><td>Interpretación de tabla</td><td>2</td></tr>
+<tr><td>17</td><td>Ejercicio aplicado (tabla y curva de oferta)</td><td>3</td></tr>
+<tr><td>18</td><td>Análisis de caso</td><td>3</td></tr>
+<tr><td>19</td><td>Razonamiento (ley de la oferta)</td><td>1</td></tr>
+<tr><td>20</td><td>Razonamiento (movimiento y desplazamiento)</td><td>1</td></tr>
+      <tr class="total"><td colspan="2">Total</td><td>20</td></tr>
+    </table>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario de esta práctica calificada, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. No se presenta únicamente una lista de letras.
+
+    <h3>Solucionario de la Práctica B</h3>
+    <table class="datos" id="sol-B">
+      <caption>Solucionario — Práctica B</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>1</td><td>B</td><td>Ofrecer más ante precios mayores es la ley de la oferta.</td></tr><tr><td>2</td><td>D</td><td>La tabla de oferta ordena precios y cantidades ofrecidas.</td></tr><tr><td>3</td><td>A</td><td>Costos menores: desplazamiento a la derecha.</td></tr><tr><td>4</td><td>D</td><td>Ceteris paribus: los demás factores constantes.</td></tr><tr><td>5</td><td>C</td><td>Oferta de mercado: suma de las ofertas individuales.</td></tr><tr><td>6</td><td>A</td><td>Las expectativas del precio futuro mueven la venta de hoy.</td></tr><tr><td>7</td><td>B</td><td>Fuera de temporada la oferta baja y el precio sube.</td></tr><tr><td>8</td><td>C</td><td>Más vendedores: la curva de mercado se desplaza a la derecha.</td></tr><tr><td>9</td><td>V</td><td>Menor precio, menor margen: se ofrece menos (relación directa).</td></tr><tr><td>10</td><td>F</td><td>Es al revés. Corrección: a la izquierda se ofrece menos cantidad a cada precio.</td></tr><tr><td>11</td><td>V</td><td>Más vendedores amplían la oferta del mercado.</td></tr><tr><td>12</td><td>F</td><td>Son opuestas. Corrección: la oferta sube y la demanda baja de izquierda a derecha.</td></tr><tr><td>13</td><td>derecha</td><td>La curva de oferta es ascendente.</td></tr><tr><td>14</td><td>temporada</td><td>La cosecha semanal depende del periodo del año.</td></tr><tr><td>15</td><td>1-C; 2-A; 3-B; 4-C; 5-D</td><td>Costos menores (C), sequía (A), sube el precio propio (B), nueva feria (C), guardar mercadería (D).</td></tr><tr><td>16</td><td>(a) la cantidad ofrecida se reduce al avanzar la temporada; (b) el precio sube; (c) la temporada de cosecha: la oferta se reduce y el precio sube</td><td>(a) De 600 a 120 kg. (b) De S/2.50 a S/4.50. (c) La oferta agrícola depende de la temporada; el determinante es la cosecha disponible.</td></tr><tr><td>17</td><td>Respuesta esperada</td><td>(a) La curva de oferta se desplaza a la derecha: se produce más a cada precio. (b) Con más oferta y demanda constante, el precio tiende a bajar. (c) La tecnología (el riego tecnificado).</td></tr><tr><td>18</td><td>Respuesta esperada</td><td>(a) El clima y la condición del mar. (b) Buen desembarque: curva a la derecha (mucha oferta); mar bravo: curva a la izquierda (poca oferta). (c) El precio tiende a subir porque se ofrece menos.</td></tr><tr><td>19</td><td>Respuesta esperada</td><td>Porque la cantidad ofrecida también la mueven factores distintos del precio: costos, tecnología, clima, número de vendedores y expectativas. Solo cuando el único cambio es el precio se puede hablar de movimiento sobre la misma curva.</td></tr><tr><td>20</td><td>Respuesta esperada</td><td>Por ejemplo, el limón: la oferta la mueve la lluvia de cada semana sobre las chacras; o el mango: la temporada. Se admite cualquier producto con un determinante correcto y explicado.</td></tr>
+    </table>
+
+    <p>Registro global de distribución de claves de todas las pruebas del tema (cuestionario de estudio y prácticas A, B y C): ver cuestionario.html, zona docente.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 07 de 2.º de secundaria: Oferta. Documento: práctica calificada B (20 puntos), con solucionario.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

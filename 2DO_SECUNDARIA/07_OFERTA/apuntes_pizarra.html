@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 07: Oferta — apuntes de pizarra</title>
+<!--
+  ================================================================================
+  TEMA 07 — Oferta (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: apuntes de pizarra
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Apuntes de pizarra — material de apoyo docente</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 07: Oferta</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Dirigido a</td><td>Docente del curso — material de apoyo para la clase</td></tr>
+    </table>
+  </header>
+  <section class="parte parte-primera" id="apuntes">
+    <h2 class="parte-titulo">APUNTES DE PIZARRA</h2>
+    <div class="nota-parte">
+      <p><strong>Material de apoyo docente.</strong> Este documento organiza lo que el docente lleva a la pizarra durante la clase del Tema 07: la secuencia sugerida con apuntes por checks, el mapa conceptual del tema, los gráficos esenciales para dibujar en la pizarra y las tablas cortas comparativas. No sustituye a la separata: el estudiante estudia con separata.html, practica con cuestionario.html y se evalúa con practica_A.html, practica_B.html o practica_C.html.</p>
+    </div>
+    <h3>1. Secuencia de la clase y apuntes por checks</h3>
+    <p>Cada casilla corresponde a un punto que el docente desarrolla en la pizarra y marca al cerrar el bloque. Los tiempos son orientativos y se ajustan al ritmo de la sección.</p>
+    <table class="datos">
+      <caption>Tabla 1. Guion de la clase por bloques (apuntes por checks)</caption>
+      <tr><th style="width:16%;">Bloque</th><th>Puntos a desarrollar en la pizarra</th><th style="width:11%;">Marca al cerrar</th></tr>
+      <tr>
+        <td>Apertura<br>(5 min)</td>
+        <td>☐ Pregunta detonadora: "¿Por qué en campaña de mango hay camiones llenos y precios bajos, y fuera de campaña casi nada y caro?"<br>☐ Conectar: el tema 06 estudió a los compradores; hoy le toca a los vendedores.<br>☐ Anunciar el tema: la oferta, su ley, su curva y sus determinantes.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 1<br>(12 min)</td>
+        <td>☐ Oferta: dispuestos y en capacidad de ofrecer a cada precio, en un periodo.<br>☐ Ley de la oferta: relación directa; el margen de cada unidad vendida.<br>☐ Comparación con la ley de la demanda: opuestas frente al precio.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 2<br>(13 min)</td>
+        <td>☐ Construir la tabla y la curva de oferta paso a paso (Figura 2 de este documento).<br>☐ Ceteris paribus: qué se mantiene constante mientras se mueve el precio.<br>☐ Primer check: leer dos puntos de la curva dictados por la sección.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 3<br>(12 min)</td>
+        <td>☐ Movimiento a lo largo de la curva frente a desplazamiento (Tabla 3 de este documento).<br>☐ Desplazamiento a la derecha y a la izquierda, con dibujos en la pizarra.<br>☐ Verificar: la sección clasifica dos situaciones dictadas por el docente.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Bloque 4<br>(9 min)</td>
+        <td>☐ Determinantes: costos, tecnología, clima, número de vendedores, expectativas.<br>☐ Leer la tabla de mercados de Piura (Tabla 4 de este documento).<br>☐ Errores frecuentes: confundir la curva de oferta con la de demanda.</td>
+        <td>☐</td>
+      </tr>      <tr>
+        <td>Cierre<br>(8 min)</td>
+        <td>☐ Repasar el mapa conceptual (Figura 1 de este documento) en voz alta.<br>☐ Lista de cotejo de cierre (sección 6 de este documento).<br>☐ Tarea: leer la separata (apartados 3.1 a 3.5) y resolver los bloques A y B del cuestionario.</td>
+        <td>☐</td>
+      </tr>
+    </table>
+
+    <h3>2. Mapa conceptual del tema</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 1. Mapa conceptual: la oferta.</strong> De la definición y la ley de la oferta a la curva ascendente, el movimiento y el desplazamiento, los determinantes y los ejemplos del Perú y de Piura. Esquema ilustrativo elaborado para la clase.</figcaption>
+      <svg width="780" height="410" viewBox="0 0 780 410" role="img" aria-label="Mapa conceptual del tema">
+        <defs>
+          <marker id="m07c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#1f3a5f"/>
+          </marker>
+        </defs>
+        <rect x="280" y="14" width="220" height="42" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.8"/>
+        <text x="390" y="40" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="bold" fill="#1f3a5f">OFERTA</text>
+        <line x1="390" y1="56" x2="390" y2="74" stroke="#1f3a5f" stroke-width="1.8" marker-end="url(#m07c)"/>
+        <rect x="170" y="76" width="440" height="50" rx="8" fill="#f4f1f9" stroke="#5b3d86" stroke-width="1.6"/>
+        <text x="390" y="96" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#5b3d86">LEY DE LA OFERTA: RELACIÓN DIRECTA</text>
+        <text x="390" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">a mayor precio, mayor cantidad ofrecida</text>
+        <line x1="390" y1="126" x2="120" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m07c)"/>
+        <line x1="390" y1="126" x2="390" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m07c)"/>
+        <line x1="390" y1="126" x2="660" y2="152" stroke="#5b3d86" stroke-width="1.6" marker-end="url(#m07c)"/>
+        <rect x="40" y="154" width="250" height="104" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="165" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#3c6e3c">CURVA DE OFERTA</text>
+        <text x="165" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">sube de izquierda a derecha</text>
+        <text x="165" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">ceteris paribus</text>
+        <text x="165" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#3c6e3c">tabla y gráfico del limón</text>
+        <rect x="265" y="154" width="250" height="104" rx="8" fill="#fff7ec" stroke="#8a5a13" stroke-width="1.6"/>
+        <text x="390" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#8a5a13">MOVIMIENTO</text>
+        <text x="390" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">cambia el precio propio</text>
+        <text x="390" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">se sube o baja por la curva</text>
+        <text x="390" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#8a5a13">precio sube: se ofrece más</text>
+        <rect x="490" y="154" width="250" height="104" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="615" y="174" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">DESPLAZAMIENTO</text>
+        <text x="615" y="192" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">cambia otro factor</text>
+        <text x="615" y="210" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">derecha: más oferta · izquierda: menos</text>
+        <text x="615" y="236" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#1f3a5f">lluvia, riego, fertilizante</text>
+        <line x1="390" y1="258" x2="390" y2="288" stroke="#3c6e3c" stroke-width="1.6" marker-end="url(#m07c)"/>
+        <rect x="210" y="290" width="360" height="62" rx="8" fill="#fdf4f4" stroke="#7a1e1e" stroke-width="1.6"/>
+        <text x="390" y="310" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="bold" fill="#7a1e1e">DETERMINANTES DE LA OFERTA</text>
+        <text x="390" y="328" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">costos · tecnología · clima · número de vendedores · expectativas</text>
+        <text x="390" y="346" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#7a1e1e">derecha: se ofrece más · izquierda: se ofrece menos</text>
+        <rect x="150" y="360" width="480" height="40" rx="8" fill="#eef2f7" stroke="#1f3a5f" stroke-width="1.6"/>
+        <text x="390" y="378" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="bold" fill="#1f3a5f">PERÚ Y PIURA HOY</text>
+        <text x="390" y="394" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#20242c">mango de Chulucanas · limón del Bajo Piura · pescado de Paita · ferias del barrio</text>
+      </svg>
+    </figure>
+    <p>Uso en pizarra: dibujar la curva ascendente primero y fijarla con el recuadro de determinantes; cerrar con doble marco la diferencia movimiento–desplazamiento: es la idea que más se olvida al evaluar.</p>
+    <h3>3. Gráficos esenciales para la pizarra</h3>
+<figure class="grafico">
+      <figcaption><strong>Figura 2. La curva de oferta, dibujada paso a paso.</strong> Cómo dibujarla en la pizarra: (1) ejes con precio arriba y cantidad a la derecha; (2) tabla de estudio de cuatro precios; (3) los cuatro puntos; (4) línea que sube con flecha; (5) prueba: subir el precio y comprobar que se ofrece más. Esquema didáctico elaborado para la clase.</figcaption>
+      <svg width="700" height="340" viewBox="0 0 700 340" role="img" aria-label="Pasos para dibujar la curva de oferta">
+        <defs>
+          <marker id="m07d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L7,3 L0,6 z" fill="#20242c"/>
+          </marker>
+        </defs>
+        <line x1="60" y1="260" x2="330" y2="260" stroke="#20242c" stroke-width="1.8" marker-end="url(#m07d)"/>
+        <line x1="60" y1="260" x2="60" y2="80" stroke="#20242c" stroke-width="1.8" marker-end="url(#m07d)"/>
+        <text x="60" y="70" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">paso 1: ejes</text>
+        <text x="200" y="120" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">paso 2: tabla de estudio</text>
+        <text x="200" y="136" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">2.00 → 50 · 2.50 → 80</text>
+        <text x="200" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" fill="#20242c">3.00 → 110 · 3.50 → 140</text>
+        <circle cx="120" cy="230" r="4" fill="#1f3a5f"/>
+        <circle cx="180" cy="200" r="4" fill="#1f3a5f"/>
+        <circle cx="240" cy="170" r="4" fill="#1f3a5f"/>
+        <circle cx="300" cy="140" r="4" fill="#1f3a5f"/>
+        <text x="210" y="225" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#4a5361">paso 3: puntos</text>
+        <line x1="120" y1="230" x2="300" y2="140" stroke="#1f3a5f" stroke-width="2.2" marker-end="url(#m07d)"/>
+        <text x="255" y="115" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#1f3a5f">paso 4: línea que sube</text>
+        <rect x="380" y="90" width="280" height="150" rx="8" fill="#f1f6f1" stroke="#3c6e3c" stroke-width="1.6"/>
+        <text x="520" y="114" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="bold" fill="#3c6e3c">paso 5: la prueba en la pizarra</text>
+        <text x="520" y="136" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">pregunta: ¿y si el precio sube de S/3.00 a S/3.50?</text>
+        <text x="520" y="154" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">respuesta de la sección: se ofrece más</text>
+        <text x="520" y="176" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">marca el deslizamiento con la mano:</text>
+        <text x="520" y="194" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" fill="#20242c">el dedo sube por la curva, no la curva</text>
+        <text x="520" y="220" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#7a1e1e">cambia el precio: movimiento</text>
+        <text x="520" y="234" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="bold" fill="#7a1e1e">cambia el clima o el costo: desplazamiento</text>
+        <text x="350" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" fill="#20242c">Recordatorio: la curva de demanda baja; la de oferta sube. No confundir los trazos.</text>
+        <text x="350" y="320" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" fill="#8b97a8">Datos de estudio, no estadística oficial.</text>
+      </svg>
+    </figure>
+    <p>Indicación de dibujo: pedir a la sección que prediga el último punto de la tabla antes de dibujarlo, y cerrar con la prueba del paso 5: ¿qué pasa si el precio sigue subiendo? Recordar la comparación con la curva de demanda del tema anterior.</p>
+    <h3>4. Tablas cortas para copiar en la pizarra</h3>
+    <table class="datos">
+      <caption>Tabla 2. Demanda frente a oferta (versión corta)</caption>
+<tr><th style="width:24%;">Aspecto</th><th style="width:38%;">Demanda</th><th style="width:38%;">Oferta</th></tr>
+      <tr><td>Quién actúa</td><td>Compradores</td><td>Vendedores y productores</td></tr>
+<tr><td>Relación con el precio</td><td>Inversa</td><td>Directa</td></tr>
+<tr><td>Curva</td><td>Baja</td><td>Sube</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 3. Movimiento frente a desplazamiento (versión corta)</caption>
+<tr><th style="width:24%;">Criterio</th><th style="width:38%;">Movimiento</th><th style="width:38%;">Desplazamiento</th></tr>
+      <tr><td>Causa</td><td>Cambia el precio propio</td><td>Cambia otro factor</td></tr>
+<tr><td>Dibujo</td><td>Se sube o baja por la curva</td><td>La curva pasa a nueva posición</td></tr>
+<tr><td>Ejemplo</td><td>El limón sube a S/3.00</td><td>Lluvia daña las chacras</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 4. La oferta en Piura (versión corta, datos de estudio)</caption>
+<tr><th style="width:28%;">Producto</th><th style="width:40%;">Factor que mueve su oferta</th><th style="width:32%;">Efecto típico</th></tr>
+      <tr><td>Mango de Chulucanas</td><td>Temporada de cosecha</td><td>Abunda en campaña y abarata</td></tr>
+<tr><td>Limón del Bajo Piura</td><td>Lluvias de cada semana</td><td>Daño: menos oferta, precio sube</td></tr>
+<tr><td>Pescado de Paita</td><td>Condición del mar</td><td>Día bravo: poca oferta, precio sube</td></tr>
+<tr><td>Fruta de feria del barrio</td><td>Número de puestos</td><td>Feria nueva: más oferta</td></tr>
+    </table>
+    <table class="datos">
+      <caption>Tabla 5. Determinantes de la oferta (versión corta)</caption>
+<tr><th style="width:28%;">Determinante</th><th style="width:36%;">Si ayuda al vendedor</th><th style="width:36%;">Si perjudica al vendedor</th></tr>
+      <tr><td>Costos</td><td>Curva a la derecha</td><td>Curva a la izquierda</td></tr>
+<tr><td>Tecnología</td><td>Curva a la derecha</td><td>Obsolescencia: a la izquierda</td></tr>
+<tr><td>Clima</td><td>Buena cosecha: a la derecha</td><td>Sequía o helada: a la izquierda</td></tr>
+<tr><td>Vendedores</td><td>Más puestos: a la derecha</td><td>Retiros: a la izquierda</td></tr>
+<tr><td>Expectativas</td><td>Vende más hoy</td><td>Guarda mercadería hoy</td></tr>
+    </table>
+    <h3>5. Errores frecuentes y preguntas para la clase</h3>
+    <p>Checks de puntos que el docente debe corregir o enfatizar durante la explicación:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Confundir la curva de oferta con la de demanda. Corrección: la de oferta sube de izquierda a derecha; la de demanda baja.</li>
+      <li>☐ Creer que un cambio del precio desplaza la curva. Corrección: el precio propio genera movimiento a lo largo de la curva.</li>
+      <li>☐ Olvidar el clima y los costos como determinantes. Corrección: en la oferta agrícola de Piura son los factores que más mueven la curva.</li>
+      <li>☐ Leer la tabla de oferta al revés. Corrección: a cada precio le corresponde una cantidad mayor según sube el precio.</li>
+      <li>☐ Confundir oferta individual con oferta de mercado. Corrección: la de mercado suma las ofertas de todos los vendedores.</li>
+      
+    </ul>
+    <p>Preguntas para promover el razonamiento (usar una o dos por clase):</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ ¿Qué producto de tu zona ofrece más cuando su precio sube?</li>
+      <li>☐ ¿Por qué el mango abarata en campaña aunque nadie rebaje su precio a propósito?</li>
+      <li>☐ ¿Qué pasa en la feria el día en que la lluvia daña las chacras?</li>
+      <li>☐ ¿Qué diferencia hay entre traer más cajas porque subió el precio y traer más porque llegó el riego tecnificado?</li>
+      
+    </ul>
+    <h3>6. Cierre: lista de cotejo del aprendizaje</h3>
+    <p>Al terminar la clase, el estudiante debe poder:</p>
+    <ul style="list-style:none;padding-left:4px;">
+      <li>☐ Explicar qué es la oferta y qué dice la ley de la oferta.</li>
+      <li>☐ Construir y leer una tabla y una curva de oferta sencilla.</li>
+      <li>☐ Distinguir movimiento a lo largo de la curva de desplazamiento.</li>
+      <li>☐ Mencionar los determinantes de la oferta con un ejemplo local.</li>
+      <li>☐ Explicar por qué la curva de oferta sube y la de demanda baja.</li>
+      
+    </ul>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 07 de 2.º de secundaria: Oferta. Documento: apuntes de pizarra.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>

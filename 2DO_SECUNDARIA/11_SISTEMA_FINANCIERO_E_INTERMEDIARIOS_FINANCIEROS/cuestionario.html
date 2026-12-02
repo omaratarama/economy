@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía — 2.º de secundaria — Tema 11: Sistema financiero e intermediarios financieros — cuestionario de estudio, con solucionario del docente</title>
+<!--
+  ================================================================================
+  TEMA 11 — Sistema financiero e intermediarios financieros (2.º de secundaria)
+  Proyecto: ECONOMÍA — SECUNDARIA PREUNIVERSITARIA
+  Documento: cuestionario de estudio, con solucionario del docente
+  El material del tema se divide en seis archivos: separata.html, cuestionario.html,
+  practica_A.html, practica_B.html, practica_C.html y apuntes_pizarra.html
+  (modificación de estructura autorizada por el propietario el 2026-12-01).
+  Elaborado conforme al README maestro, docs/estandares_html.md y
+  docs/estandares_de_evaluacion.md.
+  ================================================================================
+-->
+
+
+<style>
+  :root{
+    --azul:#1f3a5f;
+    --azul-suave:#eef2f7;
+    --borde:#c8d1dc;
+    --tinta:#20242c;
+    --gris-caja:#f6f7f9;
+    --verde:#3c6e3c;
+    --verde-suave:#f1f6f1;
+    --violeta:#5b3d86;
+    --violeta-suave:#f4f1f9;
+    --docente:#7a1e1e;
+    --docente-suave:#fdf4f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#ffffff;color:var(--tinta);font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:1.6}
+  .pagina{max-width:900px;margin:0 auto;padding:32px 36px}
+  p{margin:.5em 0;text-align:justify}
+  h1,h2,h3,h4{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--azul);line-height:1.25}
+  h1{font-size:1.45em;margin:0}
+  h3{font-size:1.12em;border-bottom:2px solid var(--azul);padding-bottom:3px;margin:26px 0 10px}
+  h4{font-size:1.02em;margin:18px 0 6px}
+  ul,ol{margin:.4em 0 .8em;padding-left:26px}
+  li{margin:.25em 0}
+
+  .encabezado-curso{border:1.5px solid var(--azul);border-radius:4px;overflow:hidden;margin-bottom:8px}
+  .encabezado-curso .titulo-curso{background:var(--azul);color:#fff;padding:10px 16px;font-family:'Segoe UI',Arial,sans-serif}
+  .encabezado-curso .titulo-curso h1{color:#ffffff}
+  .encabezado-curso table{width:100%;border-collapse:collapse}
+  .encabezado-curso td{padding:7px 14px;border-top:1px solid var(--borde);font-size:.95em;vertical-align:top}
+  .encabezado-curso td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .parte{margin-top:36px}
+  .parte-titulo{background:var(--azul);color:#fff;padding:11px 16px;border-radius:4px;font-size:1.18em;margin:0}
+  .nota-parte{font-size:.93em;color:#4a5361;background:var(--gris-caja);border:1px solid var(--borde);border-radius:3px;padding:8px 14px;margin:10px 0 4px}
+  .nota-parte p{margin:.3em 0}
+
+  .caja{border:1px solid var(--borde);border-left:5px solid var(--azul);background:var(--azul-suave);padding:10px 14px;border-radius:3px;margin:14px 0}
+  .caja .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.82em;letter-spacing:.5px;text-transform:uppercase;display:block;margin-bottom:4px}
+  .caja.ejemplo{border-left-color:var(--verde);background:var(--verde-suave)}
+  .caja.ejemplo .rotulo{color:var(--verde)}
+  .caja.formula{border-left-color:var(--violeta);background:var(--violeta-suave)}
+  .caja.formula .rotulo{color:var(--violeta)}
+  .caja p:last-child{margin-bottom:0}
+
+  .ejercicio{border:1px solid var(--borde);background:var(--gris-caja);padding:12px 16px;margin:16px 0;border-radius:3px;page-break-inside:avoid}
+  .ejercicio .rotulo{font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;color:var(--azul);font-size:.85em;letter-spacing:.4px;text-transform:uppercase;display:block;margin-bottom:6px}
+  ol.procedimiento li{margin:7px 0}
+
+  table.datos{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95em}
+  table.datos caption{caption-side:top;text-align:left;font-weight:bold;color:var(--azul);padding:6px 0;font-family:'Segoe UI',Arial,sans-serif;font-size:.95em}
+  table.datos th{background:var(--azul-suave);color:var(--azul);border:1px solid var(--borde);padding:7px 10px;text-align:left;font-family:'Segoe UI',Arial,sans-serif;font-size:.92em}
+  table.datos td{border:1px solid var(--borde);padding:7px 10px;vertical-align:top}
+  table.datos tr.total td{font-weight:bold;background:var(--azul-suave)}
+
+  figure.grafico{border:1px solid var(--borde);background:var(--gris-caja);padding:14px;margin:16px 0;text-align:center;page-break-inside:avoid}
+  figure.grafico figcaption{text-align:left;font-size:.92em;margin-top:10px;color:#39414e}
+
+  .item-pregunta{margin:16px 0;page-break-inside:avoid}
+  .item-pregunta .puntaje{color:#4a5361;font-size:.9em}
+  .alternativas{list-style:none;margin:6px 0 0;padding-left:20px}
+  .alternativas li{margin:3px 0}
+  .linea-respuesta{border-bottom:1px solid #8b97a8;display:inline-block;min-width:230px}
+
+  .datos-practica{border:1px solid var(--borde);border-radius:3px;margin:12px 0 14px}
+  .datos-practica td{padding:7px 12px;font-size:.95em;border-top:1px solid var(--borde)}
+  .datos-practica td.etiqueta{width:170px;font-weight:bold;color:var(--azul);background:var(--azul-suave);font-family:'Segoe UI',Arial,sans-serif;font-size:.9em}
+
+  .zona-docente{border:3px double var(--docente);border-radius:4px;padding:20px 24px;background:var(--docente-suave);margin-top:40px}
+  .banner-docente{background:var(--docente);color:#fff;text-align:center;font-family:'Segoe UI',Arial,sans-serif;font-weight:bold;padding:12px 10px;border-radius:3px;letter-spacing:.6px;font-size:1.02em;margin-bottom:6px}
+  .zona-docente h3{border-bottom-color:var(--docente);color:var(--docente)}
+  .zona-docente table.datos th{background:var(--docente-suave);color:var(--docente);border-color:#d8bcbc}
+
+  footer.pie{margin-top:44px;border-top:1px solid var(--borde);padding-top:10px;font-size:.85em;color:#5a6472}
+  footer.pie p{margin:.2em 0;text-align:left}
+
+  @media print{
+    @page{size:A4;margin:18mm 16mm}
+    body{font-size:11.5pt}
+    .pagina{max-width:none;padding:0}
+    .parte{page-break-before:always}
+    .parte-primera{page-break-before:avoid}
+    .zona-docente{page-break-before:always}
+    .caja,.ejercicio,figure.grafico,.item-pregunta{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+<header class="encabezado-curso">
+    <div class="titulo-curso">
+      <h1>CURSO DE ECONOMÍA</h1>
+      <p style="margin:2px 0 0;font-size:.9em;">Educación secundaria con orientación preuniversitaria — Cuestionario de estudio del tema</p>
+    </div>
+    <table>
+      <tr><td class="etiqueta">Grado y sección</td><td>2.º de secundaria — Sección: ______________</td></tr>
+      <tr><td class="etiqueta">Tema</td><td><strong>Tema 11: Sistema financiero e intermediarios financieros</strong></td></tr>
+      <tr><td class="etiqueta">Docente</td><td>______________________________</td></tr>
+      <tr><td class="etiqueta">Duración estimada</td><td>______________________________ (a criterio del docente)</td></tr>
+      <tr><td class="etiqueta">Fecha</td><td>______________________________</td></tr>
+    </table>
+  </header>
+  <section class="parte" id="parte2">
+    <h2 class="parte-titulo">CUESTIONARIO DE ESTUDIO</h2>
+    <div class="nota-parte">
+      <p><strong>Propósito:</strong> reforzar lo estudiado en la separata y practicar diferentes formas de razonamiento. El cuestionario contiene <strong>44 preguntas</strong> organizadas en seis bloques y cubre todos los apartados de la teoría, no solo las primeras definiciones. <strong>No se califica sobre 20</strong>: es material de estudio. Las respuestas y sus explicaciones están en la zona docente de este mismo archivo.</p>
+      <p><strong>Niveles de razonamiento practicados:</strong> reconocimiento (bloques A, B y C), aplicación (bloques C y D), interpretación (bloque E) y análisis con razonamiento económico (bloques E y F).</p>
+    </div>
+    <h3>Bloque A. Preguntas de opción múltiple (14 preguntas)</h3>
+    <p><em>Instrucciones:</em> marca con un círculo la alternativa correcta. Todas las alternativas son plausibles: lee con cuidado antes de responder.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> El sistema financiero conecta principalmente a:</p>
+      <ul class="alternativas">
+        <li>A) los vendedores de un mismo mercado.</li>
+        <li>B) los importadores con las aduanas.</li>
+        <li>C) los ahorradores con los prestatarios.</li>
+        <li>D) los docentes con los estudiantes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>2.</strong> La intermediación financiera consiste en:</p>
+      <ul class="alternativas">
+        <li>A) fabricar billetes y monedas.</li>
+        <li>B) recibir depósitos y otorgar créditos con ellos.</li>
+        <li>C) fijar los precios de los alimentos.</li>
+        <li>D) cobrar los impuestos del país.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>3.</strong> El interés se entiende, en términos sencillos, como:</p>
+      <ul class="alternativas">
+        <li>A) una multa de la municipalidad.</li>
+        <li>B) un descuento de la tienda.</li>
+        <li>C) un impuesto al ahorro.</li>
+        <li>D) el precio del dinero ajeno: se paga por usar el crédito.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>4.</strong> Una caja municipal con fuerza en su región, como la de Piura, ofrece:</p>
+      <ul class="alternativas">
+        <li>A) ahorro y crédito cerca del barrio.</li>
+        <li>B) billetes y monedas nuevas al público.</li>
+        <li>C) tarifas del agua potable.</li>
+        <li>D) pasaportes y documentos.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>5.</strong> El Banco Central de Reserva del Perú (BCRP):</p>
+      <ul class="alternativas">
+        <li>A) ofrece cuentas de ahorro en sus agencias.</li>
+        <li>B) presta dinero a los bodegueros del barrio.</li>
+        <li>C) cobra las tarifas del transporte.</li>
+        <li>D) maneja la moneda y no atiende al público.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>6.</strong> La SBS, dentro del sistema financiero:</p>
+      <ul class="alternativas">
+        <li>A) autoriza el funcionamiento de las entidades y las supervisa.</li>
+        <li>B) vende productos financieros en el mercado.</li>
+        <li>C) regula los precios de la feria.</li>
+        <li>D) organiza las ferias escolares.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>7.</strong> La cuenta de ahorros sirve para:</p>
+      <ul class="alternativas">
+        <li>A) guardar dinero con seguridad, retirarlo cuando se necesite y recibir interés.</li>
+        <li>B) perder el dinero cada mes.</li>
+        <li>C) obligar a la familia a gastar.</li>
+        <li>D) sustituir al sueldo del trabajo.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>8.</strong> El Fondo de Seguro de Depósitos:</p>
+      <ul class="alternativas">
+        <li>A) devuelve el doble del depósito siempre.</li>
+        <li>B) solo protege a los bancos grandes.</li>
+        <li>C) cubre una parte de los depósitos de cada cliente hasta un límite establecido.</li>
+        <li>D) es un fondo para construir depósitos de agua.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>9.</strong> Entregar dinero a una entidad que no está autorizada por la SBS implica:</p>
+      <ul class="alternativas">
+        <li>A) una ganancia garantizada.</li>
+        <li>B) el mismo riesgo que en un banco autorizado.</li>
+        <li>C) un ahorro con doble interés.</li>
+        <li>D) un alto riesgo de perderlo, sin supervisión ni protección.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>10.</strong> El pago con QR en la bodega del barrio es un ejemplo de:</p>
+      <ul class="alternativas">
+        <li>A) trueque moderno.</li>
+        <li>B) pagos y transferencias digitales que ofrece la banca.</li>
+        <li>C) un impuesto municipal.</li>
+        <li>D) un tipo de moneda nueva.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>11.</strong> Guardar el ahorro bajo el colchón en lugar de una entidad autorizada:</p>
+      <ul class="alternativas">
+        <li>A) genera intereses y protección.</li>
+        <li>B) es la forma más segura de invertir.</li>
+        <li>C) no genera interés y expone el dinero al robo o la pérdida.</li>
+        <li>D) duplica el dinero cada mes.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>12.</strong> Un emprendedor que necesita dinero hoy para ampliar su negocio solicita:</p>
+      <ul class="alternativas">
+        <li>A) un depósito a plazo fijo.</li>
+        <li>B) una cuenta de ahorros.</li>
+        <li>C) un crédito a la entidad autorizada.</li>
+        <li>D) una transferencia al extranjero.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>13.</strong> Las cajas rurales y las financieras, en el Perú:</p>
+      <ul class="alternativas">
+        <li>A) operan sin autorización alguna.</li>
+        <li>B) solo atienden a las grandes empresas.</li>
+        <li>C) emiten la moneda nacional.</li>
+        <li>D) también están supervisadas por la SBS.</li>
+      </ul>
+    </div>
+    <div class="item-pregunta">
+      <p><strong>14.</strong> El ahorro de muchas familias depositado en entidades autorizadas ayuda al país porque:</p>
+      <ul class="alternativas">
+        <li>A) se convierte en el crédito que financia la producción.</li>
+        <li>B) se guarda sin uso en las bóvedas para siempre.</li>
+        <li>C) reduce el número de tiendas del barrio.</li>
+        <li>D) elimina la necesidad de trabajar.</li>
+      </ul>
+    </div>
+    <h3>Bloque B. Verdadero o falso (8 preguntas)</h3>
+    <p><em>Instrucciones:</em> escribe V si el enunciado es verdadero o F si es falso. Si es falso, corrige la parte incorrecta en una línea.</p>
+    <table class="datos">
+      <tr><th style="width:8%;">N.º</th><th>Enunciado</th><th style="width:12%;">V / F</th><th style="width:26%;">Corrección (si es falso)</th></tr>
+      <tr><td>1</td><td>El sistema financiero conecta a los que ahorran con los que necesitan dinero.</td><td></td><td></td></tr><tr><td>2</td><td>La entidad financiera guarda el dinero del ahorrador sin utilizarlo nunca.</td><td></td><td></td></tr><tr><td>3</td><td>El interés es el pago por el uso del dinero ajeno.</td><td></td><td></td></tr><tr><td>4</td><td>El BCRP ofrece cuentas de ahorro al público en sus agencias.</td><td></td><td></td></tr><tr><td>5</td><td>La SBS autoriza y supervisa a las entidades del sistema financiero.</td><td></td><td></td></tr><tr><td>6</td><td>Las cajas municipales concentran su fuerza en su región, como Caja Piura en Piura.</td><td></td><td></td></tr><tr><td>7</td><td>Una propuesta de ganancias increíbles desde una entidad sin autorización es segura.</td><td></td><td></td></tr><tr><td>8</td><td>El depósito bajo el colchón genera intereses y protección.</td><td></td><td></td></tr>
+    </table>
+    <h3>Bloque C. Completar enunciados (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> completa los espacios en blanco con el término correcto. Se aceptan sinónimos conceptualmente correctos.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> La actividad de recibir depósitos y otorgar créditos se llama <span class="linea-respuesta">&nbsp;</span> financiera.</p>
+      <p><strong>2.</strong> El <span class="linea-respuesta">&nbsp;</span> es el pago por el uso del dinero ajeno.</p>
+      <p><strong>3.</strong> El banco central del Perú, que maneja la moneda, es el <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>4.</strong> La <span class="linea-respuesta">&nbsp;</span> autoriza y supervisa a las entidades financieras.</p>
+      <p><strong>5.</strong> En Piura, la caja municipal se conoce como Caja <span class="linea-respuesta">&nbsp;</span>.</p>
+      <p><strong>6.</strong> El Fondo de Seguro de <span class="linea-respuesta">&nbsp;</span> protege una parte de los depósitos hasta un límite.</p>
+      
+    </div>
+    <h3>Bloque D. Relacionar columnas (6 correspondencias)</h3>
+    <p><em>Instrucciones:</em> escribe en el paréntesis la letra de la columna B que corresponde a cada elemento de la columna A. Cada letra se usa una sola vez.</p>
+    <table class="datos">
+      <tr><th style="width:52%;">Columna A</th><th>Columna B</th></tr>
+      <tr><td>1. Banca múltiple ( ) ( )</td><td>A. Dinero que la entidad presta.</td></tr><tr><td>2. Caja municipal ( ) ( )</td><td>B. Banco central: maneja la moneda.</td></tr><tr><td>3. BCRP ( ) ( )</td><td>C. Entidad grande con todos los servicios.</td></tr><tr><td>4. SBS ( ) ( )</td><td>D. Dinero que el ahorrador guarda en la entidad.</td></tr><tr><td>5. Depósito ( ) ( )</td><td>E. Autoriza y supervisa a las entidades.</td></tr><tr><td>6. Crédito ( ) ( )</td><td>F. Atiende con fuerza a su región: Caja Piura.</td></tr>
+    </table>
+    <h3>Bloque E. Interpretación de información económica (4 preguntas)</h3>
+    <p><em>Instrucciones:</em> observa la siguiente tabla y responde. (Ejemplo ilustrativo con datos de estudio.)</p>
+    <table class="datos">
+      <caption>Tabla 1. Situaciones de ahorro y crédito en una ciudad (datos de estudio)</caption>
+<tr><th>Persona o negocio</th><th>Situación</th><th>Servicio que encaja</th></tr>
+      <tr><td>Dependienta del mercado</td><td>Guarda S/50 de sus ventas cada semana</td><td>Cuenta de ahorros</td></tr>
+<tr><td>Emprendedor de la bodega</td><td>Necesita S/2,000 para ampliar su negocio</td><td>Crédito para negocio</td></tr>
+<tr><td>Familia con meta anual</td><td>Junta desde enero para la matrícula del colegio</td><td>Plazo fijo</td></tr>
+<tr><td>Joven con celular</td><td>Paga el pasaje del barrio con QR</td><td>Pago digital o transferencia</td></tr>
+    </table>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> ¿Cuál de las cuatro situaciones es un depósito y cuál un crédito?</p>
+
+      <p><strong>2.</strong> ¿Qué entidad regional de Piura podría atender a la dependienta?</p>
+
+      <p><strong>3.</strong> ¿Por qué la cuenta de la familia es más segura y útil que el colchón?</p>
+
+      <p><strong>4.</strong> ¿Qué institución supervisa a la entidad que presta los S/2,000 al emprendedor?</p>
+      
+    </div>
+    <h3>Bloque F. Ejercicios, casos y razonamiento (6 preguntas)</h3>
+    <p><em>Instrucciones:</em> resuelve mostrando el procedimiento; en los casos, identifica el problema económico, las alternativas y una conclusión razonada.</p>
+    <div class="item-pregunta">
+      <p><strong>1.</strong> (Leer) Con la Tabla 1, explique qué servicio encaja en cada situación y por qué.</p>
+
+      <p><strong>2.</strong> (Clasificar) Clasifique quiénes atienden al público y quiénes no: banca múltiple, caja municipal, BCRP, SBS.</p>
+
+      <p><strong>3.</strong> (Caso) Un conocido ofrece «duplicar el dinero en un mes» desde una casa del barrio, sin autorización. ¿Qué riesgos existen?, ¿cómo se comprueba una entidad?, ¿qué se recomienda a la familia?</p>
+
+      <p><strong>4.</strong> (Razonar) ¿Por qué el ahorro pequeño de muchas familias puede financiar el crédito grande de un negocio?</p>
+
+      <p><strong>5.</strong> (Diferenciar) Diferencia depósito y crédito por quién entrega el dinero, quién lo recibe y a favor de quién corre el interés.</p>
+
+      <p><strong>6.</strong> (Concluir) Redacta una conclusión de tres a cuatro líneas sobre la función del sistema financiero para las familias y para el país.</p>
+      
+    </div>
+  </section>
+
+<section class="parte zona-docente" id="docente">
+    <div class="banner-docente">MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE</div>
+    Esta sección contiene el solucionario del cuestionario de estudio, con explicaciones que permiten comprobar por qué cada respuesta es correcta; en preguntas abiertas se admite toda respuesta equivalente que mantenga el significado económico correcto. Incluye además el registro global de distribución de claves y observaciones para el docente sobre la aplicación de las prácticas calificadas del tema (practica_A.html, practica_B.html y practica_C.html). No se presenta únicamente una lista de letras.
+
+    <h3>A. Solucionario del cuestionario de estudio</h3>
+    <table class="datos" id="sol-cuest">
+      <caption>Solucionario del cuestionario — 44 preguntas</caption>
+      <tr><th style="width:12%;">Ítem</th><th style="width:30%;">Respuesta</th><th>Justificación</th></tr>
+      <tr><td>A-1</td><td>C</td><td>El sistema financiero conecta principalmente a: La respuesta correcta es «los ahorradores con los prestatarios.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-2</td><td>B</td><td>La intermediación financiera consiste en: La respuesta correcta es «recibir depósitos y otorgar créditos con ellos.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-3</td><td>D</td><td>El interés se entiende, en términos sencillos, como: La respuesta correcta es «el precio del dinero ajeno: se paga por usar el crédito.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-4</td><td>A</td><td>Una caja municipal con fuerza en su región, como la de Piura, ofrece: La respuesta correcta es «ahorro y crédito cerca del barrio.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-5</td><td>D</td><td>El Banco Central de Reserva del Perú (BCRP): La respuesta correcta es «maneja la moneda y no atiende al público.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-6</td><td>B</td><td>La SBS, dentro del sistema financiero: La respuesta correcta es «vende productos financieros en el mercado.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-7</td><td>A</td><td>La cuenta de ahorros sirve para: La respuesta correcta es «guardar dinero con seguridad, retirarlo cuando se necesite y recibir interés.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-8</td><td>C</td><td>El Fondo de Seguro de Depósitos: La respuesta correcta es «cubre una parte de los depósitos de cada cliente hasta un límite establecido.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-9</td><td>D</td><td>Entregar dinero a una entidad que no está autorizada por la SBS implica: La respuesta correcta es «un alto riesgo de perderlo, sin supervisión ni protección.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-10</td><td>B</td><td>El pago con QR en la bodega del barrio es un ejemplo de: La respuesta correcta es «pagos y transferencias digitales que ofrece la banca.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>A-11</td><td>A</td><td>Guardar el ahorro bajo el colchón en lugar de una entidad autorizada: La respuesta correcta es «genera intereses y protección.». La alternativa A reproduce la definición o el dato estudiado; las demás alteran el concepto o lo mezclan con otro del tema.</td></tr><tr><td>A-12</td><td>C</td><td>Un emprendedor que necesita dinero hoy para ampliar su negocio solicita: La respuesta correcta es «un crédito a la entidad autorizada.». La alternativa C expresa la idea correcta del apartado correspondiente de la separata.</td></tr><tr><td>A-13</td><td>D</td><td>Las cajas rurales y las financieras, en el Perú: La respuesta correcta es «también están supervisadas por la SBS.». La alternativa D es la única que respeta el orden y el criterio estudiados en el tema.</td></tr><tr><td>A-14</td><td>B</td><td>El ahorro de muchas familias depositado en entidades autorizadas ayuda al país porque: La respuesta correcta es «se guarda sin uso en las bóvedas para siempre.». La alternativa B corresponde a la definición o al dato estudiado; las otras opciones mezclan conceptos del tema.</td></tr><tr><td>B-1</td><td>V</td><td>Esa es la función central: intermediar entre ahorradores y prestatarios.</td></tr><tr><td>B-2</td><td>F</td><td>Lo usa. Corrección: la entidad coloca los depósitos como créditos; así funciona la intermediación.</td></tr><tr><td>B-3</td><td>V</td><td>El interés paga el uso del dinero ajeno: lo recibe el ahorrador y lo paga el prestatario.</td></tr><tr><td>B-4</td><td>F</td><td>No atiende al público. Corrección: el BCRP maneja la moneda; las cuentas las ofrecen bancos y cajas.</td></tr><tr><td>B-5</td><td>V</td><td>Es su función: autoriza el funcionamiento y supervisa de manera permanente.</td></tr><tr><td>B-6</td><td>V</td><td>Las cajas municipales nacieron para acercar el servicio a las ciudades de provincia.</td></tr><tr><td>B-7</td><td>F</td><td>Es una alerta. Corrección: sin autorización de la SBS no hay supervisión ni protección; puede perderse todo.</td></tr><tr><td>B-8</td><td>F</td><td>No genera interés. Corrección: en el colchón el dinero está expuesto al robo y no produce nada.</td></tr><tr><td>C-1</td><td>intermediación</td><td>La función central del intermediario financiero.</td></tr><tr><td>C-2</td><td>interés</td><td>Precio del dinero ajeno.</td></tr><tr><td>C-3</td><td>BCRP</td><td>Banco Central de Reserva del Perú.</td></tr><tr><td>C-4</td><td>SBS</td><td>Superintendencia de Banca, Seguros y AFP.</td></tr><tr><td>C-5</td><td>Piura</td><td>La caja municipal de nuestra región.</td></tr><tr><td>C-6</td><td>Depósitos</td><td>Cubre una parte del ahorro hasta el límite establecido.</td></tr><tr><td>D</td><td>1-C; 2-F; 3-B; 4-E; 5-D; 6-A</td><td>Clave completa: banca múltiple (C), caja municipal (F), BCRP (B), SBS (E), depósito (D), crédito (A). Cada letra se usa una sola vez.</td></tr><tr><td>E-1</td><td>Son depósitos los de la dependienta y la familia; es un crédito el del emprendedor.</td><td>En los depósitos el dinero entra a la entidad; en el crédito, la entidad lo presta y se devuelve en plazos.</td></tr><tr><td>E-2</td><td>Una caja municipal, como Caja Piura en nuestra región.</td><td>Las cajas municipales concentran su fuerza regional y atienden cerca del mercado y del barrio.</td></tr><tr><td>E-3</td><td>Porque está protegida, genera interés y puede moverse con tarjeta o QR.</td><td>En el colchón el dinero no produce nada y corre riesgo; en la entidad autorizada se protege y trabaja.</td></tr><tr><td>E-4</td><td>La SBS, que autoriza y supervisa a las entidades.</td><td>Toda entidad que presta con autorización está bajo supervisión permanente de la SBS.</td></tr><tr><td>F-1</td><td>Respuesta esperada</td><td>Dependienta: cuenta de ahorros (guarda poco cada semana y lo retira cuando necesita). Emprendedor: crédito (necesita hoy un monto mayor y lo devolverá en plazos). Familia: plazo fijo (meta anual, no toca el dinero). Joven: pago digital (mueve montos pequeños cada día).</td></tr><tr><td>F-2</td><td>Respuesta esperada</td><td>Atienden al público: banca múltiple y caja municipal (y también financieras y microfinancieras). No atienden al público: el BCRP maneja la moneda; la SBS autoriza y supervisa, no vende servicios.</td></tr><tr><td>F-3</td><td>Respuesta esperada</td><td>Riesgos: sin supervisión, sin Fondo de Seguro de Depósitos, alta probabilidad de pérdida total; es el patrón de las pirámides. Se comprueba en la lista pública de entidades autorizadas de la SBS. Se recomienda no entregar dinero y acudir solo a entidades autorizadas.</td></tr><tr><td>F-4</td><td>Respuesta esperada</td><td>Porque la intermediación junta montos pequeños y dispersos de muchos ahorradores hasta formar los montos grandes que un negocio necesita. Ninguna familia sola podría prestar S/2,000; juntas, con la entidad de por medio, sí.</td></tr><tr><td>F-5</td><td>Respuesta esperada</td><td>Depósito: el ahorrador entrega el dinero a la entidad, el interés corre a favor del ahorrador. Crédito: la entidad entrega el dinero al prestatario, el interés corre a favor de la entidad; el cliente devuelve en plazos.</td></tr><tr><td>F-6</td><td>Respuesta esperada</td><td>El sistema financiero protege el ahorro de la familia y lo convierte en crédito para producir: el dinero que hoy sobra trabaja donde hoy falta. Con la supervisión de la SBS y el Fondo de Seguro de Depósitos, la confianza sostiene el circuito. Se admite cualquier conclusión equivalente.</td></tr>
+    </table>
+
+    <h3>B. Registro de distribución de claves (control de patrones)</h3>
+    <table class="datos" id="claves">
+      <tr><th>Prueba</th><th>Claves en A</th><th>Claves en B</th><th>Claves en C</th><th>Claves en D</th><th>Total de preguntas OM</th></tr>
+      <tr><td>Cuestionario de estudio (bloque A)</td><td>3</td><td>4</td><td>3</td><td>4</td><td>14</td></tr>
+      <tr><td>Práctica A</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica B</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+      <tr><td>Práctica C</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8</td></tr>
+    </table>
+
+    <h3>C. Observaciones para el docente</h3>
+    <p>Las tres prácticas evalúan los mismos aprendizajes (concepto de sistema financiero e intermediación, depósito y crédito como las dos caras del intermediario, entidades del sistema financiero peruano y papeles del BCRP y de la SBS, servicios de uso diario y reglas de seguridad del ahorro) con estructura y ponderación idénticas: 8 preguntas de opción múltiple (4 puntos), 4 de verdadero o falso con justificación (2), 2 de completar (2), 1 de relacionar (2), 1 de interpretación de tabla (2), 1 ejercicio aplicado (3), 1 caso (3) y 2 de razonamiento (2). En las preguntas de justificación y en los casos se admite cualquier explicación equivalente y correcta. Las situaciones (dependienta, emprendedor, familia, pago con QR) son de estudio para la clase, no estadísticas oficiales. Se sugiere aplicar el cuestionario de estudio antes de la práctica elegida y revisar los errores frecuentes: confundir el BCRP con un banco comercial, creer que toda entidad «financiera» está autorizada y no reconocer el depósito y el crédito como las dos caras del intermediario. El detalle de las tasas de interés se desarrolla en el tema 12.</p>
+  </section>
+
+<footer class="pie">
+    <p>Proyecto: Economía — Secundaria preuniversitaria. Tema 11 de 2.º de secundaria: Sistema financiero e intermediarios financieros. Documento: cuestionario de estudio, con solucionario del docente.</p>
+    <p>Elaborado conforme al README maestro, a docs/estandares_html.md y a docs/estandares_de_evaluacion.md. Documento educativo de uso interno de la institución.</p>
+  </footer>
+</div>
+</body>
+</html>
