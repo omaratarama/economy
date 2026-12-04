@@ -230,74 +230,66 @@ Resumen operativo (desarrollo completo en `docs/estandares_academicos.md` y `doc
 
 ## 8. Reglas para elaborar separatas
 
-La separata es el archivo **`separata.html`** del tema y debe contener, cuando correspondan al tema, los siguientes componentes:
+La separata es el archivo **`separata.html`** del tema. Por decisión del propietario (formato reducido, 2026-12-04), el material del estudiante se redacta de forma **condensada**: párrafos cortos y directos, sin contenido de relleno. Contiene nueve apartados:
 
 1. Encabezado con curso, grado y tema.
-2. Introducción.
+2. Introducción (dos párrafos cortos).
 3. Propósito de aprendizaje.
-4. Desarrollo teórico completo.
-5. Clasificaciones y características.
-6. Cuadros comparativos.
-7. Gráficos y esquemas (con título, elementos identificados, etiquetas legibles, leyenda cuando sea necesaria, explicación e interpretación económica).
-8. Ejemplos desarrollados.
-9. Aplicaciones al Perú.
-10. Aplicaciones a Piura cuando correspondan.
-11. Ejercicios resueltos.
-12. Síntesis o ideas fundamentales.
-13. Glosario de términos importantes.
-14. Bibliografía y fuentes consultadas (APA 7 cuando corresponda).
+4. Desarrollo del tema (tres subsecciones con dos párrafos cortos cada una, un esquema SVG y un cuadro comparativo).
+5. Clasificaciones y características (un cuadro comparativo).
+6. Aplicaciones al Perú y a Piura (dos párrafos).
+7. Ejercicios resueltos (dos, con procedimiento).
+8. Síntesis o ideas fundamentales.
+9. Glosario de términos importantes (diez términos) y bibliografía (tres referencias).
 
-La estructura se adapta a cada tema. No todos los apartados son obligatorios para todos los temas; se seleccionan los que realmente correspondan, pero la profundidad nunca se sacrifica.
+La estructura se adapta a cada tema. El condensado no significa superficial: cada párrafo debe desarrollar una idea completa del tema, sin extensión de relleno.
 
 ## 9. Reglas para elaborar el cuestionario de estudio
 
-El archivo **`cuestionario.html`** contiene el cuestionario de estudio y, en su zona docente, el solucionario del cuestionario:
+El archivo **`cuestionario.html`** contiene el cuestionario de estudio y, en su zona docente, el solucionario del cuestionario (formato reducido, 2026-12-04):
 
-- **Entre 30 y 50 preguntas.**
-- Finalidad: reforzar la separata y practicar diferentes formas de razonamiento. No se limita a preguntar definiciones.
-- Formatos posibles: opción múltiple, verdadero o falso, completar enunciados, relacionar columnas, identificar conceptos, interpretar gráficos, interpretar tablas, resolver ejercicios numéricos, analizar situaciones económicas, resolver casos, diferenciar conceptos, formular conclusiones.
+- **22 preguntas en tres bloques:** bloque A, marcar la alternativa correcta (10 preguntas); bloque B, verdadero o falso (6 preguntas); bloque C, completar enunciados (6 preguntas).
+- Finalidad: reforzar la separata con formatos simples y de respuesta directa.
 - Las preguntas cubren los diferentes apartados de la teoría, no solo las primeras definiciones.
-- Variedad de niveles cognitivos: reconocimiento, comprensión, aplicación, análisis, interpretación y razonamiento; con predominio creciente de comprensión, aplicación y razonamiento conforme avanza el grado.
+- Niveles cognitivos: reconocimiento, comprensión y aplicación básica; sin casos ni razonamiento argumentativo.
+- Claves del bloque A: cada letra (A, B, C, D) entre 2 y 3 veces, sin patrones previsibles.
 - Es material de estudio: no es obligatorio que todas sus preguntas aparezcan después en las prácticas calificadas.
 
 ## 10. Reglas para elaborar las prácticas calificadas
 
 Los archivos **`practica_A.html`, `practica_B.html` y `practica_C.html`** contienen las prácticas calificadas A, B y C, cada una con su solucionario en la zona docente:
 
-- Cada práctica vale un máximo de **20 puntos** y tiene **aproximadamente 20 preguntas** (la cantidad puede variar cuando el contenido lo justifique).
-- No todas las preguntas son de opción múltiple. Se combinan formatos según los aprendizajes evaluados: opción múltiple, completar, relacionar, verdadero o falso, interpretación de gráficos, ejercicios numéricos, análisis de casos, resolución de problemas y razonamiento económico.
+- Cada práctica vale **20 puntos**, con **exactamente 20 preguntas de 1 punto cada una** (formato reducido, 2026-12-04): preguntas 1 a 10, marcar la alternativa correcta; preguntas 11 a 16, verdadero o falso en el paréntesis (3 V y 3 F); preguntas 17 a 20, completar enunciados.
+- Claves de las 10 preguntas de marcar: cada letra (A, B, C, D) entre 2 y 3 veces, sin patrones previsibles.
 - Las tres versiones están disponibles en archivos separados para que el docente elija cuál utilizar.
-- **No son copias con alternativas cambiadas de orden:** evalúan los mismos aprendizajes con dificultad equivalente, mediante preguntas, situaciones y ejercicios diferentes.
+- **No son copias con alternativas cambiadas de orden:** evalúan los mismos aprendizajes con dificultad equivalente y preguntas diferentes.
 
-**Equivalencia exigida entre versiones:** misma cantidad aproximada de preguntas, mismos aprendizajes evaluados, dificultad equivalente, distribución de puntajes comparable, proporción similar de preguntas conceptuales y aplicativas, preguntas y casos distintos. Ninguna versión puede ser notablemente más sencilla que otra.
+**Equivalencia exigida entre versiones:** misma cantidad de preguntas (20), mismos aprendizajes evaluados, dificultad equivalente, misma estructura de formatos (10 marcar, 6 V o F, 4 completar) y preguntas distintas. Ninguna versión puede ser notablemente más sencilla que otra.
 
 ## 11. Reglas de ponderación sobre 20
 
-- Cada pregunta recibe un peso según su dificultad y exigencia cognitiva: reconocimiento conceptual (menor ponderación), comprensión y aplicación (ponderación intermedia), problemas, casos y análisis (mayor ponderación).
-- **La suma de los puntajes de todas las preguntas debe ser exactamente 20 puntos.** Se verifica aritméticamente antes de entregar; no se asignan puntajes arbitrarios.
+- **Cada pregunta vale 1 punto** (formato reducido, 2026-12-04): la ponderación queda fija y no se asignan pesos por dificultad.
+- **La suma de los puntajes de todas las preguntas debe ser exactamente 20 puntos.** Se verifica aritméticamente antes de entregar.
 - Cada práctica incluye una tabla de distribución de puntajes:
 
 | Pregunta | Tipo | Puntaje |
 |---:|---|---:|
-| 1 | Opción múltiple | 0.5 |
-| 2 | Opción múltiple | 0.5 |
-| ... | ... | ... |
+| 1–10 | Marca la alternativa correcta | 1 cada una |
+| 11–16 | Verdadero o falso | 1 cada una |
+| 17–20 | Completar enunciado | 1 cada una |
 | **Total** | | **20** |
 
-(Los valores del ejemplo son ilustrativos; cada evaluación calcula sus ponderaciones reales según su contenido.)
+(Estructura fija del formato reducido: 20 preguntas de 1 punto.)
 
 ## 12. Reglas para elaborar los solucionarios
 
 Cada prueba incluye, en su propio archivo, una zona claramente identificada: **MATERIAL EXCLUSIVO DEL DOCENTE — NO ENTREGAR AL ESTUDIANTE**. El solucionario del cuestionario y el registro global de claves están en `cuestionario.html`; el solucionario de cada práctica, en su archivo. Cada zona docente contiene:
 
 1. Solucionario de la prueba correspondiente (cuestionario o práctica A/B/C).
-2. Claves de las preguntas de opción múltiple.
+2. Claves de las preguntas de marcar la alternativa correcta y del verdadero o falso.
 3. Respuestas esperadas de completar.
-4. Correspondencias de relacionar.
-5. Procedimientos de ejercicios numéricos.
-6. Explicaciones de las respuestas (suficientemente claras para comprobar por qué son correctas).
-7. Rúbricas de preguntas abiertas (con respuesta orientativa y elementos que debe contener una respuesta satisfactoria; se admiten respuestas equivalentes que mantengan el significado económico correcto).
-8. Tabla de ponderación de cada práctica.
+4. Explicaciones de las respuestas (suficientemente claras para comprobar por qué son correctas).
+5. Tabla de ponderación de cada práctica.
 
 **No se presenta únicamente una lista de letras como solucionario.** Reglas detalladas en `docs/estandares_de_evaluacion.md`.
 

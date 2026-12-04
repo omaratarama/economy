@@ -24,11 +24,11 @@ Cada tema se organiza en **seis archivos HTML** dentro de su carpeta, según la 
 
 | Archivo | Contenido | Destinatario |
 |---|---|---|
-| `separata.html` | Separata teórica completa (introducción, propósito, desarrollo teórico, clasificaciones y cuadros, gráficos y esquemas, aplicaciones al Perú y a Piura, ejercicios resueltos, síntesis, glosario y bibliografía). | Estudiante |
-| `cuestionario.html` | Cuestionario de estudio (30–50 preguntas, formatos variados) + zona docente con su solucionario, el registro global de distribución de claves y observaciones para el docente. | Estudiante + docente |
-| `practica_A.html` | Práctica calificada A (≈20 preguntas, ponderación exacta de 20 puntos) + zona docente con su solucionario. | Estudiante + docente |
-| `practica_B.html` | Práctica calificada B (equivalente a A, preguntas distintas). | Estudiante + docente |
-| `practica_C.html` | Práctica calificada C (equivalente a A y B, preguntas distintas). | Estudiante + docente |
+| `separata.html` | Separata teórica condensada en nueve apartados: introducción, propósito, desarrollo del tema (con un esquema y dos cuadros comparativos), aplicaciones al Perú y a Piura, ejercicios resueltos, síntesis, glosario y bibliografía. Formato reducido del 2026-12-04. | Estudiante |
+| `cuestionario.html` | Cuestionario de estudio (22 preguntas: 10 de marcar, 6 de V o F y 6 de completar; formato reducido del 2026-12-04) + zona docente con su solucionario, el registro global de distribución de claves y observaciones para el docente. | Estudiante + docente |
+| `practica_A.html` | Práctica calificada A (20 preguntas: 10 de marcar, 6 de V o F y 4 de completar; 1 punto cada una, ponderación exacta de 20 puntos) + zona docente con su solucionario. Formato reducido del 2026-12-04. | Estudiante + docente |
+| `practica_B.html` | Práctica calificada B (equivalente a A, preguntas distintas; mismo formato reducido). | Estudiante + docente |
+| `practica_C.html` | Práctica calificada C (equivalente a A y B, preguntas distintas; mismo formato reducido). | Estudiante + docente |
 | `apuntes_pizarra.html` | Apuntes de pizarra: secuencia de la clase con apuntes por checks, mapa conceptual, gráficos esenciales para dibujar, tablas cortas o comparativas, errores frecuentes y lista de cotejo de cierre. | Docente |
 
 Reglas de la estructura:
